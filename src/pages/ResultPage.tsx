@@ -19,12 +19,21 @@ import { useGSAP } from '@gsap/react';
 
 gsap.registerPlugin(useGSAP);
 
+interface BreakdownGroup {
+  id: string;
+  title: string;
+}
+
 interface ResultPageProps {
   session: QuizSessionState;
   questionsMap: Record<number, Question>;
   onRetryIncorrect: (incorrectIds: number[]) => void;
   onRestartSameMode: () => void;
   onGoHome: () => void;
+  breakdownGroups?: BreakdownGroup[];
+  breakdownTitle?: string;
+  groupByField?: 'topicId' | 'conceptId';
+  backLabel?: string;
 }
 
 export const ResultPage: React.FC<ResultPageProps> = ({
@@ -33,6 +42,10 @@ export const ResultPage: React.FC<ResultPageProps> = ({
   onRetryIncorrect,
   onRestartSameMode,
   onGoHome,
+  breakdownGroups,
+  breakdownTitle,
+  groupByField = 'topicId',
+  backLabel,
 }) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const scoreCounterRef = useRef<HTMLSpanElement>(null);
@@ -46,25 +59,31 @@ export const ResultPage: React.FC<ResultPageProps> = ({
   let incorrectCount = 0;
   const incorrectIds: number[] = [];
 
-  // Topic mastery stats
-  const topicStats: Record<string, { total: number; correct: number }> = {
-    'topic-governance-iso': { total: 0, correct: 0 },
-    'topic-cryptography': { total: 0, correct: 0 },
-    'topic-threats-defense': { total: 0, correct: 0 },
-  };
+  // Topic / group mastery stats
+  const activeGroups: BreakdownGroup[] =
+    breakdownGroups || TOPICS.map((t) => ({ id: t.id, title: t.title }));
+  const topicStats: Record<string, { total: number; correct: number }> = {};
+  activeGroups.forEach((g) => {
+    topicStats[g.id] = { total: 0, correct: 0 };
+  });
 
   session.questionIds.forEach((qId) => {
     const question = questionsMap[qId];
-    if (question && topicStats[question.topicId]) {
-      topicStats[question.topicId].total++;
+    const groupKey = question
+      ? groupByField === 'conceptId'
+        ? question.conceptId
+        : question.topicId
+      : undefined;
+    if (groupKey && topicStats[groupKey]) {
+      topicStats[groupKey].total++;
     }
 
     const record = session.userAnswers[qId];
     if (record) {
       if (record.isCorrect) {
         correctCount++;
-        if (question && topicStats[question.topicId]) {
-          topicStats[question.topicId].correct++;
+        if (groupKey && topicStats[groupKey]) {
+          topicStats[groupKey].correct++;
         }
       } else {
         incorrectCount++;
@@ -212,7 +231,7 @@ export const ResultPage: React.FC<ResultPageProps> = ({
             className="flex items-center gap-2 rounded-2xl border border-slate-200/80 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-white/10 dark:text-slate-200 dark:hover:bg-slate-800 transition"
           >
             <Home className="h-4 w-4" />
-            Về trang chủ
+            {backLabel || 'Về trang chủ'}
           </button>
         </div>
       </div>
@@ -221,11 +240,11 @@ export const ResultPage: React.FC<ResultPageProps> = ({
       <div className="rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-7 shadow-sm dark:border-white/10 dark:bg-[#0e0f12] transition-colors">
         <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-4">
           <BarChart3 className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
-          Phân tích Năng lực theo 3 Nhóm Chủ đề
+          {breakdownTitle || 'Phân tích Năng lực theo 3 Nhóm Chủ đề'}
         </h2>
 
         <div className="space-y-4">
-          {TOPICS.map((topic) => {
+          {activeGroups.map((topic) => {
             const stat = topicStats[topic.id] || { total: 0, correct: 0 };
             const pct = stat.total > 0 ? Math.round((stat.correct / stat.total) * 100) : 0;
 

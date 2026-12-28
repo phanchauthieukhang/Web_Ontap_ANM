@@ -1,8 +1,11 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Question, QuizMode, QuizSessionState, UserProgressStore } from './types/quiz';
 import questionsRaw from './data/questions.json';
+import slideQuestionsRaw from './data/slide-questions.json';
+import { SLIDES } from './data/slides';
 import { Header } from './components/Header';
 import { HomePage } from './pages/HomePage';
+import { SlideStudyPage } from './pages/SlideStudyPage';
 import { QuizPage } from './pages/QuizPage';
 import { ResultPage } from './pages/ResultPage';
 import { KnowledgeLibraryModal } from './components/KnowledgeLibraryModal';
@@ -15,15 +18,30 @@ import {
   toggleBookmark,
   resetAllProgress
 } from './utils/storage';
+import {
+  loadSlideProgressStore,
+  recordSlideQuestionAttempt,
+  toggleSlideBookmark,
+  resetSlideProgress,
+} from './utils/slide-storage';
 import { shuffleArray, shuffleQuestionOptions, evaluateAnswer } from './utils/quiz-engine';
 
-const buildQuestionsMap = (shouldShuffleOptions: boolean): Record<number, Question> => {
+const buildQuestionsMapFromList = (
+  list: Question[],
+  shouldShuffleOptions: boolean
+): Record<number, Question> => {
   const map: Record<number, Question> = {};
-  (questionsRaw as Question[]).forEach((q) => {
+  list.forEach((q) => {
     map[q.id] = shouldShuffleOptions ? shuffleQuestionOptions(q) : q;
   });
   return map;
 };
+
+const buildQuestionsMap = (shouldShuffleOptions: boolean): Record<number, Question> =>
+  buildQuestionsMapFromList(questionsRaw as Question[], shouldShuffleOptions);
+
+const slideQuestions = slideQuestionsRaw as Question[];
+const readySlideCount = SLIDES.filter((s) => s.status === 'ready').length;
 
 export const App: React.FC = () => {
   // Theme dark/light state (Default dark mode for cybersecurity aesthetic)
@@ -51,8 +69,16 @@ export const App: React.FC = () => {
     buildQuestionsMap(false)
   );
 
-  // Persistent Progress Store
+  // Persistent Progress Stores (completely separated)
   const [progressStore, setProgressStore] = useState<UserProgressStore>(() => loadProgressStore());
+  const [slideProgressStore, setSlideProgressStore] = useState<UserProgressStore>(() =>
+    loadSlideProgressStore()
+  );
+
+  // Active Learning Space: 'bank' (70 questions) | 'slides' (7 slide modules)
+  const [activeSpace, setActiveSpace] = useState<'bank' | 'slides'>('bank');
+  const [selectedSlideId, setSelectedSlideId] = useState<string | null>(null);
+  const [activeSessionSource, setActiveSessionSource] = useState<'bank' | 'slides'>('bank');
 
   // App Page state: 'home' | 'quiz' | 'result'
   const [currentPage, setCurrentPage] = useState<'home' | 'quiz' | 'result'>('home');
@@ -121,11 +147,69 @@ export const App: React.FC = () => {
         isCompleted: false,
       };
 
+      setActiveSessionSource('bank');
+      setActiveSpace('bank');
       setQuestionsMap(buildQuestionsMap(mode === 'random' || mode === 'exam'));
       setActiveSession(session);
       setCurrentPage('quiz');
     },
     [progressStore]
+  );
+
+  // Start a Slide Quiz Mode
+  const handleStartSlideQuiz = useCallback(
+    (
+      mode: 'sequential' | 'random' | 'incorrect' | 'bookmarked',
+      slideId?: string
+    ) => {
+      const pool = slideId
+        ? slideQuestions.filter((q) => q.topicId === slideId)
+        : slideQuestions;
+      const poolIds = pool.map((q) => q.id);
+      const poolSet = new Set(poolIds);
+
+      let questionIds: number[] = [];
+      if (mode === 'sequential') {
+        questionIds = poolIds;
+      } else if (mode === 'random') {
+        questionIds = shuffleArray(poolIds);
+      } else if (mode === 'incorrect') {
+        questionIds = slideProgressStore.incorrectQuestionIds.filter((id) => poolSet.has(id));
+        if (questionIds.length === 0) {
+          alert('Hiện bạn chưa có câu hỏi nào bị trả lời sai trong phần này!');
+          return;
+        }
+      } else if (mode === 'bookmarked') {
+        questionIds = slideProgressStore.bookmarkedQuestionIds.filter((id) => poolSet.has(id));
+        if (questionIds.length === 0) {
+          alert('Hiện bạn chưa đánh dấu câu hỏi nào trong phần Slide!');
+          return;
+        }
+      }
+
+      if (questionIds.length === 0) {
+        alert('Chưa có câu hỏi nào được mở cho phần này!');
+        return;
+      }
+
+      const session: QuizSessionState = {
+        mode: slideId && mode === 'sequential' ? 'topic' : mode,
+        topicId: slideId,
+        questionIds,
+        currentIndex: 0,
+        userAnswers: {},
+        bookmarkedIds: [...slideProgressStore.bookmarkedQuestionIds],
+        startTime: Date.now(),
+        isCompleted: false,
+      };
+
+      setActiveSessionSource('slides');
+      setActiveSpace('slides');
+      setQuestionsMap(buildQuestionsMapFromList(slideQuestions, mode === 'random'));
+      setActiveSession(session);
+      setCurrentPage('quiz');
+    },
+    [slideProgressStore]
   );
 
   // Jump to specific question from Command Palette
@@ -143,6 +227,8 @@ export const App: React.FC = () => {
       isCompleted: false,
     };
 
+    setActiveSessionSource('bank');
+    setActiveSpace('bank');
     setQuestionsMap(buildQuestionsMap(false));
     setActiveSession(session);
     setCurrentPage('quiz');
@@ -171,8 +257,13 @@ export const App: React.FC = () => {
       userAnswers: updatedAnswers,
     });
 
-    const updatedStore = recordQuestionAttempt(questionId, isCorrect, progressStore);
-    setProgressStore(updatedStore);
+    if (activeSessionSource === 'slides') {
+      const updatedStore = recordSlideQuestionAttempt(questionId, isCorrect, slideProgressStore);
+      setSlideProgressStore(updatedStore);
+    } else {
+      const updatedStore = recordQuestionAttempt(questionId, isCorrect, progressStore);
+      setProgressStore(updatedStore);
+    }
   };
 
   // Handle Next Question
@@ -201,8 +292,13 @@ export const App: React.FC = () => {
 
   // Handle Toggle Bookmark
   const handleToggleBookmark = (questionId: number) => {
-    const updatedStore = toggleBookmark(questionId, progressStore);
-    setProgressStore(updatedStore);
+    if (activeSessionSource === 'slides') {
+      const updatedStore = toggleSlideBookmark(questionId, slideProgressStore);
+      setSlideProgressStore(updatedStore);
+    } else {
+      const updatedStore = toggleBookmark(questionId, progressStore);
+      setProgressStore(updatedStore);
+    }
   };
 
   // Handle Finish Session
@@ -215,32 +311,53 @@ export const App: React.FC = () => {
     setCurrentPage('result');
   };
 
-  // Handle Reset Progress
+  // Handle Reset Progress (scoped to active space)
   const handleResetProgress = () => {
+    const isSlideSpace = activeSpace === 'slides';
     const confirmed = window.confirm(
-      'Bạn có chắc chắn muốn đặt lại toàn bộ tiến độ học tập, danh sách câu sai và câu đánh dấu không?'
+      isSlideSpace
+        ? 'Bạn có chắc chắn muốn đặt lại toàn bộ tiến độ phần Ôn tập theo Slide không? (Tiến độ bộ 70 câu cũ vẫn được giữ nguyên)'
+        : 'Bạn có chắc chắn muốn đặt lại toàn bộ tiến độ bộ 70 câu hỏi không? (Tiến độ phần Slide vẫn được giữ nguyên)'
     );
     if (confirmed) {
-      const fresh = resetAllProgress();
-      setProgressStore(fresh);
-      alert('Đã đặt lại tiến độ học tập thành công!');
+      if (isSlideSpace) {
+        const fresh = resetSlideProgress();
+        setSlideProgressStore(fresh);
+        alert('Đã đặt lại tiến độ phần Ôn tập theo Slide!');
+      } else {
+        const fresh = resetAllProgress();
+        setProgressStore(fresh);
+        alert('Đã đặt lại tiến độ bộ 70 câu hỏi!');
+      }
     }
   };
 
   // Handle Retry only incorrect questions
   const handleRetryIncorrect = (incorrectIds: number[]) => {
     if (incorrectIds.length === 0) return;
+    const isSlide = activeSessionSource === 'slides';
     const session: QuizSessionState = {
       mode: 'incorrect',
+      topicId: activeSession?.topicId,
       questionIds: [...incorrectIds],
       currentIndex: 0,
       userAnswers: {},
-      bookmarkedIds: [...progressStore.bookmarkedQuestionIds],
+      bookmarkedIds: isSlide
+        ? [...slideProgressStore.bookmarkedQuestionIds]
+        : [...progressStore.bookmarkedQuestionIds],
       startTime: Date.now(),
       isCompleted: false,
     };
     setActiveSession(session);
     setCurrentPage('quiz');
+  };
+
+  const handleSwitchSpace = (space: 'bank' | 'slides') => {
+    setActiveSpace(space);
+    setCurrentPage('home');
+    if (space === 'bank') {
+      setSelectedSlideId(null);
+    }
   };
 
   // Spatial 3D Stage State
@@ -258,14 +375,53 @@ export const App: React.FC = () => {
       ? activeSession.userAnswers[currentQuizQuestionId]
       : undefined;
 
+  const currentSlideObj =
+    activeSessionSource === 'slides' && activeSession?.topicId
+      ? SLIDES.find((s) => s.id === activeSession.topicId)
+      : undefined;
+
   const globalTopology: TopologyType =
     currentPage === 'quiz' && currentQuizQuestion
-      ? currentQuizQuestion.topicId === 'topic-governance-iso'
+      ? currentQuizQuestion.topicId === 'topic-governance-iso' ||
+        currentQuizQuestion.topicId === 'slide-1' ||
+        currentQuizQuestion.topicId === 'slide-7'
         ? 'governance'
-        : currentQuizQuestion.topicId === 'topic-cryptography'
+        : currentQuizQuestion.topicId === 'topic-cryptography' ||
+          currentQuizQuestion.topicId === 'slide-6'
         ? 'cryptography'
         : 'threats'
+      : currentPage === 'home' && activeSpace === 'slides' && selectedSlideId
+      ? SLIDES.find((s) => s.id === selectedSlideId)?.topology || 'governance'
       : homeTopology;
+
+  // Dynamic Result breakdown groups for Slide sessions
+  const slideResultBreakdown =
+    activeSessionSource === 'slides' && activeSession
+      ? activeSession.topicId
+        ? Array.from(
+            new Map(
+              activeSession.questionIds
+                .map((id) => questionsMap[id])
+                .filter((q): q is Question => !!q)
+                .map((q) => [q.conceptId, { id: q.conceptId, title: q.conceptName }])
+            ).values()
+          )
+        : SLIDES.filter((s) => s.status === 'ready').map((s) => ({
+            id: s.id,
+            title: `${s.shortTitle}: ${s.title}`,
+          }))
+      : undefined;
+
+  const slideSessionTitle =
+    activeSessionSource === 'slides' && activeSession
+      ? currentSlideObj
+        ? `${currentSlideObj.shortTitle}: ${currentSlideObj.title}`
+        : activeSession.mode === 'incorrect'
+        ? 'Ôn câu sai — Slide'
+        : activeSession.mode === 'bookmarked'
+        ? 'Câu đánh dấu — Slide'
+        : 'Luyện tổng hợp các Slide đã mở'
+      : undefined;
 
   const globalFeedbackState: 'idle' | 'correct' | 'incorrect' =
     currentPage === 'quiz' && activeSession?.mode !== 'exam' && currentAnswerRec
@@ -298,19 +454,35 @@ export const App: React.FC = () => {
         onResetProgress={handleResetProgress}
         onOpenLibrary={() => setIsLibraryOpen(true)}
         onOpenCommandPalette={() => setIsCommandPaletteOpen(true)}
-        onGoHome={() => setCurrentPage('home')}
+        onGoHome={() => handleSwitchSpace('bank')}
+        activeSpace={activeSpace}
+        onSwitchSpace={handleSwitchSpace}
       />
 
       {/* Main Container Content */}
       <main className="relative z-10 flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 pt-6 sm:pt-8">
-        {currentPage === 'home' && (
+        {currentPage === 'home' && activeSpace === 'bank' && (
           <HomePage
             progressStore={progressStore}
             onStartMode={handleStartMode}
             onOpenLibrary={() => setIsLibraryOpen(true)}
             onOpenCommandPalette={() => setIsCommandPaletteOpen(true)}
+            onOpenSlides={() => handleSwitchSpace('slides')}
+            readySlideCount={readySlideCount}
+            totalSlideCount={SLIDES.length}
             activeTopology={homeTopology}
             onChangeTopology={setHomeTopology}
+          />
+        )}
+
+        {currentPage === 'home' && activeSpace === 'slides' && (
+          <SlideStudyPage
+            slides={SLIDES}
+            slideQuestions={slideQuestions}
+            progressStore={slideProgressStore}
+            selectedSlideId={selectedSlideId}
+            onSelectSlide={setSelectedSlideId}
+            onStartSlideQuiz={handleStartSlideQuiz}
           />
         )}
 
@@ -318,13 +490,15 @@ export const App: React.FC = () => {
           <QuizPage
             session={activeSession}
             questionsMap={questionsMap}
-            progressStore={progressStore}
+            progressStore={activeSessionSource === 'slides' ? slideProgressStore : progressStore}
             onAnswerQuestion={handleAnswerQuestion}
             onToggleBookmark={handleToggleBookmark}
             onNextQuestion={handleNextQuestion}
             onSelectIndex={handleSelectIndex}
             onFinishSession={handleFinishSession}
             onExitToHome={() => setCurrentPage('home')}
+            sessionTitle={slideSessionTitle}
+            exitLabel={activeSessionSource === 'slides' ? 'Quay lại Slide' : 'Trang chủ'}
           />
         )}
 
@@ -333,8 +507,32 @@ export const App: React.FC = () => {
             session={activeSession}
             questionsMap={questionsMap}
             onRetryIncorrect={handleRetryIncorrect}
-            onRestartSameMode={() => handleStartMode(activeSession.mode, activeSession.topicId)}
+            onRestartSameMode={() => {
+              if (activeSessionSource === 'slides') {
+                const retryMode =
+                  activeSession.mode === 'random' ? 'random' : 'sequential';
+                handleStartSlideQuiz(retryMode, activeSession.topicId);
+              } else {
+                handleStartMode(activeSession.mode, activeSession.topicId);
+              }
+            }}
             onGoHome={() => setCurrentPage('home')}
+            breakdownGroups={slideResultBreakdown}
+            breakdownTitle={
+              activeSessionSource === 'slides'
+                ? activeSession.topicId
+                  ? 'Phân tích Năng lực theo từng Mảng kiến thức'
+                  : 'Phân tích Năng lực theo từng Slide'
+                : undefined
+            }
+            groupByField={
+              activeSessionSource === 'slides' && activeSession.topicId
+                ? 'conceptId'
+                : 'topicId'
+            }
+            backLabel={
+              activeSessionSource === 'slides' ? 'Quay lại Ôn tập theo Slide' : 'Về trang chủ'
+            }
           />
         )}
       </main>

@@ -8,7 +8,8 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "validate": "tsx scripts/validate-questions.ts"
+    "validate": "tsx scripts/validate-questions.ts",
+    "validate:slides": "tsx scripts/validate-slide-questions.ts"
   },
   "keywords": [
     "anm",

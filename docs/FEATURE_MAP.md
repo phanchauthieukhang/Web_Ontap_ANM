@@ -1,0 +1,69 @@
+# FEATURE MAP — Bản đồ Tính năng `Web_Ontap_ANM`
+
+> Tài liệu giúp xác định **chính xác tệp cần mở** mà không phải quét toàn bộ mã nguồn.
+
+## 1. Kiến trúc tổng quan & Điều phối (`src/App.tsx`)
+
+`App.tsx` quản lý state trung tâm và chuyển đổi giữa **2 phân khu học tập**:
+- `activeSpace: 'bank' | 'slides'` — chọn phân khu trên `Header.tsx`.
+- `currentPage: 'home' | 'quiz' | 'result'` — điều hướng trang trong phân khu đang chọn.
+- `activeSessionSource: 'bank' | 'slides'` — quyết định nguồn câu hỏi, kho `localStorage` (`progressStore` vs `slideProgressStore`), và điểm quay về khi thoát Quiz/Result.
+- `selectedSlideId: string | null` — bài Slide đang mở chi tiết (khi `activeSpace === 'slides'`).
+- `darkMode: boolean` — lưu tại `localStorage['theme']`, mặc định `true`.
+- `enableSpatial3D: boolean` — bật/tắt nền 3D `CyberCanvas3D` toàn màn hình.
+
+---
+
+## 2. Phân khu 1 — Ngân hàng 70 câu cũ (`activeSpace === 'bank'`)
+
+| Tính năng | Tệp chính | Ghi chú quan trọng |
+|---|---|---|
+| Trang chủ & Thống kê 70 câu | `src/pages/HomePage.tsx` | Có nút truy cập nhanh **"Ôn tập theo Slide"** (`onOpenSlides`) |
+| Chọn 6 chế độ học (Tuần tự, Ngẫu nhiên, 3 Chủ đề, Câu sai, Đánh dấu, Thi thử) | `src/components/ModeSelector.tsx` | Giữ nguyên, không trộn câu hỏi Slide vào đây |
+| Tiến độ tổng quan 70 câu | `src/components/ProgressOverview.tsx` | Đọc `progressStore` (`anm_quiz_user_progress_v1`) |
+| Tìm kiếm nhanh (`Ctrl + K`) | `src/components/CommandPalette.tsx` | Tra cứu toàn văn **70 câu cũ** |
+| Thư viện Tra cứu nhanh (3 bảng so sánh, 5 cảnh báo, quy tắc) | `src/components/KnowledgeLibraryModal.tsx` | Modal độc lập, mở từ Header/HomePage |
+| Phòng lab Mật mã tương tác (Caesar, Hash, Asymmetric) | `src/components/CryptoInteractiveLab.tsx` | Gắn với ID câu hỏi cũ (lý do ID Slide phải `>= 1001`) |
+| Hiệu ứng 3D nền & Mini Orb | `src/components/CyberCanvas3D.tsx` | 3 topology: `governance`, `cryptography`, `threats` |
+
+---
+
+## 3. Phân khu 2 — Ôn tập theo 7 Slide (`activeSpace === 'slides'`)
+
+| Tính năng | Tệp chính | Ghi chú quan trọng |
+|---|---|---|
+| Danh sách 7 Slide, Telemetry riêng, Luyện tổng hợp, Ôn câu sai Slide, Đã lưu | `src/pages/SlideStudyPage.tsx` | Bài `status: 'ready'` mở được; bài `status: 'locked'` hiện nhãn *"Chờ chốt"* |
+| Trang chi tiết từng bài — Tab 1: **Lý thuyết & Tư duy** | `src/pages/SlideStudyPage.tsx` | Render `sections` (bullets, `SlideDiagram`, bảng, hộp ví dụ, `mentalModel`) + `examTraps` |
+| Trang chi tiết từng bài — Tab 2: **Trắc nghiệm bài này** | `src/pages/SlideStudyPage.tsx` | Thống kê tiến độ bài đó + 3 nút: Tuần tự / Ngẫu nhiên / Ôn câu sai bài này |
+| Thư viện sơ đồ SVG chuẩn tỉ lệ | `src/components/SlideDiagrams.tsx` | Render theo `diagramId`; 0 thư viện ngoài; hỗ trợ Dark/Light |
+| Nội dung lý thuyết & bẫy thi 7 Slide | `src/data/slides.ts` | Nguồn duy nhất cho `SlideStudyPage` |
+| Ngân hàng câu hỏi Slide | `src/data/slide-questions.json` | Hiện có 22 câu (`slide-1`, ID `1001–1022`) |
+
+---
+
+## 4. Các Component dùng chung cho cả 2 phân khu
+
+| Component / Page | Tệp | Khác biệt khi chạy phiên Slide |
+|---|---|---|
+| Header & chuyển phân khu | `src/components/Header.tsx` | Hiển thị nav `Ngân hàng 70 câu` \| `Ôn tập theo Slide` |
+| Giao diện làm bài | `src/pages/QuizPage.tsx` | Nhận thêm `sessionTitle`, `exitLabel="Quay lại Slide"` |
+| Thẻ câu hỏi & Phím tắt (`A–D`, `1–4`, `Shift+B`) | `src/components/QuestionCard.tsx` | Dùng chung |
+| Giải thích đáp án đúng/sai | `src/components/ExplanationPanel.tsx` | Dùng chung (hiển thị `correctRationale`, `keyTakeaway`, `distractorRationale`) |
+| Thanh nhảy câu hỏi | `src/components/QuestionNavigator.tsx` | Dùng chung |
+| Trang kết quả & biểu đồ năng lực | `src/pages/ResultPage.tsx` | Với 1 bài Slide: nhóm theo `conceptId`; luyện tổng hợp: nhóm theo `slide-N` (`breakdownGroups`, `groupByField`) |
+| Hiệu ứng giải mã chữ | `src/components/CipherText.tsx` | Dùng chung |
+
+---
+
+## 5. Bảng tra cứu nhanh: "Muốn sửa X → Mở đúng tệp Y"
+
+| Nhu cầu | Tệp cần mở |
+|---|---|
+| Thêm/sửa lý thuyết hoặc bẫy thi 1 Slide | `src/data/slides.ts` + `docs/slides/slide-N-*.md` (+ mục lục `docs/on-tap-theo-slide.md`) |
+| Thêm/sửa sơ đồ SVG | `src/components/SlideDiagrams.tsx` |
+| Thêm/sửa câu hỏi Slide | `src/data/slide-questions.json` + `scripts/validate-slide-questions.ts` |
+| Đổi logic lưu tiến độ / reset Slide | `src/utils/slide-storage.ts` |
+| Đổi giao diện trang Slide | `src/pages/SlideStudyPage.tsx` |
+| Đổi điều hướng / topology 3D theo Slide | `src/App.tsx` |
+| Cập nhật kiểm thử tự động Slide | `tests/slides.test.ts` |
+| Kiểm tra tiến độ & ID tiếp theo | `docs/PROGRESS.md` |

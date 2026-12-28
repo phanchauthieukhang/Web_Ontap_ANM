@@ -17,6 +17,8 @@ interface QuizPageProps {
   onSelectIndex: (index: number) => void;
   onFinishSession: () => void;
   onExitToHome: () => void;
+  sessionTitle?: string;
+  exitLabel?: string;
 }
 
 export const QuizPage: React.FC<QuizPageProps> = ({
@@ -29,6 +31,8 @@ export const QuizPage: React.FC<QuizPageProps> = ({
   onSelectIndex,
   onFinishSession,
   onExitToHome,
+  sessionTitle,
+  exitLabel,
 }) => {
   const currentQuestionId = session.questionIds[session.currentIndex];
   const currentQuestion = questionsMap[currentQuestionId];
@@ -132,7 +136,7 @@ export const QuizPage: React.FC<QuizPageProps> = ({
             className="flex items-center gap-1.5 rounded-xl border border-slate-200/80 px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 dark:border-white/15 dark:text-slate-300 dark:hover:bg-white/10 transition"
           >
             <ArrowLeft className="h-4 w-4" />
-            Trang chủ
+            {exitLabel || 'Trang chủ'}
           </button>
 
           {/* Mini 3D State Orb */}
@@ -144,12 +148,18 @@ export const QuizPage: React.FC<QuizPageProps> = ({
               className="h-8 w-8 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/15"
             />
             <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
-              {session.mode === 'sequential' && 'Tuần tự (1 → 70)'}
-              {session.mode === 'random' && 'Luyện ngẫu nhiên'}
-              {session.mode === 'topic' && 'Luyện theo chủ đề'}
-              {session.mode === 'incorrect' && 'Ôn câu làm sai'}
-              {session.mode === 'bookmarked' && 'Câu đánh dấu'}
-              {session.mode === 'exam' && 'Phòng thi thử'}
+              {sessionTitle
+                ? sessionTitle
+                : (
+                  <>
+                    {session.mode === 'sequential' && 'Tuần tự (1 → 70)'}
+                    {session.mode === 'random' && 'Luyện ngẫu nhiên'}
+                    {session.mode === 'topic' && 'Luyện theo chủ đề'}
+                    {session.mode === 'incorrect' && 'Ôn câu làm sai'}
+                    {session.mode === 'bookmarked' && 'Câu đánh dấu'}
+                    {session.mode === 'exam' && 'Phòng thi thử'}
+                  </>
+                )}
             </span>
           </div>
         </div>

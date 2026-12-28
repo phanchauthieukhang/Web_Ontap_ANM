@@ -1,0 +1,2934 @@
+[
+  {
+    "id": 1001,
+    "originalQuestion": "An toàn thông tin chỉ bao gồm việc bảo vệ dữ liệu, không bao gồm việc đảm bảo an toàn cho các thành phần hoặc hệ thống dùng để lưu trữ, xử lý và trao đổi thông tin.",
+    "displayQuestion": "An toàn thông tin chỉ bao gồm việc bảo vệ dữ liệu, không bao gồm việc đảm bảo an toàn cho các thành phần hoặc hệ thống dùng để lưu trữ, xử lý và trao đổi thông tin.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-definition",
+    "conceptName": "Khái niệm ATTT & Lĩnh vực",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Định nghĩa ATTT trên slide nêu rõ cả vế bảo vệ các thành phần/hệ thống quản lý, lưu trữ, xử lý và trao đổi thông tin."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 19, An toàn thông tin không chỉ chống truy nhập, sử dụng, tiết lộ, sửa đổi hay phá hủy thông tin trái phép mà còn bao gồm đảm bảo an toàn cho các thành phần, hệ thống dùng để quản lý, lưu trữ, xử lý và trao đổi thông tin.",
+      "keyTakeaway": "ATTT bảo vệ cả 2 đối tượng: bản thân THÔNG TIN và HỆ THỐNG/THÀNH PHẦN xử lý thông tin đó."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 19"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1002,
+    "originalQuestion": "Một tổ chức triển khai kỹ thuật dự phòng ngoại vi (offsite backup) nhằm đảm bảo thông tin không bị mất khi xảy ra thiên tai hoặc hỏng hóc hệ thống. Hoạt động này thuộc lĩnh vực chính nào của ATTT?",
+    "displayQuestion": "Một tổ chức triển khai kỹ thuật dự phòng ngoại vi (offsite backup) nhằm đảm bảo thông tin không bị mất khi xảy ra thiên tai hoặc hỏng hóc hệ thống. Hoạt động này thuộc lĩnh vực chính nào của ATTT?",
+    "originalAnswer": "Đảm bảo thông tin (Information Assurance)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-definition",
+    "conceptName": "Khái niệm ATTT & Lĩnh vực",
+    "options": [
+      {
+        "id": "A",
+        "text": "An toàn công nghệ thông tin (IT Security)",
+        "isCorrect": false,
+        "distractorRationale": "IT Security (Computer Security) nhấn mạnh bảo vệ hệ thống CNTT khỏi các cuộc tấn công mạng."
+      },
+      {
+        "id": "B",
+        "text": "Đảm bảo thông tin (Information Assurance)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "An toàn máy tính vật lý (Physical Security)",
+        "isCorrect": false,
+        "distractorRationale": "Slide chia 2 lĩnh vực chính của ATTT là IT Security và Information Assurance, không dùng tên Physical Security cho offsite backup."
+      },
+      {
+        "id": "D",
+        "text": "Kiểm soát truy nhập logic (Logical Access Control)",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát truy nhập logic liên quan đến xác thực/phân quyền, không phải sao lưu chống thiên tai."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 20, Information Assurance đảm bảo thông tin không bị mất khi xảy ra sự cố (thiên tai, hỏng hóc, trộm cắp, phá hoại...) và thường dùng kỹ thuật dự phòng ngoại vi (offsite backup).",
+      "keyTakeaway": "Tư duy nhanh: chống tấn công mạng → IT Security; chống mất mát do sự cố/thiên tai bằng offsite backup → Information Assurance."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 20"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1003,
+    "originalQuestion": "Hệ thống thông tin dựa trên máy tính (CBIS) gồm 5 thành phần nào sau đây?",
+    "displayQuestion": "Hệ thống thông tin dựa trên máy tính (CBIS) gồm 5 thành phần nào sau đây?",
+    "originalAnswer": "Hardware, Software, Databases, Networks, Procedures",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-is-cbis",
+    "conceptName": "Mô hình IS & CBIS",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware, Software, Databases, Networks, Procedures",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Hardware, Software, Firewall, VPN, Policies",
+        "isCorrect": false,
+        "distractorRationale": "Firewall và VPN là công cụ an ninh mạng, không phải 5 thành phần cấu tạo CBIS."
+      },
+      {
+        "id": "C",
+        "text": "Input, Processing, Output, Feedback, Environment",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các khâu vận hành và bối cảnh trong mô hình hoạt động IS (tr. 22), không phải 5 thành phần CBIS."
+      },
+      {
+        "id": "D",
+        "text": "Hardware, Operating System, Cloud, Users, Standards",
+        "isCorrect": false,
+        "distractorRationale": "Danh sách này thiếu Databases, Networks, Procedures theo đúng định nghĩa CBIS trên slide."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 23 liệt kê đúng 5 thành phần của Computer-Based Information System: Hardware (phần cứng), Software (phần mềm), Databases (CSDL), Networks (mạng truyền dẫn) và Procedures (tập hợp lệnh/quy trình kết hợp 4 bộ phận trên).",
+      "keyTakeaway": "Tách rõ 2 câu hỏi: IS vận hành thế nào (Input–Processing–Output–Feedback) vs CBIS cấu tạo gồm gì (5 mảnh: HW–SW–DB–Net–Proc)."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 23"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1004,
+    "originalQuestion": "Trong mô hình Hệ thống thông tin (IS), thành phần nào truyền kết quả từ đầu ra (Output) quay ngược về đầu vào (Input) để hỗ trợ điều chỉnh quá trình xử lý?",
+    "displayQuestion": "Trong mô hình Hệ thống thông tin (IS), thành phần nào truyền kết quả từ đầu ra (Output) quay ngược về đầu vào (Input) để hỗ trợ điều chỉnh quá trình xử lý?",
+    "originalAnswer": "Feedback",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-is-cbis",
+    "conceptName": "Mô hình IS & CBIS",
+    "options": [
+      {
+        "id": "A",
+        "text": "Classify",
+        "isCorrect": false,
+        "distractorRationale": "Classify (phân loại) nằm bên trong khối Processing cùng với Arrange và Calculate."
+      },
+      {
+        "id": "B",
+        "text": "Procedures",
+        "isCorrect": false,
+        "distractorRationale": "Procedures là thành phần quy trình trong CBIS, không phải mũi tên phản hồi trong sơ đồ IS."
+      },
+      {
+        "id": "C",
+        "text": "Feedback",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Regulatory Agencies",
+        "isCorrect": false,
+        "distractorRationale": "Regulatory Agencies (cơ quan quản lý nhà nước) là tác nhân bên ngoài thuộc Environment."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Trong sơ đồ IS tại tr. 22, dữ liệu đi theo chiều Input → Processing (Classify, Arrange, Calculate) → Output, sau đó vòng Feedback đưa thông tin phản hồi quay ngược từ Output về Input.",
+      "keyTakeaway": "Nhớ luồng kín bên trong Organization: Input → Processing → Output → Feedback → Input."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 22"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1005,
+    "originalQuestion": "Kẻ tấn công chặn gói tin chuyển khoản ngân hàng đang gửi đi và thay đổi số tiền từ 1.000.000đ thành 10.000.000đ. Thuộc tính nào trong tam giác CIA bị vi phạm trực tiếp nhất?",
+    "displayQuestion": "Kẻ tấn công chặn gói tin chuyển khoản ngân hàng đang gửi đi và thay đổi số tiền từ 1.000.000đ thành 10.000.000đ. Thuộc tính nào trong tam giác CIA bị vi phạm trực tiếp nhất?",
+    "originalAnswer": "Tính toàn vẹn (Integrity)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính bí mật (Confidentiality)",
+        "isCorrect": false,
+        "distractorRationale": "Bí mật liên quan đến việc đọc/truy nhập trái phép; tình huống nhấn mạnh hành động SỬA ĐỔI giá trị giao dịch."
+      },
+      {
+        "id": "B",
+        "text": "Tính toàn vẹn (Integrity)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "Sẵn dùng chỉ bị vi phạm khi người dùng hợp pháp không thể truy nhập hệ thống/dữ liệu khi cần."
+      },
+      {
+        "id": "D",
+        "text": "Tính dự phòng (Redundancy)",
+        "isCorrect": false,
+        "distractorRationale": "Redundancy không nằm trong 3 thuộc tính CIA cơ bản của ISS."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 30, tính toàn vẹn (Integrity) đảm bảo thông tin chỉ được sửa đổi bởi người có thẩm quyền, giữ tính hợp lệ (validity) và chính xác (accuracy). Việc tự ý sửa số tiền giao dịch phá vỡ trực tiếp tính toàn vẹn.",
+      "keyTakeaway": "Tư duy theo động từ: Đọc/Lộ → Bí mật (C); Sửa/Giả mạo → Toàn vẹn (I); Chặn/Sập → Sẵn dùng (A)."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 30"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1006,
+    "originalQuestion": "Trong slide bài giảng, giải pháp kênh mã hóa VPN được nêu làm ví dụ minh họa trực tiếp cho việc đảm bảo thuộc tính nào của ATTT?",
+    "displayQuestion": "Trong slide bài giảng, giải pháp kênh mã hóa VPN được nêu làm ví dụ minh họa trực tiếp cho việc đảm bảo thuộc tính nào của ATTT?",
+    "originalAnswer": "Tính bí mật (Confidentiality)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính bí mật (Confidentiality)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Tính toàn vẹn (Integrity)",
+        "isCorrect": false,
+        "distractorRationale": "Ví dụ kênh mã hóa VPN trên tr. 29 nằm trực tiếp dưới mục Tính bí mật."
+      },
+      {
+        "id": "C",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "VPN không phải ví dụ chính để minh họa Uptime/Downtime hay sẵn dùng."
+      },
+      {
+        "id": "D",
+        "text": "Tính không thể chối bỏ (Non-repudiation)",
+        "isCorrect": false,
+        "distractorRationale": "Không thể chối bỏ không thuộc 3 thuộc tính chính được trình bày tại Mục 1.2."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 29 nêu rõ: 'Tính bí mật có thể được đảm bảo bằng kênh mã hóa VPN' nhằm ngăn người không có thẩm quyền đọc trộm nội dung trên đường truyền.",
+      "keyTakeaway": "Kênh mã hóa VPN che giấu nội dung dữ liệu khi truyền → phục vụ trực tiếp Confidentiality."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 28-29"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1007,
+    "originalQuestion": "Để đạt mức an toàn thông tin tuyệt đối, tổ chức có thể triệt tiêu hoàn toàn mọi mối đe dọa (threat) tồn tại trên Internet.",
+    "displayQuestion": "Để đạt mức an toàn thông tin tuyệt đối, tổ chức có thể triệt tiêu hoàn toàn mọi mối đe dọa (threat) tồn tại trên Internet.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-risk-chain",
+    "conceptName": "Threat – Weakness – Vulnerability – Risk",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai vế đều sai so với nguyên tắc trên slide: không thể triệt tiêu hết threat và không tồn tại HTTT an toàn tuyệt đối."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 khẳng định không thể triệt tiêu hết các mối đe dọa (threat), nhưng có thể giảm thiểu lỗ hổng (vulnerability) để hạ nguy cơ. Slide tr. 56 cũng nhấn mạnh không tồn tại HTTT an toàn tuyệt đối.",
+      "keyTakeaway": "Ta KHÔNG kiểm soát được kẻ tấn công ngoài kia (Threat), chỉ vá được lỗi bên trong mình (Vulnerability)."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 26", "bai_1_tong_quan_ve_attt.pdf - tr. 56"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1008,
+    "originalQuestion": "Khái niệm 'tiềm năng một mối đe dọa có thể khai thác một lỗ hổng để tấn công hoặc gây nguy hiểm cho hệ thống' định nghĩa cho thuật ngữ nào?",
+    "displayQuestion": "Khái niệm 'tiềm năng một mối đe dọa có thể khai thác một lỗ hổng để tấn công hoặc gây nguy hiểm cho hệ thống' định nghĩa cho thuật ngữ nào?",
+    "originalAnswer": "Nguy cơ / Rủi ro (Risk)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-risk-chain",
+    "conceptName": "Threat – Weakness – Vulnerability – Risk",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mối đe dọa (Threat)",
+        "isCorrect": false,
+        "distractorRationale": "Threat là hành động có thể gây hư hại tài nguyên, chưa bao gồm xác suất/tiềm năng ghép với lỗ hổng."
+      },
+      {
+        "id": "B",
+        "text": "Điểm yếu (Weakness)",
+        "isCorrect": false,
+        "distractorRationale": "Weakness là khiếm khuyết hoặc lỗi tồn tại sẵn trong phần cứng/phần mềm."
+      },
+      {
+        "id": "C",
+        "text": "Lỗ hổng (Vulnerability)",
+        "isCorrect": false,
+        "distractorRationale": "Vulnerability là điểm yếu cụ thể cho phép mối đe dọa khai thác để gây tác hại."
+      },
+      {
+        "id": "D",
+        "text": "Nguy cơ / Rủi ro (Risk)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 định nghĩa nguyên văn: Nguy cơ (risk) là tiềm năng một mối đe dọa có thể khai thác một lỗ hổng để tấn công hoặc gây nguy hiểm cho hệ thống. Nguy cơ xuất hiện khi có cả mối đe dọa và lỗ hổng.",
+      "keyTakeaway": "Từ khóa nhận diện Risk: 'tiềm năng / khả năng' khi kết hợp Threat + Vulnerability."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 26"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1009,
+    "originalQuestion": "Trong hệ thống web bán hàng, một lỗi lập trình ở form đăng nhập cho phép kẻ tấn công chèn câu lệnh SQL Injection để trích xuất toàn bộ bảng tài khoản. Xét theo chuỗi 4 khái niệm ATTT, đặc điểm 'cho phép mối đe dọa khai thác để gây hại' đó được gọi chính xác là gì?",
+    "displayQuestion": "Trong hệ thống web bán hàng, một lỗi lập trình ở form đăng nhập cho phép kẻ tấn công chèn câu lệnh SQL Injection để trích xuất toàn bộ bảng tài khoản. Xét theo chuỗi 4 khái niệm ATTT, đặc điểm 'cho phép mối đe dọa khai thác để gây hại' đó được gọi chính xác là gì?",
+    "originalAnswer": "Lỗ hổng (Vulnerability)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-risk-chain",
+    "conceptName": "Threat – Weakness – Vulnerability – Risk",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mối đe dọa (Threat)",
+        "isCorrect": false,
+        "distractorRationale": "Threat là tin tặc hoặc hành động tấn công từ ngoài, không phải lỗi nằm trong form đăng nhập."
+      },
+      {
+        "id": "B",
+        "text": "Lỗ hổng (Vulnerability)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Nguy cơ (Risk)",
+        "isCorrect": false,
+        "distractorRationale": "Risk nói về khả năng/tiềm năng sự cố xảy ra khi ghép kẻ tấn công và lỗ hổng."
+      },
+      {
+        "id": "D",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là một thuộc tính trong CIA, không thuộc chuỗi khái niệm lỗi hệ thống."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 25, lỗ hổng (vulnerability) là bất kỳ điểm yếu nào trong hệ thống CHO PHÉP mối đe dọa có thể gây tác hại. Nó cụ thể hơn khái niệm điểm yếu (weakness) nói chung.",
+      "keyTakeaway": "Tư duy phân biệt: lỗi bên trong nói chung = Weakness; lỗi đã xác định cho phép Threat khai thác gây hại = Vulnerability."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 25"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1010,
+    "originalQuestion": "Một website thương mại điện tử hoạt động trong tháng 30 ngày (720 giờ). Trong tháng đó, hệ thống bị ngừng dịch vụ (Downtime) tổng cộng 7,2 giờ và hoạt động bình thường (Uptime) 712,8 giờ. Tỷ lệ phục vụ (A) của website là bao nhiêu?",
+    "displayQuestion": "Một website thương mại điện tử hoạt động trong tháng 30 ngày (720 giờ). Trong tháng đó, hệ thống bị ngừng dịch vụ (Downtime) tổng cộng 7,2 giờ và hoạt động bình thường (Uptime) 712,8 giờ. Tỷ lệ phục vụ (A) của website là bao nhiêu?",
+    "originalAnswer": "99% (0,99)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "options": [
+      {
+        "id": "A",
+        "text": "99% (0,99)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "99,9% (0,999)",
+        "isCorrect": false,
+        "distractorRationale": "Để đạt 99,9% trong 720 giờ, Downtime tối đa chỉ được phép là 0,72 giờ."
+      },
+      {
+        "id": "C",
+        "text": "98,9% (0,989)",
+        "isCorrect": false,
+        "distractorRationale": "Tính nhầm Uptime / (Uptime + Downtime) hoặc lấy 712,8 / 720 sai bậc."
+      },
+      {
+        "id": "D",
+        "text": "1% (0,01)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tỷ lệ Downtime / Tổng thời gian (7,2 / 720), không phải tỷ lệ phục vụ A."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Áp dụng công thức tr. 31: A = Uptime / (Uptime + Downtime) = 712,8 / (712,8 + 7,2) = 712,8 / 720 = 0,99 = 99%.",
+      "keyTakeaway": "Tử luôn là Uptime, mẫu là tổng (Uptime + Downtime) — tuyệt đối không chia Uptime cho Downtime."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 31"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1011,
+    "originalQuestion": "Khi theo dõi các chỉ số đo tính sẵn dùng (Availability), phát biểu nào phân biệt ĐÚNG giữa MTBF, MTTR và RTO?",
+    "displayQuestion": "Khi theo dõi các chỉ số đo tính sẵn dùng (Availability), phát biểu nào phân biệt ĐÚNG giữa MTBF, MTTR và RTO?",
+    "originalAnswer": "MTBF đo khoảng cách trung bình giữa các sự cố; MTTR đo thời gian trung bình thực tế để sửa chữa; RTO là mục tiêu thời gian tối đa cần khôi phục sau sự cố.",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "options": [
+      {
+        "id": "A",
+        "text": "MTBF càng nhỏ càng tốt vì thể hiện hệ thống sửa lỗi càng nhanh.",
+        "isCorrect": false,
+        "distractorRationale": "MTBF (Failures) là khoảng giữa các sự cố — càng LỚN càng tốt (lâu mới hỏng). Chỉ số sửa nhanh là MTTR."
+      },
+      {
+        "id": "B",
+        "text": "MTBF đo khoảng cách trung bình giữa các sự cố; MTTR đo thời gian trung bình thực tế để sửa chữa; RTO là mục tiêu thời gian tối đa cần khôi phục sau sự cố.",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "MTTR và RTO đều giống nhau, cùng là trung bình cộng Downtime của các tháng trước.",
+        "isCorrect": false,
+        "distractorRationale": "MTTR là số đo thực tế quá khứ; RTO là mục tiêu/giới hạn nghiệp vụ cho phép khi khôi phục."
+      },
+      {
+        "id": "D",
+        "text": "RTO càng lớn càng chứng tỏ hệ thống đạt chuẩn sẵn dùng cao.",
+        "isCorrect": false,
+        "distractorRationale": "RTO là thời hạn tối đa phải khôi phục; RTO càng nhỏ (khôi phục càng sớm) càng khắt khe và bảo đảm liên tục."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 31, tính sẵn dùng được đo bằng Uptime, Downtime, MTBF (giữa các sự cố), MTTR (ngừng để sửa chữa) và RTO (khôi phục sau sự cố). MTBF cao + MTTR thấp giúp A tiến gần 100%, còn RTO đặt ra ngưỡng thời hạn khôi phục mà doanh nghiệp chấp nhận.",
+      "keyTakeaway": "Mẹo nhớ chữ cuối: F (Failures) → lâu hỏng (↑); R (Repair) → thực tế sửa nhanh (↓); O (Objective) → mục tiêu khôi phục."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 31"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1012,
+    "originalQuestion": "Trong sơ đồ Complete Network Security thuộc thành phần An ninh mạng, mảng nào đảm nhiệm quản lý nhật ký (Log Management), xâu chuỗi sự kiện (Event Correlation), phát cảnh báo (Alarms) và điều phối ứng cứu sự cố?",
+    "displayQuestion": "Trong sơ đồ Complete Network Security thuộc thành phần An ninh mạng, mảng nào đảm nhiệm quản lý nhật ký (Log Management), xâu chuỗi sự kiện (Event Correlation), phát cảnh báo (Alarms) và điều phối ứng cứu sự cố?",
+    "originalAnswer": "SIEM",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asset Discovery",
+        "isCorrect": false,
+        "distractorRationale": "Asset Discovery phụ trách quét chủ động/thụ động và kiểm kê tài sản (Asset Inventory)."
+      },
+      {
+        "id": "B",
+        "text": "Behavioral Monitoring",
+        "isCorrect": false,
+        "distractorRationale": "Behavioral Monitoring phân tích Netflow, giám sát sẵn dùng dịch vụ và bắt gói tin (Full Packet Capture)."
+      },
+      {
+        "id": "C",
+        "text": "SIEM",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Intrusion Detection",
+        "isCorrect": false,
+        "distractorRationale": "Intrusion Detection gồm Network IDS, Host IDS và File Integrity Monitoring (FIM)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ Complete Network Security ở tr. 37, SIEM gồm đúng 4 chức năng: Log Management, Event Correlation, Incident Response và Reporting & Alarms — đóng vai trò phòng chỉ huy trung tâm.",
+      "keyTakeaway": "Thấy Log Management + Event Correlation + Alarms → chắc chắn là SIEM."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 37"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1013,
+    "originalQuestion": "Trong chu trình PDCA của Hệ thống quản lý ATTT (ISMS), bước nào thực hiện nhiệm vụ 'Giám sát và rà soát ISMS (Monitor and review the ISMS)'?",
+    "displayQuestion": "Trong chu trình PDCA của Hệ thống quản lý ATTT (ISMS), bước nào thực hiện nhiệm vụ 'Giám sát và rà soát ISMS (Monitor and review the ISMS)'?",
+    "originalAnswer": "Check",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plan",
+        "isCorrect": false,
+        "distractorRationale": "Plan là 'Establish the documented ISMS' (thiết lập tài liệu, kế hoạch)."
+      },
+      {
+        "id": "B",
+        "text": "Do",
+        "isCorrect": false,
+        "distractorRationale": "Do là 'Implement and operate the ISMS' (triển khai và vận hành thực tế)."
+      },
+      {
+        "id": "C",
+        "text": "Check",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Act",
+        "isCorrect": false,
+        "distractorRationale": "Act là 'Maintain and improve the effectiveness of the ISMS' (duy trì và cải tiến)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 41 mô tả rõ 4 pha: Plan (Establish), Do (Implement & operate), Check (Monitor & review) và Act (Maintain & improve).",
+      "keyTakeaway": "Cặp từ khóa tiếng Anh của PDCA: Plan=Establish • Do=Implement • Check=Monitor & Review • Act=Maintain & Improve."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 41"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1014,
+    "originalQuestion": "Trong chu trình PDCA của ISMS, bước Act có nhiệm vụ chính là bắt đầu triển khai và đưa ISMS vào vận hành lần đầu tiên.",
+    "displayQuestion": "Trong chu trình PDCA của ISMS, bước Act có nhiệm vụ chính là bắt đầu triển khai và đưa ISMS vào vận hành lần đầu tiên.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Đừng dịch máy móc 'Act = thực thi'; việc triển khai và vận hành (Implement and operate) là nhiệm vụ của bước Do."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 41, triển khai và vận hành ISMS là bước DO. Bước ACT thực hiện sau bước Check với mục tiêu duy trì và cải tiến hiệu quả của ISMS (Maintain and improve the effectiveness of the ISMS).",
+      "keyTakeaway": "Bẫy kinh điển: Act ≠ Thực thi lần đầu. Thực thi = Do; Cải tiến sau kiểm tra = Act."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 41"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1015,
+    "originalQuestion": "Chính sách an toàn thông tin (Information Security Policy) gồm 3 mức / 3 trụ cột nào sau đây?",
+    "displayQuestion": "Chính sách an toàn thông tin (Information Security Policy) gồm 3 mức / 3 trụ cột nào sau đây?",
+    "originalAnswer": "Vật lý (Physical), Tổ chức (Organizational) và Logic (Logical)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vật lý (Physical), Tổ chức (Organizational) và Logic (Logical)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bí mật (Confidentiality), Toàn vẹn (Integrity) và Sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "CIA là 3 thuộc tính yêu cầu đảm bảo ATTT, không phải 3 trụ cột của chính sách ATTT."
+      },
+      {
+        "id": "C",
+        "text": "An toàn (Security), Chi phí (Cost) và Tính hữu dụng (Usability)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tam giác cân bằng nguyên tắc đảm bảo ATTT tại Mục 1.5."
+      },
+      {
+        "id": "D",
+        "text": "Phòng ngừa, Phát hiện và Khôi phục",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 42–43 chia cụ thể 3 trụ cột: Physical, Organizational và Logical Security Measures."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 42–43, Chính sách ATTT đứng trên 3 trụ cột: mức vật lý (Physical), mức tổ chức (Organizational) và mức logic (Logical — ví dụ xác thực sinh trắc học Biometric thay mật khẩu truyền thống).",
+      "keyTakeaway": "Tư duy kiểm soát 3 trụ cột: Cửa khóa/camera (Physical) + Con người/quy định (Organizational) + Tài khoản/mã hóa/Biometric (Logical)."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 42-44"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1016,
+    "originalQuestion": "Trong 7 vùng cơ sở hạ tầng CNTT, nguy cơ 'người dùng giả mạo trong mạng WLAN và tính bí mật dữ liệu trên WLAN bị đe dọa' thuộc vùng nào?",
+    "displayQuestion": "Trong 7 vùng cơ sở hạ tầng CNTT, nguy cơ 'người dùng giả mạo trong mạng WLAN và tính bí mật dữ liệu trên WLAN bị đe dọa' thuộc vùng nào?",
+    "originalAnswer": "Vùng mạng LAN (LAN domain)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vùng WAN (WAN domain)",
+        "isCorrect": false,
+        "distractorRationale": "WAN là mạng diện rộng / Internet công cộng mở (cleartext, DoS/DDoS, email mã độc)."
+      },
+      {
+        "id": "B",
+        "text": "Vùng mạng LAN (LAN domain)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Vùng truy nhập từ xa (Remote Access domain)",
+        "isCorrect": false,
+        "distractorRationale": "Remote Access tập trung vào brute force user/password và hệ thống đăng nhập từ xa."
+      },
+      {
+        "id": "D",
+        "text": "Vùng máy trạm (Workstation domain)",
+        "isCorrect": false,
+        "distractorRationale": "Workstation chỉ các rủi ro tại máy tính cá nhân như lỗ hổng HĐH/ứng dụng máy trạm, virus, USB."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "WLAN (Wireless LAN) là mạng cục bộ không dây nội bộ. Slide tr. 50 xếp rõ cả nguy cơ người dùng giả mạo trong WLAN lẫn lộ bí mật dữ liệu WLAN vào vùng mạng LAN.",
+      "keyTakeaway": "Đừng thấy không dây mà chọn nhầm WAN/Remote Access: WLAN vẫn là LAN nội bộ."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 50"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1017,
+    "originalQuestion": "Mối đe dọa 'thăm dò và rà quét trái phép các cổng dịch vụ' cùng 'lỗ hổng an ninh trong bộ định tuyến (router) và tường lửa (firewall)' đặc trưng cho vùng hạ tầng nào?",
+    "displayQuestion": "Mối đe dọa 'thăm dò và rà quét trái phép các cổng dịch vụ' cùng 'lỗ hổng an ninh trong bộ định tuyến (router) và tường lửa (firewall)' đặc trưng cho vùng hạ tầng nào?",
+    "originalAnswer": "Vùng LAN-to-WAN (LAN-to-WAN domain)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vùng LAN-to-WAN (LAN-to-WAN domain)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Vùng WAN (WAN domain)",
+        "isCorrect": false,
+        "distractorRationale": "WAN đề cập dữ liệu truyền rõ trên mạng công cộng mở, DoS/DDoS và email đính kèm mã độc."
+      },
+      {
+        "id": "C",
+        "text": "Vùng hệ thống/ứng dụng (Systems/Applications domain)",
+        "isCorrect": false,
+        "distractorRationale": "Vùng này gắn với trung tâm dữ liệu/phòng máy/tủ cáp, máy chủ sẵn dùng cao và môi trường ảo Cloud."
+      },
+      {
+        "id": "D",
+        "text": "Vùng người dùng (User domain)",
+        "isCorrect": false,
+        "distractorRationale": "User domain nói về thiếu ý thức, vi phạm chính sách, nhân viên bất mãn."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 51 định vị rõ rà quét cổng dịch vụ, lỗ hổng router/firewall/thiết bị mạng và người dùng LAN tải file không rõ nguồn gốc từ ngoài vào thuộc vùng biên LAN-to-WAN.",
+      "keyTakeaway": "Tư duy vị trí: Router và Firewall đứng ở cổng biên nối nội bộ ra Internet → LAN-to-WAN."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 51"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1018,
+    "originalQuestion": "Cặp ghép nào sau đây ĐÚNG giữa mối đe dọa và vùng hạ tầng CNTT theo slide Bài 1?",
+    "displayQuestion": "Cặp ghép nào sau đây ĐÚNG giữa mối đe dọa và vùng hạ tầng CNTT theo slide Bài 1?",
+    "originalAnswer": "Tấn công vét cạn (brute force) user/password — Vùng truy nhập từ xa (Remote Access)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tấn công DoS/DDoS và truyền dữ liệu dạng rõ (plaintext) — Vùng LAN",
+        "isCorrect": false,
+        "distractorRationale": "DoS/DDoS và dữ liệu dạng rõ trên môi trường công cộng mở thuộc vùng WAN (tr. 52)."
+      },
+      {
+        "id": "B",
+        "text": "Tấn công vét cạn (brute force) user/password — Vùng truy nhập từ xa (Remote Access)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Vấn đề an ninh môi trường ảo đám mây (Cloud) — Vùng Workstation",
+        "isCorrect": false,
+        "distractorRationale": "An ninh môi trường ảo đám mây và phòng máy/tủ cáp thuộc vùng Systems/Applications (tr. 54)."
+      },
+      {
+        "id": "D",
+        "text": "Nhân viên bất mãn tống tiền, phá hoại dữ liệu — Vùng LAN-to-WAN",
+        "isCorrect": false,
+        "distractorRationale": "Tâm lý và hành vi nhân viên bất mãn thuộc vùng người dùng (User domain, tr. 47)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 53 liệt kê tấn công brute force vào tên người dùng và mật khẩu thuộc vùng Remote Access, bên cạnh rủi ro đánh cắp thông tin từ xa và rò rỉ do vi phạm phân loại dữ liệu.",
+      "keyTakeaway": "Cứ nhớ dấu vân tay: WAN = plaintext/DoS/email mã độc • Remote Access = brute force login • Systems/Apps = phòng máy/tủ cáp/Cloud • User = nhân viên bất mãn."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 47", "bai_1_tong_quan_ve_attt.pdf - tr. 52-54"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1019,
+    "originalQuestion": "Vì không tồn tại hệ thống thông tin an toàn tuyệt đối (hệ thống an toàn tuyệt đối thường đóng kín và ít giá trị sử dụng), khi thiết kế bảo mật tổ chức cần cân bằng giữa 3 yếu tố nào?",
+    "displayQuestion": "Vì không tồn tại hệ thống thông tin an toàn tuyệt đối (hệ thống an toàn tuyệt đối thường đóng kín và ít giá trị sử dụng), khi thiết kế bảo mật tổ chức cần cân bằng giữa 3 yếu tố nào?",
+    "originalAnswer": "An toàn (Security), Tính hữu dụng (Usability) và Chi phí (Cost)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "options": [
+      {
+        "id": "A",
+        "text": "An toàn (Security), Tính hữu dụng (Usability) và Chi phí (Cost)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bí mật (Confidentiality), Toàn vẹn (Integrity) và Sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "CIA là 3 thuộc tính an ninh mục tiêu, không phải tam giác đánh đổi nguồn lực và tiện dụng."
+      },
+      {
+        "id": "C",
+        "text": "Vật lý (Physical), Tổ chức (Organizational) và Logic (Logical)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là 3 trụ cột/mức của chính sách an toàn thông tin (tr. 42–43)."
+      },
+      {
+        "id": "D",
+        "text": "Phần cứng (Hardware), Phần mềm (Software) và Quy trình (Procedures)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các thành phần cấu tạo CBIS (chưa đủ 5 thành phần)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 56–57, tăng Security quá mức thường làm tăng Cost và giảm Usability. Doanh nghiệp phải tìm điểm cân bằng phù hợp giá trị tài sản giữa Security – Usability – Cost.",
+      "keyTakeaway": "Tăng an toàn luôn kéo theo đánh đổi chi phí (Cost) và sự tiện dụng (Usability)."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 56-57"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1020,
+    "originalQuestion": "Trong sơ đồ 'Defense in Depth Layers' gồm 7 lớp phòng vệ, lớp bao phủ NGOÀI CÙNG và lớp lõi TRONG CÙNG lần lượt là gì?",
+    "displayQuestion": "Trong sơ đồ 'Defense in Depth Layers' gồm 7 lớp phòng vệ, lớp bao phủ NGOÀI CÙNG và lớp lõi TRONG CÙNG lần lượt là gì?",
+    "originalAnswer": "Ngoài cùng: Policies, Procedures, Awareness — Trong cùng: Data",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ngoài cùng: Physical — Trong cùng: Device",
+        "isCorrect": false,
+        "distractorRationale": "Physical (ngoài cùng) → Device (trong cùng) là cấu trúc 5 lớp của Layered Security Model (tr. 58)."
+      },
+      {
+        "id": "B",
+        "text": "Ngoài cùng: Policies, Procedures, Awareness — Trong cùng: Data",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Ngoài cùng: Perimeter — Trong cùng: Application",
+        "isCorrect": false,
+        "distractorRationale": "Perimeter là lớp thứ 3 (sau Policies và Physical), còn Application là lớp thứ 6 (ngoài Data)."
+      },
+      {
+        "id": "D",
+        "text": "Ngoài cùng: Plant Security — Trong cùng: DCS/SCADA",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mô hình phòng vệ chuyên biệt cho hệ thống điều khiển công nghiệp (tr. 60)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Sơ đồ Defense in Depth Layers (7 lớp) tại tr. 59 đi từ ngoài vào trong: Policies, Procedures, Awareness → Physical → Perimeter → Internal Network → Host → Application → Data.",
+      "keyTakeaway": "Tài sản quý nhất ở tâm (Data), còn chính sách–quy trình–nhận thức bao ngoài cùng (Policies, Procedures, Awareness). Nhầm sang Physical/Device là mô hình 5 lớp."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 58-60"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1021,
+    "originalQuestion": "DCS và SCADA là tên của hai mô hình bảo mật ngang hàng với Layered Security Model trong cùng một hệ quy chiếu.",
+    "displayQuestion": "DCS và SCADA là tên của hai mô hình bảo mật ngang hàng với Layered Security Model trong cùng một hệ quy chiếu.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Không cùng hệ quy chiếu: Layered Security Model là mô hình khái niệm bảo mật phân lớp cho IT, còn DCS/SCADA là hệ thống điều khiển công nghiệp cần được bảo vệ."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 60, DCS (Distributed Control System) và SCADA (Supervisory Control and Data Acquisition) là các hệ thống điều khiển công nghiệp (OT) nằm ở LÕI mục tiêu cần bảo vệ. Kiến trúc bảo vệ chúng vẫn vận dụng triết lý Defense in Depth thông qua 3 nhóm: Plant Security, Network Security và System Integrity.",
+      "keyTakeaway": "Tách rõ hệ quy chiếu: Layered 5 lớp & Defense in Depth 7 lớp = mô hình khái niệm IT; DCS/SCADA = hệ thống mục tiêu OT ở lõi."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 58-60"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1022,
+    "originalQuestion": "Trong kiến trúc phòng vệ áp dụng cho hệ thống công nghiệp DCS/SCADA, nhóm biện pháp nào bao gồm System Hardening, User Account Management, Patch Management và Malware detection/Whitelisting?",
+    "displayQuestion": "Trong kiến trúc phòng vệ áp dụng cho hệ thống công nghiệp DCS/SCADA, nhóm biện pháp nào bao gồm System Hardening, User Account Management, Patch Management và Malware detection/Whitelisting?",
+    "originalAnswer": "System Integrity (Toàn vẹn hệ thống)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plant Security (An ninh nhà máy)",
+        "isCorrect": false,
+        "distractorRationale": "Plant Security là lớp ngoài cùng gồm Physical Security và Policies & Procedures (quản lý an ninh, hướng dẫn vận hành, BCM & DR)."
+      },
+      {
+        "id": "B",
+        "text": "Network Security (An ninh mạng công nghiệp)",
+        "isCorrect": false,
+        "distractorRationale": "Network Security là lớp giữa gồm Security cells & DMZ (phân vùng mạng) và Firewalls & VPN."
+      },
+      {
+        "id": "C",
+        "text": "System Integrity (Toàn vẹn hệ thống)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Perimeter Security (An ninh biên mạng IT)",
+        "isCorrect": false,
+        "distractorRationale": "Perimeter là tên lớp trong mô hình Defense in Depth 7 lớp cho IT (tr. 59), không phải nhóm biện pháp của tr. 60."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 60 chia 3 nhóm biện pháp bảo vệ lõi DCS/SCADA từ ngoài vào trong: Plant Security → Network Security → System Integrity. Nhóm sát lõi System Integrity gồm đúng 4 mảng: System Hardening, User Account Management, Patch Management và Malware detection & prevention (Anti-Virus & Whitelisting).",
+      "keyTakeaway": "Tư duy theo từ khóa OT: BCM/DR = Plant Security • Security cells/DMZ = Network Security • Hardening/Patch/Whitelisting = System Integrity."
+    },
+    "sourceReferences": ["bai_1_tong_quan_ve_attt.pdf - tr. 60"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2001,
+    "originalQuestion": "Trong 5 nhóm tài sản cần bảo vệ của hệ thống thông tin, thiệt hại của nhóm 'Dịch vụ sẵn sàng' được slide liệt kê gồm 2 khoản chi phí nào?",
+    "displayQuestion": "Trong 5 nhóm tài sản cần bảo vệ của hệ thống thông tin, thiệt hại của nhóm 'Dịch vụ sẵn sàng' được slide liệt kê gồm 2 khoản chi phí nào?",
+    "originalAnswer": "Chi phí cơ hội và chi phí cho thời gian dịch vụ không hoạt động",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chi phí mua thiết bị dự phòng và chi phí đào tạo nhân sự",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chi phí đầu tư phòng ngừa, không phải 2 khoản thiệt hại của tài sản Dịch vụ sẵn sàng nêu tại tr. 10."
+      },
+      {
+        "id": "B",
+        "text": "Chi phí cơ hội và chi phí cho thời gian dịch vụ không hoạt động",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chi phí bồi thường bản quyền và chi phí khôi phục danh tiếng",
+        "isCorrect": false,
+        "distractorRationale": "Bản quyền gắn với Tài sản trí tuệ, còn danh tiếng là một nhóm tài sản riêng biệt trong 5 nhóm trên tr. 10."
+      },
+      {
+        "id": "D",
+        "text": "Chi phí kiểm toán tuân thủ pháp luật và chi phí sửa phần mềm",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 10 ghi rõ dưới mục Dịch vụ sẵn sàng đúng hai ý: chi phí cơ hội và chi phí cho thời gian dịch vụ không hoạt động."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 10, 5 nhóm tài sản cần bảo vệ gồm: Hạ tầng mạng/IT, Tài sản trí tuệ, Dữ liệu tài chính, Dịch vụ sẵn sàng (chi phí cơ hội, chi phí cho thời gian dịch vụ không hoạt động) và Danh tiếng.",
+      "keyTakeaway": "Gặp thiệt hại của 'Dịch vụ sẵn sàng' nhớ cặp đôi: chi phí cơ hội + chi phí thời gian dịch vụ ngừng hoạt động."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 10"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2002,
+    "originalQuestion": "Một người không làm việc cho công ty và không được ủy quyền nhưng vẫn tự ý xâm nhập hệ thống, tìm thấy lỗ hổng rồi cảnh báo cho công ty mà không định gây hại (động cơ bốc đồng). Đây là hồ sơ nào?",
+    "displayQuestion": "Một người không làm việc cho công ty và không được ủy quyền nhưng vẫn tự ý xâm nhập hệ thống, tìm thấy lỗ hổng rồi cảnh báo cho công ty mà không định gây hại (động cơ bốc đồng). Đây là hồ sơ nào?",
+    "originalAnswer": "Hacker mũ xám (Grey Hat)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hacker mũ trắng (White Hat)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ trắng phải làm việc cho công ty hoặc khách hàng (có ủy quyền hợp pháp) theo tr. 20."
+      },
+      {
+        "id": "B",
+        "text": "Hacker mũ đen (Cracker)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ đen xâm nhập trái phép với mục đích gây hại, không muốn giúp đỡ và gắn với cộng đồng tội phạm (tr. 19)."
+      },
+      {
+        "id": "C",
+        "text": "Hacker mũ xám (Grey Hat)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Lừa đảo trên Internet (Internet Scammer)",
+        "isCorrect": false,
+        "distractorRationale": "Internet Scammer không dựa vào hành vi xâm nhập kỹ thuật mà gửi email xin quyên tiền vì lợi ích kinh tế (tr. 16)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Hồ sơ tội phạm số 3 (tr. 18) mô tả Hacker mũ xám: xâm nhập trái phép, không làm việc cho công ty/khách hàng, cảnh báo tính an toàn của hệ thống, tỏ ra 'có ích' và có động cơ chỉ là bốc đồng.",
+      "keyTakeaway": "Xét ủy quyền trước, ý định sau: xâm nhập có ích nhưng KHÔNG có phép vẫn là Mũ xám."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 18-20"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2003,
+    "originalQuestion": "Theo slide Hồ sơ tội phạm số 2, đối tượng tham gia các giao dịch chợ đen bất hợp pháp trên Internet (thuốc phiện, vũ khí, hàng cấm) vì động cơ lợi ích kinh tế được xếp vào nhóm nào?",
+    "displayQuestion": "Theo slide Hồ sơ tội phạm số 2, đối tượng tham gia các giao dịch chợ đen bất hợp pháp trên Internet (thuốc phiện, vũ khí, hàng cấm) vì động cơ lợi ích kinh tế được xếp vào nhóm nào?",
+    "originalAnswer": "Khủng bố",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khủng bố",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Lừa đảo trên Internet (Internet Scammer)",
+        "isCorrect": false,
+        "distractorRationale": "Internet Scammer là Hồ sơ số 1 (tr. 16), đặc trưng bởi hành vi gửi email khẩn cầu quyên tiền."
+      },
+      {
+        "id": "C",
+        "text": "Hacker mũ đen (Cracker)",
+        "isCorrect": false,
+        "distractorRationale": "Cracker là Hồ sơ số 4 (tr. 19), xâm nhập hệ thống trái phép để khai thác lỗ hổng gây hại."
+      },
+      {
+        "id": "D",
+        "text": "Hacker mũ xám (Grey Hat)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ xám là Hồ sơ số 3 (tr. 18), tự ý xâm nhập rồi cảnh báo lỗ hổng vì bốc đồng."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 17 ghi rõ câu trả lời cho Hồ sơ tội phạm số 2 (giao dịch chợ đen thuốc phiện, vũ khí, hàng cấm vì lợi ích kinh tế) là 'Khủng bố'.",
+      "keyTakeaway": "Đi thi gặp nguyên văn Hồ sơ số 2 thì chọn 'Khủng bố' theo slide; nhưng nhớ phân biệt với chuẩn quốc tế."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 17"],
+    "academicNote": "Đối chiếu 2 tầng: Giáo trình (tr. 17) ghi đáp án là 'Khủng bố'. Tuy nhiên theo tội phạm học và chuẩn ATTT quốc tế, buôn bán hàng cấm/ma túy/vũ khí trên chợ đen vì động cơ tiền bạc là Tội phạm mạng có tổ chức (Organized Cybercrime / Darknet Market), còn Khủng bố mạng (Cyberterrorism) có động cơ cốt lõi là chính trị hoặc ý thức hệ.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2004,
+    "originalQuestion": "Kẻ lừa đảo trên Internet (Internet Scammer) bắt buộc phải xâm nhập kỹ thuật vào hệ thống của nạn nhân để thực hiện hành vi phạm tội.",
+    "displayQuestion": "Kẻ lừa đảo trên Internet (Internet Scammer) bắt buộc phải xâm nhập kỹ thuật vào hệ thống của nạn nhân để thực hiện hành vi phạm tội.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Hồ sơ số 1 (tr. 16) nêu rõ đối tượng này 'không dựa vào xâm nhập để thực hiện hành vi phạm tội'."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 16, Internet Scammer gửi email khẩn cầu giúp đỡ bằng cách quyên tiền nhằm trục lợi kinh tế mà không dựa vào xâm nhập hệ thống.",
+      "keyTakeaway": "Tội phạm mạng không phải lúc nào cũng là hacker; lừa đảo qua email không cần xâm nhập kỹ thuật."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 16"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2005,
+    "originalQuestion": "Quá trình gửi các gói tin tới các cổng TCP và UDP trên hệ thống đích nhằm xác định dịch vụ nào đang chạy hoặc lắng nghe (với công cụ như Nmap, Netcat, Umit) thuộc nhóm công cụ nào?",
+    "displayQuestion": "Quá trình gửi các gói tin tới các cổng TCP và UDP trên hệ thống đích nhằm xác định dịch vụ nào đang chạy hoặc lắng nghe (với công cụ như Nmap, Netcat, Umit) thuộc nhóm công cụ nào?",
+    "originalAnswer": "Port Scanner (Công cụ quét cổng)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vulnerability Scanner (Công cụ quét lỗ hổng)",
+        "isCorrect": false,
+        "distractorRationale": "Vulnerability Scanner như Nessus hay Acunetix dùng để dò tìm điểm yếu/lỗ hổng bảo mật chứ không chỉ xác định cổng TCP/UDP đang mở."
+      },
+      {
+        "id": "B",
+        "text": "Sniffer (Công cụ nghe trộm)",
+        "isCorrect": false,
+        "distractorRationale": "Sniffer như Wireshark hay Ettercap bắt và đọc các gói tin đang lưu thông trên mạng (tr. 25)."
+      },
+      {
+        "id": "C",
+        "text": "Wardialer (Phần mềm quét số điện thoại)",
+        "isCorrect": false,
+        "distractorRationale": "Wardialer dùng để quay dải số điện thoại tìm kết nối modem dial-up (tr. 21)."
+      },
+      {
+        "id": "D",
+        "text": "Port Scanner (Công cụ quét cổng)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 23–24, Port scanning gửi gói tin tới cổng TCP và UDP để tìm dịch vụ đang chạy/lắng nghe bằng các công cụ như Netcat, Nmap, Autoscan, Umit, NmapFE.",
+      "keyTakeaway": "Cổng TCP/UDP đang mở + Nmap/Netcat/Umit → Port Scanner ('xem cửa nào đang mở')."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 23-24"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2006,
+    "originalQuestion": "Trong slide giới thiệu các công cụ quét lỗ hổng website, nhóm nào sau đây được liệt kê đúng?",
+    "displayQuestion": "Trong slide giới thiệu các công cụ quét lỗ hổng website, nhóm nào sau đây được liệt kê đúng?",
+    "originalAnswer": "Acunetix, Paros, Havij, AppScan, WebScarab",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wireshark, Ettercap, Nmap, Netcat",
+        "isCorrect": false,
+        "distractorRationale": "Wireshark/Ettercap là Sniffer (tr. 25), còn Nmap/Netcat là Port Scanner (tr. 23)."
+      },
+      {
+        "id": "B",
+        "text": "Acunetix, Paros, Havij, AppScan, WebScarab",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Hydra, Medusa, Umit, NmapFE",
+        "isCorrect": false,
+        "distractorRationale": "Hydra/Medusa là công cụ phá mật khẩu (tr. 34), còn Umit/NmapFE là giao diện quét cổng (tr. 23–24)."
+      },
+      {
+        "id": "D",
+        "text": "Tor, VPN Tunnel, Proxy chaining, Keylogger",
+        "isCorrect": false,
+        "distractorRationale": "Tor/VPN/Proxy chaining là giải pháp ẩn danh (tr. 49–54), còn Keylogger ghi phím gõ (tr. 26)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 22 liệt kê Nessus cho quét lỗ hổng chung và 5 công cụ cho website gồm: Acunetix, Paros, Havij, APP SCAN và WebScarab.",
+      "keyTakeaway": "Tách rõ 3 bộ công cụ trên slide: Nmap/Umit (quét cổng) • Wireshark/Ettercap (nghe trộm) • Hydra/Medusa (phá mật khẩu)."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 22"],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 22 gộp cả 5 công cụ vào mục 'quét lỗ hổng website'. Thực tế kỹ thuật: Acunetix và AppScan là trình quét lỗ hổng web tự động; Paros và WebScarab bản chất là Intercepting Proxy (chặn/sửa gói tin HTTP); còn Havij là công cụ khai thác tự động lỗ hổng SQL Injection.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2007,
+    "originalQuestion": "Vì chứa thông tin như số thẻ tín dụng, địa chỉ và tham số người dùng, tệp Cookies có thể tự phát tán virus và lây nhiễm sang các tệp khác trên máy tính.",
+    "displayQuestion": "Vì chứa thông tin như số thẻ tín dụng, địa chỉ và tham số người dùng, tệp Cookies có thể tự phát tán virus và lây nhiễm sang các tệp khác trên máy tính.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 27 khẳng định rõ Cookies chỉ là tệp văn bản (text files) và 'không thể phát tán virus hay nhiễm vào các file khác'."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 27, Cookies chỉ là các tệp văn bản (text files) lưu thông tin/tham số phiên nên không có khả năng tự thực thi để phát tán virus hay lây nhiễm sang tệp khác.",
+      "keyTakeaway": "Cookies có rủi ro lộ thông tin nhạy cảm/phiên đăng nhập, nhưng KHÔNG thể tự phát tán virus."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 27"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2008,
+    "originalQuestion": "Điểm khác biệt đặc trưng của Keylogger phần cứng so với Keylogger phần mềm được nêu trong slide là gì?",
+    "displayQuestion": "Điểm khác biệt đặc trưng của Keylogger phần cứng so với Keylogger phần mềm được nêu trong slide là gì?",
+    "originalAnswer": "Bắt buộc yêu cầu truy cập vật lý vào máy nạn nhân",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bắt buộc yêu cầu truy cập vật lý vào máy nạn nhân",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chỉ có thể lưu trữ cục bộ chứ không thể truyền dữ liệu đi",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 26 nêu cả Keylogger phần cứng lẫn phần mềm đều có thể lưu trữ hoặc truyền dữ liệu đi."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ hoạt động khi nạn nhân sử dụng Wi-Fi công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Cảnh báo Wi-Fi/máy tính công cộng ở tr. 26 nhấn mạnh nguy cơ lộ lọt nói chung, không phải điều kiện hoạt động riêng của keylogger phần cứng."
+      },
+      {
+        "id": "D",
+        "text": "Dùng để nghe trộm các gói tin di chuyển trên switch và router",
+        "isCorrect": false,
+        "distractorRationale": "Bắt gói tin trên thiết bị mạng là chức năng của Sniffer (tr. 25, tr. 40), không phải Keylogger."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 ghi rõ Keylogger có hai dạng phần mềm hoặc phần cứng, trong đó dạng phần cứng 'yêu cầu truy cập' (vật lý để gắn thiết bị vào máy tính nạn nhân).",
+      "keyTakeaway": "Cả 2 dạng Keylogger đều có thể lưu/truyền dữ liệu; riêng dạng phần cứng đòi hỏi tiếp cận vật lý."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 26"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2009,
+    "originalQuestion": "Khi dò mật khẩu, kẻ tấn công dùng danh sách từ thông dụng có sẵn rồi tự động thêm số hoặc đảo các ký tự trong từ đó (ví dụ: vietnam → Vietnam@2026) gọi là kỹ thuật gì?",
+    "displayQuestion": "Khi dò mật khẩu, kẻ tấn công dùng danh sách từ thông dụng có sẵn rồi tự động thêm số hoặc đảo các ký tự trong từ đó (ví dụ: vietnam → Vietnam@2026) gọi là kỹ thuật gì?",
+    "originalAnswer": "Hybrid Attacks (mở rộng của tấn công từ điển)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vét cạn thuần túy (Brute-force)",
+        "isCorrect": false,
+        "distractorRationale": "Vét cạn thử máy móc mọi tổ hợp ký tự từ đầu chứ không dựa trên danh sách từ có nghĩa (tr. 30)."
+      },
+      {
+        "id": "B",
+        "text": "Tấn công truy cập vật lý (boot disk)",
+        "isCorrect": false,
+        "distractorRationale": "Truy cập vật lý dùng đĩa khởi động trực tiếp trên máy để thêm tài khoản hoặc reset mật khẩu (tr. 33)."
+      },
+      {
+        "id": "C",
+        "text": "Hybrid Attacks (mở rộng của tấn công từ điển)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Nghe trộm đường truyền (Sniffing)",
+        "isCorrect": false,
+        "distractorRationale": "Sniffing bắt mật khẩu truyền rõ qua mạng chứ không biến đổi từ trong file từ điển (tr. 40)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 31, ngoài việc so khớp trực tiếp file từ điển có sẵn, kẻ tấn công có thể thêm hoặc đảo các từ trong từ điển — gọi là Hybrid Attacks (slide gõ nhầm là 'Hybird Attacks').",
+      "keyTakeaway": "Từ điển + thêm số/ký tự/đảo chữ = Hybrid Attack (tr. 31)."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 31"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2010,
+    "originalQuestion": "Kỹ thuật phá mật khẩu bằng cách 'tạo sẵn các bản hash của tất cả tổ hợp ký tự trước đó, khi tấn công chỉ việc tra cứu so sánh (tốc độ chỉ mất vài phút)' được slide gọi tên là gì?",
+    "displayQuestion": "Kỹ thuật phá mật khẩu bằng cách 'tạo sẵn các bản hash của tất cả tổ hợp ký tự trước đó, khi tấn công chỉ việc tra cứu so sánh (tốc độ chỉ mất vài phút)' được slide gọi tên là gì?",
+    "originalAnswer": "Các kiểu tấn công – Kết hợp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vét cạn trực tiếp (Brute-force)",
+        "isCorrect": false,
+        "distractorRationale": "Vét cạn tính hash tại chỗ cho mọi tổ hợp khi bắt đầu phá nên rất lâu với mật khẩu dài (tr. 30)."
+      },
+      {
+        "id": "B",
+        "text": "Từ điển (Dictionary Attack)",
+        "isCorrect": false,
+        "distractorRationale": "Từ điển chỉ chứa danh sách các từ/mật khẩu thông thường chứ không tạo sẵn bảng hash mọi tổ hợp ký tự (tr. 31)."
+      },
+      {
+        "id": "C",
+        "text": "Phá mật khẩu HTTP Basic Auth",
+        "isCorrect": false,
+        "distractorRationale": "Đây là phá mật khẩu qua giao thức xác thực đơn giản trên web/router (tr. 35), không phải kỹ thuật tra cứu bảng hash tính sẵn."
+      },
+      {
+        "id": "D",
+        "text": "Các kiểu tấn công – Kết hợp",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 32 đặt tên cách tạo sẵn bảng hash cho tất cả tổ hợp ký tự rồi chỉ tra cứu so sánh (mất vài phút) là 'Các kiểu tấn công – Kết hợp'.",
+      "keyTakeaway": "Tính trước bảng hash mọi tổ hợp → theo slide là 'Kết hợp' (chuẩn ATTT: Rainbow Table / Precomputed Hash Table)."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 32"],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 32 gọi kỹ thuật tính sẵn bảng hash mọi tổ hợp ký tự là 'Các kiểu tấn công – Kết hợp'. Trong chuẩn ATTT quốc tế, kỹ thuật đánh đổi dung lượng lấy tốc độ này được gọi là Precomputed Hash Table / Rainbow Table Attack (và được khắc chế bằng Salt). Không nhầm với Hybrid Attack (lai từ điển + biến thể ký tự) ở tr. 31.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2011,
+    "originalQuestion": "Cặp công cụ nào sau đây được slide nêu trực tiếp là công cụ phá mật khẩu (ví dụ trên giao thức xác thực đơn giản HTTP)?",
+    "displayQuestion": "Cặp công cụ nào sau đây được slide nêu trực tiếp là công cụ phá mật khẩu (ví dụ trên giao thức xác thực đơn giản HTTP)?",
+    "originalAnswer": "Hydra và Medusa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydra và Medusa",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Wireshark và Ettercap",
+        "isCorrect": false,
+        "distractorRationale": "Wireshark và Ettercap là cặp công cụ nghe trộm (Sniffer) nêu tại tr. 25."
+      },
+      {
+        "id": "C",
+        "text": "Nmap và Netcat",
+        "isCorrect": false,
+        "distractorRationale": "Nmap và Netcat là công cụ quét cổng (Port Scanner) nêu tại tr. 23."
+      },
+      {
+        "id": "D",
+        "text": "Acunetix và AppScan",
+        "isCorrect": false,
+        "distractorRationale": "Acunetix và AppScan được slide xếp vào nhóm quét lỗ hổng website tại tr. 22."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 34 liệt kê đúng 2 công cụ phá mật khẩu là Hydra và Medusa, ngay trước minh họa phá xác thực HTTP Basic Auth ở tr. 35.",
+      "keyTakeaway": "Hydra & Medusa = cặp công cụ phá mật khẩu trực tuyến qua giao thức mạng."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 34-35"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2012,
+    "originalQuestion": "Theo slide phòng chống tấn công mật khẩu, việc lưu trữ mật khẩu bằng hàm băm và hạn chế trao đổi thông tin trên kênh không được mã hóa là các biện pháp đúng.",
+    "displayQuestion": "Theo slide phòng chống tấn công mật khẩu, việc lưu trữ mật khẩu bằng hàm băm và hạn chế trao đổi thông tin trên kênh không được mã hóa là các biện pháp đúng.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 36 liệt kê đủ 4 ý: đặt mật khẩu mạnh, đổi định kỳ, lưu bằng hàm băm và hạn chế truyền trên kênh không mã hóa."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 36 nêu trực tiếp 4 biện pháp phòng chống tấn công mật khẩu gồm: đặt mật khẩu mạnh, định kỳ đổi, lưu dưới dạng băm và hạn chế trao đổi trên kênh không mã hóa.",
+      "keyTakeaway": "Lưu mật khẩu phải dùng hàm băm một chiều (thực tế kèm Salt), không lưu văn bản rõ hay truyền qua kênh không mã hóa."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 36"],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 36 diễn đạt nôm na là 'mã hóa sử dụng hàm băm'. Về bản chất mật mã, Hàm băm (Hashing) là biến đổi MỘT CHIỀU (không giải mã ngược lại được), khác với Mã hóa (Encryption) hai chiều; thực tế hệ thống cần lưu Hash + Salt riêng cho từng tài khoản.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2013,
+    "originalQuestion": "Để phòng chống tấn công giả mạo địa chỉ IP (IP Spoofing), tường lửa hoặc router biên cần áp dụng nguyên tắc lọc nào?",
+    "displayQuestion": "Để phòng chống tấn công giả mạo địa chỉ IP (IP Spoofing), tường lửa hoặc router biên cần áp dụng nguyên tắc lọc nào?",
+    "originalAnswer": "Chặn các gói tin đi từ mạng ngoài vào mạng LAN mà có Source IP thuộc dải địa chỉ nội bộ của LAN đó",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chặn các gói tin đi từ mạng ngoài vào LAN có Destination IP thuộc dải nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Gói tin hợp lệ từ ngoài gửi tới máy trong LAN đương nhiên phải mang Destination IP nội bộ; chặn vậy sẽ cắt toàn bộ kết nối hợp lệ."
+      },
+      {
+        "id": "B",
+        "text": "Chặn các gói tin đi từ mạng ngoài vào mạng LAN mà có Source IP thuộc dải địa chỉ nội bộ của LAN đó",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chặn mọi gói tin đi từ trong LAN ra ngoài có Source IP thuộc dải nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Máy bên trong LAN gửi gói ra Internet bình thường luôn mang Source IP nội bộ (trước khi NAT)."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ cho phép gói tin chứa chữ ký số qua cổng 80 và 443",
+        "isCorrect": false,
+        "distractorRationale": "Đây không phải quy tắc lọc gói tin chống IP Spoofing được trình bày tại slide tr. 39."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 39, các gói tin từ mạng ngoài đi vào mạng LAN mà có địa chỉ nguồn (Source IP) là địa chỉ nội bộ của chính mạng LAN đó chắc chắn là gói tin giả mạo và phải bị chặn (Ingress Filtering).",
+      "keyTakeaway": "Chống IP Spoofing: soi SOURCE IP (không phải Destination IP) trên gói tin đi TỪ NGOÀI VÀO LAN."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 38-39"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2014,
+    "originalQuestion": "Nhóm biện pháp nào sau đây đúng với 3 biện pháp ngăn chặn tấn công nghe lén (Sniffing/Eavesdropping) nêu trong slide?",
+    "displayQuestion": "Nhóm biện pháp nào sau đây đúng với 3 biện pháp ngăn chặn tấn công nghe lén (Sniffing/Eavesdropping) nêu trong slide?",
+    "originalAnswer": "Bảo vệ vật lý thiết bị/đường truyền, xác thực người dùng mạnh và mã hóa thông tin truyền",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đặt mật khẩu mạnh, đổi mật khẩu định kỳ và lưu mật khẩu dạng hash",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các biện pháp phòng chống tấn công mật khẩu lưu trữ ở tr. 36, không bao quát chống nghe lén đường truyền."
+      },
+      {
+        "id": "B",
+        "text": "Cấu hình lọc Source IP nội bộ trên tường lửa và router biên",
+        "isCorrect": false,
+        "distractorRationale": "Đây là biện pháp chống giả mạo địa chỉ IP Spoofing tại tr. 39."
+      },
+      {
+        "id": "C",
+        "text": "Bảo vệ vật lý thiết bị/đường truyền, xác thực người dùng mạnh và mã hóa thông tin truyền",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Cài trình duyệt mới và chặn tên miền đuôi .org",
+        "isCorrect": false,
+        "distractorRationale": "Đổi đuôi .com sang .org là ví dụ của Phishing (tr. 46), không phải giải pháp ngăn Sniffing."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 41 liệt kê đúng 3 biện pháp ngăn chặn Sniffing/Eavesdropping: bảo vệ vật lý thiết bị mạng & đường truyền, cơ chế xác thực người dùng đủ mạnh, và mã hóa thông tin trên đường truyền.",
+      "keyTakeaway": "Chống nghe lén mạng nhớ bộ 3: Vật lý đường truyền + Xác thực mạnh + Mã hóa thông tin truyền."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 40-41"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2015,
+    "originalQuestion": "Kẻ tấn công đánh cắp phiên đang hoạt động để tiếp quản cuộc liên lạc, đồng thời ngắt kết nối ban đầu của nạn nhân. Đây là kiểu Hijacking nào?",
+    "displayQuestion": "Kẻ tấn công đánh cắp phiên đang hoạt động để tiếp quản cuộc liên lạc, đồng thời ngắt kết nối ban đầu của nạn nhân. Đây là kiểu Hijacking nào?",
+    "originalAnswer": "Session Hijacking (Chiếm quyền điều khiển phiên)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "options": [
+      {
+        "id": "A",
+        "text": "Man-in-the-Middle (MITM)",
+        "isCorrect": false,
+        "distractorRationale": "MITM là đứng giữa chuyển tiếp thông tin khiến nạn nhân vẫn tưởng mình đang có kết nối an toàn trực tiếp (tr. 42)."
+      },
+      {
+        "id": "B",
+        "text": "Browser Hijacking (Chiếm quyền trình duyệt)",
+        "isCorrect": false,
+        "distractorRationale": "Browser Hijacking làm người dùng bị chuyển hướng sang một website khác ngoài ý muốn (tr. 42)."
+      },
+      {
+        "id": "C",
+        "text": "Replaying (Tấn công phát lại)",
+        "isCorrect": false,
+        "distractorRationale": "Replaying tái sử dụng các gói tin/cuộc liên lạc hợp lệ trước đó (tr. 42)."
+      },
+      {
+        "id": "D",
+        "text": "Session Hijacking (Chiếm quyền điều khiển phiên)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 42 định nghĩa Session hijacking là hình thức kẻ tấn công tiếp quản cuộc liên lạc, trong khi đó ngắt kết nối ban đầu của nạn nhân.",
+      "keyTakeaway": "Phân biệt 4 kiểu Hijacking: chuyển tiếp ở giữa = MITM • tiếp quản & ngắt kết nối = Session • bẻ hướng web = Browser • gửi lại gói cũ = Replaying."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 42"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2016,
+    "originalQuestion": "Biện pháp phòng chống tấn công chiếm quyền (Hijacking) được nhấn mạnh trong slide tr. 43 là gì?",
+    "displayQuestion": "Biện pháp phòng chống tấn công chiếm quyền (Hijacking) được nhấn mạnh trong slide tr. 43 là gì?",
+    "originalAnswer": "Hai bên truyền thông phải xác thực nhận dạng lẫn nhau và xác thực tính toàn vẹn của các thông điệp trao đổi",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hai bên truyền thông phải xác thực nhận dạng lẫn nhau và xác thực tính toàn vẹn của các thông điệp trao đổi",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chặn mọi gói tin đi từ mạng ngoài vào có Source IP thuộc dải nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là biện pháp chống IP Spoofing (tr. 39), không thay thế được xác thực nhận dạng và toàn vẹn giữa hai đầu."
+      },
+      {
+        "id": "C",
+        "text": "Định kỳ xóa toàn bộ Cookies trên máy người dùng mỗi ngày",
+        "isCorrect": false,
+        "distractorRationale": "Dù giảm rủi ro lưu cục bộ, đây không phải nguyên tắc phòng chống Hijacking được slide tr. 43 nêu."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ sử dụng mạng Tor kết hợp Proxy chaining khi truy cập nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Tor/Proxy chaining phục vụ ẩn danh nguồn gửi (tr. 50–52), không xác thực hai đầu liên lạc."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 43 nêu rõ: hai bên tham gia truyền thông phải có cơ chế xác thực thông tin nhận dạng của nhau và xác thực tính toàn vẹn của các thông điệp trao đổi.",
+      "keyTakeaway": "Chống Hijacking luôn gồm 2 vế: xác thực danh tính hai bên + xác thực tính toàn vẹn thông điệp."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 43"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2017,
+    "originalQuestion": "Tấn công sử dụng kỹ thuật xã hội (Social Engineering) là dạng tấn công phi kỹ thuật, lợi dụng các điểm yếu cố hữu của con người như tính cả tin, ngây thơ, tò mò và lòng tham.",
+    "displayQuestion": "Tấn công sử dụng kỹ thuật xã hội (Social Engineering) là dạng tấn công phi kỹ thuật, lợi dụng các điểm yếu cố hữu của con người như tính cả tin, ngây thơ, tò mò và lòng tham.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-social-phishing",
+    "conceptName": "Social Engineering, Phishing & Pharming",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Đây là định nghĩa nguyên văn về Social Engineering tại slide tr. 44."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 44 xác định rõ Social Engineering là tấn công phi kỹ thuật khai thác 4 điểm yếu tâm lý cố hữu: tính cả tin, ngây thơ, tò mò và lòng tham.",
+      "keyTakeaway": "Social Engineering không khai thác lỗi phần mềm mà khai thác tâm lý con người."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 44-45"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2018,
+    "originalQuestion": "Một người dùng tự tay gõ chính xác tên miền ngân hàng thật vào trình duyệt nhưng vẫn bị đưa tới trang giả mạo do DNS xấu / giả mạo tên miền. Đây là hình thức tấn công nào?",
+    "displayQuestion": "Một người dùng tự tay gõ chính xác tên miền ngân hàng thật vào trình duyệt nhưng vẫn bị đưa tới trang giả mạo do DNS xấu / giả mạo tên miền. Đây là hình thức tấn công nào?",
+    "originalAnswer": "Pharming",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-social-phishing",
+    "conceptName": "Social Engineering, Phishing & Pharming",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phishing",
+        "isCorrect": false,
+        "distractorRationale": "Phishing giả mạo website (ví dụ đổi .com thành .org) và dụ người dùng bấm vào link giả do thiếu hiểu biết hoặc tò mò (tr. 46)."
+      },
+      {
+        "id": "B",
+        "text": "Pharming",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "IP Spoofing",
+        "isCorrect": false,
+        "distractorRationale": "IP Spoofing sửa Source IP trên gói tin để vượt tường lửa (tr. 37–38), không phải đầu độc DNS."
+      },
+      {
+        "id": "D",
+        "text": "Sniffing",
+        "isCorrect": false,
+        "distractorRationale": "Sniffing chỉ lắng nghe gói tin đi qua mạng (tr. 40), không bẻ hướng phân giải tên miền."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 46, Pharming là hình thức tấn công dùng DNS xấu hay giả mạo tên miền để chuyển hướng người dùng tới máy chủ giả dù họ gõ đúng địa chỉ.",
+      "keyTakeaway": "Gõ đúng URL nhưng vẫn vào trang giả do DNS bị đầu độc → Pharming."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 46"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2019,
+    "originalQuestion": "Kẻ xấu dựng một website giả giống trang thật nhưng chỉ đổi đuôi tên miền từ .com sang .org, rồi gửi thông báo trúng thưởng để dụ người dùng tò mò truy cập nhập tài khoản. Đây là kỹ thuật gì?",
+    "displayQuestion": "Kẻ xấu dựng một website giả giống trang thật nhưng chỉ đổi đuôi tên miền từ .com sang .org, rồi gửi thông báo trúng thưởng để dụ người dùng tò mò truy cập nhập tài khoản. Đây là kỹ thuật gì?",
+    "originalAnswer": "Phishing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-social-phishing",
+    "conceptName": "Social Engineering, Phishing & Pharming",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pharming",
+        "isCorrect": false,
+        "distractorRationale": "Pharming khai thác DNS xấu/giả mạo tên miền để bẻ hướng tự động chứ không chỉ đổi đuôi .com sang .org để lừa người dùng bấm."
+      },
+      {
+        "id": "B",
+        "text": "Replaying",
+        "isCorrect": false,
+        "distractorRationale": "Replaying là phát lại gói tin hợp lệ trước đó (tr. 42)."
+      },
+      {
+        "id": "C",
+        "text": "Phishing",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Wardialing",
+        "isCorrect": false,
+        "distractorRationale": "Wardialer là phần mềm quét dải số điện thoại tìm modem (tr. 21)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 46 lấy đúng ví dụ của Phishing: giả mạo website bằng cách thay .org thay vì .com và dùng chiêu trò xổ số/giúp bạn bè/bảo mật đánh vào sự thiếu hiểu biết và tò mò.",
+      "keyTakeaway": "Link sai đuôi (.org thay .com) + mồi nhử tâm lý = Phishing."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 46"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2020,
+    "originalQuestion": "Để ẩn danh theo cách khiến nhà mạng (ISP) tại nhà chỉ thấy kết nối VPN thông thường (giấu việc đang truy cập mạng Tor), kẻ tấn công dùng mô hình kết hợp nào?",
+    "displayQuestion": "Để ẩn danh theo cách khiến nhà mạng (ISP) tại nhà chỉ thấy kết nối VPN thông thường (giấu việc đang truy cập mạng Tor), kẻ tấn công dùng mô hình kết hợp nào?",
+    "originalAnswer": "VPN to Tor",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tor to VPN",
+        "isCorrect": false,
+        "distractorRationale": "Với Tor to VPN, máy đi vào Tor trước nên ISP tại nhà vẫn thấy bạn đang kết nối vào mạng Tor (tr. 53)."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ dùng mạng Tor đơn lẻ",
+        "isCorrect": false,
+        "distractorRationale": "Dùng Tor trực tiếp khiến ISP nhận ra lưu lượng đi vào nút đầu tiên của Tor (tr. 50)."
+      },
+      {
+        "id": "C",
+        "text": "Proxy chaining",
+        "isCorrect": false,
+        "distractorRationale": "Proxy chaining đi qua chuỗi các proxy nối tiếp nhau, không phải cơ chế đi qua đường hầm VPN trước khi vào Tor (tr. 52)."
+      },
+      {
+        "id": "D",
+        "text": "VPN to Tor",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Trong mô hình VPN to Tor (tr. 54), gói tin từ máy nguồn đi qua đường hầm VPN trước rồi từ máy chủ VPN mới vào mạng Tor tới đích, nhờ đó ISP chỉ thấy kết nối VPN.",
+      "keyTakeaway": "Muốn giấu ISP thứ gì thì đặt VPN ở sát máy nguồn nhất: Máy → VPN → Tor (VPN to Tor)."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 53-54"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2021,
+    "originalQuestion": "Nếu mục tiêu là giấu IP thật của mình khỏi chính nhà cung cấp VPN đồng thời tránh bị các website đích chặn IP của nút ra Tor, nên chọn mô hình nào?",
+    "displayQuestion": "Nếu mục tiêu là giấu IP thật của mình khỏi chính nhà cung cấp VPN đồng thời tránh bị các website đích chặn IP của nút ra Tor, nên chọn mô hình nào?",
+    "originalAnswer": "Tor to VPN",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tor to VPN",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "VPN to Tor",
+        "isCorrect": false,
+        "distractorRationale": "Ở VPN to Tor, VPN nằm ngay sau máy bạn nên biết IP thật và website đích vẫn thấy IP của nút ra Tor (tr. 54)."
+      },
+      {
+        "id": "C",
+        "text": "VPN Tunnel đơn lẻ",
+        "isCorrect": false,
+        "distractorRationale": "Khi chỉ dùng 1 đường hầm VPN, nhà cung cấp VPN biết trực tiếp IP thật của máy nguồn (tr. 51)."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ dùng mạng Tor đơn lẻ",
+        "isCorrect": false,
+        "distractorRationale": "Website đích vẫn nhìn thấy IP của nút ra Tor nên có thể chặn truy cập (tr. 50)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Với Tor to VPN (tr. 53), gói tin đi qua mạng Tor trước rồi mới ra máy chủ VPN: nhà cung cấp VPN chỉ thấy IP của nút ra Tor (không biết IP thật), còn website đích chỉ thấy IP của VPN.",
+      "keyTakeaway": "Đọc 'A to B' từ trái sang phải: Tor ở trước che IP thật với VPN; VPN ở sau che dấu hiệu Tor với web đích."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 52-53"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2022,
+    "originalQuestion": "Hành vi gọi điện thoại cho nhân viên công ty mục tiêu để dò hỏi thông tin hệ thống được xếp vào loại Trinh sát thụ động.",
+    "displayQuestion": "Hành vi gọi điện thoại cho nhân viên công ty mục tiêu để dò hỏi thông tin hệ thống được xếp vào loại Trinh sát thụ động.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 57 lấy đúng ví dụ 'gọi điện thoại' cho Trinh sát chủ động vì có tương tác trực tiếp với mục tiêu."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 57, Trinh sát thụ động thu thập thông tin mà KHÔNG tiếp xúc mục tiêu; còn gọi điện thoại là tương tác trực tiếp nên thuộc Trinh sát chủ động.",
+      "keyTakeaway": "Hễ có tương tác/tiếp xúc trực tiếp với mục tiêu (dù chỉ là cuộc gọi) thì là Trinh sát chủ động."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 57"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2023,
+    "originalQuestion": "Trong sơ đồ 8 bước tấn công mạng chia làm 3 giai đoạn lớn (tr. 56), Giai đoạn 1 gồm đúng 3 bước nào theo thứ tự?",
+    "displayQuestion": "Trong sơ đồ 8 bước tấn công mạng chia làm 3 giai đoạn lớn (tr. 56), Giai đoạn 1 gồm đúng 3 bước nào theo thứ tự?",
+    "originalAnswer": "Footprinting (In dấu ấn) → Scanning (Quét mạng) → Enumeration (Điểm danh mạng)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gaining Access → Privilege Escalation → Pilfering",
+        "isCorrect": false,
+        "distractorRationale": "Đây là 3 bước thuộc Giai đoạn 2 (đột nhập, nâng quyền, khai thác hệ thống) trên sơ đồ tr. 56."
+      },
+      {
+        "id": "B",
+        "text": "Footprinting → Gaining Access → Creating Backdoors",
+        "isCorrect": false,
+        "distractorRationale": "Tổ hợp này lấy mỗi giai đoạn 1 bước chứ không phải 3 bước của Giai đoạn 1."
+      },
+      {
+        "id": "C",
+        "text": "Footprinting (In dấu ấn) → Scanning (Quét mạng) → Enumeration (Điểm danh mạng)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Scanning → Enumeration → Gaining Access",
+        "isCorrect": false,
+        "distractorRationale": "Gaining Access mở đầu Giai đoạn 2, không nằm trong Giai đoạn 1."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Sơ đồ 8 bước ở tr. 56 gom thành 3 chặng: GĐ 1 (Footprinting → Scanning → Enumeration), GĐ 2 (Gaining Access → Privilege Escalation → Pilfering), GĐ 3 (Creating Backdoors → Covering Tracks).",
+      "keyTakeaway": "Coi chừng vị trí của Enumeration (Điểm danh mạng): nó nằm cuối Giai đoạn 1, ngay trước Gaining Access."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 56"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2024,
+    "originalQuestion": "Sau khi đã có quyền vào hệ thống, kẻ tấn công cài backdoor, rootkit hoặc Trojan để giữ quyền kiểm soát lâu dài và biến máy đó thành bàn đạp đánh sang hệ thống khác. Hành vi này thuộc giai đoạn nào?",
+    "displayQuestion": "Sau khi đã có quyền vào hệ thống, kẻ tấn công cài backdoor, rootkit hoặc Trojan để giữ quyền kiểm soát lâu dài và biến máy đó thành bàn đạp đánh sang hệ thống khác. Hành vi này thuộc giai đoạn nào?",
+    "originalAnswer": "Giai đoạn 4: Duy trì truy cập",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giai đoạn 3: Truy cập hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Giai đoạn 3 chỉ là đột nhập ban đầu (có thể nhờ Trojan đánh cắp tài khoản) và nâng quyền kiểm soát máy đó (tr. 59)."
+      },
+      {
+        "id": "B",
+        "text": "Giai đoạn 4: Duy trì truy cập",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Giai đoạn 5: Xóa dấu vết",
+        "isCorrect": false,
+        "distractorRationale": "Giai đoạn 5 tập trung vào xóa các bản ghi log và ẩn giấu mã độc để tránh bị phát hiện (tr. 61)."
+      },
+      {
+        "id": "D",
+        "text": "Giai đoạn 2: Dò quét hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Giai đoạn 2 diễn ra trước khi đột nhập, gồm quét cổng, lập bản đồ mạng và quét lỗ hổng (tr. 58)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 60 mô tả Giai đoạn 4 (Duy trì truy cập): dùng backdoor, rootkit hoặc Trojan để duy trì quyền kiểm soát, khai thác dữ liệu và làm bàn đạp tấn công các hệ thống khác.",
+      "keyTakeaway": "Phân biệt Trojan ở GĐ 3 vs GĐ 4: dùng để đánh cắp tài khoản đột nhập lần đầu = GĐ 3; cài backdoor/rootkit giữ quyền & làm bàn đạp = GĐ 4."
+    },
+    "sourceReferences": ["bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 59-60"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3001,
+    "originalQuestion": "Theo sơ đồ cây phân loại mã độc trên slide tr. 10, nhóm mã độc vừa thực thi độc lập vừa thuộc nhánh tự sao gồm những loại nào?",
+    "displayQuestion": "Theo sơ đồ cây phân loại mã độc trên slide tr. 10, nhóm mã độc vừa thực thi độc lập vừa thuộc nhánh tự sao gồm những loại nào?",
+    "originalAnswer": "Worm (Sâu) và Zombie",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus và Worm",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều tự sao nhưng Virus thuộc nhánh cần vật chủ (need to host), không phải nhánh thực thi độc lập (tr. 10)."
+      },
+      {
+        "id": "B",
+        "text": "Worm (Sâu) và Zombie",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Trojan Horse và Worm",
+        "isCorrect": false,
+        "distractorRationale": "Trojan Horse thuộc nhánh cần vật chủ và không có khả năng tự sao (tr. 10)."
+      },
+      {
+        "id": "D",
+        "text": "Trapdoor, Logic Bomb và Trojan",
+        "isCorrect": false,
+        "distractorRationale": "Bộ ba này đều thuộc nhánh cần vật chủ và không tự sao (tr. 10)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Trên sơ đồ cây phân loại mã độc ở slide tr. 10 (lấy từ giáo trình William Stallings), nhánh Độc lập gồm Worm (Sâu) và Zombie, và cả hai cùng nằm trong ngoặc nét đứt Tự sao (cùng với Virus ở nhánh Cần vật chủ).",
+      "keyTakeaway": "Hỏi sát sơ đồ cây tr. 10 (Độc lập + Tự sao) → chọn cả Worm và Zombie."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 9-10, 28"],
+    "academicNote": "Đối chiếu 2 tầng: Sơ đồ cây tr. 10 (Stallings) ngoặc cả Virus, Worm và Zombie vào nhóm Tự sao. Về bản chất kỹ thuật (và chính tr. 28 của slide), chương trình Bot/Zombie thuần túy không tự nhân bản mà thường được cài lên máy nạn nhân nhờ payload của Virus hoặc Worm; chỉ một số biến thể botnet tích hợp thêm module sâu mạng (như Mirai) mới tự quét và lây lan.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 3002,
+    "originalQuestion": "Ngựa thành Troa (Trojan Horse) có khả năng tự nhân bản sang các tệp thực thi và lây lan độc lập sang các máy tính khác trong mạng.",
+    "displayQuestion": "Ngựa thành Troa (Trojan Horse) có khả năng tự nhân bản sang các tệp thực thi và lây lan độc lập sang các máy tính khác trong mạng.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Trojan không có khả năng tự nhân bản hay chạy độc lập như Worm; nó thuộc nhóm cần vật chủ và không tự sao (tr. 10, 13)."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 10 và tr. 13, Trojan Horse là mã độc cần vật chủ và KHÔNG tự sao; nó chỉ có thể được dùng để truyền bá virus/worm hoặc cài đặt backdoor chứ tự thân không tự nhân bản.",
+      "keyTakeaway": "Trojan không tự sao — chỉ lừa người dùng chạy và có thể thả thêm Virus/Worm/Backdoor."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 10, 13"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3003,
+    "originalQuestion": "Một lập trình viên cài sẵn tài khoản bí mật để bỏ qua bước xác thực khi bảo trì phần mềm nhưng quên gỡ bỏ khi phát hành, tạo nguy cơ bị kẻ tấn công khai thác. Đặc điểm này mô tả loại mã độc nào và cách phòng ngừa căn cơ nhất là gì?",
+    "displayQuestion": "Một lập trình viên cài sẵn tài khoản bí mật để bỏ qua bước xác thực khi bảo trì phần mềm nhưng quên gỡ bỏ khi phát hành, tạo nguy cơ bị kẻ tấn công khai thác. Đặc điểm này mô tả loại mã độc nào và cách phòng ngừa căn cơ nhất là gì?",
+    "originalAnswer": "Trapdoor / Backdoor — rất khó chặn ở HĐH, đòi hỏi quy trình phát triển và cập nhật phần mềm tốt",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trapdoor / Backdoor — rất khó chặn ở HĐH, đòi hỏi quy trình phát triển và cập nhật phần mềm tốt",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Logic Bomb — chỉ cần cài phần mềm diệt virus là chặn triệt để",
+        "isCorrect": false,
+        "distractorRationale": "Logic Bomb chờ điều kiện ngày/giờ/sự kiện để phá hoại chứ không phải lối vào bí mật bỏ qua thủ tục an ninh (tr. 11–12)."
+      },
+      {
+        "id": "C",
+        "text": "Macro Virus — chỉ cần tắt tính năng kịch bản trong email",
+        "isCorrect": false,
+        "distractorRationale": "Macro Virus đính vào tệp dữ liệu (.doc, .xls, .ppt, .pdf), không phải cổng gỡ lỗi của nhà phát triển (tr. 21)."
+      },
+      {
+        "id": "D",
+        "text": "Worm — chỉ cần chặn cổng 80 trên bộ định tuyến",
+        "isCorrect": false,
+        "distractorRationale": "Worm tự nhân bản độc lập qua mạng/lỗ hổng, không phải lối tắt xác thực để sót trong phần mềm (tr. 23)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 11 định nghĩa Trapdoor/Backdoor là 'cửa vào' bí mật cho phép bỏ qua các thủ tục an ninh thông thường, từng được nhà phát triển dùng phổ biến, rất khó chặn trong HĐH và đòi hỏi phát triển cùng cập nhật phần mềm tốt.",
+      "keyTakeaway": "Cửa vào bí mật bỏ qua xác thực + khó chặn ở HĐH = Trapdoor / Backdoor."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 11"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3004,
+    "originalQuestion": "Trước khi thoát khỏi hệ thống vừa xâm nhập, hacker thường cài lại loại mã độc nào để tự kích hoạt theo điều kiện thời gian/sự kiện nhằm xóa mọi dấu vết thâm nhập (và kỹ thuật này cũng được virus Chernobyl 24/04, Michelangelo 06/03 khai thác)?",
+    "displayQuestion": "Trước khi thoát khỏi hệ thống vừa xâm nhập, hacker thường cài lại loại mã độc nào để tự kích hoạt theo điều kiện thời gian/sự kiện nhằm xóa mọi dấu vết thâm nhập (và kỹ thuật này cũng được virus Chernobyl 24/04, Michelangelo 06/03 khai thác)?",
+    "originalAnswer": "Bom hẹn giờ (Logic Bomb)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cửa sập (Trapdoor)",
+        "isCorrect": false,
+        "distractorRationale": "Trapdoor tạo lối vào bí mật để bỏ qua xác thực, không chờ điều kiện ngày/giờ để tự kích hoạt xóa dấu vết (tr. 11)."
+      },
+      {
+        "id": "B",
+        "text": "Adware",
+        "isCorrect": false,
+        "distractorRationale": "Adware được slide định nghĩa là 'spyware quảng cáo', không dùng để hẹn giờ xóa chứng cứ (tr. 25)."
+      },
+      {
+        "id": "C",
+        "text": "Bom hẹn giờ (Logic Bomb)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Rootkit máy ảo",
+        "isCorrect": false,
+        "distractorRationale": "Rootkit máy ảo dùng để tàng hình trước anti-virus ở tầng hypervisor, không phải cơ chế kích hoạt theo ngày tháng (tr. 24)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 12 nêu rõ: trước khi thoát khỏi hệ thống, hacker thường cài lại Logic Bomb để xóa mọi chứng cứ, dấu vết thâm nhập; kỹ thuật này cũng được virus Friday, Chernobyl (24/04), Michelangelo (06/03), Valentine khai thác.",
+      "keyTakeaway": "Kích hoạt theo điều kiện ngày/giờ/sự kiện = Logic Bomb (nhớ phân biệt với virus dùng kỹ thuật bom hẹn giờ)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 12"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3005,
+    "originalQuestion": "Theo slide về Ngựa thành Troa (tr. 13–15), phát biểu nào sau đây mô tả đúng về các loại Trojan tiêu biểu và cách liên lạc được giáo trình trình bày?",
+    "displayQuestion": "Theo slide về Ngựa thành Troa (tr. 13–15), phát biểu nào sau đây mô tả đúng về các loại Trojan tiêu biểu và cách liên lạc được giáo trình trình bày?",
+    "originalAnswer": "Trojan có 7 loại (như RAT, gửi dữ liệu, hủy hoại, proxy, FTP, tắt phần mềm an ninh, DoS); dùng cổng Port(s) làm dấu hiệu nhận dạng/liên lạc, ví dụ Zeus, Back Orifice, NetBus",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trojan chỉ có 2 loại là Network service và Mass Mailing",
+        "isCorrect": false,
+        "distractorRationale": "Network service và Mass Mailing là 2 loại của Worm (Sâu) nêu ở tr. 23, không phải Trojan."
+      },
+      {
+        "id": "B",
+        "text": "Trojan chỉ lây vào boot record 512 byte",
+        "isCorrect": false,
+        "distractorRationale": "Lây vào boot record 512 byte là đặc trưng của Boot virus (tr. 20)."
+      },
+      {
+        "id": "C",
+        "text": "Trojan tự động quét lỗ hổng SMB mà không cần ngụy trang bề ngoài",
+        "isCorrect": false,
+        "distractorRationale": "Đặc trưng cốt lõi của Trojan là mang bề ngoài hấp dẫn/ngụy trang và không tự nhân bản (tr. 13)."
+      },
+      {
+        "id": "D",
+        "text": "Trojan có 7 loại (như RAT, gửi dữ liệu, hủy hoại, proxy, FTP, tắt phần mềm an ninh, DoS); dùng cổng Port(s) làm dấu hiệu nhận dạng/liên lạc, ví dụ Zeus, Back Orifice, NetBus",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 13–15 liệt kê đúng 7 loại Trojan (truy cập từ xa, gửi dữ liệu, hủy hoại, proxy, FTP, tắt phần mềm an ninh, DoS), các ví dụ Zeus, Clampi, Back Orifice, NetBus, QAZ và cơ chế dùng cổng Port(s)/trjPort(s) để liên lạc với hacker.",
+      "keyTakeaway": "Trojan = 7 loại chức năng + ngụy trang bề ngoài + dùng Port(s) liên lạc (Zeus, Back Orifice, NetBus)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 13-15"],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 14–15 mô tả mô hình Trojan/RAT cổ điển mở cổng lắng nghe (bind-shell) trên máy nạn nhân (như Back Orifice 31337, NetBus 12345). Trong thực tế hiện đại, đa số Trojan sử dụng kết nối ngược (reverse connection) từ máy nạn nhân đi ra máy chủ C2 qua cổng web thông dụng (80/443) để vượt tường lửa, nên quét cổng LISTENING trên máy đích không phải lúc nào cũng thấy cổng lạ.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 3006,
+    "originalQuestion": "Thứ tự 4 pha hoạt động của virus máy tính được trình bày trên slide tr. 17 là gì?",
+    "displayQuestion": "Thứ tự 4 pha hoạt động của virus máy tính được trình bày trên slide tr. 17 là gì?",
+    "originalAnswer": "Không hoạt động → Lan truyền → Kích hoạt → Thực thi",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không hoạt động → Lan truyền → Kích hoạt → Thực thi",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Lan truyền → Xóa dấu vết → Kích hoạt → Khôi phục",
+        "isCorrect": false,
+        "distractorRationale": "Xóa dấu vết thuộc vòng đời tấn công của hacker (Bài 2.1) và Khôi phục thuộc quy trình xử lý sự cố (tr. 67)."
+      },
+      {
+        "id": "C",
+        "text": "Chuẩn bị → Phát hiện → Kích hoạt → Loại bỏ",
+        "isCorrect": false,
+        "distractorRationale": "Chuẩn bị, Phát hiện, Loại bỏ là các pha trong vòng đời ứng phó sự cố mã độc (tr. 58), không phải pha hoạt động của virus."
+      },
+      {
+        "id": "D",
+        "text": "Không hoạt động → Thực thi → Kích hoạt → Lan truyền",
+        "isCorrect": false,
+        "distractorRationale": "Đảo sai thứ tự: virus phải lan truyền và gặp sự kiện kích hoạt rồi mới thực thi payload."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 17 liệt kê đúng trình tự 4 pha hoạt động của virus: Không hoạt động (chờ sự kiện) → Lan truyền (sao chép mình) → Kích hoạt (theo sự kiện) → Thực thi (theo payload).",
+      "keyTakeaway": "4 pha Virus: Không hoạt động → Lan truyền → Kích hoạt → Thực thi."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 17"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3007,
+    "originalQuestion": "Khi hệ thống chạy một ứng dụng chủ (.exe, .dll) đã bị nhiễm virus ký sinh, trình tự kiểm soát CPU theo slide tr. 19 diễn ra như thế nào?",
+    "displayQuestion": "Khi hệ thống chạy một ứng dụng chủ (.exe, .dll) đã bị nhiễm virus ký sinh, trình tự kiểm soát CPU theo slide tr. 19 diễn ra như thế nào?",
+    "originalAnswer": "Pay-load nắm quyền CPU → Vir-code thực thi thủ tục phá hoại dùng dữ liệu trong Vir-data → Trả quyền CPU về cho ứng dụng chủ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ứng dụng chủ chạy xong hoàn toàn rồi mới nạp Vir-data sang MBR",
+        "isCorrect": false,
+        "distractorRationale": "Virus ký sinh giành quyền CPU ngay khi ứng dụng chủ chạy rồi trả lại cho ứng dụng chủ, không chờ chạy xong mới ghi vào MBR (tr. 19)."
+      },
+      {
+        "id": "B",
+        "text": "Pay-load nắm quyền CPU → Vir-code thực thi thủ tục phá hoại dùng dữ liệu trong Vir-data → Trả quyền CPU về cho ứng dụng chủ",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Virus xóa hẳn ứng dụng chủ và mở cổng mạng để hacker kết nối",
+        "isCorrect": false,
+        "distractorRationale": "Virus ký sinh trả quyền CPU cho ứng dụng chủ để che giấu sự bất thường chứ không xóa ứng dụng chủ (tr. 19)."
+      },
+      {
+        "id": "D",
+        "text": "Hệ điều hành nạp ứng dụng chủ vào máy ảo rồi mới giải mã Vir-code",
+        "isCorrect": false,
+        "distractorRationale": "Nạp HĐH vào máy ảo (hypervisor) là kỹ thuật tàng hình của Rootkit ở tr. 24, không phải virus ký sinh."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 19, virus ký sinh ghép vào đầu, giữa hoặc cuối file thực thi (.com, .exe, .pif, .scr, .dll...); khi chạy ứng dụng chủ, Pay-load nắm CPU → Vir-code thực thi phá hoại dùng Vir-data → trả CPU về cho ứng dụng chủ.",
+      "keyTakeaway": "Mượn CPU (Pay-load) → Phá hoại (Vir-code + Vir-data) → Trả CPU về ứng dụng chủ."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 19"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3008,
+    "originalQuestion": "Một kỹ thuật viên đã diệt sạch các tệp .exe bị nhiễm trên ổ đĩa cứng, nhưng sau khi khởi động lại máy thì virus vẫn quay trở lại vì còn ẩn trong mẫu tin khởi động 512 byte (MBR). Loại virus tổ hợp đồng thời tính năng của virus ký sinh và boot virus này là gì?",
+    "displayQuestion": "Một kỹ thuật viên đã diệt sạch các tệp .exe bị nhiễm trên ổ đĩa cứng, nhưng sau khi khởi động lại máy thì virus vẫn quay trở lại vì còn ẩn trong mẫu tin khởi động 512 byte (MBR). Loại virus tổ hợp đồng thời tính năng của virus ký sinh và boot virus này là gì?",
+    "originalAnswer": "Multi-partite virus",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Macro virus",
+        "isCorrect": false,
+        "distractorRationale": "Macro virus bám vào tệp dữ liệu như Word, Excel, PowerPoint, PDF chứ không nhiễm MBR (tr. 21)."
+      },
+      {
+        "id": "B",
+        "text": "Mass Mailing worm",
+        "isCorrect": false,
+        "distractorRationale": "Mass Mailing worm là sâu mạng phát tán qua email hàng loạt, không phải tổ hợp virus ký sinh + boot virus (tr. 23)."
+      },
+      {
+        "id": "C",
+        "text": "Multi-partite virus",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Email virus",
+        "isCorrect": false,
+        "distractorRationale": "Email virus lây qua tệp đính kèm chứa macro hoặc script trong email client (tr. 22)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 20 định nghĩa Multi-partite là loại virus tổ hợp tính năng của virus ký sinh và boot virus, nhiễm cả file lẫn boot sector (512 byte ở side 0, track 0, sector 0).",
+      "keyTakeaway": "Multi-partite = Virus ký sinh + Boot virus (phải diệt cả file lẫn MBR/boot record 512 byte)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 20"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3009,
+    "originalQuestion": "Virus máy tính chỉ có thể lây nhiễm qua tệp thực thi (.exe, .com, .dll) và Email virus chỉ kích hoạt khi người dùng bấm mở tệp đính kèm.",
+    "displayQuestion": "Virus máy tính chỉ có thể lây nhiễm qua tệp thực thi (.exe, .com, .dll) và Email virus chỉ kích hoạt khi người dùng bấm mở tệp đính kèm.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Sai ở cả hai vế: Macro/Data virus lây qua .doc, .xls, .ppt, .pdf (tr. 21) và Email virus có thể chạy ngay khi xem thư bằng script (tr. 22)."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 21 chứng minh Macro/Data virus bám vào .doc, .xls, .ppt, .pdf, .vbs, .js, .bat. Slide tr. 22 nêu rõ trường hợp tệ hơn của Email virus (như Melissa) là kích hoạt ngay cả khi chỉ xem thư nhờ tính năng kịch bản (script) trong email client.",
+      "keyTakeaway": "Tài liệu dữ liệu vẫn nhiễm Macro virus; Email virus có thể tự chạy ngay khi XEM thư nếu bật script."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 21-22"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3010,
+    "originalQuestion": "Ba kiểu virus Thường trú bộ nhớ, Lén lút (Stealth) và Đa hình (Polymorphic) lần lượt có đặc trưng cốt lõi nào?",
+    "displayQuestion": "Ba kiểu virus Thường trú bộ nhớ, Lén lút (Stealth) và Đa hình (Polymorphic) lần lượt có đặc trưng cốt lõi nào?",
+    "originalAnswer": "Nằm sẵn trong RAM để lây các tệp mở sau • Che giấu dấu vết thay đổi trước HĐH/AV • Tự biến đổi hình dạng mã sau mỗi lần lây để né chữ ký tĩnh",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lây MBR 512 byte • Lây tệp Word/Excel • Lây qua danh bạ Outlook",
+        "isCorrect": false,
+        "distractorRationale": "Đây lần lượt là đặc trưng của Boot virus, Macro virus và Email virus (tr. 20–22)."
+      },
+      {
+        "id": "B",
+        "text": "Đòi tiền chuộc • Mở cổng hậu gỡ lỗi • Hiển thị quảng cáo pop-up",
+        "isCorrect": false,
+        "distractorRationale": "Đây lần lượt là hành vi của Ransomware, Trapdoor/Backdoor và Adware (tr. 11, 25–26)."
+      },
+      {
+        "id": "C",
+        "text": "Chạy độc lập không cần file chủ • Lây qua P2P • Tạo mạng botnet đánh DDoS",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các đặc trưng của Worm và mạng Botnet (tr. 23, 28–30)."
+      },
+      {
+        "id": "D",
+        "text": "Nằm sẵn trong RAM để lây các tệp mở sau • Che giấu dấu vết thay đổi trước HĐH/AV • Tự biến đổi hình dạng mã sau mỗi lần lây để né chữ ký tĩnh",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 18 liệt kê nhóm 3 kỹ thuật cư trú & né tránh này tách biệt với vật chủ: Thường trú bộ nhớ sống trong RAM; Lén lút (Stealth) che giấu dấu vết thay đổi; Đa hình (Polymorphic) đổi dạng mã sau mỗi lần nhân bản để qua mặt chữ ký tĩnh.",
+      "keyTakeaway": "RAM = Thường trú • Giấu vết trước AV = Lén lút (Stealth) • Đổi khóa/dạng mã = Đa hình (Polymorphic)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 18"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3011,
+    "originalQuestion": "Theo giáo trình (tr. 23), Worm (Sâu) là chương trình độc hại có khả năng tự nhân bản, tự lây nhiễm không cần file chủ, được chia thành 2 loại (Network service worm và Mass Mailing worm) và slide ghi chú rằng không thể dùng các phần mềm quét virus diệt worm.",
+    "displayQuestion": "Theo giáo trình (tr. 23), Worm (Sâu) là chương trình độc hại có khả năng tự nhân bản, tự lây nhiễm không cần file chủ, được chia thành 2 loại (Network service worm và Mass Mailing worm) và slide ghi chú rằng không thể dùng các phần mềm quét virus diệt worm.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Mọi ý trong phát biểu đều xuất hiện nguyên văn trên slide tr. 23 (kể cả ghi chú về phần mềm quét virus cổ điển)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 23 nêu đầy đủ các đặc điểm này: tự nhân bản/tự lây không cần file chủ, ghi chú '(không thể dùng các phần mềm quét virus diệt worm)', và chia 2 loại gồm Network service worm & Mass Mailing worm.",
+      "keyTakeaway": "Worm ≠ Virus: không cần file chủ; có 2 loại (Network service & Mass Mailing)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 23"],
+    "academicNote": "Đối chiếu 2 tầng: Câu '(không thể dùng các phần mềm quét virus diệt worm)' ở tr. 23 phản ánh bối cảnh trình quét virus tĩnh cổ điển chỉ kiểm tra tệp trên đĩa nên khó xử lý sâu chỉ chạy trên RAM hoặc liên tục tái nhiễm qua mạng. Thực tế hiện nay, AV/EDR hiện đại kết hợp phân tích hành vi và tường lửa có thể diệt nhiều loại worm, nhưng vẫn bắt buộc vá lỗ hổng hệ thống và chặn lưu lượng qua Firewall/IPS để cắt đứt lây lan triệt để.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 3012,
+    "originalQuestion": "Một mã độc được cài đặt ở tầng thấp như công cụ quản trị máy ảo (hypervisor), sau đó nạp toàn bộ hệ điều hành nạn nhân vào chạy trong máy ảo khiến phần mềm anti-virus không thể phát hiện. Đây là kỹ thuật đặc trưng của nhóm mã độc nào?",
+    "displayQuestion": "Một mã độc được cài đặt ở tầng thấp như công cụ quản trị máy ảo (hypervisor), sau đó nạp toàn bộ hệ điều hành nạn nhân vào chạy trong máy ảo khiến phần mềm anti-virus không thể phát hiện. Đây là kỹ thuật đặc trưng của nhóm mã độc nào?",
+    "originalAnswer": "Rootkit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rootkit",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Ransomware",
+        "isCorrect": false,
+        "distractorRationale": "Ransomware khóa quyền truy cập máy hoặc mã hóa tệp để đòi tiền chuộc (tr. 26), không ẩn bằng máy ảo."
+      },
+      {
+        "id": "C",
+        "text": "Spyware",
+        "isCorrect": false,
+        "distractorRationale": "Spyware tập trung thu thập thông tin cá nhân khi người dùng tải phần mềm (tr. 25)."
+      },
+      {
+        "id": "D",
+        "text": "Macro virus",
+        "isCorrect": false,
+        "distractorRationale": "Macro virus chạy trong ứng dụng văn phòng/dữ liệu như Word, Excel, PDF (tr. 21)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 24 mô tả rõ Rootkit giúp hacker khống chế mức root bằng cách sửa kernel/driver, thay chương trình dùng chung, hoặc cài như công cụ quản trị máy ảo rồi nạp OS nạn nhân vào trong khiến anti-virus không phát hiện được.",
+      "keyTakeaway": "Cài tầng hypervisor + nạp OS nạn nhân vào máy ảo để qua mặt AV = Rootkit."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 24"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3013,
+    "originalQuestion": "Theo slide tr. 25, Spyware thường lây nhiễm qua đường nào, gây ra những tác hại gì, và Adware được định nghĩa ra sao?",
+    "displayQuestion": "Theo slide tr. 25, Spyware thường lây nhiễm qua đường nào, gây ra những tác hại gì, và Adware được định nghĩa ra sao?",
+    "originalAnswer": "Lây qua download phần mềm; gây rò rỉ thông tin cá nhân, tiêu thụ tài nguyên máy, làm hệ thống mất ổn định; Adware là \"spyware quảng cáo\"",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lây qua boot sector 512 byte; chỉ làm hỏng ổ đĩa cứng; Adware là sâu gửi thư hàng loạt",
+        "isCorrect": false,
+        "distractorRationale": "Boot sector 512 byte là Boot virus (tr. 20), còn sâu gửi thư hàng loạt là Mass Mailing worm (tr. 23)."
+      },
+      {
+        "id": "B",
+        "text": "Lây qua cổng gỡ lỗi phần mềm; chỉ mã hóa file đòi $300; Adware là cửa sập",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa đòi $300 là minh họa CryptoLocker (Ransomware, tr. 27), còn cửa sập là Trapdoor/Backdoor (tr. 11)."
+      },
+      {
+        "id": "C",
+        "text": "Lây qua download phần mềm; gây rò rỉ thông tin cá nhân, tiêu thụ tài nguyên máy, làm hệ thống mất ổn định; Adware là \"spyware quảng cáo\"",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Lây qua bản vá HĐH; chỉ đánh sập web server; Adware là tường lửa trên host",
+        "isCorrect": false,
+        "distractorRationale": "Bản vá HĐH dùng để loại bỏ điểm yếu (tr. 40); tường lửa trên host là lớp phòng vệ ngăn phát tán (tr. 45)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 25 nêu đúng 3 tác hại của Spyware (rò rỉ thông tin cá nhân, tiêu thụ tài nguyên máy đích, hệ thống mất ổn định), nguồn lây qua download phần mềm và định nghĩa ngắn gọn Adware là 'spyware quảng cáo'.",
+      "keyTakeaway": "Spyware: download phần mềm → rò rỉ thông tin + tốn tài nguyên + mất ổn định; Adware = spyware quảng cáo."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 25"],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 25 xếp gọn Adware là 'spyware quảng cáo'. Trong thực tế chuẩn ATTT, hai nhóm thường giao thoa nhưng không phải mọi Adware đều bí mật đánh cắp dữ liệu nhạy cảm — một số phần mềm miễn phí hợp pháp nhúng quảng cáo minh bạch (nhóm PUP: Potentially Unwanted Program), còn Spyware cố ý ẩn mình thu thập dữ liệu trái phép.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 3014,
+    "originalQuestion": "Khi phân tích bản chất và rủi ro của Ransomware (ví dụ CryptoLocker trên tr. 27), nhận định nào sau đây là chính xác theo slide tr. 26?",
+    "displayQuestion": "Khi phân tích bản chất và rủi ro của Ransomware (ví dụ CryptoLocker trên tr. 27), nhận định nào sau đây là chính xác theo slide tr. 26?",
+    "originalAnswer": "Có dạng không thực sự hạn chế truy cập mà chỉ hiện thông điệp lừa trả tiền; ngoài ra trả tiền chuộc vẫn có thể không loại bỏ được hạn chế",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mọi ransomware đều mã hóa toàn bộ ổ cứng và chắc chắn trả khóa giải mã sau khi nộp tiền chuộc",
+        "isCorrect": false,
+        "distractorRationale": "Sai cả hai vế: có loại chỉ hù dọa giả và nhiều loại nộp tiền vẫn không mở khóa được (tr. 26)."
+      },
+      {
+        "id": "B",
+        "text": "Có dạng không thực sự hạn chế truy cập mà chỉ hiện thông điệp lừa trả tiền; ngoài ra trả tiền chuộc vẫn có thể không loại bỏ được hạn chế",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Không bao giờ có thể gỡ bỏ hạn chế của ransomware nếu không trả tiền chuộc",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 26 nêu rõ trong một số trường hợp, những hạn chế có thể được loại bỏ mà không cần trả tiền chuộc."
+      },
+      {
+        "id": "D",
+        "text": "Ransomware chỉ lây khi người dùng cắm đĩa mềm bị nhiễm MBR",
+        "isCorrect": false,
+        "distractorRationale": "Ransomware lây nhiễm giống cách của sâu mạng (tr. 26), không giới hạn ở đĩa mềm MBR."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 nhấn mạnh 2 lưu ý quan trọng: một số ransomware chỉ hiện thông điệp lừa trả tiền (không thực sự khóa máy/file); và trả tiền chuộc không đảm bảo loại bỏ được hạn chế, trong khi có trường hợp khắc phục được không cần trả tiền.",
+      "keyTakeaway": "Không tin hacker ransomware: có bản giả mạo, và trả tiền chưa chắc lấy lại được dữ liệu."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 26-27"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3015,
+    "originalQuestion": "Quan hệ đúng giữa ba khái niệm Bot, Zombie và Botnet theo slide tr. 28–29 là gì?",
+    "displayQuestion": "Quan hệ đúng giữa ba khái niệm Bot, Zombie và Botnet theo slide tr. 28–29 là gì?",
+    "originalAnswer": "Payload của virus/worm cài chương trình Bot biến máy nạn nhân thành Zombie chờ lệnh từ xa; rất nhiều Zombie (hàng trăm nghìn PC) tạo thành mạng Botnet",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Botnet là phần mềm diệt virus, Zombie là tập tin đính kèm, Bot là cổng TCP mở",
+        "isCorrect": false,
+        "distractorRationale": "Hoàn toàn sai về bản chất: cả ba đều thuộc mô hình điều khiển máy tính bị xâm nhập từ xa (tr. 28–29)."
+      },
+      {
+        "id": "B",
+        "text": "Zombie là chương trình điều khiển của hacker, còn Botnet là tường lửa bảo vệ mạng",
+        "isCorrect": false,
+        "distractorRationale": "Zombie là máy tính nạn nhân bị điều khiển chứ không phải chương trình điều khiển của hacker (tr. 28–29)."
+      },
+      {
+        "id": "C",
+        "text": "Bot chỉ chạy trên máy chủ DNS, còn Zombie là tài khoản quản trị bị lộ",
+        "isCorrect": false,
+        "distractorRationale": "Bot chạy ngầm trên hàng trăm nghìn PC nạn nhân để biến chúng thành zombie chờ lệnh (tr. 28–29)."
+      },
+      {
+        "id": "D",
+        "text": "Payload của virus/worm cài chương trình Bot biến máy nạn nhân thành Zombie chờ lệnh từ xa; rất nhiều Zombie (hàng trăm nghìn PC) tạo thành mạng Botnet",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 28–29: virus/worm payload cài chương trình bot trên máy nạn nhân → biến máy thành zombie âm thầm đợi lệnh từ xa → tập hợp hàng trăm nghìn zombie tạo thành botnet.",
+      "keyTakeaway": "Bot (chương trình) → Zombie (máy bị cài bot) → Botnet (hàng trăm nghìn zombie)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 28-29"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3016,
+    "originalQuestion": "Vì sao kẻ tấn công sử dụng mạng Botnet để gửi Spam lại khiến các bản tin rác rất khó bị chặn?",
+    "displayQuestion": "Vì sao kẻ tấn công sử dụng mạng Botnet để gửi Spam lại khiến các bản tin rác rất khó bị chặn?",
+    "originalAnswer": "Vì bản tin được phát tán đồng thời từ hàng nghìn người gửi / địa chỉ IP khác nhau",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì bản tin được phát tán đồng thời từ hàng nghìn người gửi / địa chỉ IP khác nhau",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Vì botnet luôn mã hóa toàn bộ tiêu đề email bằng thuật toán bất đối xứng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 31 minh họa thư spam gửi tiêu đề rõ ràng ('Viagra!'), không nói tới mã hóa bất đối xứng."
+      },
+      {
+        "id": "C",
+        "text": "Vì botnet chỉ gửi email vào đúng ngày 24/04 hằng năm",
+        "isCorrect": false,
+        "distractorRationale": "24/04 là ngày kích hoạt của virus Chernobyl nêu tại tr. 12, không liên quan đến Spam qua botnet."
+      },
+      {
+        "id": "D",
+        "text": "Vì hệ thống email không thể quét tệp đính kèm có dung lượng nhỏ",
+        "isCorrect": false,
+        "distractorRationale": "Nguyên nhân khó chặn được slide tr. 31 chỉ rõ là do có hàng nghìn người gửi phân tán."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 31 nêu trực tiếp lý do tạo botnet gửi spam: 'Các bản tin khó bị chặn vì có hàng nghìn người gửi'.",
+      "keyTakeaway": "2 mục tiêu Botnet trên slide: DDoS (ngập lụt mạng) và Spam (khó chặn vì hàng nghìn người gửi)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 30-31"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3017,
+    "originalQuestion": "Đâu là cặp phân biệt đúng giữa cách phổ biến nhất để loại bỏ điểm yếu (lỗi phần mềm/HĐH) và phương pháp phổ biến nhất để loại bỏ nguy cơ từ mã độc theo slide?",
+    "displayQuestion": "Đâu là cặp phân biệt đúng giữa cách phổ biến nhất để loại bỏ điểm yếu (lỗi phần mềm/HĐH) và phương pháp phổ biến nhất để loại bỏ nguy cơ từ mã độc theo slide?",
+    "originalAnswer": "Quản lý bản vá (tr. 40) — Phần mềm diệt virus (tr. 42)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phần mềm diệt virus — Quản lý bản vá",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược: quản lý bản vá loại bỏ điểm yếu (lỗi phần mềm/HĐH), còn phần mềm diệt virus loại bỏ nguy cơ từ mã độc."
+      },
+      {
+        "id": "B",
+        "text": "Quản lý bản vá (tr. 40) — Phần mềm diệt virus (tr. 42)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tắt AutoPlay — Lọc đầu vào trên Router",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các biện pháp bổ trợ cụ thể, không phải 2 cụm 'phổ biến nhất' được slide nhấn mạnh ở tr. 40 và tr. 42."
+      },
+      {
+        "id": "D",
+        "text": "Hạn chế Web cookie — Cấp quyền tối thiểu",
+        "isCorrect": false,
+        "distractorRationale": "Hạn chế Web cookie thuộc cấu hình ứng dụng (loại bỏ nguy cơ, tr. 47) còn cấp quyền tối thiểu thuộc loại bỏ điểm yếu (tr. 40)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 40 khẳng định 'Quản lý bản vá là cách phổ biến nhất để loại bỏ các lỗi đã phát hiện trên phần mềm hoặc HĐH'; slide tr. 42 khẳng định 'Phần mềm diệt virus là phương pháp phổ biến nhất để đảm bảo loại bỏ các nguy cơ từ phần mềm mã độc'.",
+      "keyTakeaway": "Loại bỏ điểm yếu phổ biến nhất = Quản lý bản vá • Loại bỏ nguy cơ phổ biến nhất = Phần mềm diệt virus."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 33, 40, 42"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3018,
+    "originalQuestion": "Trong nhóm giải pháp phòng chống mã độc, hành động tắt chức năng Autorun/AutoPlay Windows, cảnh giác thư giả mạo gửi vào cơ quan, và không dán mã vào Console (F12) theo bài câu view Facebook thuộc khuyến nghị của tổ chức nào trong slide?",
+    "displayQuestion": "Trong nhóm giải pháp phòng chống mã độc, hành động tắt chức năng Autorun/AutoPlay Windows, cảnh giác thư giả mạo gửi vào cơ quan, và không dán mã vào Console (F12) theo bài câu view Facebook thuộc khuyến nghị của tổ chức nào trong slide?",
+    "originalAnswer": "VNCERT (kết hợp nâng cao nhận thức người dùng)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhóm công cụ quét lỗ hổng Web Acunetix",
+        "isCorrect": false,
+        "distractorRationale": "Acunetix là công cụ quét lỗ hổng web ở Bài 2.1, không phải khuyến nghị nhận thức người dùng."
+      },
+      {
+        "id": "B",
+        "text": "Cơ chế lọc gói tin trên Bộ định tuyến (Router)",
+        "isCorrect": false,
+        "distractorRationale": "Router lọc lưu lượng mạng đầu vào/đầu ra (tr. 46), không phải khuyến nghị phòng tránh lừa đảo xã hội/AutoPlay."
+      },
+      {
+        "id": "C",
+        "text": "VNCERT (kết hợp nâng cao nhận thức người dùng)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Pha Loại bỏ (Eradication) trong ứng phó sự cố",
+        "isCorrect": false,
+        "distractorRationale": "Pha Loại bỏ diễn ra sau khi hệ thống đã bị nhiễm để xóa sạch mã độc (tr. 66), còn đây là phòng ngừa chủ động."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Các trang 36–39 ngay sau mục 2.2 Nhận thức người dùng trích dẫn trực tiếp 4 khuyến nghị của VNCERT: cảnh giác thư giả mạo, tắt Autorun Windows, cảnh giác lừa đảo F12 Console và app câu view Facebook.",
+      "keyTakeaway": "Khuyến nghị của VNCERT (tr. 36–39) nằm trong trụ cột Nhận thức người dùng."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 36-39"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3019,
+    "originalQuestion": "Khi bố trí các lớp kỹ thuật phòng chống mã độc, phát biểu nào mô tả đúng vai trò của Bộ định tuyến (Router), Tường lửa (Firewall) và Hệ thống IPS theo slide?",
+    "displayQuestion": "Khi bố trí các lớp kỹ thuật phòng chống mã độc, phát biểu nào mô tả đúng vai trò của Bộ định tuyến (Router), Tường lửa (Firewall) và Hệ thống IPS theo slide?",
+    "originalAnswer": "Router thường đứng trước Firewall để lọc đơn giản đầu vào/ra; IPS phát hiện mối đe dọa chưa biết & bảo vệ cả thành phần AV không bảo vệ như DNS; Host Firewall ngăn mã độc phát tán từ máy ra ngoài",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Router thường đứng trước Firewall để lọc đơn giản đầu vào/ra; IPS phát hiện mối đe dọa chưa biết & bảo vệ cả thành phần AV không bảo vệ như DNS; Host Firewall ngăn mã độc phát tán từ máy ra ngoài",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "IPS chỉ quét file tĩnh giống AV và không xử lý được lưu lượng lớn do worm sinh ra",
+        "isCorrect": false,
+        "distractorRationale": "Ngược hoàn toàn với tr. 44: IPS giúp chặn lưu lượng lớn phát sinh từ mã độc (như worm) và bảo vệ thành phần AV không bảo vệ như DNS."
+      },
+      {
+        "id": "C",
+        "text": "Router luôn đặt sau phần mềm diệt virus để kiểm tra mã băm file Word",
+        "isCorrect": false,
+        "distractorRationale": "Router thường đứng trước tường lửa để kết nối Internet và lọc đơn giản đầu vào/ra (tr. 46)."
+      },
+      {
+        "id": "D",
+        "text": "Firewall thay thế hoàn toàn nhu cầu cập nhật bản vá và cấp quyền tối thiểu",
+        "isCorrect": false,
+        "distractorRationale": "Firewall chỉ là một trong 5 lớp kỹ thuật của trụ cột Loại bỏ nguy cơ, không thay thế trụ cột Loại bỏ điểm yếu (tr. 40, 45)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Khớp chính xác 3 trang slide tr. 44–46: IPS dùng chữ ký + phân tích mạng/giao thức để chặn mối đe dọa chưa biết, bảo vệ DNS và chặn lưu lượng lớn từ worm; Firewall chặn IP cụ thể & Host FW ngăn phát tán (vd gửi nhiều email); Router đứng trước Firewall lọc đầu vào/đầu ra.",
+      "keyTakeaway": "Router đứng trước FW • IPS bảo vệ cả DNS & chặn lưu lượng worm • Host FW ngăn phát tán từ máy."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 44-46"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3020,
+    "originalQuestion": "Trong 11 kỹ thuật nhận biết hệ thống bị nhiễm mã độc, bộ ánh xạ công cụ ↔ đối tượng quét nào sau đây là chính xác hoàn toàn theo slide tr. 52–57?",
+    "displayQuestion": "Trong 11 kỹ thuật nhận biết hệ thống bị nhiễm mã độc, bộ ánh xạ công cụ ↔ đối tượng quét nào sau đây là chính xác hoàn toàn theo slide tr. 52–57?",
+    "originalAnswer": "netstat/TCPView (cổng mở) • regshot (Registry) • SrvMan/Process Hacker (dịch vụ) • Tripwire/Sigverif/WinMD5 (toàn vẹn tập tin/thư mục)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "regshot (cổng mở) • WinMD5 (Registry) • Driverview (hoạt động mạng) • Capsa (khởi động)",
+        "isCorrect": false,
+        "distractorRationale": "Sai toàn bộ: regshot quét Registry, WinMD5 kiểm tra toàn vẹn file, Driverview xem driver, Capsa theo dõi mạng (tr. 54–57)."
+      },
+      {
+        "id": "B",
+        "text": "Autorun/Starter (trình điều khiển thiết bị) • SrvMan (cổng mở) • TCPView (toàn vẹn file)",
+        "isCorrect": false,
+        "distractorRationale": "Sai cặp: Autorun/Starter quét chương trình khởi động, SrvMan giám sát dịch vụ, TCPView xem cổng mở (tr. 52, 56–57)."
+      },
+      {
+        "id": "C",
+        "text": "Tripwire (tiến trình chạy) • currport (dịch vụ Windows) • Driverscanner (Registry)",
+        "isCorrect": false,
+        "distractorRationale": "Sai cặp: Tripwire kiểm tra toàn vẹn file, currport quét cổng mở, Driverscanner xác minh driver (tr. 52, 55, 57)."
+      },
+      {
+        "id": "D",
+        "text": "netstat/TCPView (cổng mở) • regshot (Registry) • SrvMan/Process Hacker (dịch vụ) • Tripwire/Sigverif/WinMD5 (toàn vẹn tập tin/thư mục)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Đối chiếu đúng slide tr. 52–57: cổng mở (netstat, currport, TCPView); tiến trình (Task Manager, What is running?); Registry (regshot); driver (Driverview, Driverscanner); dịch vụ (SrvMan, Process Hacker); khởi động (Autorun, Starter); toàn vẹn file/thư mục (Tripwire, Sigverif, WinMD5); mạng (Capsa NetworkAnalyzer).",
+      "keyTakeaway": "Học thuộc bộ 4 dễ hỏi nhất: regshot=Registry • Tripwire/WinMD5=Toàn vẹn file • SrvMan=Service • netstat/TCPView=Cổng mở."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 52-57"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3021,
+    "originalQuestion": "Việc xây dựng chính sách/thủ tục xử lý sự cố phân rõ vai trò, tổ chức đào tạo định kỳ, chỉ định nhóm điều phối và thiết lập điểm liên lạc xác minh tính hợp pháp của các cảnh báo mã độc thuộc pha nào trong vòng đời xử lý sự cố?",
+    "displayQuestion": "Việc xây dựng chính sách/thủ tục xử lý sự cố phân rõ vai trò, tổ chức đào tạo định kỳ, chỉ định nhóm điều phối và thiết lập điểm liên lạc xác minh tính hợp pháp của các cảnh báo mã độc thuộc pha nào trong vòng đời xử lý sự cố?",
+    "originalAnswer": "Pha 1 — Chuẩn bị",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pha 2 — Phát hiện và Phân tích",
+        "isCorrect": false,
+        "distractorRationale": "Phát hiện và Phân tích tập trung giám sát tiền thân sự cố, nhận diện dấu hiệu bất thường và tương quan 3 nguồn dữ liệu (tr. 61–63)."
+      },
+      {
+        "id": "B",
+        "text": "Pha 1 — Chuẩn bị",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Pha 3 — Ngăn chặn (Containment)",
+        "isCorrect": false,
+        "distractorRationale": "Ngăn chặn diễn ra khi sự cố đã bùng phát để chặn lây lan và thiệt hại thêm (tr. 64–65)."
+      },
+      {
+        "id": "D",
+        "text": "Pha 4 — Hoạt động sau sự cố",
+        "isCorrect": false,
+        "distractorRationale": "Hoạt động sau sự cố rút bài học và cập nhật chính sách/cấu hình sau khi xử lý xong sự cố (tr. 68)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 59–60 liệt kê toàn bộ các công việc này trong Pha 1 — Chuẩn bị, đặc biệt có ý 'thiết lập một điểm liên lạc để trả lời câu hỏi về tính hợp pháp của các cảnh báo về phần mềm độc hại'.",
+      "keyTakeaway": "Mọi việc xây quy trình, đào tạo, chỉ định nhóm & lập điểm liên lạc trước khi có sự cố = Pha 1 Chuẩn bị."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 59-60"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3022,
+    "originalQuestion": "Ở pha Phát hiện và Phân tích, dấu hiệu nào sau đây cảnh báo máy có thể đã nhiễm mã độc và cần tương quan dữ liệu từ những nguồn chính nào?",
+    "displayQuestion": "Ở pha Phát hiện và Phân tích, dấu hiệu nào sau đây cảnh báo máy có thể đã nhiễm mã độc và cần tương quan dữ liệu từ những nguồn chính nào?",
+    "originalAnswer": "AV và tường lửa cá nhân bị vô hiệu hóa, lượng lớn email bị trả về, lưu lượng mạng lệch bất thường — tương quan 3 nguồn: báo cáo người dùng, báo cáo nhân viên IT và công cụ bảo mật (AV/IDS)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ dựa duy nhất vào cảnh báo của phần mềm diệt virus mà bỏ qua báo cáo người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 63 yêu cầu tương quan dữ liệu từ cả 3 nguồn để xác định chính xác hoạt động có hại."
+      },
+      {
+        "id": "B",
+        "text": "Máy cập nhật bản vá thành công và bật tường lửa cá nhân — chỉ kiểm tra báo cáo tài chính",
+        "isCorrect": false,
+        "distractorRationale": "Đây là trạng thái bình thường, trái với dấu hiệu kiểm soát an toàn bị vô hiệu hóa trên host ở tr. 62."
+      },
+      {
+        "id": "C",
+        "text": "AV và tường lửa cá nhân bị vô hiệu hóa, lượng lớn email bị trả về, lưu lượng mạng lệch bất thường — tương quan 3 nguồn: báo cáo người dùng, báo cáo nhân viên IT và công cụ bảo mật (AV/IDS)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chỉ khi Web server bị đánh sập hoàn toàn mới được tính là dấu hiệu sự cố",
+        "isCorrect": false,
+        "distractorRationale": "Web server bị đánh sập chỉ là 1 trong 9 nhóm dấu hiệu nêu tại tr. 61–62."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 61–62 liệt kê 9 dấu hiệu (trong đó có AV/FW cá nhân bị vô hiệu hóa, lượng lớn email trả về, lưu lượng mạng bất thường), và tr. 63 nhấn mạnh việc tương quan 3 nguồn dữ liệu chính: báo cáo người dùng, báo cáo nhân viên IT, và công cụ bảo mật (AV, IDS).",
+      "keyTakeaway": "Phát hiện & Phân tích = bắt 9 nhóm dấu hiệu bất thường + tương quan 3 nguồn (User • IT • AV/IDS)."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 61-63"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3023,
+    "originalQuestion": "Trong pha xử lý sự cố mã độc (Ngăn chặn — Loại bỏ — Khôi phục), cặp ghép hành động ↔ bước nhỏ nào sau đây là đúng?",
+    "displayQuestion": "Trong pha xử lý sự cố mã độc (Ngăn chặn — Loại bỏ — Khôi phục), cặp ghép hành động ↔ bước nhỏ nào sau đây là đúng?",
+    "originalAnswer": "Tạm vô hiệu hóa dịch vụ/kết nối mạng = Ngăn chặn • Cài lại HĐH/ứng dụng để xóa sạch mã độc = Loại bỏ • Xác định thời điểm dỡ bỏ biện pháp ngăn chặn tạm thời = Khôi phục",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tạm vô hiệu hóa kết nối mạng = Loại bỏ • Cài lại HĐH = Khôi phục • Dỡ bỏ ngăn chặn tạm thời = Ngăn chặn",
+        "isCorrect": false,
+        "distractorRationale": "Xáo trộn sai thứ tự cả 3 bước: tắt kết nối mạng là Ngăn chặn, cài lại HĐH xóa mã độc là Loại bỏ, gỡ chặn tạm là Khôi phục."
+      },
+      {
+        "id": "B",
+        "text": "Tạm vô hiệu hóa dịch vụ/kết nối mạng = Ngăn chặn • Cài lại HĐH/ứng dụng để xóa sạch mã độc = Loại bỏ • Xác định thời điểm dỡ bỏ biện pháp ngăn chặn tạm thời = Khôi phục",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Hướng dẫn người dùng nhận biết máy nhiễm = Hoạt động sau sự cố • Chạy đa công cụ xóa mã độc = Chuẩn bị",
+        "isCorrect": false,
+        "distractorRationale": "Người dùng tham gia nhận diện máy nhiễm thuộc Ngăn chặn (tr. 64); chạy đa công cụ xóa mã độc thuộc Loại bỏ (tr. 66)."
+      },
+      {
+        "id": "D",
+        "text": "Tắt dịch vụ mà không cần quan tâm hậu quả = Khôi phục • Cập nhật chính sách bảo mật = Ngăn chặn",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 65 nhấn mạnh khi vô hiệu hóa dịch vụ phải hiểu được hậu quả (thuộc Ngăn chặn); cập nhật chính sách thuộc Hoạt động sau sự cố (tr. 68)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Khớp chính xác slide tr. 64–67: vô hiệu hóa dịch vụ/kết nối mạng = Ngăn chặn (Containment); xóa sạch/cấu hình lại HĐH & ứng dụng = Loại bỏ (Eradication); khôi phục chức năng/dữ liệu & xác định khi nào dỡ bỏ biện pháp ngăn chặn tạm thời = Khôi phục (Recovery).",
+      "keyTakeaway": "Cô lập = Ngăn chặn • Xóa sạch/cài lại = Loại bỏ • Gỡ chặn tạm & mở lại = Khôi phục."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 64-67"],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3024,
+    "originalQuestion": "Vòng đời ứng phó sự cố phần mềm mã độc là một chu trình khép kín: sau khi hoàn tất khôi phục, tổ chức vẫn phải thực hiện Hoạt động sau sự cố (rút bài học, thay đổi chính sách bảo mật, cấu hình phần mềm và cải thiện phát hiện/phòng chống) để phản hồi ngược lại cho pha Chuẩn bị.",
+    "displayQuestion": "Vòng đời ứng phó sự cố phần mềm mã độc là một chu trình khép kín: sau khi hoàn tất khôi phục, tổ chức vẫn phải thực hiện Hoạt động sau sự cố (rút bài học, thay đổi chính sách bảo mật, cấu hình phần mềm và cải thiện phát hiện/phòng chống) để phản hồi ngược lại cho pha Chuẩn bị.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc (Malware)",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Sơ đồ tr. 58 vẽ mũi tên phản hồi từ Pha 4 quay về Pha 1, và tr. 68 liệt kê đủ 4 hoạt động sau sự cố."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ tr. 58 và nội dung tr. 68, Hoạt động sau sự cố gồm rút bài học, thay đổi chính sách bảo mật, cấu hình phần mềm và cải tiến phát hiện/phòng chống — tạo thành vòng phản hồi khép kín quay về pha Chuẩn bị.",
+      "keyTakeaway": "Xử lý xong sự cố không phải kết thúc — Pha 4 luôn phản hồi quay về nâng cấp Pha 1."
+    },
+    "sourceReferences": ["chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 58, 68"],
+    "reviewStatus": "verified"
+  }
+]

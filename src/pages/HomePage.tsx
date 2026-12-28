@@ -23,6 +23,9 @@ interface HomePageProps {
   ) => void;
   onOpenLibrary: () => void;
   onOpenCommandPalette: () => void;
+  onOpenSlides: () => void;
+  readySlideCount: number;
+  totalSlideCount: number;
   activeTopology?: TopologyType;
   onChangeTopology?: (topo: TopologyType) => void;
 }
@@ -31,6 +34,9 @@ export const HomePage: React.FC<HomePageProps> = ({
   progressStore,
   onStartMode,
   onOpenLibrary,
+  onOpenSlides,
+  readySlideCount,
+  totalSlideCount,
   activeTopology: externalTopology,
   onChangeTopology,
 }) => {
@@ -95,6 +101,13 @@ export const HomePage: React.FC<HomePageProps> = ({
             >
               <ShieldCheck className="h-4 w-4 stroke-[2.5]" />
               Bắt đầu Chiến dịch 70 Câu
+            </button>
+            <button
+              onClick={onOpenSlides}
+              className="spatial-glass flex items-center gap-2 rounded-2xl border border-sky-400/50 bg-sky-500/10 px-4 py-3 text-sm font-bold text-sky-700 dark:text-sky-300 hover:bg-sky-500/20 transition"
+            >
+              <Layers className="h-4 w-4 text-sky-500" />
+              Ôn tập theo Slide ({readySlideCount}/{totalSlideCount} bài)
             </button>
             <button
               onClick={onOpenLibrary}
