@@ -33,11 +33,11 @@
 | Tính năng | Tệp chính | Ghi chú quan trọng |
 |---|---|---|
 | Danh sách 7 Slide, Telemetry riêng, Luyện tổng hợp, Ôn câu sai Slide, Đã lưu | `src/pages/SlideStudyPage.tsx` | Bài `status: 'ready'` mở được; bài `status: 'locked'` hiện nhãn *"Chờ chốt"* |
-| Trang chi tiết từng bài — Tab 1: **Lý thuyết & Tư duy** | `src/pages/SlideStudyPage.tsx` | Render `sections` (bullets, `SlideDiagram`, bảng, hộp ví dụ, `mentalModel`) + `examTraps` |
+| Trang chi tiết từng bài — Tab 1: **Lý thuyết & Tư duy** | `src/pages/SlideStudyPage.tsx` | Render `sections` (`bullets`, `blocks[]` thẻ tiểu mục có `subItems` & `tone`, `twoLayerNotes[]`, `SlideDiagram` tương tác, `table`/`tables[]`, hộp ví dụ, `mentalModel`) + `examTraps` |
 | Trang chi tiết từng bài — Tab 2: **Trắc nghiệm bài này** | `src/pages/SlideStudyPage.tsx` | Thống kê tiến độ bài đó + 3 nút: Tuần tự / Ngẫu nhiên / Ôn câu sai bài này |
-| Thư viện sơ đồ SVG chuẩn tỉ lệ | `src/components/SlideDiagrams.tsx` | Render theo `diagramId`; 0 thư viện ngoài; hỗ trợ Dark/Light |
-| Nội dung lý thuyết & bẫy thi 7 Slide | `src/data/slides.ts` | Nguồn duy nhất cho `SlideStudyPage` |
-| Ngân hàng câu hỏi Slide | `src/data/slide-questions.json` | Hiện có 22 câu (`slide-1`, ID `1001–1022`) |
+| Thư viện sơ đồ SVG chuẩn tỉ lệ | `src/components/SlideDiagrams.tsx` | Render theo `diagramId` (hỗ trợ sơ đồ tương tác như `b5-auth-evolution-mitm` & `<tspan>` toán học qua `tokenizeMathText`); 0 thư viện ngoài; hỗ trợ Dark/Light |
+| Nội dung lý thuyết & bẫy thi 7 Slide | `src/data/slides.ts` | Nguồn duy nhất cho `SlideStudyPage` (`slide-1`..`slide-5` đã mở) |
+| Ngân hàng câu hỏi Slide | `src/data/slide-questions.json` | Hiện có `118` câu (`slide-1` đến `slide-5`, dải ID `1001–5024`) |
 
 ---
 
@@ -51,6 +51,7 @@
 | Giải thích đáp án đúng/sai | `src/components/ExplanationPanel.tsx` | Dùng chung (hiển thị `correctRationale`, `keyTakeaway`, `distractorRationale`) |
 | Thanh nhảy câu hỏi | `src/components/QuestionNavigator.tsx` | Dùng chung |
 | Trang kết quả & biểu đồ năng lực | `src/pages/ResultPage.tsx` | Với 1 bài Slide: nhóm theo `conceptId`; luyện tổng hợp: nhóm theo `slide-N` (`breakdownGroups`, `groupByField`) |
+| Hiển thị ký hiệu khóa & toán học (`K_B+`, `K_A−`, `k_i^IV`) | `src/components/MathText.tsx` | Dùng chung cho `SlideStudyPage`, `QuestionCard`, `ExplanationPanel`, `ResultPage` và `SlideDiagrams` |
 | Hiệu ứng giải mã chữ | `src/components/CipherText.tsx` | Dùng chung |
 
 ---
@@ -65,5 +66,6 @@
 | Đổi logic lưu tiến độ / reset Slide | `src/utils/slide-storage.ts` |
 | Đổi giao diện trang Slide | `src/pages/SlideStudyPage.tsx` |
 | Đổi điều hướng / topology 3D theo Slide | `src/App.tsx` |
-| Cập nhật kiểm thử tự động Slide | `tests/slides.test.ts` |
+| Chỉnh định dạng hiển thị ký hiệu toán học | `src/components/MathText.tsx` + `tests/math-text.test.ts` |
+| Cập nhật kiểm thử tự động Slide | `tests/slides.test.ts` + `tests/math-text.test.ts` |
 | Kiểm tra tiến độ & ID tiếp theo | `docs/PROGRESS.md` |

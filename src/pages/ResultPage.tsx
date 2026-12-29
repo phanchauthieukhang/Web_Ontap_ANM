@@ -1,6 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { QuizSessionState, Question } from '../types/quiz';
 import { TOPICS } from '../data/topics';
+import { MathText } from '../components/MathText';
 import {
   Award,
   CheckCircle2,
@@ -349,7 +350,7 @@ export const ResultPage: React.FC<ResultPageProps> = ({
                         Câu {question.id}:
                       </span>
                       <span className="text-sm font-semibold text-slate-900 dark:text-white">
-                        {question.displayQuestion}
+                        <MathText text={question.displayQuestion} />
                       </span>
                     </div>
                   </div>
@@ -376,7 +377,7 @@ export const ResultPage: React.FC<ResultPageProps> = ({
                             isCorrect ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'
                           }`}
                         >
-                          {selectedOpt ? `${selectedOpt.text}` : 'Chưa trả lời'}
+                          {selectedOpt ? <MathText text={selectedOpt.text} /> : 'Chưa trả lời'}
                         </span>
                       </div>
 
@@ -385,7 +386,7 @@ export const ResultPage: React.FC<ResultPageProps> = ({
                           Đáp án đúng của đề:
                         </span>
                         <span className="font-semibold text-emerald-600 dark:text-emerald-400">
-                          {correctOpt?.text}
+                          {correctOpt?.text && <MathText text={correctOpt.text} />}
                         </span>
                       </div>
                     </div>
@@ -396,13 +397,13 @@ export const ResultPage: React.FC<ResultPageProps> = ({
                         Căn cứ giải thích:
                       </strong>
                       <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                        {question.explanation.correctRationale}
+                        <MathText text={question.explanation.correctRationale} />
                       </p>
                     </div>
 
                     {question.academicNote && (
                       <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/40 text-amber-900 dark:text-amber-300">
-                        <strong>Lưu ý học thuật:</strong> {question.academicNote}
+                        <strong>Lưu ý học thuật:</strong> <MathText text={question.academicNote} />
                       </div>
                     )}
                   </div>

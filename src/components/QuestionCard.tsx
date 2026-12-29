@@ -1,6 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { Question } from '../types/quiz';
 import { CipherText } from './CipherText';
+import { MathText } from './MathText';
 import { Bookmark, AlertCircle, Check, X, Info, Sparkles } from 'lucide-react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
@@ -173,7 +174,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
         {/* Question Prompt Typography */}
         <div className="relative z-10 pt-5 pb-1">
           <h2 className="anim-question-title text-lg sm:text-2xl font-extrabold text-slate-900 dark:text-white leading-relaxed tracking-tight drop-shadow-sm">
-            {question.displayQuestion}
+            <MathText text={question.displayQuestion} />
           </h2>
           {question.originalQuestion !== question.displayQuestion && (
             <div className="mt-2 text-xs text-slate-500 dark:text-slate-400 italic">
@@ -263,7 +264,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               <div className="relative z-10 flex-1 min-w-0">
                 <div className="flex items-center justify-between gap-2">
                   <span className={`text-sm sm:text-base leading-snug block ${textStyle}`}>
-                    {option.text}
+                    <MathText text={option.text} />
                   </span>
                   {badgeLabel && (
                     <span
@@ -276,7 +277,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
 
                 {showAnswerStyle && !isCorrect && isSelected && option.distractorRationale && (
                   <p className="mt-2 text-xs text-rose-700 dark:text-rose-200 font-medium bg-rose-500/15 rounded-xl px-3 py-2 border border-rose-500/30">
-                    {option.distractorRationale}
+                    <MathText text={option.distractorRationale} />
                   </p>
                 )}
               </div>

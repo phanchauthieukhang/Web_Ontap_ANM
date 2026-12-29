@@ -44,6 +44,22 @@ describe('Slide Modules Structure', () => {
     expect(slide3?.sections.length).toBe(8);
     expect(slide3?.examTraps.length).toBeGreaterThanOrEqual(10);
   });
+
+  it('slide-4 should be ready with theory sections and exam traps', () => {
+    const slide4 = SLIDES.find((s) => s.id === 'slide-4');
+    expect(slide4).toBeDefined();
+    expect(slide4?.status).toBe('ready');
+    expect(slide4?.sections.length).toBe(9);
+    expect(slide4?.examTraps.length).toBeGreaterThanOrEqual(10);
+  });
+
+  it('slide-5 should be ready with theory sections and exam traps', () => {
+    const slide5 = SLIDES.find((s) => s.id === 'slide-5');
+    expect(slide5).toBeDefined();
+    expect(slide5?.status).toBe('ready');
+    expect(slide5?.sections.length).toBe(10);
+    expect(slide5?.examTraps.length).toBeGreaterThanOrEqual(12);
+  });
 });
 
 describe('Slide Questions Bank Integrity', () => {
@@ -67,6 +83,24 @@ describe('Slide Questions Bank Integrity', () => {
     s3Questions.forEach((q) => {
       expect(q.id).toBeGreaterThanOrEqual(3001);
       expect(q.id).toBeLessThanOrEqual(3999);
+    });
+  });
+
+  it('should have at least 22 questions for slide-4 in range 4001..4999', () => {
+    const s4Questions = slideQuestionsData.filter((q) => q.topicId === 'slide-4');
+    expect(s4Questions.length).toBeGreaterThanOrEqual(22);
+    s4Questions.forEach((q) => {
+      expect(q.id).toBeGreaterThanOrEqual(4001);
+      expect(q.id).toBeLessThanOrEqual(4999);
+    });
+  });
+
+  it('should have at least 22 questions for slide-5 in range 5001..5999', () => {
+    const s5Questions = slideQuestionsData.filter((q) => q.topicId === 'slide-5');
+    expect(s5Questions.length).toBeGreaterThanOrEqual(22);
+    s5Questions.forEach((q) => {
+      expect(q.id).toBeGreaterThanOrEqual(5001);
+      expect(q.id).toBeLessThanOrEqual(5999);
     });
   });
 

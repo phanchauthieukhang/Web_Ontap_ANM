@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { Question, UserProgressStore } from '../types/quiz';
 import { SlideModule } from '../types/slides';
 import { SlideDiagram } from '../components/SlideDiagrams';
+import { MathText } from '../components/MathText';
 import {
   ArrowLeft,
   BookOpen,
@@ -130,7 +131,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
               {selectedSlide.title}
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">
-              {selectedSlide.summary}
+              <MathText text={selectedSlide.summary} />
             </p>
           </div>
 
@@ -179,18 +180,185 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                 </div>
 
                 <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                  {section.summary}
+                  <MathText text={section.summary} />
                 </p>
 
                 {section.bullets && section.bullets.length > 0 && (
-                  <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
-                    {section.bullets.map((b, i) => (
-                      <li key={i} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="h-4 w-4 text-emerald-500 flex-shrink-0 mt-0.5" />
-                        <span className="leading-relaxed">{b}</span>
-                      </li>
-                    ))}
+                  <ul className="space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+                    {section.bullets.map((b, i) => {
+                      const colonIdx = b.indexOf(':');
+                      const hasLabel =
+                        colonIdx > 0 &&
+                        colonIdx <= 85 &&
+                        !b.slice(0, colonIdx).toLowerCase().includes('http');
+                      return (
+                        <li key={i} className="flex items-start gap-2.5">
+                          <CheckCircle2 className="h-4 w-4 text-emerald-500 flex-shrink-0 mt-0.5" />
+                          <span className="leading-relaxed">
+                            {hasLabel ? (
+                              <>
+                                <strong className="font-bold text-slate-900 dark:text-white">
+                                  <MathText text={b.slice(0, colonIdx + 1)} />
+                                </strong>
+                                <MathText text={b.slice(colonIdx + 1)} />
+                              </>
+                            ) : (
+                              <MathText text={b} />
+                            )}
+                          </span>
+                        </li>
+                      );
+                    })}
                   </ul>
+                )}
+
+                {section.blocks && section.blocks.length > 0 && (
+                  <div className="space-y-3.5">
+                    {section.blocks.map((block, bi) => (
+                      <div
+                        key={bi}
+                        className="rounded-2xl border border-slate-200/80 dark:border-white/10 bg-white/75 dark:bg-slate-900/45 p-4 sm:p-4.5 space-y-2.5"
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2 pb-1.5 border-b border-slate-200/60 dark:border-white/10">
+                          <h4 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white leading-snug">
+                            <MathText text={block.title} />
+                          </h4>
+                          {block.badge && (
+                            <span className="rounded-md bg-slate-100 dark:bg-white/10 px-2 py-0.5 text-[11px] font-mono font-semibold text-slate-600 dark:text-slate-300 flex-shrink-0">
+                              {block.badge}
+                            </span>
+                          )}
+                        </div>
+
+                        {block.intro && (
+                          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            <MathText text={block.intro} />
+                          </p>
+                        )}
+
+                        {block.items && block.items.length > 0 && (
+                          <div className="space-y-2">
+                            {block.items.map((item, ii) => {
+                              const tone = item.tone ?? 'default';
+                              const boxCls =
+                                tone === 'rose'
+                                  ? 'rounded-xl bg-rose-50/75 dark:bg-rose-950/25 border border-rose-200/80 dark:border-rose-500/30 px-3.5 py-2.5'
+                                  : tone === 'amber'
+                                    ? 'rounded-xl bg-amber-50/75 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-500/30 px-3.5 py-2.5'
+                                    : tone === 'emerald'
+                                      ? 'rounded-xl bg-emerald-50/75 dark:bg-emerald-950/25 border border-emerald-200/80 dark:border-emerald-500/30 px-3.5 py-2.5'
+                                      : tone === 'sky'
+                                        ? 'rounded-xl bg-sky-50/70 dark:bg-sky-950/25 border border-sky-200/75 dark:border-sky-500/30 px-3.5 py-2.5'
+                                        : 'px-1 py-0.5';
+                              const labelCls =
+                                tone === 'rose'
+                                  ? 'text-rose-800 dark:text-rose-200'
+                                  : tone === 'amber'
+                                    ? 'text-amber-900 dark:text-amber-200'
+                                    : tone === 'emerald'
+                                      ? 'text-emerald-800 dark:text-emerald-200'
+                                      : tone === 'sky'
+                                        ? 'text-sky-900 dark:text-sky-200'
+                                        : 'text-slate-900 dark:text-white';
+
+                              return (
+                                <div key={ii} className={boxCls}>
+                                  <div className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                                    {tone === 'default' &&
+                                      (block.ordered ? (
+                                        <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-emerald-500/15 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 mt-0.5">
+                                          {ii + 1}
+                                        </span>
+                                      ) : (
+                                        <span className="mt-2 h-1.5 w-1.5 rounded-full bg-slate-400 dark:bg-slate-500 flex-shrink-0" />
+                                      ))}
+                                    <div className="flex-1 min-w-0">
+                                      {item.label && (
+                                        <strong className={`font-bold mr-1.5 ${labelCls}`}>
+                                          <MathText text={`${item.label}:`} />
+                                        </strong>
+                                      )}
+                                      <MathText text={item.text} />
+                                    </div>
+                                  </div>
+
+                                  {item.subItems && item.subItems.length > 0 && (
+                                    <ol className="mt-2 ml-1 space-y-1.5 pl-3 border-l-2 border-slate-300/70 dark:border-white/15">
+                                      {item.subItems.map((sub, si) => {
+                                        const subColon = sub.indexOf(':');
+                                        const hasSubLabel =
+                                          subColon > 0 &&
+                                          subColon <= 70 &&
+                                          !sub.slice(0, subColon).toLowerCase().includes('http');
+                                        return (
+                                          <li
+                                            key={si}
+                                            className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"
+                                          >
+                                            <span className="flex h-4 w-4 sm:h-5 sm:w-5 flex-shrink-0 items-center justify-center rounded-full bg-slate-200/80 dark:bg-white/10 text-[10px] font-bold text-slate-700 dark:text-slate-200 mt-0.5">
+                                              {si + 1}
+                                            </span>
+                                            <span className="flex-1 min-w-0">
+                                              {hasSubLabel ? (
+                                                <>
+                                                  <strong className="font-semibold text-slate-900 dark:text-white">
+                                                    <MathText text={sub.slice(0, subColon + 1)} />
+                                                  </strong>
+                                                  <MathText text={sub.slice(subColon + 1)} />
+                                                </>
+                                              ) : (
+                                                <MathText text={sub} />
+                                              )}
+                                            </span>
+                                          </li>
+                                        );
+                                      })}
+                                    </ol>
+                                  )}
+                                </div>
+                              );
+                            })}
+                          </div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {section.twoLayerNotes && section.twoLayerNotes.length > 0 && (
+                  <div className="space-y-2.5">
+                    {section.twoLayerNotes.map((note, ni) => (
+                      <div
+                        key={ni}
+                        className="rounded-2xl bg-amber-50/75 dark:bg-amber-950/25 border border-amber-300/70 dark:border-amber-500/35 p-4 space-y-2"
+                      >
+                        <div className="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-900 dark:text-amber-200">
+                          <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400 flex-shrink-0" />
+                          <span>
+                            <MathText text={note.title} />
+                          </span>
+                        </div>
+                        <div className="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                          <div className="flex items-start gap-2">
+                            <span className="inline-flex flex-shrink-0 rounded-md bg-sky-500/15 text-sky-800 dark:text-sky-200 border border-sky-500/25 px-2 py-0.5 text-[10.5px] font-bold mt-0.5">
+                              Slide ghi gì
+                            </span>
+                            <span className="flex-1 min-w-0">
+                              <MathText text={note.slideSays} />
+                            </span>
+                          </div>
+                          <div className="flex items-start gap-2">
+                            <span className="inline-flex flex-shrink-0 rounded-md bg-emerald-500/15 text-emerald-800 dark:text-emerald-200 border border-emerald-500/25 px-2 py-0.5 text-[10.5px] font-bold mt-0.5">
+                              Bản chất chuẩn
+                            </span>
+                            <span className="flex-1 min-w-0">
+                              <MathText text={note.standardTruth} />
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
                 )}
 
                 {section.diagrams && section.diagrams.length > 0 && (
@@ -230,7 +398,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                                 <tr className="bg-slate-100/90 dark:bg-white/5 text-slate-800 dark:text-slate-100 font-bold border-b border-slate-200/80 dark:border-white/10">
                                   {tbl.headers.map((h, i) => (
                                     <th key={i} className="px-3.5 py-2.5 whitespace-nowrap">
-                                      {h}
+                                      <MathText text={h} />
                                     </th>
                                   ))}
                                 </tr>
@@ -245,7 +413,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                                           ci === 0 ? 'font-semibold text-slate-900 dark:text-white' : ''
                                         }`}
                                       >
-                                        {cell}
+                                        <MathText text={cell} />
                                       </td>
                                     ))}
                                   </tr>
@@ -277,12 +445,12 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                                 {hasLabel ? (
                                   <>
                                     <strong className="text-sky-900 dark:text-sky-200">
-                                      {item.slice(0, colonIdx + 1)}
+                                      <MathText text={item.slice(0, colonIdx + 1)} />
                                     </strong>
-                                    {item.slice(colonIdx + 1)}
+                                    <MathText text={item.slice(colonIdx + 1)} />
                                   </>
                                 ) : (
-                                  item
+                                  <MathText text={item} />
                                 )}
                               </span>
                             </li>
@@ -291,7 +459,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                       </ul>
                     ) : (
                       <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                        {section.example.content}
+                        <MathText text={section.example.content} />
                       </p>
                     )}
                   </div>
@@ -317,12 +485,12 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                                 {hasLabel ? (
                                   <>
                                     <strong className="font-extrabold text-emerald-900 dark:text-emerald-200">
-                                      {step.slice(0, colonIdx + 1)}
+                                      <MathText text={step.slice(0, colonIdx + 1)} />
                                     </strong>
-                                    {step.slice(colonIdx + 1)}
+                                    <MathText text={step.slice(colonIdx + 1)} />
                                   </>
                                 ) : (
-                                  step
+                                  <MathText text={step} />
                                 )}
                               </span>
                             </li>
@@ -331,7 +499,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                       </ol>
                     ) : (
                       <p className="text-xs sm:text-sm text-slate-800 dark:text-emerald-100 leading-relaxed font-medium">
-                        {section.mentalModel}
+                        <MathText text={section.mentalModel} />
                       </p>
                     )}
                   </div>
@@ -363,7 +531,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                   >
                     <div className="flex items-start justify-between gap-2">
                       <span className="text-xs sm:text-sm font-bold text-amber-900 dark:text-amber-200">
-                        #{idx + 1}. {item.trap}
+                        #{idx + 1}. <MathText text={item.trap} />
                       </span>
                       <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-200/70 dark:bg-amber-900/50 text-amber-900 dark:text-amber-300 flex-shrink-0">
                         {item.slidePage}
@@ -371,7 +539,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                     </div>
                     <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
                       <strong className="text-emerald-700 dark:text-emerald-400">Tư duy đúng:</strong>{' '}
-                      {item.howToThink}
+                      <MathText text={item.howToThink} />
                     </p>
                   </div>
                 ))}
@@ -614,7 +782,7 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                     {slide.title}
                   </h3>
                   <p className="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-3">
-                    {slide.summary}
+                    <MathText text={slide.summary} />
                   </p>
                 </div>
               </div>

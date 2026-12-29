@@ -12,7 +12,7 @@
 | Ngân hàng 70 câu cũ | `src/data/questions.json` | 🔒 Đóng băng | ID `1–70` |
 | 3 Chủ đề của 70 câu cũ | `src/data/topics.ts` | 🔒 Đóng băng | `topic-governance-iso` (18), `topic-cryptography` (40), `topic-threats-defense` (12) |
 | Metadata, Lý thuyết & Bẫy 7 Slide | `src/data/slides.ts` | ✏️ Mở dần | `SLIDES: SlideModule[]` (`slide-1`..`slide-7`) |
-| Câu hỏi ôn tập theo Slide | `src/data/slide-questions.json` | ✏️ Bồi dần | ID `>= 1001`, hiện có `22` câu (`slide-1`) |
+| Câu hỏi ôn tập theo Slide | `src/data/slide-questions.json` | ✏️ Bồi dần | ID `>= 1001`, hiện có `118` câu (`slide-1` đến `slide-5`) |
 | Tài liệu ôn tập từng bài Markdown + Mermaid | `docs/slides/slide-N-*.md` | ✏️ Thêm từng bài | Tách riêng mỗi bài; đồng bộ với `src/data/slides.ts` |
 | Mục lục 7 Slide Markdown | `docs/on-tap-theo-slide.md` | ✏️ Cập nhật bảng link | Điều hướng tới các tệp trong `docs/slides/` |
 | Bản chốt ý định ban đầu | `docs/intent/on-tap-theo-slide.md` | ✏️ Cập nhật bảng trạng thái | Chốt phạm vi & ngoài phạm vi |
@@ -28,10 +28,10 @@
 |---|---|---|
 | Ngân hàng 70 câu cũ | `topic-governance-iso`, `topic-cryptography`, `topic-threats-defense` | `1 – 70` |
 | `slide-1` (Bài 1) | `slide-1` | `1001 – 1999` *(đang dùng `1001–1022`)* |
-| `slide-2` (Bài 2.1) | `slide-2` | `2001 – 2999` |
-| `slide-3` (Chương 2.3) | `slide-3` | `3001 – 3999` |
-| `slide-4` (Bài 3) | `slide-4` | `4001 – 4999` |
-| `slide-5` (Chương 3+) | `slide-5` | `5001 – 5999` |
+| `slide-2` (Bài 2.1) | `slide-2` | `2001 – 2999` *(đang dùng `2001–2024`)* |
+| `slide-3` (Chương 2.3) | `slide-3` | `3001 – 3999` *(đang dùng `3001–3024`)* |
+| `slide-4` (Bài 3) | `slide-4` | `4001 – 4999` *(đang dùng `4001–4024`)* |
+| `slide-5` (Chương 3+) | `slide-5` | `5001 – 5999` *(đang dùng `5001–5024`)* |
 | `slide-6` (Bài 4) | `slide-6` | `6001 – 6999` |
 | `slide-7` (Bài 5) | `slide-7` | `7001 – 7999` |
 
@@ -73,26 +73,49 @@ interface Question {
 
 ### `SlideModule` (`src/types/slides.ts`)
 ```ts
+interface SlideTheoryTable { title?: string; headers: string[]; rows: string[][]; }
+interface SlideTheoryExample { title: string; content: string | string[]; }
 interface SlideDiagramRef { id: string; caption: string; }
-interface SlideTheorySection {
-  id: string;             // VD: "b1-s5a"
+interface SlideSubBlockItem {
+  label?: string;
+  text: string;
+  subItems?: string[];
+  tone?: 'default' | 'emerald' | 'sky' | 'rose' | 'amber';
+}
+interface SlideSubBlock {
   title: string;
-  slidePages: string;     // VD: "tr. 55–59" (số trang PDF)
+  badge?: string;
+  intro?: string;
+  ordered?: boolean;
+  items?: SlideSubBlockItem[];
+}
+interface SlideTwoLayerNote {
+  title: string;
+  slideSays: string;
+  standardTruth: string;
+}
+interface SlideTheorySection {
+  id: string;                      // VD: "b5-s3"
+  title: string;
+  slidePages: string;              // VD: "tr. 16–28" (số trang PDF)
   summary: string;
   bullets?: string[];
-  diagrams?: SlideDiagramRef[]; // Ưu tiên SVG từ SlideDiagrams.tsx
-  diagram?: string;             // Fallback text cũ (không dùng cho bài mới)
-  table?: { headers: string[]; rows: string[][] };
-  example?: { title: string; content: string };
-  mentalModel?: string;         // Tiến trình tư duy phân biệt
+  blocks?: SlideSubBlock[];        // Thẻ tiểu mục có phân cấp & màu ngữ nghĩa
+  twoLayerNotes?: SlideTwoLayerNote[]; // Thẻ lưu ý 2 tầng (Slide ghi gì / Bản chất chuẩn)
+  diagrams?: SlideDiagramRef[];    // Ưu tiên SVG từ SlideDiagrams.tsx
+  diagram?: string;                // Fallback text cũ (không dùng cho bài mới)
+  table?: SlideTheoryTable;
+  tables?: SlideTheoryTable[];     // Hỗ trợ nhiều bảng có tiêu đề con
+  example?: SlideTheoryExample;
+  mentalModel?: string | string[]; // Tiến trình tư duy phân biệt
 }
 interface SlideExamTrap { trap: string; howToThink: string; slidePage: string; }
 interface SlideModule {
-  id: string;             // "slide-1".."slide-7"
-  order: number;          // 1..7
-  shortTitle: string;     // "Bài 1", "Bài 2.1"...
+  id: string;                      // "slide-1".."slide-7"
+  order: number;                   // 1..7
+  shortTitle: string;              // "Bài 1", "Bài 2.1"...
   title: string;
-  pdfFile: string;        // Tên file trong ../Slide_ATBMTT/
+  pdfFile: string;                 // Tên file trong ../Slide_ATBMTT/
   pageCount?: number;
   status: 'ready' | 'locked';
   topology: 'governance' | 'cryptography' | 'threats';
@@ -124,6 +147,6 @@ Các hàm xử lý phiên làm bài dùng chung trong `src/utils/quiz-engine.ts`
 |---|---|---|
 | `npm run validate` | Kiểm định `src/data/questions.json` (`scripts/validate-questions.ts`) | `70/70`, 0 lỗi, 0 cảnh báo |
 | `npm run validate:slides` | Kiểm định `src/data/slide-questions.json` (`scripts/validate-slide-questions.ts`) | Đủ câu, ID `>= 1001`, 0 lỗi |
-| `npm test` | Chạy Vitest (`tests/quiz.test.ts` & `tests/slides.test.ts`) | Tất cả test files & assertions pass |
+| `npm test` | Chạy Vitest (`tests/quiz.test.ts`, `tests/slides.test.ts` & `tests/math-text.test.ts`) | Tất cả test files & assertions pass |
 | `npm run build` | `tsc && vite build` | Exit `0` (cảnh báo chunk > 500 kB sẵn có do `three.js` là bình thường) |
 | `npm run dev` | Chạy dev server cục bộ | `http://localhost:3000` |

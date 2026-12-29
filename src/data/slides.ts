@@ -1028,11 +1028,362 @@ export const SLIDES: SlideModule[] = [
     shortTitle: 'Bài 3',
     title: 'Social Engineering (Kỹ nghệ xã hội)',
     pdfFile: 'bai_3._social_engineering.pdf',
-    status: 'locked',
+    pageCount: 74,
+    status: 'ready',
     topology: 'threats',
-    summary: 'Các kỹ thuật tấn công nhắm vào yếu tố con người, quy trình và biện pháp phòng tránh (chờ cùng ôn và chốt nội dung).',
-    sections: [],
-    examTraps: [],
+    summary:
+      'Bản chất & tâm lý con người, tiến trình 3 pha/4 bước, 3 kênh tiếp cận & mục tiêu, kỹ thuật Human-based (mạo danh, Tailgating vs Piggybacking, Reverse SE) & Computer-based/SMS, mối đe dọa nội bộ (60% sau tường lửa, ma trận tr. 38), mạo danh mạng xã hội & Identity Theft (case Steven Charles), đối phó 3 tầng (2FA VPN/Modem Pool, Netcraft, PhishTank) và thử nghiệm xâm nhập SE.',
+    sections: [
+      {
+        id: 'b4-s1',
+        title: '4.1 Bản chất, lỗ hổng con người & Vì sao Social Engineering hiệu quả',
+        slidePages: 'tr. 4–9',
+        summary:
+          'Social Engineering (SE) là nghệ thuật thuyết phục con người tiết lộ thông tin bí mật, chi tiết ủy quyền và chi tiết truy cập — đánh thẳng vào mắt xích không thể vá bằng phần mềm hay phần cứng.',
+        bullets: [
+          'Châm ngôn mở đầu (tr. 4): "Không có bất kỳ bản vá lỗi nào đối với một con người ngu ngốc" — con người luôn là mắt xích dễ bị tác động nhất.',
+          '5 hành vi/cơ chế tâm lý dễ bị khai thác (tr. 6): Sự tin tưởng (nền tảng cốt lõi) + sự thiếu hiểu biết về SE; từ đó kẻ tấn công tung 3 đòn: đe dọa tổn thất nghiêm trọng, hấp dẫn bằng lời hứa hẹn, hoặc nhờ trợ giúp đánh vào cảm giác nghĩa vụ.',
+          '4 yếu tố khiến doanh nghiệp dễ bị tấn công (tr. 7): Thiếu đào tạo an ninh; thiếu chính sách an ninh rõ ràng; thông tin dễ bị truy cập; và cơ cấu có nhiều đơn vị tổ chức phân tán (khó biết mặt hết đồng nghiệp và khó xác minh người gọi từ chi nhánh khác).',
+          '4 lý do SE đặc biệt hiệu quả (tr. 8): Không có phần mềm/phần cứng nào một mình chống được SE; hệ thống mạnh đến đâu cũng bị xuyên thủng tại mắt xích yếu nhất là con người; SE rất khó phát hiện vì ẩn dưới giao tiếp đời thường; không có phương pháp đơn lẻ nào đảm bảo an ninh tuyệt đối.',
+          'Lưu ý 2 tầng (tr. 8): Slide ghi "Chính sách bảo mật mạnh cũng sẽ là liên kết yếu nhất..." — bản chất chuẩn (gốc CEH) là "chính sách bảo mật chỉ mạnh ngang bằng với mắt xích yếu nhất của nó, và con người là mắt xích yếu nhất/nhạy cảm nhất".',
+          '6 dấu hiệu nhận biết sớm (tr. 9): Không cung cấp số gọi lại; yêu cầu phi chính thức; viện dẫn thẩm quyền và đe dọa; gắn với tình huống khẩn cấp; bất ngờ khen tặng/ca ngợi; tỏ ra khó chịu khi bị đặt câu hỏi.',
+        ],
+        example: {
+          title: 'Ví dụ thực tế — Cuộc gọi lúc 17h15 chiều thứ Sáu tới bộ phận kế toán',
+          content:
+            'Một người gọi xưng trợ lý Giám đốc chi nhánh phía Nam (khai thác cơ cấu nhiều đơn vị tổ chức), khen nhân viên làm việc chuyên nghiệp (khen tặng), báo sếp đang ký gấp hợp đồng cần xác nhận thông tin tài khoản trong 5 phút kẻo mất khách (khẩn cấp + đe dọa), nhưng khi kế toán xin số máy bàn nội bộ để gọi lại xác minh thì gắt gỏng nói sếp đang bận (khó chịu khi bị hỏi + không cho số gọi lại).',
+        },
+        mentalModel: [
+          'Bước 1 — Chốt đích nhắm: Không có phần mềm/tường lửa nào chặn triệt để được SE vì nó đi xuyên qua yếu tố con người hợp pháp.',
+          'Bước 2 — Phân biệt 3 nhóm ở tr. 6, tr. 7 và tr. 9: tr. 6 = tâm lý cá nhân (tin tưởng, thiếu hiểu biết, đe dọa, hứa hẹn, nghĩa vụ); tr. 7 = lỗ hổng quản trị doanh nghiệp (thiếu đào tạo/chính sách, dễ truy cập, nhiều đơn vị tổ chức); tr. 9 = 6 dấu hiệu hành vi của kẻ đang liên hệ.',
+        ],
+      },
+      {
+        id: 'b4-s2',
+        title: '4.2 Tiến trình tấn công & Hậu quả lên tổ chức',
+        slidePages: 'tr. 10–11',
+        summary:
+          'Tấn công SE bài bản diễn ra theo 3 pha lớn (Nghiên cứu → Phát triển → Khai thác) cụ thể hóa thành 4 bước liên hoàn và gây ra 6 hậu quả quanh tâm điểm mất sự riêng tư.',
+        diagrams: [
+          {
+            id: 'b4-se-lifecycle',
+            caption: 'Hình 4.1: Tiến trình 3 pha/4 bước tấn công Social Engineering và 6 hậu quả lên tổ chức (tr. 10–11)',
+          },
+        ],
+        bullets: [
+          '6 hậu quả lên tổ chức (tr. 11): Xoay quanh tâm điểm mất sự riêng tư (Loss of privacy), gồm mất mát kinh tế, tổn hại uy tín, kiện tụng và thủ tục pháp lý, tạm thời hoặc vĩnh viễn đóng cửa, và nguy cơ bị lợi dụng cho hành vi phá hoại/khủng bố.',
+          'Lưu ý 2 tầng (tr. 11): Slide ghi một ô là "chính sách khủng bố" — bản gốc CEH là "Terrorism" (nguy cơ dữ liệu/hạ tầng bị khai thác cho mục đích khủng bố, phá hoại).',
+        ],
+        table: {
+          headers: ['Pha lớn', 'Bước cụ thể', 'Mục tiêu & Hành động cốt lõi (tr. 10)', 'Ví dụ minh họa'],
+          rows: [
+            ['Nghiên cứu', '1. Nghiên cứu công ty mục tiêu', 'Thu thập dữ liệu nền qua Dumpster diving, website công ty, danh sách nhân sự, lịch trình làm việc...', 'Đọc cơ cấu lãnh đạo trên website, nhặt lịch trực và hóa đơn vứt bỏ chưa hủy.'],
+            ['Nghiên cứu / Chuẩn bị', '2. Lựa chọn nạn nhân', 'Xác định cá nhân dễ khai thác nhất, đặc biệt là nhân viên bất mãn/không hài lòng với chính sách công ty.', 'Khoanh vùng nhân viên IT vừa bị cắt thưởng, thường than phiền trên mạng xã hội.'],
+            ['Phát triển', '3. Phát triển mối quan hệ', 'Chủ động tiếp cận, tạo thiện cảm và xây dựng lòng tin với nhân viên đã chọn.', 'Giả làm người cùng ngành đồng cảm, trò chuyện và mời cà phê nhiều ngày để thân quen.'],
+            ['Khai thác', '4. Khai thác mối quan hệ', 'Lợi dụng lòng tin để thu thập tài khoản nhạy cảm, thông tin tài chính và kiến trúc công nghệ hiện tại.', 'Nhờ nạn nhân gửi cấu hình mạng hoặc tiết lộ phần mềm bảo mật, cổng VPN đang dùng.'],
+          ],
+        },
+        mentalModel: [
+          'Nhớ đúng thứ tự 4 bước: Phải Nghiên cứu công ty mục tiêu TRƯỚC mới khoanh vùng được nhân viên bất mãn để Lựa chọn nạn nhân, rồi mới Phát triển quan hệ → Khai thác quan hệ.',
+          'Tâm điểm 6 hậu quả (tr. 11): Mất sự riêng tư (Loss of privacy).',
+        ],
+      },
+      {
+        id: 'b4-s3',
+        title: '4.3 Ba kênh tiếp cận & Các nhóm mục tiêu phổ biến',
+        slidePages: 'tr. 12–15',
+        summary:
+          'Kẻ tấn công tiếp cận mục tiêu qua 3 kênh Online, Telephone và Personal Approaches, thường mượn tên nội bộ để tạo lòng tin chéo và nhắm mạnh vào lễ tân/Help Desk, quản trị viên, nhà cung cấp (Vendors), user/client và nhân viên văn phòng.',
+        bullets: [
+          'Lưu ý 2 tầng (tr. 12): Slide đặt tiêu đề "Tấn công bằng các câu lênh Injection" nhưng toàn bộ nội dung là 3 kênh Online, Telephone, Personal Approaches — đây là lỗi ghép nhầm tiêu đề, hoàn toàn thuộc Social Engineering và KHÔNG liên quan tới SQL/Command Injection.',
+          '5 nhóm mục tiêu chung (tr. 14–15): (1) Nhân viên tiếp tân & hỗ trợ (Help Desk) — nghề đòi hỏi niềm nở, sẵn lòng giúp đỡ; (2) Giám đốc hỗ trợ kỹ thuật & Quản trị hệ thống — nắm quyền cao và cấu trúc mạng; (3) "Người bán hàng của tổ chức mục tiêu" (gốc CEH: Vendors — bản chất là nhà cung cấp/đối tác cung ứng thiết bị, dịch vụ); (4) User và Client; (5) Nhân viên văn phòng nói chung.',
+          '4 loại dữ liệu nhạy cảm dễ bị rút từ nhân viên văn phòng (tr. 15): Chính sách bảo mật, tài liệu nhạy cảm, cấu trúc mạng văn phòng và mật khẩu.',
+        ],
+        table: {
+          headers: ['Kênh tiếp cận (tr. 12)', 'Cơ chế thực hiện', 'Ví dụ minh họa'],
+          rows: [
+            ['Online (Trực tuyến)', 'Tiếp cận nhân viên qua Internet từ nguồn ẩn danh và thuyết phục cung cấp thông tin dưới vỏ bọc người dùng đáng tin cậy.', 'Gửi email/tin nhắn mạo danh đồng nghiệp nhờ gửi danh bạ hoặc đường dẫn nội bộ.'],
+            ['Telephone (Điện thoại)', 'Giả mạo người dùng hợp pháp (có quyền truy cập hệ thống điện thoại hoặc từ xa) để yêu cầu cấp thông tin/mật khẩu.', 'Gọi tới IT Help Desk giả làm nhân viên đi công tác cần đặt lại mật khẩu VPN.'],
+            ['Personal Approaches (Trực tiếp)', 'Tiếp cận mặt đối mặt với đối tượng mục tiêu và đặt câu hỏi moi thông tin.', 'Bắt chuyện với lễ tân tại sảnh hoặc đồng nghiệp ở căn-tin dò tên quản lý, quy trình ra vào.'],
+          ],
+        },
+        example: {
+          title: 'Chiến thuật mượn tên nội bộ — Tình huống Rebecca & Jessica (tr. 13)',
+          content:
+            'Kẻ tấn công tìm hiểu trước thông tin về Rebecca (nhân viên ngân hàng), sau đó tiếp cận mục tiêu dễ khai thác hơn là Jessica (lễ tân) và hỏi xác nhận: "Có phải trong công ty cô có chị Rebecca không?". Chỉ một cái tên thật đủ khiến đối phương tin rằng kẻ hỏi là người quen nội bộ và tiếp tục tiết lộ thông tin.',
+        },
+        mentalModel: [
+          'Bẫy tiêu đề tr. 12: Cứ thấy bộ 3 Online / Telephone / Personal Approaches → đây là kênh tiếp cận Social Engineering, không phải SQL/Command Injection.',
+          'Đừng chỉ nghĩ SysAdmin là mục tiêu: Tiếp tân & Help Desk lại là mục tiêu hàng đầu vì tính chất công việc luôn sẵn lòng giúp đỡ.',
+        ],
+      },
+      {
+        id: 'b4-s4',
+        title: '4.4 Kỹ thuật Social Engineering dựa trên con người (Human-based)',
+        slidePages: 'tr. 17–28',
+        summary:
+          'Human-based SE khai thác trực tiếp tương tác con người qua sự tin tưởng, sợ hãi và lòng muốn giúp đỡ — nổi bật là 5 vỏ bọc mạo danh (Impersonation) cùng 7 kỹ thuật thu thập thụ động, xâm nhập vật lý và Reverse Social Engineering.',
+        diagrams: [
+          {
+            id: 'b4-se-techniques',
+            caption: 'Hình 4.2: Cây phân loại hai nhánh kỹ thuật Social Engineering: Human-based và Computer-based (tr. 17–34)',
+          },
+        ],
+        bullets: [
+          'Phân nhánh lớn (tr. 17): Human-based (trực tiếp qua con người: tin tưởng, sợ hãi, giúp đỡ) vs Computer-based (qua máy tính, phần mềm, mạng).',
+          'Quy luật tâm lý chung của 5 vỏ bọc mạo danh (tr. 18–22, 25): Luôn đánh vào 1 trong 3 đòn — lòng thương cảm (người dùng đầu cuối sợ mất dự án/bị đuổi việc), nỗi sợ quyền lực hoặc kiểm tra bất ngờ (VIP, kiểm soát viên, bên ủy quyền thứ ba như CFO Mr. George), hoặc vỏ bọc chuyên môn (giả kỹ thuật viên Aircon dùng thuật ngữ HVAC).',
+          'Lưu ý 2 tầng — Tailgating vs Piggybacking (tr. 25–26): Ranh giới cốt lõi theo chuẩn quốc tế là sự đồng thuận (consent). Tailgating = bám đuôi lẻn vào mà người có thẩm quyền không biết/không đồng ý (slide kèm chi tiết đeo thẻ ID giả); Piggybacking = người có thẩm quyền biết rõ và chủ động giữ cửa mở giúp sau khi bị thuyết phục ("Tôi quên thẻ ID ở nhà").',
+          'Lưu ý 2 tầng — Eavesdropping (tr. 23): Slide xếp vào nhánh Human-based nhưng mở rộng sang đường dây điện thoại, email, tin nhắn tức thời. Đi thi vẫn chọn Human-based theo slide, nhưng về bản chất đây là thu thập thụ động và khi áp dụng lên email/mạng thì giao thoa với Sniffing/Wiretapping.',
+          'Phim kinh điển minh họa SE (tr. 27–28): The Italian Job, Catch Me If You Can, và Matchstick Men (2003, Nicolas Cage đóng vai kẻ lừa bán xổ số/máy lọc nước thu hơn 1 triệu USD).',
+        ],
+        table: {
+          headers: ['Kỹ thuật', 'Cơ chế cốt lõi (theo Slide)', 'Ví dụ minh họa'],
+          rows: [
+            ['Eavesdropping (tr. 23)', 'Nghe lén hoặc đọc trộm trái phép hội thoại, tin nhắn (âm thanh, video, văn bản) qua điện thoại, email, tin nhắn tức thời.', 'Đứng sát bàn nghe nhân viên trao đổi mã hợp đồng qua điện thoại hoặc đọc trộm tin nhắn.'],
+            ['Shoulder Surfing (tr. 23)', 'Nhìn trộm qua vai hoặc quan sát từ xa bằng ống nhòm để lấy mật khẩu, số CMND, số tài khoản...', 'Đứng sau lưng quan sát nạn nhân gõ mật khẩu tại quán cà phê hoặc bàn làm việc.'],
+            ['Dumpster Diving (tr. 24)', '"Tìm kiếm kho báu của người khác trong thùng rác" — lục thùng rác, hộp thư, thùng giấy máy in, ghi chú gom hóa đơn và thông tin liên lạc/tài chính.', 'Nhặt bảng in danh sách máy chủ hỏng hoặc hóa đơn vứt bỏ chưa qua máy hủy giấy.'],
+            ['In Person (tr. 25)', 'Trực tiếp xuất hiện và khảo sát tại công ty để thu thập thông tin công nghệ hiện tại và thông tin liên lạc.', 'Đóng vai khách liên hệ công tác, quan sát thiết bị mạng, nhãn máy in và bảng danh bạ.'],
+            ['Tailgating (tr. 25)', 'Kẻ giả mạo bám theo người có thẩm quyền (slide kèm đeo thẻ ID giả) lọt qua cửa kiểm soát vào khu vực an ninh.', 'Đi sát sau lưng nhân viên vừa quẹt thẻ từ và lách vào trước khi cửa kịp khóa.'],
+            ['Piggybacking (tr. 26)', 'Người có thẩm quyền chủ động giữ cửa mở cho người không có thẩm quyền sau khi bị thuyết phục ("quên thẻ ID ở nhà").', 'Ôm thùng tài liệu vờ bận tay, nhờ nhân viên quẹt thẻ và giữ cửa thang máy/phòng máy giúp.'],
+            ['Reverse SE (tr. 26)', 'Đảo ngược thế chủ động qua 3 bước: phá hoại (sabotage) → tiếp thị (advertising) → hỗ trợ công nghệ (assisting), khiến nhân viên tự tìm đến giao thông tin.', 'Lén làm gián đoạn mạng nội bộ rồi để lại số hotline hỗ trợ kỹ thuật để nhân viên tự gọi cầu cứu.'],
+          ],
+        },
+        example: {
+          title: '3 kịch bản mạo danh đối tác/đơn vị hỗ trợ nổi bật (tr. 20–22)',
+          content: [
+            '1. Kiểm soát viên kiểm tra bất ngờ kế hoạch khắc phục thảm họa, ép bộ phận nạn nhân trả lời trong 10 phút (tr. 20).',
+            '2. Đại diện bán hàng văn phòng New York dẫn đoàn khách hàng tham quan để dò hỏi biện pháp an ninh sau tin đồn website bị xâm nhập (tr. 21).',
+            '3. Kỹ thuật viên Aircon báo phòng máy tính quá nóng nên cần kiểm tra hệ thống HVAC (Heating, Ventilation, and Air Conditioning — sưởi, thông gió, điều hòa) nhằm lẻn vào phòng máy chủ (tr. 22).',
+          ],
+        },
+        mentalModel: [
+          'Phân biệt Tailgating vs Piggybacking bằng 1 câu hỏi: Người có thẩm quyền có biết và chủ động giữ cửa giúp không? Không = Tailgating; Có = Piggybacking.',
+          'Nhận diện Reverse SE: Không phải nạn nhân lừa ngược hacker — mà kẻ tấn công tạo sự cố trước → quảng bá → chờ nạn nhân tự tìm đến nộp thông tin.',
+        ],
+      },
+      {
+        id: 'b4-s5',
+        title: '4.5 Kỹ thuật Social Engineering dựa trên máy tính & Di động (Computer-based)',
+        slidePages: 'tr. 29–34',
+        summary:
+          'Khai thác email, cửa sổ bật lên (pop-up), chat trực tuyến và tin nhắn SMS để dụ dỗ nạn nhân cung cấp tài khoản hoặc tự tải mã độc trên quy mô rộng.',
+        bullets: [
+          'Tách rõ 2 kịch bản SMS (tr. 33 vs tr. 34): tr. 33 (ngân hàng ACB) là Smishing kết hợp Vishing nhằm lừa nạn nhân tự đọc số thẻ; tr. 34 ("Fake SMS Spying Tool") là Email spam / Baiting dụ người tò mò tải mã độc Trojan.',
+          'Lưu ý 2 tầng (tr. 34): Tiêu đề slide gõ nhầm "Face SMS Spying Tool", các tệp thực thi đi kèm gồm SMS.exe, freetraial.exe, smstrrap.exe — bản chất là "Fake SMS Spying Tool" (công cụ gián điệp SMS giả mạo).',
+        ],
+        table: {
+          headers: ['Kỹ thuật', 'Cơ chế thực hiện', 'Mục tiêu / Ví dụ minh họa'],
+          rows: [
+            ['Pop-up Windows (tr. 29–30)', 'Cửa sổ tự bật khi lướt web đòi đăng nhập/đăng ký, hoặc giả trúng thưởng / cảnh báo virus giả (Scareware).', '"1 Millionth visitor" hoặc "Internet Antivirus Pro Warning" dẫn tới web giả hoặc tải Keylogger, Trojan, Spyware.'],
+            ['Hoax Letters (tr. 29)', 'Email cảnh báo giả về virus, Trojan, sâu máy tính có thể gây hại cho hệ thống người dùng.', 'Gây hoang mang để nạn nhân tự xóa tệp hệ thống hoặc phát tán tin giả.'],
+            ['Chain Letters (tr. 29)', 'Thư dây chuyền hứa tặng quà miễn phí (tiền, phần mềm) kèm điều kiện chuyển tiếp cho nhiều người khác.', 'Thu thập danh sách địa chỉ email thật và gây nghẽn băng thông/hộp thư.'],
+            ['Instant Chat Messenger (tr. 29)', 'Chủ động trò chuyện trực tuyến với mục tiêu đã lựa chọn sẵn.', 'Khai thác dần thông tin cá nhân như họ tên, ngày sinh... qua hội thoại thân mật.'],
+            ['Spam Email (tr. 29)', 'Email rác không mong muốn, không liên quan được gửi hàng loạt.', 'Thu thập thông tin tài chính, số an sinh xã hội và thông tin mạng.'],
+            ['Phishing (tr. 31–32)', 'Email giả mạo hợp pháp tự nhận từ ngân hàng/tổ chức uy tín kèm link hoặc pop-up chuyển hướng tới trang web giả.', 'Giả mạo Citibank, MasterCard, HSBC, NatWest, Barclays yêu cầu "re-validate account" để cướp tài khoản/thẻ.'],
+            ['SMS / Smishing (tr. 33)', 'Gửi SMS khẩn cấp giả danh bộ phận bảo mật ngân hàng để lừa nạn nhân tự gọi vào số ghi âm giả (Smishing + Vishing).', 'Chị Sang nhận SMS giả ngân hàng ACB gọi gấp rồi đọc số thẻ tín dụng/debit cho hệ thống ghi âm giả.'],
+            ['Fake SMS Spying Tool (tr. 34)', 'Gửi email spam (Baiting) dụ tải ứng dụng hứa hẹn đọc trộm SMS người khác để cài mã độc Trojan.', 'Tệp tải về chứa mã độc xen kẽ: SMS.exe, freetraial.exe, smstrrap.exe.'],
+          ],
+        },
+        mentalModel: [
+          'Phân biệt nhanh 4 bẫy email/web: Cảnh báo virus giả = Hoax • Hứa quà ép chuyển tiếp = Chain Letters • Cửa sổ bật lên/Scareware = Pop-up • Email ngân hàng dẫn tới web nhái = Phishing.',
+          'Phân biệt 2 bẫy SMS: Dụ gọi điện đọc số thẻ (ACB) = Smishing/Vishing; Dụ tải tool xem trộm SMS = Trojan qua Email spam.',
+        ],
+      },
+      {
+        id: 'b4-s6',
+        title: '4.6 Mối đe dọa nội bộ (Insider Threat) & Ma trận xâm nhập – phòng chống',
+        slidePages: 'tr. 35–38',
+        summary:
+          '60% các cuộc tấn công xảy ra phía sau tường lửa; tấn công nội bộ gồm 2 động cơ chính (Spying và Revenge), đối ứng với 6 lớp phòng thủ đồng bộ và bảng 8 cặp chiến thuật – phòng chống theo từng khu vực rủi ro.',
+        diagrams: [
+          {
+            id: 'b4-insider-defense',
+            caption: 'Hình 4.3: Hai động cơ mối đe dọa nội bộ (60% sau tường lửa, Steganography) và 6 lớp ngăn chặn (tr. 35–37)',
+          },
+        ],
+        bullets: [
+          '2 động cơ tấn công nội bộ (tr. 35–36): (1) Gián điệp (Spying) — đối thủ cài người vượt qua vòng phỏng vấn để thâm nhập hợp pháp; (2) Trả thù (Revenge) / Nhân viên bất mãn — cá nhân sống nội tâm, khó đối phó căng thẳng, tuồn bí mật và sở hữu trí tuệ ra ngoài (minh họa tr. 36 dùng kỹ thuật giấu tin Steganography).',
+          '6 biện pháp ngăn chặn (tr. 37): Tách biệt và luân phiên nhiệm vụ; Tối thiểu đặc quyền (Least Privilege); Kiểm soát truy cập; Ghi nhật ký và kiểm toán (Logging & Auditing); Pháp lý và chính sách; Lưu trữ dữ liệu quan trọng. Không có một giải pháp đơn lẻ nào đủ để chặn Insider.',
+          'Lưu ý 2 tầng (tr. 37–38): "Đăng nhập và kiểm toán" là lỗi dịch của "Logging and Auditing" (Ghi nhật ký hệ thống, không phải Login); "Gán mã PIN cho mỗi nhân viên bàn hỗ trợ giúp đỡ" (gốc CEH: each employee that the help desk supports) nghĩa là cấp PIN cho từng nhân viên/người dùng mà bàn hỗ trợ phục vụ; "đính kèm một số giao thức" = "attach a protocol analyzer" (gắn thiết bị phân tích giao thức/nghe lén mạng).',
+        ],
+        table: {
+          title: 'Ma trận 8 cặp chiến thuật xâm nhập & chiến lược phòng chống theo khu vực (tr. 38)',
+          headers: ['Lĩnh vực rủi ro', 'Chiến thuật kẻ tấn công', 'Chiến lược phòng chống tương ứng'],
+          rows: [
+            ['Điện thoại (bàn trợ giúp)', 'Mạo danh hoặc thuyết phục', 'Đào tạo nhân viên bàn trợ giúp không tiết lộ mật khẩu và thông tin khác qua điện thoại.'],
+            ['Lối ra vào', 'Truy cập vật lý trái phép', 'Quản lý thẻ an ninh chặt chẽ, đào tạo nhân viên và nhân viên an ninh.'],
+            ['Văn phòng', 'Shoulder surfing', 'Không gõ mật khẩu khi có người đứng gần (nếu buộc phải gõ thì thao tác thật nhanh).'],
+            ['Điện thoại (bàn trợ giúp)', 'Mạo danh các cuộc gọi trợ giúp', 'Gán một mã PIN xác thực cho mỗi nhân viên mà bàn hỗ trợ phục vụ.'],
+            ['Văn phòng', 'Lang thang qua các phòng tìm phòng đang mở', 'Hộ tống tất cả các khách ra vào công ty.'],
+            ['Mail room (Phòng thư tín)', 'Chèn các bản ghi nhớ giả mạo', 'Khóa và theo dõi chặt Mail Room.'],
+            ['Phòng máy / Điện thoại riêng', 'Truy cập, tháo dỡ thiết bị hoặc gắn thiết bị phân tích giao thức / nghe lén', 'Luôn khóa phòng server, phòng điện thoại riêng và cập nhật kiểm kê thiết bị.'],
+            ['Điện thoại và hệ thống PBX', 'Ăn cắp số điện thoại để truy cập', 'Kiểm soát cuộc gọi quốc tế/đường dài, truy vết cuộc gọi và từ chối chuyển tiếp cuộc gọi.'],
+          ],
+        },
+        mentalModel: [
+          'Nhớ con số vàng tr. 35: 60% các cuộc tấn công xảy ra phía sau tường lửa; nhân viên bất mãn có thể dùng Steganography giấu dữ liệu tuồn ra ngoài.',
+          'Tra nhanh bảng tr. 38: Mạo danh gọi Help Desk → mã PIN cho từng nhân viên được hỗ trợ; Lang thang phòng mở → hộ tống tất cả khách; Chèn ghi nhớ giả → khóa & theo dõi Mail Room; PBX → kiểm soát gọi quốc tế/đường dài & từ chối chuyển tiếp.',
+        ],
+      },
+      {
+        id: 'b4-s7',
+        title: '4.7 Mạo danh trên Mạng xã hội & Ăn cắp danh tính (Identity Theft)',
+        slidePages: 'tr. 39–57',
+        summary:
+          'Mạng xã hội làm lộ dữ liệu cá nhân và phát tán sâu Koobface; ăn cắp danh tính (75% nhắm vào thẻ tín dụng) có thể hợp thức hóa bằng lái xe thật qua 3 bước như case study Steven Charles.',
+        diagrams: [
+          {
+            id: 'b4-identity-theft',
+            caption: 'Hình 4.4: Quy trình 3 bước ăn cắp danh tính Steven Charles và 5 con số thống kê (tr. 49–56)',
+          },
+        ],
+        bullets: [
+          '5 nền tảng mạng xã hội minh họa (tr. 41–45): LinkedIn (hồ sơ nghề nghiệp Chris Stone), Facebook (lập nhóm giả "nhân viên công ty" moi ngày sinh, trường lớp, vợ/chồng để xâm nhập tòa nhà), Twitter (lộ SĐT qua "Let others find me by my phone number"), Orkut và MySpace.',
+          'Rủi ro kép với doanh nghiệp (tr. 46): Nhân viên dễ tin tài khoản giống đồng nghiệp nên lộ mã nguồn/lịch trình/quy trình; đồng thời mạng xã hội phát tán mã độc rất nhanh (sâu Koobface) hoặc cài cửa hậu vào mạng nội bộ.',
+          'Khái niệm & 5 số liệu Identity Theft (tr. 49–50): Đánh cắp tên và thông tin nhận dạng (SSN, bằng lái xe...) để gian lận. Thống kê spendonlife.com: 11.1 triệu người trưởng thành là nạn nhân; $54 tỷ thiệt hại; 75% nhắm vào thẻ tín dụng; 13% tự biết mình bị mất; 4.8% tỷ lệ nạn nhân bị lừa đảo Identity.',
+          'Lưu ý 2 tầng (tr. 52): Slide gõ nhầm "Sotolen Email" — bản chất là "Stolen Mail" (trộm thư tín giấy chứa hóa đơn điện, nước, điện thoại từ hộp thư vật lý).',
+        ],
+        table: {
+          title: 'Quy trình 3 bước ăn cắp danh tính — Case study Steven Charles (San Diego CA 92130, tr. 51–56)',
+          headers: ['Bước', 'Hành động của kẻ tấn công', 'Kết quả đạt được'],
+          rows: [
+            ['Bước 1 — Thu thập bằng chứng phụ (tr. 52)', 'Lấy hóa đơn điện thoại, điện, nước của Steven qua Dumpster Diving, trộm thư tín giấy (Stolen Mail), hoặc trộm tại chỗ.', 'Có tên đầy đủ, địa chỉ gốc và hóa đơn tiện ích mang tên Steven.'],
+            ['Bước 2 — Hợp thức hóa giấy tờ (tr. 53–54)', 'Đến Sở giao thông (DMV) báo mất bằng lái, chìa hóa đơn trộm được làm bằng chứng, điền 2 mẫu đơn (cấp lại + đổi địa chỉ) và chụp ảnh mặt mình.', 'Được cấp bằng lái xe THẬT mang tên Steven Charles + địa chỉ mới + ảnh kẻ tấn công.'],
+            ['Bước 3 — Khai thác tài chính (tr. 55–56)', 'Tới ngân hàng nơi Steven có TK, nói "không nhớ số tài khoản" nhờ tìm theo tên/địa chỉ, xuất trình bằng lái mới mở thẻ tín dụng mới.', 'Mua sắm, vay mua xe, xin hộ chiếu mới... Steven thật nhận sao kê nợ thẻ $40,000.'],
+          ],
+        },
+        mentalModel: [
+          'Điểm mấu chốt case Steven Charles: Kẻ gian KHÔNG tự làm giả bằng lái bằng Photoshop — mà dùng hóa đơn trộm được để Sở giao thông cấp bằng lái THẬT gắn ảnh mình.',
+          'Nhớ sâu mạng xã hội trên tr. 46: Koobface. Nhớ nhóm nạn nhân lớn nhất của Identity Theft (tr. 49): Thẻ tín dụng (75%).',
+        ],
+      },
+      {
+        id: 'b4-s8',
+        title: '4.8 Hệ thống biện pháp đối phó Social Engineering & Ăn cắp danh tính',
+        slidePages: 'tr. 58–66',
+        summary:
+          'Phối hợp 3 tầng phòng thủ: Chính sách & Đào tạo, 4 trụ cột quản trị + 3 lớp kỹ thuật (2FA cho VPN/Modem Pool, AV/Anti-Phishing nhiều lớp, Change Management văn bản hóa), và nhận diện Email Phishing (Netcraft, PhishTank) cùng 9 nguyên tắc chống Identity Theft.',
+        diagrams: [
+          {
+            id: 'b4-se-countermeasures',
+            caption: 'Hình 4.5: Kiến trúc phòng thủ 3 tầng chống Social Engineering, Phishing và Identity Theft (tr. 59–66)',
+          },
+        ],
+        bullets: [
+          'Vì sao 2FA bảo vệ VPN và Modem Pool (tr. 62): Cả VPN và Modem Pool đều là cửa ngõ truy cập từ xa trực tiếp vào lõi mạng nội bộ. Mật khẩu tĩnh chỉ là 1 yếu tố (thứ bạn biết) — dễ bị mất qua SE/Phishing. Khi bật 2FA (thêm yếu tố thứ 2: OTP/token vật lý đổi mỗi 30–60 giây), kẻ xấu dù lừa được mật khẩu tĩnh vẫn bị chặn ở lớp khóa thứ hai vì không có thiết bị của nhân viên (chỉ lưu ý đào tạo thêm để không lừa đọc OTP theo thời gian thực).',
+          'Lưu ý 2 tầng (tr. 61–62): "Tần xuất phản hồi thích hợp" dịch nhầm chữ Incident trong "Proper Incident Response" (bản chất: Ứng phó sự cố thích hợp). "Thay đổi công tác quản lý" là "Change Management" — quy trình có văn bản hóa bảo mật hơn tự phát (ad-hoc).',
+          '5 dấu hiệu phát hiện Email giả mạo (tr. 63): (1) Link dẫn tới web giả đòi nhập thông tin cá nhân (hover qua link www.hsbc.com/... lộ IP lạ 108.214.65.147); (2) Giả danh ngân hàng/tổ chức tài chính/MXH; (3) Giả người quen trong danh bạ; (4) Đòi gọi số điện thoại đọc tài khoản/mật khẩu; (5) Sao chép logo, nội dung từ web hợp pháp.',
+          '2 công cụ chống lừa đảo (tr. 64–65): Netcraft (netcraft.com — thanh công cụ trình duyệt đánh giá rủi ro, tuổi đời và nơi lưu trữ website) và PhishTank (phishtank.com — CSDL cộng đồng cho phép Submit, Verify, tra cứu "Is it a phish?" và tích hợp API).',
+          '9 biện pháp cá nhân chống Identity Theft (tr. 66): Xé nhỏ tài liệu cá nhân; giữ hòm thư an toàn/dọn nhanh; xóa tên khỏi danh sách tiếp thị; nghi ngờ và xác minh mọi yêu cầu dữ liệu; kiểm tra sao kê thường xuyên; không để thẻ tín dụng ngoài tầm nhìn; bảo vệ dữ liệu khi công bố công khai; không đưa thông tin cá nhân qua điện thoại; không hiển thị số TK/liên lạc trừ khi bắt buộc.',
+        ],
+        table: {
+          headers: ['Tầng đối phó', 'Biện pháp cụ thể theo Slide (tr. 59–62)', 'Mục đích chính'],
+          rows: [
+            ['Chính sách & Đào tạo (tr. 59–60)', 'Chính sách bảo mật rõ ràng (phân quyền, xác minh, tiêu hủy tài liệu); đào tạo nhận thức SE định kỳ; nguyên tắc hoạt động bảo vệ thông tin & ủy quyền tài nguyên.', 'Nâng cao cảnh giác con người, triệt tiêu thói quen xử lý ngoài luồng.'],
+            ['4 trụ cột quản trị (tr. 61)', 'Phân loại thông tin 4 mức (tối mật, độc quyền, sử dụng nội bộ, sử dụng công cộng); đặc quyền truy cập đúng thẩm quyền; kiểm tra lý lịch & xử lý đình chỉ đúng đắn; ứng phó sự cố thích hợp*.', 'Ngăn truy cập vượt quyền và bịt lỗ hổng nhân sự nghỉ việc/bị sa thải.'],
+            ['3 lớp kỹ thuật & thay đổi (tr. 62)', 'Xác thực 2FA cho VPN & Modem Pool; phòng thủ AV/Anti-Phishing ở cả Endpoint và Mail Gateway; Change Management có văn bản hóa (> ad-hoc).', 'Giảm thiểu thiệt hại khi lộ mật khẩu tĩnh và lọc bẫy trước khi tới người dùng.'],
+          ],
+        },
+        mentalModel: [
+          'Nhớ cặp số: 4 mức phân loại thông tin (tối mật, độc quyền, nội bộ, công cộng) • 2 dịch vụ ưu tiên 2FA (VPN & Modem Pool) • 2 điểm đặt AV/Anti-Phishing (Endpoint & Mail Gateway).',
+          'Phân biệt công cụ: Netcraft = thanh công cụ trình duyệt đánh giá web; PhishTank = CSDL cộng đồng gửi & xác minh link Phishing.',
+        ],
+      },
+      {
+        id: 'b4-s9',
+        title: '4.9 Thử nghiệm xâm nhập Social Engineering (Penetration Testing)',
+        slidePages: 'tr. 67–74',
+        summary:
+          'Đánh giá sức mạnh yếu tố con người và nâng cao nhận thức nhân viên, bắt buộc mở đầu bằng sự ủy quyền quản lý rõ ràng và triển khai qua 3 mũi Email (ReadNotify), Điện thoại (7 kịch bản) và Trực tiếp In-Person (5 kịch bản).',
+        diagrams: [
+          {
+            id: 'b4-se-pentest',
+            caption: 'Hình 4.6: Lưu đồ chuẩn bị, 3 mũi kiểm thử và báo cáo tổng hợp thử nghiệm xâm nhập SE (tr. 68–72)',
+          },
+        ],
+        bullets: [
+          'Mục tiêu & đạo đức pháp lý (tr. 68): Kiểm tra sức mạnh con người trong chuỗi bảo mật và nâng cao nhận thức; Pen Tester phải cẩn trọng, chuyên nghiệp vì đụng chạm pháp lý và quyền riêng tư.',
+          '4 kỹ năng Pen Tester (tr. 68): Làm việc tốt giữa các cá nhân; giao tiếp tốt; trò chuyện thân thiện tự nhiên; và sáng tạo.',
+          'Quy trình chuẩn bị bắt buộc (tr. 69): Có ủy quyền quản lý rõ ràng → Xác định phạm vi (phòng ban, nhân viên, mức xâm nhập vật lý) → Nhận danh sách liên lạc định trước → Nếu chưa hợp lệ thì bổ sung bằng Dumpster diving, đoán email, USENET, công cụ tìm kiếm, Email Extractor và Footprinting → Tạo kịch bản cụ thể.',
+          'Lưu ý 2 tầng (tr. 70): Nhánh YES ghi "Tất cả các tài liệu được phục hồi thông tin và tương ứng với từng nạn nhân" — lỗi dịch động từ "Document" trong "Document all extracted info and corresponding targets" (bản chất: lập tài liệu ghi nhận toàn bộ thông tin trích xuất gắn với từng nạn nhân).',
+        ],
+        table: {
+          title: '3 phương thức thực thi thử nghiệm xâm nhập Social Engineering (tr. 70–72)',
+          headers: ['Kênh thử nghiệm', 'Kịch bản triển khai theo Slide', 'Công cụ / Ghi nhận'],
+          rows: [
+            ['Sử dụng Email (tr. 70)', '(1) Giả quản trị mạng/HTKT viện lý do khẩn cấp xin mật khẩu; (2) Gửi file đính kèm độc hại giả lập; (3) Gửi email Phishing giả ngân hàng (phải có phép).', 'ReadNotify (theo dõi mở email/tệp); lập tài liệu báo cáo gắn với từng nạn nhân.'],
+            ['Sử dụng Điện thoại (tr. 71)', '7 kịch bản: giả đồng nghiệp → giả VIP → giả HTKT → viện dẫn lãnh đạo → hứa phần thưởng → đe dọa khóa TK → Reverse Social Engineering.', 'Đánh giá mức độ tuân thủ quy trình xác minh qua điện thoại của nhân viên & Help Desk.'],
+            ['Trực tiếp / In-Person (tr. 72)', '5 kịch bản: kết bạn tại cafeteria → giả kiểm toán viên → giả nhân viên kỹ thuật → thẻ ID giả / Piggyback → Eavesdropping & Shoulder Surfing.', 'Tổng hợp mọi bằng chứng vào 1 báo cáo hoàn chỉnh; luôn kiểm tra tính hợp pháp.'],
+          ],
+        },
+        mentalModel: [
+          'Điều kiện tiên quyết số 1 của PenTest SE: Có ủy quyền quản lý rõ ràng & xác định phạm vi TRƯỚC mọi thao tác.',
+          'Phân biệt cặp công cụ: Email Extractor = thu thập địa chỉ email ở bước chuẩn bị (tr. 69); ReadNotify = theo dõi mục tiêu có mở email/file đính kèm không (tr. 70).',
+        ],
+      },
+    ],
+    examTraps: [
+      {
+        trap: 'Tin rằng tường lửa, IDS và antivirus tối tân sẽ chặn triệt để Social Engineering',
+        howToThink: 'Không có phần mềm hay phần cứng nào một mình chống được SE vì nó đi xuyên qua mắt xích con người hợp pháp.',
+        slidePage: 'tr. 8, 15',
+      },
+      {
+        trap: 'Nhầm "nhiều đơn vị tổ chức" là lợi thế phòng thủ hoặc đảo ngược thứ tự 4 bước tấn công',
+        howToThink: 'Càng nhiều đơn vị càng DỄ bị SE (khó biết mặt nhau, khó xác minh). Thứ tự đúng: Nghiên cứu công ty → Lựa chọn nạn nhân (bất mãn) → Phát triển quan hệ → Khai thác quan hệ.',
+        slidePage: 'tr. 7, 10',
+      },
+      {
+        trap: 'Bị tiêu đề "Tấn công bằng các câu lênh Injection" ở tr. 12 đánh lừa thành SQL Injection',
+        howToThink: 'Nội dung tr. 12 mô tả 3 kênh Online, Telephone, Personal Approaches — hoàn toàn thuộc Social Engineering, chỉ là lỗi ghép nhầm tiêu đề slide.',
+        slidePage: 'tr. 12',
+      },
+      {
+        trap: 'Đánh tráo Tailgating và Piggybacking trong xâm nhập vật lý',
+        howToThink: 'Hỏi 1 câu: người có thẩm quyền có biết & chủ động giữ cửa giúp không? Không = Tailgating (bám đuôi, slide kèm thẻ giả); Có = Piggybacking ("quên thẻ ID ở nhà").',
+        slidePage: 'tr. 25–26',
+      },
+      {
+        trap: 'Hiểu nhầm Reverse Social Engineering là nhân viên lừa ngược lại hacker',
+        howToThink: 'Kẻ tấn công vẫn là bên gài bẫy theo 3 bước: phá hoại → tiếp thị → hỗ trợ kỹ thuật, để chính nạn nhân tự tìm đến giao thông tin.',
+        slidePage: 'tr. 26',
+      },
+      {
+        trap: 'Nhầm lẫn Hoax Letters với Chain Letters và gộp chung 2 kịch bản SMS (tr. 33 vs tr. 34)',
+        howToThink: 'Hoax = cảnh báo virus giả; Chain = quà tặng miễn phí ép chuyển tiếp. SMS tr. 33 (ACB) = Smishing + Vishing đọc số thẻ; tr. 34 (Fake SMS Spying Tool) = Email spam dụ tải Trojan.',
+        slidePage: 'tr. 29, 33–34',
+      },
+      {
+        trap: 'Quên con số 60% phía sau tường lửa và kỹ thuật Steganography trong Insider Threat',
+        howToThink: 'Slide nhấn mạnh 60% cuộc tấn công xảy ra phía sau tường lửa; nhân viên bất mãn (Revenge) có thể tuồn bí mật cho đối thủ bằng Steganography.',
+        slidePage: 'tr. 35–36',
+      },
+      {
+        trap: 'Dính lỗi dịch "Đăng nhập và kiểm toán" (tr. 37) và hiểu ngược "mã PIN" (tr. 38)',
+        howToThink: '"Đăng nhập" dịch sai từ Logging → đúng là Ghi nhật ký & Kiểm toán. "Mã PIN" ở tr. 38 cấp cho mỗi nhân viên mà Help Desk phục vụ (không phải chỉ người trực tổng đài).',
+        slidePage: 'tr. 37–38',
+      },
+      {
+        trap: 'Nhầm cách có bằng lái trong case Steven Charles và lỗi dịch "Sotolen Email"',
+        howToThink: 'Kẻ gian KHÔNG in giả bằng lái bằng Photoshop — dùng hóa đơn trộm qua Dumpster Diving / Stolen Mail (slide gõ "Sotolen Email") ra DMV cấp bằng thật mang ảnh mình.',
+        slidePage: 'tr. 52–56',
+      },
+      {
+        trap: 'Dính lỗi dịch "tần xuất phản hồi thích hợp" và chọn nhầm quy trình ad-hoc bảo mật hơn',
+        howToThink: '"Tần xuất phản hồi" là lỗi dịch của Proper Incident Response (Ứng phó sự cố thích hợp). Change Management CÓ văn bản hóa bảo mật hơn quy trình tự phát (ad-hoc).',
+        slidePage: 'tr. 61–62',
+      },
+      {
+        trap: 'Quên 2 dịch vụ mạng nguy cơ cao ưu tiên 2FA và 4 mức phân loại thông tin',
+        howToThink: '2 dịch vụ 2FA = VPN & Modem Pool; AV/Anti-Phishing đặt ở Endpoint & Mail Gateway; 4 mức phân loại = tối mật, độc quyền, sử dụng nội bộ, sử dụng công cộng.',
+        slidePage: 'tr. 61–62',
+      },
+      {
+        trap: 'Nhầm vai trò Email Extractor, ReadNotify, Netcraft, PhishTank hoặc quên điều kiện ủy quyền PenTest',
+        howToThink: 'Ủy quyền quản lý là bước số 1 bắt buộc. Email Extractor = thu thập email (tr. 69); ReadNotify = theo dõi mở mail/file (tr. 70); Netcraft = thanh công cụ trình duyệt; PhishTank = CSDL cộng đồng chống Phishing.',
+        slidePage: 'tr. 64–65, 69–70',
+      },
+    ],
   },
   {
     id: 'slide-5',
@@ -1040,11 +1391,1164 @@ export const SLIDES: SlideModule[] = [
     shortTitle: 'Chương 3+',
     title: 'Mạng máy tính & Bảo mật mạng',
     pdfFile: 'chuong_3_-_extra_-_mmt_bao_mat_mang.pdf',
-    status: 'locked',
+    pageCount: 74,
+    status: 'ready',
     topology: 'threats',
-    summary: 'Kiến thức mạng máy tính bổ trợ và các cơ chế bảo mật mạng chuyên sâu (chờ cùng ôn và chốt nội dung).',
-    sections: [],
-    examTraps: [],
+    summary:
+      '4 thuộc tính bảo mật mạng & mô hình Alice–Bob–Trudy, nguyên lý mã hóa đối xứng (DES/AES) & khóa công cộng, chuỗi tiến hóa giao thức chứng thực ap1.0 → ap5.0 & MITM, chữ ký số & hàm băm (MD5/SHA-1), trung gian tin cậy KDC & CA, tường lửa & IDS/IPS, cùng bảo mật thực tế trên 4 lớp mạng (PGP, SSL/TLS, IPsec AH/ESP, IEEE 802.11 WEP/802.11i/EAP).',
+    sections: [
+      {
+        id: 'b5-s1',
+        title: '5.1 Bảo mật mạng, 4 thuộc tính cốt lõi & Mô hình Alice–Bob–Trudy',
+        slidePages: 'tr. 1–7',
+        summary:
+          'Trong môi trường mạng công cộng, hai thực thể hợp pháp muốn trao đổi dữ liệu qua kênh truyền mà kẻ xâm nhập có toàn quyền đứng giữa can thiệp. Theo định nghĩa của ITU (tr. 3), bảo mật mạng không chỉ là thiết bị hay phần mềm mà là tập hợp tổng thể các công cụ, chính sách, khái niệm bảo mật, hướng dẫn, phương pháp quản lý rủi ro, phản ứng, đào tạo, diễn tập, thiết bị và công nghệ có thể được dùng để bảo vệ hệ thống mạng và tài sản.',
+        blocks: [
+          {
+            title: '4 thuộc tính cốt lõi để truyền thông an toàn',
+            badge: 'tr. 4',
+            ordered: true,
+            items: [
+              {
+                label: 'Sự bảo mật (Confidentiality)',
+                text: 'Chỉ người gửi và người nhận mới hiểu được nội dung thông điệp nhờ cơ chế mã hóa ở đầu gửi và giải mã ở đầu nhận.',
+              },
+              {
+                label: 'Chứng thực (Authentication)',
+                text: 'Người gửi và người nhận phải xác định, nhận ra đúng danh tính của nhau trước khi tin tưởng trao đổi.',
+              },
+              {
+                label: 'Sự toàn vẹn thông điệp (Message Integrity)',
+                text: 'Bảo đảm thông điệp không bị thay đổi (trên đường truyền hoặc sau khi nhận) mà không bị phát hiện.',
+              },
+              {
+                label: 'Truy cập & tính sẵn sàng (Access & Availability)',
+                text: 'Các dịch vụ phải luôn sẵn sàng và có thể truy cập được đối với người dùng hợp pháp.',
+              },
+            ],
+          },
+          {
+            title: 'Mô hình kinh điển Alice – Bob – Trudy & lưu ý thuật ngữ dịch',
+            badge: 'tr. 5–7',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Alice & Bob trong thực tế (tr. 5–6)',
+                text: 'Là hai bên hợp pháp — có thể là trình duyệt Web/server cho giao dịch điện tử, client/server ngân hàng trực tuyến, các DNS server, hoặc các router trao đổi thông tin cập nhật bảng định tuyến.',
+              },
+              {
+                tone: 'rose',
+                label: 'Trudy — Kẻ xâm nhập (tr. 5)',
+                text: 'Đứng trên kênh dữ liệu và điều khiển, có thể ngăn chặn, xóa hoặc thêm thông điệp. (Lưu ý: slide tr. 5 gõ nhầm chính tả là "Bod" và "Trulie").',
+              },
+              {
+                tone: 'amber',
+                label: 'Thuật ngữ dịch & Thụ động vs Chủ động (tr. 7)',
+                text: 'Cụm "kích hoạt chèn các thông điệp" là bản dịch sát chữ từ "actively insert messages" (tấn công chủ động), và "cướp" là Connection/Session Hijacking. Chỉ Nghe lén là tấn công thụ động, còn 4 hành vi sau đều là tấn công chủ động.',
+              },
+            ],
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: '4 thuộc tính bảo mật mạng vs Bộ ba CIA ở Bài 1 (tr. 4)',
+            slideSays:
+              'Liệt kê 4 thuộc tính ngang hàng là Sự bảo mật, Chứng thực, Sự toàn vẹn thông điệp, Truy cập & tính sẵn sàng (chưa đưa Không thể chối bỏ vào đây mà để sang phần Chữ ký số).',
+            standardTruth:
+              'Trong bảo mật mạng, Chứng thực được nhấn mạnh ngang hàng bộ ba CIA kinh điển vì hai bên giao tiếp qua mạng không nhìn thấy nhau; nếu xác thực sai danh tính đầu dây bên kia thì mã hóa vẫn có thể gửi nhầm bí mật cho kẻ tấn công.',
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-network-security-model',
+            caption: 'Hình 5.1: Mô hình Alice – Bob – Trudy, 4 thuộc tính cốt lõi & 5 hành vi tấn công (tr. 4–7)',
+          },
+        ],
+        table: {
+          headers: ['Hành vi kẻ xấu (tr. 7)', 'Bản chất tác động trên mạng', 'Thuộc tính bị đe dọa', 'Ví dụ thực tế'],
+          rows: [
+            ['Nghe lén (Eavesdropping)', 'Ngăn chặn, đọc thụ động các gói tin đi qua đường truyền', 'Sự bảo mật (Confidentiality)', 'Kẻ xấu bắt gói tin Wi-Fi công cộng đọc mật khẩu HTTP không mã hóa'],
+            ['Chèn thông điệp ("kích hoạt chèn")', 'Chủ động chèn, sửa hoặc xóa thông điệp ngay trong kết nối đang mở', 'Toàn vẹn (Integrity)', 'Chèn lệnh chuyển tiền hoặc sửa số tài khoản nhận ngay trên luồng dữ liệu'],
+            ['Giả danh (Impersonation)', 'Giả mạo địa chỉ IP nguồn hoặc bất kỳ trường nào trong gói tin', 'Chứng thực (Authentication)', 'Gửi gói tin mang IP nguồn của quản trị viên để vượt qua bộ lọc đơn giản'],
+            ['Cướp phiên ("cướp" / Hijacking)', 'Chiếm quyền và tiếp tục kết nối hiện hành nhưng thay người gửi/nhận bằng chính mình', 'Chứng thực & Toàn vẹn', 'Đợi nạn nhân đăng nhập xong rồi đánh cắp phiên TCP/cookie để thao tác tiếp'],
+            ['Từ chối dịch vụ (DoS)', 'Làm quá tải khiến dịch vụ hiện tại bị chiếm dụng, người dùng hợp pháp không dùng được', 'Sẵn sàng (Availability)', 'Bơm hàng loạt yêu cầu ảo làm nghẽn băng thông/CPU máy chủ web'],
+          ],
+        },
+        mentalModel: [
+          'Bước 1 — Phân biệt thụ động hay chủ động: Chỉ đọc trộm không làm đổi luồng tin = Nghe lén (thụ động, đánh vào Sự bảo mật).',
+          'Bước 2 — Nếu chủ động can thiệp: Giả IP/trường = Giả danh; chèn/sửa nội dung = Chèn thông điệp; chiếm phiên đang mở = Cướp phiên; làm nghẽn dịch vụ = DoS.',
+        ],
+      },
+      {
+        id: 'b5-s2',
+        title: '5.2 Nguyên lý Mã hóa: Khóa đối xứng & Khóa công cộng',
+        slidePages: 'tr. 8–15',
+        summary:
+          'Để bảo vệ tính bí mật trước kẻ nghe lén, người gửi biến đổi văn bản gốc (m) thành văn bản đã mã hóa nhờ giải thuật mã hóa và khóa K_A, còn người nhận dùng giải thuật giải mã cùng khóa K_B để khôi phục m (tr. 9). Tùy quan hệ giữa khóa mã hóa và khóa giải mã, mật mã chia thành 2 nhánh lớn.',
+        blocks: [
+          {
+            title: '1. Mã hóa khóa đối xứng (Symmetric Key Cryptography)',
+            badge: 'tr. 10–13',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Cơ chế chung',
+                text: 'Alice và Bob cùng chia sẻ và giữ bí mật chung một khóa K_A-B, thỏa mãn m = K_A-B(K_A-B(m)).',
+              },
+              {
+                label: 'Mật mã thay thế ký tự đơn (tr. 10)',
+                text: 'Thay từng chữ cái bằng một chữ cái khác theo bảng quy ước. Ví dụ dịch vòng A→X, B→Y, C→Z, D→A... biến "bob. i love you. alice" thành "yly. f ilsb vlr ...".',
+              },
+              {
+                tone: 'amber',
+                label: 'Nhược điểm lớn nhất',
+                text: 'Bài toán phân phối khóa: làm sao Alice và Bob (đặc biệt khi chưa từng gặp nhau ngoài đời) thỏa thuận được khóa bí mật chung K_A-B qua mạng không an toàn?',
+              },
+            ],
+          },
+          {
+            title: '2. Mã hóa khóa công cộng (Public Key Cryptography)',
+            badge: 'tr. 14–15',
+            intro:
+              'Giải quyết triệt để nút thắt phân phối khóa bằng cách tách thành 1 cặp khóa không đối xứng cho mỗi thực thể (không cần chia sẻ khóa bí mật trước):',
+            items: [
+              {
+                tone: 'emerald',
+                label: 'Khóa công cộng K_B+',
+                text: 'Công bố rộng rãi cho mọi người đều biết, dùng để mã hóa thông điệp gửi tới Bob.',
+              },
+              {
+                tone: 'sky',
+                label: 'Khóa riêng K_B-',
+                text: 'Chỉ duy nhất Bob nắm giữ bí mật, dùng để giải mã theo công thức m = K_B-(K_B+(m)).',
+              },
+            ],
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Bẻ khóa mật mã thay thế ký tự đơn (tr. 10)',
+            slideSays:
+              'Đặt câu hỏi mở: "Bẻ khóa kiểu mã hóa đơn giản này dễ không? brute force (khó như thế nào?) / khác?"',
+            standardTruth:
+              'Riêng mật mã dịch vòng (Caesar) chỉ có 25 khóa nên vét cạn tức thì. Còn mật mã thay thế ký tự đơn tổng quát (hoán vị bất kỳ 26 chữ cái) có không gian khóa tới 26! ≈ 4×10²⁶ (không thể brute force nổi), nhưng vẫn bị bẻ dễ dàng bằng phân tích tần suất ký tự (frequency analysis) dựa trên tần suất chữ cái và từ ngắn trong ngôn ngữ tự nhiên.',
+          },
+          {
+            title: 'Lịch sử & kỹ thuật DES / 3-DES / CBC (tr. 12)',
+            slideSays:
+              'Ghi chuẩn DES là [NIST 1993] và liệt kê 2 cách làm DES bảo mật hơn là 3-DES và cơ chế liên kết khối mã.',
+            standardTruth:
+              'DES ban đầu ban hành năm 1977 (FIPS 46), còn 1993 là lần tái xác nhận FIPS 46-2. Chế độ liên kết khối mã (CBC) chống lộ mẫu lặp lại khi hai khối bản rõ giống nhau (nhược điểm của ECB) chứ không làm tăng độ dài khóa 56-bit; hiện nay 3-DES đã ngừng khuyến nghị để chuyển hẳn sang AES. Khi thi bám slide vẫn nhớ đúng mốc NIST 1993, 56-bit/64-bit và AES 11/2001.',
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-sym-vs-asym',
+            caption: 'Hình 5.2: Đối chiếu hai đường ống mã hóa khóa đối xứng (K_A-B) và khóa công cộng (K_B+ / K_B-) (tr. 11–15)',
+          },
+        ],
+        tables: [
+          {
+            title: 'So sánh chuẩn mã hóa khối đối xứng DES vs AES (tr. 12–13)',
+            headers: ['Tiêu chí', 'DES (Data Encryption Standard)', 'AES (Advanced Encryption Standard)'],
+            rows: [
+              ['Cơ quan & mốc chuẩn (slide)', 'Chuẩn Hoa Kỳ — NIST 1993', 'Chuẩn NIST mới — tháng 11/2001 (thay thế DES)'],
+              ['Kích thước khối dữ liệu vào', '64-bit', '128-bit'],
+              ['Độ dài khóa đối xứng', '56-bit', '128, 192 hoặc 256-bit'],
+              ['Độ an toàn trước Brute Force', 'Khóa 56-bit quá ngắn (ví dụ: bẻ trong 1 giây); chưa có backdoor', 'Không gian khóa cực lớn (cùng máy giải DES 1 giây tốn 149 tỷ tỷ năm)'],
+              ['Cách gia cố (với DES)', '3-DES (3 khóa tuần tự) & liên kết khối mã (CBC)', 'An toàn mặc định ngay ở chuẩn gốc nhờ khối và khóa lớn'],
+            ],
+          },
+          {
+            title: 'So sánh Mã hóa khóa đối xứng vs Khóa công cộng (tr. 9, 11, 14–15)',
+            headers: ['Đặc điểm so sánh', 'Mã hóa khóa đối xứng', 'Mã hóa khóa công cộng (bất đối xứng)'],
+            rows: [
+              ['Số khóa sử dụng giữa 2 bên', '1 khóa bí mật dùng chung (K_A-B)', '1 cặp khóa riêng biệt của người nhận (K_B+ công khai, K_B- giữ kín)'],
+              ['Yêu cầu gặp/chia sẻ bí mật trước', 'Có — bắt buộc hai bên phải biết chung K_A-B từ trước', 'Không — người gửi và người nhận không cần chia sẻ khóa bí mật trước'],
+              ['Cơ chế bảo mật thông điệp m gửi Bob', 'Alice mã hóa bằng K_A-B, Bob giải mã bằng chính K_A-B', 'Alice mã hóa bằng K_B+ (công khai), chỉ Bob giải mã được bằng K_B- (riêng)'],
+            ],
+          },
+        ],
+        example: {
+          title: 'Ví dụ thực tế — Lần đầu truy cập trang thương mại điện tử',
+          content:
+            'Khi bạn lần đầu truy cập một trang thương mại điện tử, trình duyệt và máy chủ chưa từng chia sẻ mật khẩu chung nào trước đó. Thay vì gửi thẳng khóa AES dạng rõ qua mạng (sẽ bị Trudy nghe lén), trình duyệt dùng khóa công cộng của máy chủ để bọc kín khóa phiên AES rồi gửi đi — chỉ máy chủ có khóa riêng tương ứng mới mở ra được (cơ chế nền tảng cho SSL/TLS và PGP).',
+        },
+        mentalModel: [
+          'Nhớ cặp số DES vs AES: DES = khối 64-bit, khóa 56-bit (NIST 1993); AES = khối 128-bit, khóa 128/192/256-bit (NIST 11/2001).',
+          'Giữ bí mật bằng khóa công cộng: Muốn gửi m bí mật cho Bob thì luôn khóa bằng K_B+ (công cộng của người nhận); chỉ Bob có K_B- mới mở được.',
+        ],
+      },
+      {
+        id: 'b5-s3',
+        title: '5.3 Chuỗi tiến hóa Giao thức Chứng thực (ap1.0 → ap5.0) & Lỗ hổng MITM',
+        slidePages: 'tr. 16–28',
+        summary:
+          'Bối cảnh & Động cơ xuyên suốt: Alice là chủ tài khoản đang ngồi ở quán cà phê, muốn kết nối qua Internet tới máy chủ ngân hàng (Bob) để đăng nhập tài khoản, thực hiện lệnh chuyển tiền và nhận dữ liệu tài chính mật m (sao kê mật / mã phê duyệt hợp đồng). Hai bên không nhìn thấy mặt nhau, còn Trudy rình sẵn trên Wi-Fi công cộng nhằm mạo danh Alice rút/chuyển tiền hoặc ngồi giữa đọc trộm m. Do đó trước khi mở tài khoản, Bob bắt buộc phải xác minh: "Người đang gõ cửa này có thực sự là Alice đang trực tuyến ngay lúc này không?"',
+        blocks: [
+          {
+            title: 'Quy ước đọc nhanh ký hiệu khóa bằng ngôn ngữ tự nhiên',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Chữ viết ở dưới (chủ sở hữu khóa)',
+                text: 'A là của Alice, B là của Bob, T là của Trudy, còn A-B là khóa bí mật dùng chung giữa Alice và Bob.',
+              },
+              {
+                tone: 'sky',
+                label: 'Dấu ở trên (tính chất khóa)',
+                text: 'Dấu (+) là khóa công cộng — công khai cho cả thế giới biết, đóng vai trò ổ khóa công khai hoặc "máy soi" kiểm tra con dấu. Dấu (-) là khóa riêng — chỉ chủ nhân giữ kín, đóng vai trò chìa mở két riêng hoặc con dấu cá nhân độc quyền.',
+              },
+              {
+                label: 'Cách đọc 5 biểu thức chính sang tiếng Việt',
+                text: 'Nhìn công thức là hiểu ngay ý nghĩa hành động:',
+                subItems: [
+                  'K_A-B(R): Lấy số ngẫu nhiên R khóa lại bằng khóa bí mật dùng chung giữa Alice và Bob.',
+                  'K_A-(R): Alice lấy con dấu cá nhân độc quyền (khóa riêng K_A-) đóng lên tờ giấy ghi số R.',
+                  'K_A+(K_A-(R)) = R: Bob đưa gói đã đóng dấu qua "máy soi" là khóa công cộng K_A+; nếu mở ra trả về đúng y hệt số R ban đầu thì chắc chắn người tạo gói kia đang giữ khóa riêng K_A-.',
+                  'K_T+(m) và m = K_T-(K_T+(m)): Bob tưởng nhầm K_T+ là khóa Alice nên khóa tin m; Trudy dùng khóa riêng K_T- mở ra đọc trọn m.',
+                  'K_A+(m) và m = K_A-(K_A+(m)): Trudy lấy khóa công cộng thật của Alice khóa lại m gửi tiếp; Alice dùng khóa riêng K_A- mở đọc bình thường.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '1. ap1.0 — Chỉ chào hỏi tự xưng danh',
+            badge: 'tr. 17–18',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Có sẵn trước cuộc gọi',
+                text: 'Ngân hàng Bob không có sổ đối chiếu hay thông tin xác minh nào.',
+              },
+              {
+                label: 'Diễn biến tuần tự',
+                text: 'Chỉ gồm 1 lời tự khai báo:',
+                subItems: [
+                  'Alice → Bob (Chào hỏi khai báo): Vì Bob chưa biết ai đang gõ cửa, Alice gửi "Tôi là Alice" để xin mở tài khoản.',
+                  'Bob xử lý: Nhận dòng chữ nhưng chẳng có gì kiểm chứng nên tin luôn và mở tài khoản cho giao dịch.',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Trudy chen vào',
+                text: 'Muốn rút trộm tiền, Trudy chỉ cần tự gửi tới ngân hàng Bob đúng câu "Tôi là Alice". Qua mạng Bob không thấy mặt ai nên nhận nhầm Trudy là Alice và mở luôn tài khoản.',
+              },
+              {
+                tone: 'amber',
+                label: 'Nút thắt để nâng cấp',
+                text: 'Không thể mở tài khoản chỉ vì lời tự xưng suông — Bob cần đối chiếu thêm một dấu hiệu định danh đã lưu sẵn.',
+              },
+            ],
+          },
+          {
+            title: '2. ap2.0 — Chào hỏi kèm kiểm tra địa chỉ IP nguồn',
+            badge: 'tr. 19–20',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Có sẵn trước cuộc gọi',
+                text: 'Trước đó Alice đã khai báo máy tính cá nhân với ngân hàng, nên Bob lưu sẵn trong sổ danh bạ: Alice ↔ IP 10.0.1.5.',
+              },
+              {
+                label: 'Diễn biến tuần tự',
+                text: 'Lời chào đi kèm thông tin đầu gói tin:',
+                subItems: [
+                  'Alice → Bob: Gửi yêu cầu mở phiên bằng gói tin [IP nguồn: 10.0.1.5 | "Tôi là Alice"].',
+                  'Bob đối chiếu: Nhờ lời chào "Tôi là Alice", Bob mở sổ danh bạ tìm mục Alice, so IP đã lưu với IP nguồn trên gói tin. Thấy khớp 10.0.1.5 nên mở tài khoản.',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Trudy chen vào (IP Spoofing)',
+                text: 'Địa chỉ IP nguồn giống địa chỉ người gửi viết ngoài phong bì thư — ai cũng tự điền bừa được. Trudy tạo gói tin giả điền IP nguồn 10.0.1.5 kèm "Tôi là Alice" gửi Bob; tra sổ vẫn khớp nên Bob lại mở cửa cho Trudy rút tiền.',
+              },
+              {
+                tone: 'amber',
+                label: 'Nút thắt để nâng cấp',
+                text: 'Địa chỉ IP dễ bị làm giả — ngân hàng cần một bí mật riêng mà Trudy không biết.',
+              },
+            ],
+          },
+          {
+            title: '3. ap3.0 — Chào hỏi kèm mật khẩu bí mật dạng rõ',
+            badge: 'tr. 21–22',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Có sẵn trước cuộc gọi',
+                text: 'Lúc mở tài khoản trước đó, Alice và Bob đã thống nhất mật khẩu bí mật; Bob lưu sẵn cặp (Alice, mật khẩu của Alice) trong CSDL.',
+              },
+              {
+                label: 'Diễn biến tuần tự',
+                text: 'Tương đương nhập username và password:',
+                subItems: [
+                  'Alice → Bob: Gửi [IP Alice | "Tôi là Alice" | mật khẩu dạng rõ].',
+                  'Bob → Alice: Nhờ lời chào, Bob tra đúng hồ sơ Alice trong CSDL, thấy khớp mật khẩu nên trả lời "OK" mở phiên giao dịch.',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Trudy chen vào (Replay Attack)',
+                text: 'Trong lần Alice đăng nhập ở quán cà phê, Trudy nghe lén trên Wi-Fi nên vừa đọc trọn mật khẩu dạng rõ, vừa sao chép nguyên gói đăng nhập đó. Hôm sau khi Alice không trực tuyến, Trudy giả IP Alice phát lại đúng gói cũ tới Bob (slide dịch "tấn công ngược lại"). Bob tra sổ vẫn đúng mật khẩu nên trả "OK" cho Trudy vào rút tiền.',
+              },
+              {
+                tone: 'amber',
+                label: 'Nút thắt để nâng cấp',
+                text: 'Truyền mật khẩu dạng rõ khiến Trudy nghe lén biết hết — phải mã hóa mật khẩu trước khi gửi.',
+              },
+            ],
+          },
+          {
+            title: '4. ap3.1 — Chào hỏi kèm mật khẩu đã mã hóa',
+            badge: 'tr. 23–24',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Có sẵn trước cuộc gọi',
+                text: 'Giống ap3.0, ngân hàng Bob đã lưu sẵn hồ sơ của Alice để kiểm tra chuỗi mật khẩu đã mã hóa.',
+              },
+              {
+                label: 'Diễn biến tuần tự',
+                text: 'Mật khẩu được mã hóa trước khi truyền:',
+                subItems: [
+                  'Alice → Bob: Gửi [IP Alice | "Tôi là Alice" | mật khẩu đã mã hóa].',
+                  'Bob → Alice: Tra hồ sơ Alice, thấy chuỗi mã hóa khớp hoàn toàn nên trả lời "OK".',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Trudy chen vào (Vẫn là Replay Attack)',
+                text: 'Dù Trudy KHÔNG giải mã được mật khẩu gốc bên trong, Trudy phát hiện chuỗi mã hóa này cố định, lần nào Alice đăng nhập cũng y hệt nhau. Trudy thu âm nguyên gói rồi tối hôm sau phát lại đúng bản sao đó; Bob không phân biệt được Alice thật hay băng ghi âm cũ, vẫn mở "OK" cho Trudy chiếm tài khoản!',
+              },
+              {
+                tone: 'amber',
+                label: 'Nút thắt để nâng cấp',
+                text: 'Mọi câu trả lời tĩnh (dù đã mã hóa) đều chết trước phát lại. Muốn chắc chắn đầu bên kia là Alice đang ngồi giao dịch ngay lúc này, Bob phải chủ động ra một câu đố mới tinh dùng riêng cho từng phiên.',
+              },
+            ],
+          },
+          {
+            title: '5. ap4.0 — Bob ra câu đố ngẫu nhiên dùng 1 lần (R) + Khóa bí mật chung K_A-B',
+            badge: 'tr. 25',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Có sẵn trước cuộc gọi',
+                text: 'Lúc ra quầy mở tài khoản, Alice và Bob đã thiết lập khóa đối xứng bí mật chung K_A-B; Bob lưu sẵn trong sổ: Alice ↔ K_A-B.',
+              },
+              {
+                label: 'Diễn biến tuần tự 4 bước',
+                text: 'Tại sao Bob biết trước đáp án R để kiểm tra đúng/sai? Vì chính Bob tự sinh ra R!',
+                subItems: [
+                  'Lượt 1 (Alice → Bob — Chào hỏi): Alice gửi "Tôi là Alice" xin vào tài khoản. Bob thấy khóa chung K_A-B nhưng chưa mở cửa ngay vì cần kiểm tra người này có cầm K_A-B không và có đang trực tuyến ngay lúc này không.',
+                  'Lượt 2 (Bob → Alice — Bob tự sinh câu đố R): Chính Bob tự sinh số ngẫu nhiên dùng đúng 1 lần R (nonce, vd 49271), lưu tạm 49271 vào bộ nhớ của mình (nên hiển nhiên biết đáp án đúng là 49271) rồi gửi thẳng 49271 dạng rõ sang Alice. Số R không cần bí mật — chỉ ép phản hồi mới tinh cho phiên hôm nay.',
+                  'Lượt 3 (Alice → Bob — Giải đề bằng khóa chung): Alice lấy K_A-B khóa số 49271 thành gói K_A-B(R) rồi gửi trả Bob.',
+                  'Bước 4 (Bob đối chiếu): Bob lấy K_A-B giải mã ngược lại (hoặc tự mã hóa lại 49271 đang lưu trong bộ nhớ). Thấy khớp đúng con số 49271 mình vừa nghĩ ra → chắc chắn là Alice đang "sống" trực tuyến và mở tài khoản.',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Trudy chen vào được không?',
+                text: 'Không! Dù nghe lén thấy trọn R = 49271 và K_A-B(49271), hôm sau Trudy gõ cửa thì Bob tự sinh số mới (vd 88103). Bản ghi âm cũ vô dụng, còn tự mã hóa 88103 thì Trudy không có K_A-B → chống được hoàn toàn phát lại.',
+              },
+              {
+                tone: 'amber',
+                label: 'Nút thắt để nâng cấp',
+                text: 'Rất chắc chắn nhưng bất tiện lớn trên Internet: bắt buộc hai bên phải gặp trước để chia sẻ và lưu sẵn K_A-B. Hai người lạ lần đầu giao dịch không thể có sẵn K_A-B trong sổ.',
+              },
+            ],
+          },
+          {
+            title: '6A. ap5.0 — Luồng chuẩn dùng Nonce R + Khóa công cộng (chưa có Trudy)',
+            badge: 'tr. 26',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Có sẵn trước cuộc gọi',
+                text: 'Bob KHÔNG còn lưu sẵn bất kỳ khóa nào của Alice trong sổ nữa (để hai người lạ vẫn giao dịch được). Alice tự sở hữu cặp khóa ăn khớp: khóa riêng K_A- (giữ kín) và khóa công cộng K_A+ (công khai).',
+              },
+              {
+                label: 'Diễn biến tuần tự 6 bước',
+                text: 'Chính vì không có sổ lưu sẵn khóa Alice nên ở Lượt 4 Bob buộc phải hỏi xin:',
+                subItems: [
+                  'Lượt 1 (Alice → Bob): Gửi "Tôi là Alice" để yêu cầu nhận sao kê/dữ liệu tài chính mật m.',
+                  'Lượt 2 (Bob → Alice): Tự sinh số ngẫu nhiên dùng 1 lần R (vd 49271), lưu tạm vào bộ nhớ rồi gửi ra thử thách Alice.',
+                  'Lượt 3 (Alice → Bob): Đóng con dấu cá nhân độc quyền K_A- lên số R, gửi về gói K_A-(R).',
+                  'Lượt 4 (Bob → Alice): Vì trong sổ không có khóa Alice nên Bob chưa có "máy soi" để mở kiểm tra → hỏi "Gửi cho tôi khóa công cộng của bạn".',
+                  'Lượt 5 (Alice → Bob): Gửi K_A+ cho Bob.',
+                  'Bước 6 (Bob đối chiếu): Tính K_A+(K_A-(R)) = R xem có bung ra đúng 49271 đang nhớ không. Khớp → tin là Alice thật và dùng K_A+ mã hóa gửi dữ liệu mật m.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '6B. ap5.0 — Trudy chen giữa: Tấn công Kẻ tấn công ẩn / Man-in-the-Middle',
+            badge: 'tr. 27–28',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Chỗ chết nằm đúng ở Lượt 4–5',
+                text: 'Phép kiểm tra K+(K-(R)) = R chỉ chứng minh "khóa công cộng này đi cặp với khóa riêng vừa đóng dấu R", chứ KHÔNG hề chứng minh chủ nhân cặp khóa đó tên là Alice!',
+              },
+              {
+                tone: 'rose',
+                label: 'Diễn biến 4 chặng khi Trudy đóng 2 vai song song',
+                text: 'Với động cơ đọc trộm dữ liệu tài chính mật m mà không để hai bên báo khóa tài khoản:',
+                subItems: [
+                  'Chặn lời chào mở đầu: Alice gửi "Tôi là Alice" tới ngân hàng Bob → Trudy chặn đứng lại, rồi tự chuyển câu "Tôi là Alice" tới Bob.',
+                  'Nhánh Trudy lừa ngân hàng Bob (giả làm Alice): Chặn số R của Bob, tự rút khóa riêng K_T- đóng dấu thành K_T-(R) gửi trả; khi Bob hỏi khóa công cộng, Trudy gửi luôn K_T+. Bob kiểm tra K_T+(K_T-(R)) = R khớp nên tin sái cổ K_T+ là khóa của Alice.',
+                  'Nhánh Trudy lừa Alice (giả làm ngân hàng Bob): Song song quay sang Alice gửi thử thách R, nhận K_A-(R), hỏi khóa công cộng và thu được khóa thật K_A+ của Alice. Alice cũng yên tâm tưởng đã xác thực xong với ngân hàng.',
+                  'Ngồi giữa đọc sạch m mà cả hai không hay biết: Bob gửi K_T+(m) → Trudy dùng khóa riêng K_T- mở đọc trọn m = K_T-(K_T+(m)), rồi dùng K_A+ thật của Alice khóa lại K_A+(m) chuyển tiếp cho Alice. Alice mở bằng K_A- bình thường nên không hề biết có kẻ thứ ba ở giữa!',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Chốt ý dẫn sang Mục 5.5 (CA)',
+                text: 'Không thể tự hỏi xin khóa công cộng trực tiếp từ người lạ qua đường truyền nữa — phải có bên thứ ba tin cậy (CA) ký công chứng xác nhận khóa K_A+ thuộc về đúng Alice.',
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-auth-evolution-mitm',
+            caption: 'Hình 5.3: Sơ đồ tương tác ap1.0 → ap5.0 — nhấn từng ô để xem luồng giao tiếp & tấn công MITM (tr. 17–28)',
+          },
+        ],
+        table: {
+          headers: ['Phiên bản', 'Chuẩn bị sẵn phía Bob', 'Cơ chế xác thực', 'Lỗ hổng chí mạng', 'Bài học thiết kế'],
+          rows: [
+            ['ap1.0 (tr. 17–18)', 'Không có', 'Alice tự gửi "Tôi là Alice"', 'Tự xưng danh dễ dàng', 'Lời khai danh tính không có giá trị chứng thực'],
+            ['ap2.0 (tr. 19–20)', 'Sổ danh bạ IP', 'Gửi tên kèm địa chỉ IP nguồn', 'IP Spoofing (giả mạo IP nguồn)', 'Header IP có thể bị làm giả tùy ý'],
+            ['ap3.0 (tr. 21–22)', 'CSDL (tên, mật khẩu)', 'Gửi tên kèm mật khẩu dạng rõ', 'Lộ mật khẩu & Replay Attack', 'Mật khẩu rõ vừa bị đọc vừa bị phát lại'],
+            ['ap3.1 (tr. 23–24)', 'CSDL (tên, MK mã hóa)', 'Gửi tên kèm mật khẩu đã mã hóa', 'Vẫn bị Replay Attack', 'Mã hóa chuỗi tĩnh vẫn bị sao chép phát lại'],
+            ['ap4.0 (tr. 25)', 'Khóa chung K_A-B', 'Bob sinh nonce R; Alice trả K_A-B(R)', 'Bất tiện vì phải chia sẻ trước K_A-B', 'Nonce R chống phát lại & chứng minh đối tác đang "sống"'],
+            ['ap5.0 (tr. 26–28)', 'Không lưu khóa trước', 'Nonce R + cặp khóa công cộng: K_A-(R) và K_A+', 'MITM (đánh tráo K_A+ thành K_T+)', 'Cần bên thứ ba tin cậy (CA) chứng nhận chủ sở hữu khóa'],
+          ],
+        },
+        example: {
+          title: 'Gợi ý sử dụng sơ đồ tương tác ngay phía trên',
+          content:
+            'Bấm trực tiếp vào từng ô ap1.0, ap2.0, ap3.0, ap3.1, ap4.0 và ap5.0 (kèm 2 nút chuyển "Luồng chuẩn" / "Bị MITM") ở Hình 5.3 để đối chiếu trực quan từng mũi tên gói tin giữa Alice, Trudy và ngân hàng Bob.',
+        },
+        mentalModel: [
+          'ap1.0 gãy vì tự xưng suông → ap2.0 gãy vì IP Spoofing → ap3.0 & ap3.1 đều gãy vì Replay Attack.',
+          'ap4.0 thêm nonce R (do Bob tự sinh lưu bộ nhớ) chống được Replay nhưng vướng chia sẻ trước khóa đối xứng K_A-B.',
+          'ap5.0 bỏ khóa chung dùng cặp khóa công cộng nhưng gãy vì MITM đánh tráo khóa — dẫn trực tiếp tới giải pháp CA ở mục 5.5.',
+        ],
+      },
+      {
+        id: 'b5-s4',
+        title: '5.4 Sự toàn vẹn thông điệp: Chữ ký số & Hàm băm mật mã',
+        slidePages: 'tr. 29–36',
+        summary:
+          'Bối cảnh: Bob muốn gửi cho Alice một đơn đặt hàng hoặc giấy nhận nợ điện tử m (vd "Tôi đồng ý chuyển trả Alice 100.99 USD"). Alice cần kiểm chứng cùng lúc 3 điều: đúng Bob ký, nội dung m không bị Trudy lén sửa số tiền trên đường truyền (toàn vẹn), và không thể bác bỏ (Non-repudiation — sau này Bob không thể chối chưa từng ký giấy nợ đó).',
+        blocks: [
+          {
+            title: '1. Chữ ký số đơn giản',
+            badge: 'tr. 30–32',
+            items: [
+              {
+                label: 'Bản chất',
+                text: 'Đóng vai trò tương tự chữ ký tay: có thể kiểm tra nhưng không thể làm giả.',
+              },
+              {
+                label: 'Cách ký & kiểm chứng',
+                text: 'Bob dùng khóa riêng bí mật K_B- (như con dấu cá nhân độc quyền) tạo thông điệp đã ký K_B-(m). Alice dùng khóa công cộng K_B+ (máy soi con dấu của Bob) mở ra kiểm tra K_B+(K_B-(m)) = m — nếu bung ra trùng khít từng ký tự với m thì chắc chắn chỉ Bob (chứ không ai khác, kể cả Alice) có thể tạo chữ ký này.',
+              },
+              {
+                tone: 'emerald',
+                label: 'Không thể bác bỏ (Non-repudiation)',
+                text: 'Alice giữ cặp (m, K_B-(m)) làm bằng chứng chứng minh trước bên thứ ba (tòa án/ngân hàng) rằng Bob đã ký m chứ không phải m\'.',
+              },
+            ],
+          },
+          {
+            title: '2. Nút thắt hiệu năng & 3 đặc tính hàm băm mật mã H(m)',
+            badge: 'tr. 33–34',
+            intro:
+              'Mã hóa khóa công cộng trực tiếp lên cả tài liệu dài m tốn chi phí tính toán quá đắt và chậm. Giải pháp là đưa m qua hàm băm H để tạo "dấu tay" số hóa kích thước cố định gọi là message digest (slide dịch "phân loại thông điệp"):',
+            ordered: true,
+            items: [
+              { label: 'Nhiều – một', text: 'Nhiều thông điệp bất kỳ đều ánh xạ về tập giá trị băm hữu hạn.' },
+              { label: 'Kích thước cố định', text: 'Dù m dài 1 dòng hay 1 GB, đầu ra H(m) luôn có độ dài cố định.' },
+              { label: 'Một chiều (khó đảo ngược)', text: 'Cho trước giá trị băm x, về mặt tính toán không thể tìm ngược lại thông điệp m sao cho H(m) = x.' },
+            ],
+          },
+          {
+            title: '3. Quy trình Chữ ký số thực tế kết hợp Hàm băm',
+            badge: 'tr. 35',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Phía gửi (Bob)',
+                text: 'Chỉ ký lên dấu tay ngắn H(m) cho nhanh và rẻ:',
+                subItems: [
+                  'Đưa thông điệp lớn m qua hàm băm H để lấy dấu tay ngắn H(m).',
+                  'Dùng khóa riêng K_B- ký lên H(m) tạo chữ ký số K_B-(H(m)).',
+                  'Gửi đi 2 phần: thông điệp gốc m (dạng rõ nếu không cần bí mật) + chữ ký số K_B-(H(m)).',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Phía nhận (Alice — kiểm tra song song 2 nhánh)',
+                text: 'Đối chiếu 2 giá trị băm xem có bằng nhau không:',
+                subItems: [
+                  'Nhánh 1 (tự băm lại văn bản nhận): Đưa m nhận được qua hàm băm H để tính H(m) thực tế.',
+                  'Nhánh 2 (mở chữ ký lấy dấu tay gốc): Dùng khóa công cộng K_B+ mở chữ ký K_B-(H(m)) thu lại H(m) do Bob đã ký.',
+                  'So sánh: Bằng nhau ⇒ bảo đảm đồng thời toàn vẹn, chứng thực người gửi và không thể bác bỏ.',
+                ],
+              },
+            ],
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'An toàn của MD5 / SHA-1 & thuật ngữ "phân loại thông điệp" (tr. 33–36)',
+            slideSays:
+              'Gọi message digest là "phân loại thông điệp"; mô tả MD5 (RFC 1321, 128-bit, 4 bước) "sử dụng rất phổ biến" và SHA-1 (FIPS PUB 180-1, 160-bit) "cũng được dùng".',
+            standardTruth:
+              'Hiện nay cả MD5 lẫn SHA-1 đều đã bị chứng minh tồn tại tấn công đụng độ (collision) và đã bị loại khỏi tiêu chuẩn bảo mật hiện đại (thay bằng SHA-256 / SHA-3). Đi thi bám slide vẫn nhớ đúng MD5 = 128-bit (RFC 1321) và SHA-1 = 160-bit (FIPS PUB 180-1).',
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-digital-signature-hash',
+            caption: 'Hình 5.4: Quy trình ký số trên giá trị băm H(m) & ví dụ đụng độ Checksum 16-bit (tr. 33–36)',
+          },
+        ],
+        tables: [
+          {
+            title: 'Vì sao Internet Checksum 16-bit KHÔNG làm hàm băm mật mã được? (tr. 34)',
+            headers: ['Thông điệp giấy nợ (ASCII)', 'Mã ASCII hex theo cột', 'Tổng Checksum 16-bit'],
+            rows: [
+              ['IOU1 / 00.9 / 9BOB ("Tôi nợ Bob 100.99")', '49 4F 55 31 / 30 30 2E 39 / 39 42 4F 42', 'B2 C1 D2 AC'],
+              ['IOU9 / 00.1 / 9BOB ("Tôi nợ Bob 900.19")', '49 4F 55 39 / 30 30 2E 31 / 39 42 4F 42', 'B2 C1 D2 AC (y hệt!)'],
+            ],
+          },
+          {
+            title: 'So sánh 2 giải thuật hàm băm nêu trong slide (tr. 36)',
+            headers: ['Giải thuật', 'Chuẩn / Tham chiếu (tr. 36)', 'Độ dài dấu tay (message digest)', 'Ghi chú trong slide'],
+            rows: [
+              ['MD5', 'RFC 1321', '128-bit', 'Tiến trình 4 bước; rất phổ biến, khó tạo m khớp chuỗi 128-bit bất kỳ'],
+              ['SHA-1', 'NIST, FIPS PUB 180-1', '160-bit', 'Dài hơn MD5, cũng được dùng rộng rãi trong thực tế'],
+            ],
+          },
+        ],
+        example: {
+          title: 'Giải thích nhanh ví dụ giấy nợ bị tráo trên Checksum 16-bit',
+          content:
+            'Dù Internet Checksum có độ dài cố định 16-bit và nhiều–một, Trudy chỉ cần tráo chữ số "1" (hex 31) và "9" (hex 39) cùng nằm ở cột cuối của hai dòng trên → tổng checksum theo cột vẫn giữ nguyên B2 C1 D2 AC dù số tiền nợ tăng vọt gấp 9 lần từ 100.99 lên 900.19!',
+        },
+        mentalModel: [
+          'Mã hóa bí mật gửi Bob → khóa bằng K_B+ (người nhận). Ký số do Bob tạo → ký bằng K_B- (người gửi), kiểm tra bằng K_B+.',
+          'Chữ ký số thực tế chỉ ký lên H(m) chứ không ký lên cả m dài — nhưng vẫn phải gửi kèm m vì H(m) một chiều không giải ngược được.',
+          'Nhớ số bit: Internet Checksum = 16-bit • MD5 = 128-bit (RFC 1321) • SHA-1 = 160-bit (FIPS PUB 180-1).',
+        ],
+      },
+      {
+        id: 'b5-s5',
+        title: '5.5 Trung gian được tin cậy: KDC & CA / Chứng chỉ số',
+        slidePages: 'tr. 37–42',
+        summary:
+          'Để tháo gỡ hai nút thắt để lại từ mục 5.3 — ap4.0 vướng bài toán làm sao hai thực thể lạ chia sẻ khóa đối xứng chung K_A,B lần đầu, còn ap5.0 sụp đổ trước MITM vì không biết khóa công cộng lấy trên mạng đúng của Bob hay Trudy — bảo mật mạng sử dụng hai bên trung gian được tin cậy là KDC và CA.',
+        blocks: [
+          {
+            title: '1. Trung tâm phân phối khóa KDC (Key Distribution Center)',
+            badge: 'tr. 38–39',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Vì sao gặp riêng KDC thay vì gặp trực tiếp từng cặp?',
+                text: 'Nếu mạng công ty có 1.000 nhân viên, gặp trực tiếp từng đôi sẽ đòi hỏi giữ tới 1000×999/2 ≈ 500.000 khóa bí mật (mỗi khi tuyển thêm 1 người mới phải gặp lại cả 1.000 người cũ). Với KDC (thực tế như Kerberos / Active Directory), mỗi người chỉ đăng ký duy nhất 1 khóa với KDC (Alice giữ K_A-KDC, Bob giữ K_B-KDC) → toàn công ty chỉ cần đúng 1.000 khóa!',
+              },
+              {
+                label: 'Sơ đồ trái tr. 39 (phổ biến nhất — kiểu Kerberos)',
+                text: 'Giải thích vì sao cần Lượt 3 Alice chuyển hộ phong bì cho Bob:',
+                subItems: [
+                  'Lượt 1 (Alice → KDC): Alice gửi yêu cầu "(A, B)" xin khóa phiên để nói chuyện mật với Bob.',
+                  'Lượt 2 (KDC → Alice): KDC tự sinh khóa phiên chung K_A,B, đóng thành 2 phong bì niêm phong riêng và CHỈ gửi trả cho một mình Alice (lúc này Bob hoàn toàn chưa có K_A,B!): gói K_A-KDC(K_A,B) chỉ Alice mở được; gói K_B-KDC(K_A,B) khóa bằng chìa riêng của Bob nên Alice không mở nổi, chỉ cầm như "tấm vé niêm phong" chuyển hộ.',
+                  'Lượt 3 (Alice → Bob): Alice tự mở phong bì của mình lấy K_A,B, rồi chuyển tiếp [A, K_B-KDC(K_A,B)] sang cho Bob. Bob dùng chìa riêng K_B-KDC mở "tấm vé" ra để lấy đúng khóa phiên K_A,B.',
+                  'Sau Lượt 3: Khi cả hai đều đã cầm K_A,B trong tay, lúc này hai bên mới dùng K_A,B(m) để mã hóa tin nhắn trao đổi trực tiếp. (Cách này giảm tải cho KDC không phải tự kết nối tới Bob).',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Sơ đồ phải tr. 39 (biến thể gửi thẳng)',
+                text: 'KDC tự gửi thẳng phong bì K_A-KDC(K_A,B) cho Alice và phong bì K_B-KDC(K_A,B) cho Bob — khi đó không cần bước Alice chuyển hộ ở Lượt 3 nữa.',
+              },
+            ],
+          },
+          {
+            title: '2. Tổ chức cấp chứng chỉ CA & Chứng chỉ số',
+            badge: 'tr. 40–42',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Nguồn gốc cặp khóa (K_B+, K_B-) — ai tạo ra?',
+                text: 'KHÔNG phải nhà mạng (ISP) và cũng KHÔNG phải CA tạo giúp! Chính Bob (chủ sở hữu) tự tạo cặp khóa ngay trên máy tính/máy chủ của Bob (vd bằng OpenSSL). Bob giữ chặt khóa riêng K_B- tuyệt đối không gửi cho ai (kể cả CA hay nhà mạng để tránh lộ bí mật), và chỉ đem khóa công cộng K_B+ (giống tự chụp ảnh thẻ chân dung) kèm bằng chứng nhận dạng đến CA (DigiCert, Let\'s Encrypt, VNPT-CA) xin cấp chứng chỉ số.',
+              },
+              {
+                label: 'Giai đoạn 1 — Đăng ký & cấp chứng chỉ (tr. 40)',
+                text: 'Sau khi xác minh danh tính Bob, CA dùng khóa riêng K_CA- ký số đóng dấu gắn chặt danh tính Bob với K_B+ tạo thành Chứng chỉ số ("Đây chắc chắn là khóa công cộng của Bob").',
+              },
+              {
+                tone: 'emerald',
+                label: 'Giai đoạn 2 — Kiểm chứng chặn đứng MITM (tr. 41)',
+                text: 'Khi Alice nhận chứng chỉ của Bob (từ Bob hoặc nơi khác), Alice dùng khóa công cộng K_CA+ (đã tin cậy sẵn trong trình duyệt/OS) mở chữ ký trên chứng chỉ để trích ra K_B+ thật. Trudy không có K_CA- nên không thể làm giả chứng chỉ cho khóa K_T+.',
+              },
+              {
+                label: '5 thành phần nằm trong mỗi chứng chỉ số (tr. 42)',
+                text: 'Cấu trúc bắt buộc của chứng chỉ:',
+                subItems: [
+                  'Số thứ tự (duy nhất — Serial Number).',
+                  'Thông tin về người sở hữu chứng chỉ, bao gồm giải thuật và chính giá trị khóa (slide ghi chú "không hiển thị ra" — hiểu là trường kỹ thuật nhúng trong cấu trúc chứng chỉ).',
+                  'Thông tin về người phát hành chứng chỉ (CA).',
+                  'Ngày kiểm tra tính hợp lệ (thời hạn hiệu lực).',
+                  'Chữ ký số bởi người phát hành chứng chỉ (CA ký bằng K_CA-).',
+                ],
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-kdc-vs-ca',
+            caption: 'Hình 5.5: So sánh cơ chế KDC (cấp khóa phiên đối xứng) và CA (chứng thực khóa công cộng) (tr. 38–42)',
+          },
+        ],
+        table: {
+          headers: ['Tiêu chí', 'KDC (Key Distribution Center, tr. 38–39)', 'CA (Certification Authority, tr. 38, 40–42)'],
+          rows: [
+            ['Áp dụng cho nhánh mật mã', 'Khóa đối xứng (nâng cấp từ bài toán ap4.0)', 'Khóa công cộng (bịt lỗ hổng MITM của ap5.0)'],
+            ['Vấn đề cần giải quyết', 'Làm sao 2 thực thể lạ cùng thiết lập 1 khóa bí mật chung K_A,B qua mạng?', 'Làm sao biết khóa công cộng lấy từ web/email/đĩa đúng của Bob chứ không phải của Trudy?'],
+            ['Quan hệ tin cậy gốc', 'Mỗi người dùng đăng ký riêng 1 khóa đối xứng với KDC (K_A-KDC, K_B-KDC)', 'Mọi người tin sẵn khóa công cộng K_CA+ (tích hợp trong trình duyệt/OS)'],
+            ['Sản phẩm cấp ra', 'Khóa phiên đối xứng tạm thời K_A,B (đóng gói riêng cho từng bên)', 'Chứng chỉ số (Certificate) gắn danh tính thực thể E với K_E+ (ký bằng K_CA-)'],
+          ],
+        },
+        example: {
+          title: 'Ví dụ thực tế — Ổ khóa HTTPS trên trình duyệt ngân hàng',
+          content:
+            'Khi bạn mở trang https:// ngân hàng, trình duyệt đã cài sẵn khóa công cộng K_CA+ của các CA uy tín thế giới (DigiCert, GlobalSign, Let\'s Encrypt...). Ngay khi nhận chứng chỉ từ máy chủ ngân hàng, trình duyệt kiểm tra chữ ký CA, hạn sử dụng và tên miền — khớp hết thì mới hiển thị biểu tượng an toàn.',
+        },
+        mentalModel: [
+          'Thấy cấp khóa phiên đối xứng K_A,B và 2 phong bì niêm phong → KDC (giải bài toán N khóa thay vì N(N-1)/2).',
+          'Thấy chứng chỉ số gắn danh tính với K_B+ để chặn MITM → CA (chủ thể tự tạo cặp khóa, CA chỉ ký xác nhận bằng K_CA-).',
+        ],
+      },
+      {
+        id: 'b5-s6',
+        title: '5.6 Tường lửa (Firewall): Lọc gói tin, App Gateway, Kiểm soát & Điểm yếu',
+        slidePages: 'tr. 43–51',
+        summary:
+          'Tường lửa (Firewall) là lớp cổng an ninh vòng ngoài cô lập mạng nội bộ của tổ chức với Internet công cộng, cho phép một số gói tin truyền qua và ngăn chặn các gói khác (tr. 44). Triển khai thực tế (tr. 45) thường dựng tường lửa 2 lớp bảo vệ vùng trung gian DMZ: Internet → Router → Hardware Firewall → [DMZ: Web / FTP / DNS Server] → ISA Firewall → [Mạng nội bộ: DC/GC, Exchange Front-end/Back-end & Máy trạm].',
+        blocks: [
+          {
+            title: '3 lý do cốt lõi phải dùng Firewall',
+            badge: 'tr. 46',
+            ordered: true,
+            items: [
+              { label: 'Ngăn chặn tấn công DoS', text: 'Ví dụ SYN flooding — kẻ tấn công thiết lập nhiều kết nối TCP "ảo", không còn tài nguyên cho kết nối "thật".' },
+              { label: 'Ngăn sửa đổi / truy cập trái phép dữ liệu nội bộ', text: 'Ví dụ kẻ tấn công thay thế trang chủ của cơ quan (slide nêu trang chủ CIA) bằng trang khác.' },
+              { label: 'Chỉ cho phép truy cập hợp pháp', text: 'Chỉ chấp nhận kết nối từ tập hợp host/user được chứng thực vào bên trong mạng.' },
+            ],
+          },
+          {
+            title: 'Phân tích 2 ví dụ lọc gói tin (Packet Filtering)',
+            badge: 'tr. 47–48',
+            items: [
+              { label: 'Ví dụ 1 (UDP & Telnet)', text: 'Chặn datagram đến/đi có trường IP protocol = 17 (UDP) và port nguồn hoặc đích = 23 (Telnet) nhằm chặn mọi dòng UDP và kết nối Telnet.' },
+              { label: 'Ví dụ 2 (Chặn TCP ACK = 0)', text: 'Trong bắt tay 3 bước TCP, gói mở đầu kết nối mới (SYN) luôn có SYN = 1, ACK = 0; còn gói phản hồi SYN-ACK và gói dữ liệu sau đó đều có ACK = 1. Chặn ACK = 0 chiều đi vào ngăn bên ngoài chủ động mở kết nối vào trong nhưng máy bên trong vẫn kết nối ra ngoài bình thường.' },
+            ],
+          },
+          {
+            title: 'Cơ chế 3 bước của Application Gateway (ví dụ Telnet)',
+            badge: 'tr. 49',
+            ordered: true,
+            items: [
+              { text: 'Yêu cầu tất cả user nội bộ muốn Telnet đều phải đi qua gateway (không được nối thẳng ra Internet).' },
+              { text: 'Với user đã được cấp phép, gateway thiết lập phiên Telnet thứ hai tới host đích và tiếp vận dữ liệu giữa 2 kết nối.' },
+              { text: 'Router lọc chặn tất cả các kết nối Telnet không xuất phát từ gateway (tránh user đi đường vòng).' },
+            ],
+          },
+          {
+            title: '4 kỹ thuật kiểm soát truy cập & 4 điểm yếu của Firewall',
+            badge: 'tr. 50–51',
+            items: [
+              {
+                tone: 'sky',
+                label: '4 kỹ thuật kiểm soát truy cập (tr. 50)',
+                text: 'Phân quyền lưu lượng qua biên mạng:',
+                subItems: [
+                  'Kiểm soát dịch vụ: Đóng/mở cổng dịch vụ (vd mở web HTTP 80, HTTPS 443, đóng cổng còn lại).',
+                  'Kiểm soát hướng: Phân biệt luồng nội bộ đi ra (outgoing) và ngoài đi vào (incoming).',
+                  'Kiểm soát người dùng: Quy định user nào có quyền truy cập và user nào không.',
+                  'Kiểm soát hành vi: Lọc thư rác, hạn chế truy cập tới một bộ phận thông tin trên máy chủ.',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: '4 điểm yếu (giới hạn) của Firewall (tr. 51)',
+                text: 'Tường lửa không phải "viên đạn bạc":',
+                subItems: [
+                  'Không chống được tấn công không đi qua tường lửa (Social Engineering, xâm nhập trực tiếp mạng nội bộ).',
+                  'Không chống được tấn công hướng dữ liệu hoặc khai thác lỗ hổng bảo mật phần mềm.',
+                  'Không chống được hiểm họa từ bên trong (người dùng trong mạng nội bộ).',
+                  'Không ngăn được việc vận chuyển chương trình/file bị nhiễm virus hoặc mã độc (thường ở dạng nén hoặc mã hóa).',
+                ],
+              },
+            ],
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Logic "VÀ" vs "HOẶC" ở Ví dụ 1 lọc gói tin (tr. 48)',
+            slideSays: 'Viết: "chặn các datagram đến và đi với trường giao thức IP = 17 và port nguồn hoặc đích = 23".',
+            standardTruth: 'Về mặt logic bộ lọc, đây phải là 2 luật riêng (điều kiện HOẶC): chặn mọi gói UDP (protocol = 17) HOẶC chặn mọi gói port = 23 — vì Telnet chạy trên TCP (protocol = 6), không chạy trên UDP.',
+          },
+          {
+            title: 'Chiều áp dụng luật TCP ACK = 0 ở Ví dụ 2 (tr. 48)',
+            slideSays: 'Viết gọn: "chặn các đoạn Block TCP với ACK=0".',
+            standardTruth: 'Phải áp dụng theo chiều đi vào (incoming) mới đúng kết quả "ngăn bên ngoài mở kết nối vào trong nhưng vẫn cho bên trong kết nối ra ngoài".',
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-firewall-types-dmz',
+            caption: 'Hình 5.6: Kiến trúc tường lửa 2 lớp vùng DMZ (tr. 45) & đối chiếu 2 kiểu Firewall (tr. 47–49)',
+          },
+        ],
+        table: {
+          headers: ['Tiêu chí', 'Lọc gói tin (Packet Filtering, tr. 47–48)', 'Tường lửa mức ứng dụng (App Gateway, tr. 49)'],
+          rows: [
+            ['Vị trí & bản chất', 'Router firewall lọc từng gói tin một độc lập (chuyển tiếp hoặc bỏ)', 'Máy chủ trung gian (proxy/gateway) đứng chặn giữa luồng kết nối'],
+            ['Tầng dữ liệu kiểm tra', 'Chỉ soi trường header: IP nguồn/đích, port TCP/UDP, kiểu ICMP, các bit TCP SYN & ACK', 'Soi cả dữ liệu bên trong tầng ứng dụng lẫn các trường IP/TCP/UDP'],
+            ['Ví dụ minh họa', 'Chặn UDP/Telnet hoặc chặn gói TCP ACK = 0 chiều vào', 'Chỉ cho phép một số user nội bộ được chọn Telnet ra ngoài'],
+          ],
+        },
+        mentalModel: [
+          'Nhớ TCP 3-way handshake: Gói mở đầu SYN có ACK = 0; gói phản hồi SYN-ACK có ACK = 1. Chặn ACK = 0 chiều vào = cấm ngoài mở vào, vẫn cho trong mở ra.',
+          'Gặp câu hỏi "Firewall có chặn được Social Engineering / nhân viên nội bộ / file mã độc nén hoặc mã hóa / lỗ hổng phần mềm không?" → Luôn chọn KHÔNG.',
+        ],
+      },
+      {
+        id: 'b5-s7',
+        title: '5.7 Hệ thống Phát hiện & Ngăn chặn xâm nhập (IDS / IPS)',
+        slidePages: 'tr. 52–54',
+        summary:
+          'Vì tường lửa chỉ lọc lưu lượng theo chính sách cổng/IP/ứng dụng ở biên và có 4 giới hạn lớn, mạng cần thêm lớp giám sát chiều sâu gồm IDS (phát hiện, cảnh báo thụ động) và IPS (chủ động ngăn chặn ngay khi phát hiện) (tr. 52).',
+        blocks: [
+          {
+            title: 'Khái niệm & 4 nhiệm vụ cốt lõi của IDS / IPS',
+            badge: 'tr. 52–53',
+            items: [
+              { tone: 'sky', label: 'IDS (Intrusion Detection System)', text: 'Hệ thống phát hiện tấn công, xâm nhập.' },
+              { tone: 'emerald', label: 'IPS (Intrusion Prevention System)', text: 'Hệ thống ngăn chặn tấn công, xâm nhập.' },
+              {
+                label: '4 nhiệm vụ cốt lõi (tr. 53)',
+                text: 'Chuỗi phản ứng giám sát – ghi nhận – ngăn chặn – cảnh báo:',
+                subItems: [
+                  'Giám sát lưu lượng mạng hoặc các hành vi trên hệ thống để nhận dạng dấu hiệu tấn công, xâm nhập.',
+                  'Ghi logs các hành vi phát hiện được cho phân tích bổ sung sau này.',
+                  'Ngăn chặn hoặc dừng các hành vi tấn công, xâm nhập (trọng tâm của IPS).',
+                  'Gửi thông báo cho người quản trị về các hành vi đã phát hiện.',
+                ],
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-ids-ips-taxonomy',
+            caption: 'Hình 5.7: 4 nhiệm vụ cốt lõi & 2 trục phân loại độc lập của IDS/IPS (tr. 52–54)',
+          },
+        ],
+        tables: [
+          {
+            title: 'Trục 1 — Phân loại theo nguồn dữ liệu (tr. 54)',
+            headers: ['Loại', 'Phạm vi giám sát', 'Ví dụ ứng dụng'],
+            rows: [
+              ['NIDS (Network-based IDS)', 'Giám sát lưu lượng đi qua đường mạng', 'Bắt gói tin trên switch/cổng biên phát hiện quét cổng, DDoS, payload tấn công'],
+              ['HIDS (Host-based IDS)', 'Giám sát hành vi, file log, tệp hệ thống trên từng host/máy chủ', 'Phát hiện kẻ nội bộ leo thang đặc quyền hoặc sửa đổi file cấu hình'],
+            ],
+          },
+          {
+            title: 'Trục 2 — Phân loại theo phương pháp phân tích (tr. 54)',
+            headers: ['Loại', 'Cơ chế nhận diện', 'Điểm mạnh / Hạn chế thực tế'],
+            rows: [
+              ['Dựa trên chữ ký / lạm dụng (Signature-based / Misuse)', 'So khớp lưu lượng/hành vi với CSDL mẫu tấn công đã biết', 'Chính xác cao với tấn công cũ đã có mẫu; khó phát hiện tấn công mới (zero-day)'],
+              ['Dựa trên bất thường (Anomaly detection)', 'So sánh với ngưỡng hành vi bình thường (baseline)', 'Có khả năng phát hiện tấn công mới chưa biết; dễ sinh cảnh báo giả (false positive)'],
+            ],
+          },
+        ],
+        mentalModel: [
+          'Firewall lọc theo chính sách cổng/IP/ứng dụng ở biên; IDS/IPS giám sát dấu hiệu xâm nhập sâu (cả mạng NIDS lẫn host HIDS), ghi log, cảnh báo và chặn (IPS).',
+          'Đừng gộp 4 loại vào cùng 1 tiêu chí: NIDS/HIDS xét theo NGUỒN DỮ LIỆU; Signature/Anomaly xét theo PHƯƠNG PHÁP PHÂN TÍCH.',
+        ],
+      },
+      {
+        id: 'b5-s8',
+        title: '5.8 Bảo mật Lớp Ứng dụng (E-mail / PGP) & Lớp Vận chuyển (SSL / TLS)',
+        slidePages: 'tr. 55–62',
+        summary:
+          'Phần cuối của chương ghép toàn bộ các nguyên lý mã hóa, hàm băm, chữ ký số và CA để triển khai bảo mật thực tế trên 4 lớp mạng (tr. 55). Tại lớp Ứng dụng và Vận chuyển là Bảo mật E-mail / PGP và SSL / TLS.',
+        blocks: [
+          {
+            title: '1. Bảo mật E-mail — 3 kịch bản tăng tiến & Chuẩn PGP',
+            badge: 'tr. 56–60',
+            items: [
+              {
+                label: 'Kịch bản A — Chỉ cần Bí mật (tr. 56–57, mật mã lai)',
+                text: 'Vì mã hóa khóa công cộng trực tiếp lên email dài rất chậm:',
+                subItems: [
+                  'Alice sinh ngẫu nhiên khóa đối xứng tạm K_S, mã hóa nhanh nội dung thành K_S(m).',
+                  'Alice bọc kín K_S bằng khóa công cộng K_B+ thành K_B+(K_S) rồi gửi cả hai cho Bob.',
+                  'Bob dùng khóa riêng K_B- mở lấy K_S, sau đó dùng K_S giải mã K_S(m) để đọc nguyên vẹn email m.',
+                ],
+              },
+              {
+                label: 'Kịch bản B — Chỉ Toàn vẹn & Chứng thực người gửi (tr. 58)',
+                text: 'Không sợ bị đọc nội dung, chỉ sợ mạo danh hoặc sửa chữ:',
+                subItems: [
+                  'Alice băm m ra H(m), ký bằng khóa riêng K_A- tạo chữ ký K_A-(H(m)), gửi cả bản rõ m lẫn chữ ký.',
+                  'Bob tự băm m nhận được và dùng khóa công cộng K_A+ mở chữ ký rồi so sánh (compare).',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Kịch bản C — Đủ Bí mật + Toàn vẹn + Chứng thực (tr. 59)',
+                text: 'Điểm rất hay ra thi — Alice dùng ĐÚNG 3 KHÓA (K_A-, K_S, K_B+):',
+                subItems: [
+                  'Ký số H(m) bằng khóa riêng của Alice (K_A-) tạo chữ ký K_A-(H(m)).',
+                  'Gộp bản gốc m và chữ ký, mã hóa trọn bằng khóa đối xứng mới sinh K_S thành K_S(m, K_A-(H(m))).',
+                  'Bọc kín K_S bằng khóa công cộng của Bob (K_B+) thành K_B+(K_S). Bob giải mã ngược lại bằng K_B- → K_S → K_A+.',
+                ],
+              },
+              {
+                tone: 'sky',
+                label: 'Chuẩn thực tế PGP — Pretty Good Privacy (tr. 60)',
+                text: 'Do Phil Zimmerman phát minh (chuẩn quốc tế: Phil Zimmermann), là lược đồ mã hóa email Internet chuẩn trên thực tế. Kết hợp khóa đối xứng, khóa công cộng, hàm băm (vd mẫu Hash: SHA1, Version: PGP 5.0) và chữ ký số để hỗ trợ toàn vẹn (slide ghi "đồng nhất"), chứng thực người gửi và bí mật.',
+              },
+            ],
+          },
+          {
+            title: '2. SSL / TLS — Bảo mật Lớp Vận chuyển trên TCP',
+            badge: 'tr. 61–62',
+            intro:
+              'Bảo vệ bất kỳ ứng dụng nào dựa trên nền TCP — gồm cả trình duyệt Web thương mại điện tử lẫn ứng dụng không phải Web như IMAP. 3 dịch vụ: chứng thực server (bắt buộc), mã hóa dữ liệu TCP socket, và chứng thực client (tùy chọn bằng chứng chỉ client).',
+            ordered: true,
+            items: [
+              { label: 'Chứng thực server qua CA (tr. 61)', text: 'Trình duyệt vốn chứa khóa công cộng K_CA+ của các CA tin cậy, yêu cầu chứng chỉ từ server rồi trích ra khóa công cộng thật K_server+.' },
+              { label: 'Thỏa thuận khóa phiên đối xứng (tr. 62)', text: 'Trình duyệt tự sinh khóa phiên đối xứng, mã hóa bằng K_server+ gửi lên; server dùng khóa riêng K_server- giải mã lấy lại đúng khóa phiên.' },
+              { label: 'Mã hóa phiên làm việc', text: 'Toàn bộ dữ liệu client hoặc server đẩy vào TCP socket đều được mã hóa bằng khóa phiên đối xứng chung.' },
+            ],
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'SSL vs TLS hiện đại (tr. 62)',
+            slideSays: 'Trình bày SSL là cơ sở của chuẩn IETF Transport Layer Security (TLS) với cách gửi khóa phiên mã hóa trực tiếp bằng khóa công cộng server.',
+            standardTruth: 'Hiện nay các bản SSL (1.0/2.0/3.0) đã bị khai tử vì lỗi bảo mật; thực tế triển khai TLS 1.2/1.3 (riêng TLS 1.3 bỏ gửi khóa phiên RSA trực tiếp, chuyển sang ECDHE để đạt Forward Secrecy). Khi thi bám slide nhớ đúng SSL chạy trên TCP, dùng được cho IMAP, và chứng thực client là tùy chọn.',
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-pgp-ssl-flow',
+            caption: 'Hình 5.8: Cơ chế 3 khóa trong E-mail/PGP & 3 bước bắt tay SSL/TLS trên TCP (tr. 56–62)',
+          },
+        ],
+        tables: [
+          {
+            title: 'Tổng quan triển khai bảo mật trên 4 lớp mạng (tr. 55–73)',
+            headers: ['Lớp mạng', 'Giao thức / Giải pháp', 'Mục tiêu chính'],
+            rows: [
+              ['Ứng dụng (Application)', 'Bảo mật E-mail / PGP (tr. 56–60)', 'Bí mật, toàn vẹn, chứng thực người gửi cho thư điện tử'],
+              ['Vận chuyển (Transport)', 'SSL / TLS (tr. 61–62)', 'Bảo mật kết nối dựa trên TCP (Web HTTPS, IMAP...)'],
+              ['Mạng (Network)', 'IPsec: AH & ESP (tr. 63–65)', 'Bảo vệ gói tin IP (tự động phủ TCP, UDP, ICMP, SNMP)'],
+              ['Liên kết (Link — Wi-Fi)', 'IEEE 802.11: WEP → 802.11i & EAP (tr. 66–73)', 'Mã hóa & chứng thực chặng sóng Wi-Fi giữa thiết bị và AP'],
+            ],
+          },
+          {
+            title: 'So sánh 3 kịch bản bảo mật E-mail (tr. 56–59)',
+            headers: ['Mục tiêu E-mail', 'Số & tên khóa Alice sử dụng', 'Gói dữ liệu gửi cho Bob'],
+            rows: [
+              ['Chỉ cần Bí mật', '2 khóa: K_S và K_B+', 'K_S(m) và K_B+(K_S)'],
+              ['Chỉ Toàn vẹn & Chứng thực', '1 khóa: K_A-', 'Bản rõ m và chữ ký K_A-(H(m))'],
+              ['Đủ Bí mật + Toàn vẹn + Chứng thực', '3 khóa: K_A-, K_S, K_B+', 'K_S(m + K_A-(H(m))) và K_B+(K_S)'],
+            ],
+          },
+        ],
+        mentalModel: [
+          'Nhớ 3 khóa của Alice ở kịch bản email toàn diện: K_A- (ký), K_S (mã hóa thông điệp + chữ ký), K_B+ (bọc khóa K_S) — tuyệt đối không dùng K_B- hay K_A+.',
+          'SSL chạy trên TCP (không phải UDP), dùng được cho cả IMAP (không chỉ Web), và chứng thực client là TÙY CHỌN.',
+        ],
+      },
+      {
+        id: 'b5-s9',
+        title: '5.9 Bảo mật Lớp Mạng: IPsec (SA, AH & ESP)',
+        slidePages: 'tr. 63–65',
+        summary:
+          'Thay vì cấu hình bảo mật riêng cho từng ứng dụng (email dùng PGP, web dùng SSL...), IPsec đặt bảo mật thẳng xuống lớp Mạng (IP datagram) (tr. 63): host gửi mã hóa/chứng thực toàn bộ phần tải bên trong gói IP, tự động che chở cho TCP, UDP, ICMP và SNMP, đồng thời cho phép host đích chứng thực đúng địa chỉ IP nguồn.',
+        blocks: [
+          {
+            title: 'Liên kết bảo mật SA (Security Association)',
+            badge: 'tr. 63',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Tính đơn hướng',
+                text: 'Hai đầu nguồn–đích bắt tay tạo kênh logic lớp mạng gọi là SA. Mỗi SA chỉ đi theo 1 CHIỀU duy nhất (muốn bảo mật 2 chiều đi và về phải dựng 2 SA ngược nhau).',
+              },
+              {
+                label: '3 thông số định danh duy nhất một SA (theo slide)',
+                text: 'Bộ ba nhận diện kênh SA:',
+                subItems: [
+                  'Giao thức bảo mật (AH hoặc ESP).',
+                  'Địa chỉ IP nguồn (xem thêm Lưu ý 2 tầng bên dưới về RFC 4301).',
+                  'ID của kết nối 32-bit (thực tế gọi là SPI — Security Parameters Index).',
+                ],
+              },
+            ],
+          },
+          {
+            title: 'Cấu trúc chi tiết AH (Protocol = 51) & ESP (Protocol = 50)',
+            badge: 'tr. 64–65',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Giao thức AH — Authentication Header (Protocol = 51)',
+                text: 'AH header chèn giữa IP header và dữ liệu (TCP/UDP/ICMP); router trung gian vẫn xử lý bình thường. Chứa 3 phần: nhận dạng kết nối, dữ liệu chứng thực (ký trên IP datagram gốc), và trường header kế tiếp (xác định kiểu dữ liệu). Không mã hóa bí mật.',
+              },
+              {
+                tone: 'emerald',
+                label: 'Giao thức ESP — Encapsulation Security Payload (Protocol = 50)',
+                text: 'Cấu trúc [IP header | ESP header | TCP/UDP segment | ESP trailer | ESP authent.]. Trường header kế tiếp nằm trong ESP trailer. Phạm vi mã hóa gồm TCP/UDP segment + ESP trailer; phạm vi chứng thực gồm ESP header + TCP/UDP segment + ESP trailer.',
+              },
+            ],
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Định danh SA dùng IP nguồn hay IP đích (tr. 63)',
+            slideSays: 'Liệt kê 3 thông số là: giao thức AH/ESP, địa chỉ IP nguồn, ID kết nối 32-bit.',
+            standardTruth: 'Theo chuẩn quốc tế RFC 4301, bộ ba định danh SA ở đầu nhận là (SPI 32-bit, địa chỉ IP ĐÍCH, giao thức bảo mật AH/ESP). Đi thi bám slide vẫn chú ý nhãn "địa chỉ IP nguồn".',
+          },
+          {
+            title: 'Lỗi dịch "không tin cậy" ở giao thức AH (tr. 64)',
+            slideSays: 'Ghi: "hỗ trợ chứng thực nguồn, toàn vẹn dữ liệu, không tin cậy".',
+            standardTruth: 'Lỗi dịch nhầm từ tiếng Anh "no confidentiality" → nghĩa đúng là KHÔNG có tính bí mật (không mã hóa dữ liệu), chứ không phải "không đáng tin cậy" — AH vẫn đảm bảo toàn vẹn và chứng thực nguồn rất chặt chẽ.',
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-ipsec-ah-esp',
+            caption: 'Hình 5.9: Cấu trúc gói tin AH (Protocol = 51) & ESP (Protocol = 50) với phạm vi bảo vệ (tr. 63–65)',
+          },
+        ],
+        table: {
+          headers: ['Tiêu chí', 'AH (Authentication Header, tr. 64)', 'ESP (Encapsulation Security Payload, tr. 65)'],
+          rows: [
+            ['Số hiệu giao thức (Protocol)', '51', '50'],
+            ['Chứng thực nguồn / host', 'Có', 'Có'],
+            ['Toàn vẹn dữ liệu', 'Có', 'Có'],
+            ['Tính bí mật (Mã hóa dữ liệu)', 'Không', 'Có'],
+            ['Cấu trúc gói tin', '[IP header | AH header | Dữ liệu (TCP/UDP/ICMP)]', '[IP header | ESP header | TCP/UDP segment | ESP trailer | ESP authent.]'],
+            ['Phạm vi mã hóa', 'Không mã hóa', 'TCP/UDP segment + ESP trailer (next header nằm trong trailer)'],
+            ['Phạm vi chứng thực', 'Dựa trên IP datagram gốc (lưu trong AH header)', 'ESP header + TCP/UDP segment + ESP trailer (đặt ở ESP authent.)'],
+          ],
+        },
+        mentalModel: [
+          'Nhớ cặp số: AH = 51 (chỉ chứng thực + toàn vẹn, KHÔNG mã hóa); ESP = 50 (đủ cả mã hóa + chứng thực + toàn vẹn).',
+          'Trong ESP: ESP header có được CHỨNG THỰC nhưng KHÔNG được MÃ HÓA; trường ESP authent. nằm ngoài cả hai vùng tự bao trùm.',
+        ],
+      },
+      {
+        id: 'b5-s10',
+        title: '5.10 Bảo mật Lớp Liên kết không dây (IEEE 802.11): WEP → 802.11i & EAP',
+        slidePages: 'tr. 66–73',
+        summary:
+          'Khảo sát trong slide nêu 85% mạng Wi-Fi sử dụng mà không có mã hóa hay chứng thực, cực kỳ dễ bị phát hiện, nghe lén và tấn công qua sóng vô tuyến (tr. 66). Nỗ lực bảo mật đầu tiên là WEP (Wired Equivalent Privacy) nhưng bộc lộ thiếu sót nghiêm trọng và đã bị thay thế bằng chuẩn IEEE 802.11i.',
+        blocks: [
+          {
+            title: '1. WEP — Chứng thực (ap4.0) & Cơ chế mã hóa từng frame',
+            badge: 'tr. 67–69',
+            items: [
+              {
+                label: 'Chứng thực kiểu ap4.0 (tr. 67)',
+                text: 'AP gửi thử thách 128-bit → host mã hóa bằng khóa đối xứng chia sẻ → AP giải mã xác thực. Nhược điểm lớn: không có cơ chế phân phối khóa, chỉ cần biết khóa chia sẻ là qua mặt được.',
+              },
+              {
+                tone: 'sky',
+                label: 'Tại sao WEP phải đẻ ra thêm IV 24-bit?',
+                text: 'Nếu gói nào cũng chỉ dùng mật khẩu cố định K_S (40-bit) để sinh cùng 1 dãy số trộn thì rất dễ đoán. Do đó với mỗi frame, máy gắn thêm "hạt giống" IV dài 24-bit ghép thành khóa 64-bit (40 + 24 = 64) đưa vào bộ sinh chuỗi khóa k_1^IV, k_2^IV, ... rồi trộn phép XOR từng byte dữ liệu + 4 byte mã CRC.',
+              },
+              {
+                tone: 'amber',
+                label: 'Tại sao bắt buộc gửi IV dạng rõ (không mã hóa)?',
+                text: 'Nếu giấu mất IV thì cục Wi-Fi (AP) bên nhận không biết Alice vừa chọn hạt giống nào để sinh đúng dòng khóa đó mà giải mã ngược lại! Khung truyền luôn có dạng [802.11 header | IV rõ | Dữ liệu + CRC đã mã hóa].',
+              },
+              {
+                label: '3 công thức tự đảo ngược của phép XOR',
+                text: '2 bit giống nhau ra 0, khác nhau ra 1 — cứ biết 2 trong 3 số là tính ra ngay số thứ 3:',
+                subItems: [
+                  'Mã hóa (Alice): c_i = d_i ⊕ k_i^IV (bản mã = bản rõ XOR khóa).',
+                  'Giải mã (AP): d_i = c_i ⊕ k_i^IV (bản rõ = bản mã XOR khóa).',
+                  'Lộ khóa (Trudy): k_i^IV = c_i ⊕ d_i (khóa = bản mã XOR bản rõ).',
+                ],
+              },
+            ],
+          },
+          {
+            title: '2. WEP — 3 mắt xích khiến Trudy bẻ khóa mà không cần biết K_S',
+            badge: 'tr. 70',
+            ordered: true,
+            items: [
+              {
+                tone: 'rose',
+                label: '1. IV chỉ 24-bit nên chắc chắn phải dùng lại',
+                text: '24-bit chỉ tạo ~16,7 triệu giá trị; truyền nhiều nghìn gói/giây sẽ nhanh chóng cạn kho và lặp lại IV cũ (vd IV = 777). Vì K_S không đổi, trùng IV sẽ phun ra y hệt dãy khóa cũ!',
+              },
+              {
+                tone: 'rose',
+                label: '2. IV ghi rõ ngoài vỏ nên nhìn thấy ngay lúc trùng',
+                text: 'Trudy ngồi bắt sóng chỉ việc ghi sổ theo dõi khi nào thấy hai gói tin mang cùng một giá trị IV.',
+              },
+              {
+                tone: 'rose',
+                label: '3. Biết 1 bản rõ mẫu là moi được dòng khóa cho gói sau',
+                text: 'Chỉ cần biết trước 1 đoạn d_i (header quen thuộc của IP/TCP hoặc gói tin mồi) và bắt bản mã c_i → tính ngay k_i^IV = c_i ⊕ d_i rồi giải mã sạch mọi frame bí mật tiếp theo lặp đúng IV đó!',
+              },
+            ],
+          },
+          {
+            title: '3. IEEE 802.11i — 4 giai đoạn (MK → PMK → TK) & Giao thức EAP',
+            badge: 'tr. 71–73',
+            items: [
+              {
+                tone: 'emerald',
+                label: '4 giai đoạn hoạt động của 802.11i (tr. 72)',
+                text: 'Tách riêng Authentication Server (AS) khỏi Access Point (AP):',
+                subItems: [
+                  'Discovery: Thiết bị đầu cuối STA (client station) và AP khám phá khả năng bảo mật hai bên hỗ trợ.',
+                  'Tạo MK: STA và máy chủ chứng thực AS chứng thực lẫn nhau, cùng tạo Master Key (MK); lúc này AP chỉ làm trung chuyển ("pass through").',
+                  'Suy ra PMK: Cả STA và AS cùng suy ra Pairwise Master Key (PMK); sau đó AS gửi PMK xuống cho AP.',
+                  'Suy ra TK: STA và AP dùng chung PMK để suy ra Temporal Key (TK) dùng mã hóa và bảo vệ toàn vẹn thông điệp thực tế trên sóng Wi-Fi.',
+                ],
+              },
+              {
+                tone: 'sky',
+                label: 'EAP (Extensible Authentication Protocol — tr. 73)',
+                text: 'Được gửi qua 2 chặng riêng biệt:',
+                subItems: [
+                  'Chặng 1 (Mobile / STA ↔ AP): Dùng EAP over LAN (EAPoL) chạy trên nền không dây IEEE 802.11.',
+                  'Chặng 2 (AP ↔ Authentication Server AS): Dùng RADIUS chạy trên UDP/IP qua mạng có dây (không phải TCP).',
+                ],
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b5-wifi-wep-80211i',
+            caption: 'Hình 5.10: Lỗ hổng lặp IV/XOR của WEP, 4 giai đoạn 802.11i & 2 chặng EAP (tr. 68–73)',
+          },
+        ],
+        table: {
+          headers: ['Tiêu chí', 'WEP (tr. 67–70)', 'IEEE 802.11i (tr. 71–73)'],
+          rows: [
+            ['Chất lượng mã hóa', 'Khóa cố định 40-bit + IV 24-bit = 64-bit (XOR dòng khóa, dễ lặp IV)', 'Nhiều dạng mã hóa mạnh và chắc chắn hơn'],
+            ['Phân phối khóa', 'Không có', 'Hỗ trợ phân phối khóa động (MK → PMK → TK)'],
+            ['Kiến trúc chứng thực', 'Chứng thực trực tiếp trên AP (kiểu ap4.0, chỉ cần biết khóa chung)', 'Tách riêng Authentication Server (AS) khỏi AP (dùng EAP)'],
+          ],
+        },
+        example: {
+          title: 'Ví dụ XOR 4-bit minh họa cách Trudy bẻ khóa WEP mà không cần biết K_S',
+          content: [
+            'Gói 1: Alice muốn gửi dữ liệu gốc d = 1010, máy chọn IV = 777; bộ sinh khóa từ (K_S + IV=777) phun ra dòng khóa k = 1100. Alice tính c = 1010 ⊕ 1100 = 0110 rồi phát sóng [Header 802.11 | IV = 777 (rõ) | c = 0110].',
+            'Lộ dòng khóa: Giả sử Trudy biết trước d = 1010 (header cố định hoặc gói tin tự gửi để mồi) và nghe được c = 0110. Trudy áp công thức đảo ngược: k = c ⊕ d = 0110 ⊕ 1010 = 1100 — nắm trọn dòng khóa của IV = 777 mà không cần dò mật khẩu 40-bit K_S!',
+            'Gói 2 (tin nhắn bí mật): Vô tình dùng lại IV = 777 và phát ra c_mới = 0011. Trudy thấy trùng IV = 777 liền lấy đúng dòng khóa k = 1100 XOR vào: 0011 ⊕ 1100 = 1111 → đọc sạch nội dung bí mật của Alice!',
+          ],
+        },
+        mentalModel: [
+          'Độ dài WEP: K_S = 40-bit + IV = 24-bit (gửi DẠNG RÕ) → 64-bit.',
+          'Thứ tự khóa 802.11i: MK (STA ↔ AS) → PMK (AS chuyển AP) → TK (STA ↔ AP mã hóa thực tế).',
+          '2 chặng EAP: STA ↔ AP = EAPoL / 802.11 • AP ↔ AS = RADIUS / UDP/IP (không phải TCP).',
+        ],
+      },
+    ],
+    examTraps: [
+      {
+        trap: 'Tưởng ap3.1 đã mã hóa mật khẩu là chống được tấn công phát lại (Replay Attack)',
+        howToThink: 'Trudy không cần giải mã mật khẩu — chỉ cần ghi nhớ và phát lại nguyên vẹn chuỗi mã hóa cố định đó vẫn đăng nhập được.',
+        slidePage: 'tr. 23–24',
+      },
+      {
+        trap: 'Đánh đồng vai trò số ngẫu nhiên R (nonce) với CA và tưởng ap5.0 chống được MITM',
+        howToThink: 'Nonce R chỉ chứng minh đối tác đang "sống" và chống Replay Attack; muốn chống MITM đánh tráo khóa công cộng bắt buộc phải có CA.',
+        slidePage: 'tr. 25–28',
+      },
+      {
+        trap: 'Nhầm kích thước khối và độ dài khóa giữa DES và AES',
+        howToThink: 'DES: khối 64-bit, khóa 56-bit (NIST 1993). AES: khối cố định 128-bit, khóa 128/192/256-bit (NIST 11/2001).',
+        slidePage: 'tr. 12–13',
+      },
+      {
+        trap: 'Đảo ngược cặp khóa của Alice/Bob khi mã hóa bí mật vs ký số / ap5.0',
+        howToThink: 'Gửi mật cho Bob = K_B+ (công cộng người nhận); ký số hoặc chứng thực bởi Alice = K_A- (riêng người gửi).',
+        slidePage: 'tr. 15, 26, 31',
+      },
+      {
+        trap: 'Dính thuật ngữ dịch lệch: "tấn công ngược lại", "kẻ tấn công ẩn", "phân loại thông điệp", "không tin cậy"',
+        howToThink: '"Tấn công ngược lại" = Replay; "kẻ tấn công ẩn" = MITM; "phân loại thông điệp" = message digest (băm); AH "không tin cậy" = no confidentiality (không mã hóa).',
+        slidePage: 'tr. 22, 27, 33, 64',
+      },
+      {
+        trap: 'Nghĩ Internet Checksum 16-bit dùng được làm hàm băm mật mã',
+        howToThink: 'Dù cố định 16-bit và nhiều–một, rất dễ tạo 2 thông điệp khác trùng mã (IOU100.99BOB vs IOU900.19BOB cùng B2 C1 D2 AC).',
+        slidePage: 'tr. 34',
+      },
+      {
+        trap: 'Nhầm độ dài MD5 và SHA-1 hoặc nghĩ chữ ký số thay thế luôn việc gửi bản rõ m',
+        howToThink: 'MD5 = 128-bit (RFC 1321); SHA-1 = 160-bit (FIPS PUB 180-1). Vì H(m) một chiều không giải ngược được, Bob vẫn phải gửi kèm m.',
+        slidePage: 'tr. 35–36',
+      },
+      {
+        trap: 'Tưởng CA hoặc nhà mạng tạo giúp cặp khóa và tưởng Bob ký tên lên chứng chỉ số của mình',
+        howToThink: 'Bob tự tạo (K_B+, K_B-), giữ chặt K_B- tại máy mình; chữ ký trên chứng chỉ là của CA ký bằng K_CA-.',
+        slidePage: 'tr. 40–42',
+      },
+      {
+        trap: 'Tin Firewall chặn được Social Engineering, mối đe dọa nội bộ, lỗ hổng phần mềm hoặc mã độc nén/mã hóa',
+        howToThink: 'Cả 4 trường hợp này đều nằm trong 4 điểm yếu kinh điển mà Firewall KHÔNG tự chống được.',
+        slidePage: 'tr. 51',
+      },
+      {
+        trap: 'Hiểu ngược quy tắc lọc gói TCP ACK = 0 và ghép AND giữa IP = 17 với port = 23',
+        howToThink: 'ACK = 0 là gói SYN mở kết nối mới (chặn chiều vào = cấm ngoài vào, vẫn cho trong ra). UDP (17) và Telnet port 23 (TCP 6) phải chặn bằng điều kiện HOẶC.',
+        slidePage: 'tr. 48',
+      },
+      {
+        trap: 'Gộp 4 khái niệm NIDS, HIDS, Signature, Anomaly thành cùng 1 tiêu chí phân loại',
+        howToThink: 'NIDS/HIDS phân theo nguồn dữ liệu; Signature/Anomaly phân theo phương pháp phân tích dữ liệu.',
+        slidePage: 'tr. 54',
+      },
+      {
+        trap: 'Chọn sai 3 khóa trong email bảo mật toàn diện hoặc tưởng SSL chỉ chạy cho Web / bắt buộc chứng thực client',
+        howToThink: '3 khóa Alice dùng = K_A-, K_S, K_B+. SSL chạy trên TCP cho cả ứng dụng không phải Web (IMAP); chứng thực client là tùy chọn.',
+        slidePage: 'tr. 59–62',
+      },
+      {
+        trap: 'Nhầm số hiệu AH (51) vs ESP (50), phạm vi mã hóa ESP và chiều của SA trong IPsec',
+        howToThink: 'AH = 51 (không mã hóa); ESP = 50 (ESP header chỉ chứng thực, không mã hóa; mã hóa gồm TCP/UDP + ESP trailer). SA chỉ 1 chiều duy nhất.',
+        slidePage: 'tr. 63–65',
+      },
+      {
+        trap: 'Nghĩ IV 24-bit trong WEP được mã hóa kín hoặc đảo ngược EAPoL với RADIUS/UDP',
+        howToThink: 'IV 24-bit gửi dạng rõ nên dễ thấy lúc lặp để XOR lộ dòng khóa. EAP: STA↔AP = EAPoL/802.11; AP↔AS = RADIUS/UDP-IP. Khóa 802.11i: MK → PMK → TK.',
+        slidePage: 'tr. 68–73',
+      },
+    ],
   },
   {
     id: 'slide-6',

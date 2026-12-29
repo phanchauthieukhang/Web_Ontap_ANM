@@ -14,12 +14,35 @@ export interface SlideDiagramRef {
   caption: string;
 }
 
+export interface SlideSubBlockItem {
+  label?: string;
+  text: string;
+  subItems?: string[];
+  tone?: 'default' | 'emerald' | 'sky' | 'rose' | 'amber';
+}
+
+export interface SlideSubBlock {
+  title: string;
+  badge?: string;
+  intro?: string;
+  ordered?: boolean;
+  items?: SlideSubBlockItem[];
+}
+
+export interface SlideTwoLayerNote {
+  title: string;
+  slideSays: string;
+  standardTruth: string;
+}
+
 export interface SlideTheorySection {
   id: string;
   title: string;
   slidePages: string;
   summary: string;
   bullets?: string[];
+  blocks?: SlideSubBlock[];
+  twoLayerNotes?: SlideTwoLayerNote[];
   diagram?: string;
   diagrams?: SlideDiagramRef[];
   table?: SlideTheoryTable;

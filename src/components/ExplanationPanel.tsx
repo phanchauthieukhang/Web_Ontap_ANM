@@ -1,6 +1,7 @@
 import React, { useRef } from 'react';
 import { Question } from '../types/quiz';
 import { CryptoInteractiveLab } from './CryptoInteractiveLab';
+import { MathText } from './MathText';
 import { CheckCircle2, XCircle, AlertTriangle, Lightbulb, BookMarked, ArrowRight } from 'lucide-react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
@@ -71,7 +72,7 @@ export const ExplanationPanel: React.FC<ExplanationPanelProps> = ({
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Đáp án chuẩn của đề:{' '}
               <span className="font-semibold text-slate-900 dark:text-white font-mono">
-                {correctOption?.text}
+                {correctOption?.text && <MathText text={correctOption.text} />}
               </span>
             </p>
           </div>
@@ -95,7 +96,7 @@ export const ExplanationPanel: React.FC<ExplanationPanelProps> = ({
             Căn cứ giải thích chi tiết:
           </div>
           <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-            {question.explanation.correctRationale}
+            <MathText text={question.explanation.correctRationale} />
           </p>
         </div>
 
@@ -106,7 +107,7 @@ export const ExplanationPanel: React.FC<ExplanationPanelProps> = ({
             Điểm cốt lõi cần nhớ:
           </div>
           <p className="text-xs sm:text-sm font-semibold text-emerald-950 dark:text-emerald-200">
-            {question.explanation.keyTakeaway}
+            <MathText text={question.explanation.keyTakeaway} />
           </p>
         </div>
 
@@ -118,7 +119,7 @@ export const ExplanationPanel: React.FC<ExplanationPanelProps> = ({
               Lưu ý học thuật & Cảnh báo bẫy thi cử:
             </div>
             <p className="text-xs sm:text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
-              {question.academicNote}
+              <MathText text={question.academicNote} />
             </p>
           </div>
         )}
