@@ -3716,6 +3716,584 @@ const WifiWep80211iDiagram: React.FC = () => (
   </svg>
 );
 
+const CryptosystemModelDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 280"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Mô hình truyền tin mật mã bộ 5 (P, C, K, E, D) và Nguyên lý Kerckhoffs"
+  >
+    <ArrowDefs prefix="b6a" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="260"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      MÔ HÌNH TRUYỀN TIN MẬT MÃ (P, C, K, E, D) &amp; NGUYÊN LÝ KERCKHOFFS (TR. 26–27, 40–41)
+    </text>
+
+    {/* Keys top */}
+    <rect x="166" y="52" width="110" height="30" rx="8" className="fill-amber-100 stroke-amber-500 dark:fill-amber-950/70 dark:stroke-amber-400" strokeWidth="1.3" />
+    <text x="221" y="71" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.5px] font-bold">Khóa K₁ ∈ K</text>
+    <line x1="221" y1="82" x2="221" y2="105" stroke="#f59e0b" strokeWidth="1.8" markerEnd="url(#b6a-arrow-amber)" />
+
+    <rect x="584" y="52" width="110" height="30" rx="8" className="fill-amber-100 stroke-amber-500 dark:fill-amber-950/70 dark:stroke-amber-400" strokeWidth="1.3" />
+    <text x="639" y="71" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.5px] font-bold">Khóa K₂ ∈ K</text>
+    <line x1="639" y1="82" x2="639" y2="105" stroke="#f59e0b" strokeWidth="1.8" markerEnd="url(#b6a-arrow-amber)" />
+
+    {/* Main flow */}
+    <rect x="30" y="108" width="96" height="52" rx="10" className="fill-sky-100 stroke-sky-500 dark:fill-sky-950/60 dark:stroke-sky-400" strokeWidth="1.5" />
+    <text x="78" y="131" textAnchor="middle" className="fill-sky-900 dark:fill-sky-100 text-[11px] font-bold">Người gửi</text>
+    <text x="78" y="147" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9.5px]">(Sender)</text>
+
+    <line x1="126" y1="134" x2="156" y2="134" stroke="#0ea5e9" strokeWidth="1.9" markerEnd="url(#b6a-arrow-sky)" />
+    <text x="141" y="125" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[9.5px] font-bold">x ∈ P</text>
+
+    <rect x="159" y="108" width="124" height="52" rx="10" className="fill-white stroke-emerald-500 dark:fill-slate-800 dark:stroke-emerald-400" strokeWidth="1.6" />
+    <text x="221" y="131" textAnchor="middle" className="fill-emerald-800 dark:fill-emerald-200 text-[11px] font-bold">Mã hóa (E)</text>
+    <text x="221" y="148" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9.5px]">y = e_K₁(x)</text>
+
+    <line x1="283" y1="134" x2="328" y2="134" stroke="#10b981" strokeWidth="1.9" markerEnd="url(#b6a-arrow-emerald)" />
+    <text x="305" y="125" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[9.5px] font-bold">y ∈ C</text>
+
+    <rect x="331" y="104" width="198" height="60" rx="10" className="fill-rose-50 stroke-rose-400 dark:fill-rose-950/40 dark:stroke-rose-500" strokeDasharray="6 3" strokeWidth="1.5" />
+    <text x="430" y="130" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[10.8px] font-bold">Kênh truyền không an toàn</text>
+    <text x="430" y="147" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[9.5px]">(Insecured Channel)</text>
+
+    <line x1="529" y1="134" x2="574" y2="134" stroke="#10b981" strokeWidth="1.9" markerEnd="url(#b6a-arrow-emerald)" />
+    <text x="551" y="125" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[9.5px] font-bold">y ∈ C</text>
+
+    <rect x="577" y="108" width="124" height="52" rx="10" className="fill-white stroke-emerald-500 dark:fill-slate-800 dark:stroke-emerald-400" strokeWidth="1.6" />
+    <text x="639" y="131" textAnchor="middle" className="fill-emerald-800 dark:fill-emerald-200 text-[11px] font-bold">Giải mã (D)</text>
+    <text x="639" y="148" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9.5px]">x = d_K₂(y)</text>
+
+    <line x1="701" y1="134" x2="731" y2="134" stroke="#0ea5e9" strokeWidth="1.9" markerEnd="url(#b6a-arrow-sky)" />
+    <text x="716" y="125" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[9.5px] font-bold">x</text>
+
+    <rect x="734" y="108" width="96" height="52" rx="10" className="fill-sky-100 stroke-sky-500 dark:fill-sky-950/60 dark:stroke-sky-400" strokeWidth="1.5" />
+    <text x="782" y="131" textAnchor="middle" className="fill-sky-900 dark:fill-sky-100 text-[11px] font-bold">Người nhận</text>
+    <text x="782" y="147" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9.5px]">(Receiver)</text>
+
+    {/* Enemy below channel */}
+    <line x1="430" y1="194" x2="430" y2="167" stroke="#f43f5e" strokeWidth="1.9" markerEnd="url(#b6a-arrow-rose)" />
+    <rect x="336" y="196" width="188" height="28" rx="8" className="fill-rose-600 dark:fill-rose-700" />
+    <text x="430" y="214" textAnchor="middle" className="fill-white text-[10px] font-bold">Enemy / Eve (Nghe trộm, COA/KPA/CPA)</text>
+
+    {/* Bottom Kerckhoffs + condition bar */}
+    <rect x="34" y="232" width="792" height="28" rx="8" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/50 dark:stroke-amber-600" strokeWidth="1.2" />
+    <text x="430" y="250" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[9.8px] font-semibold">
+      Điều kiện khôi phục: d_K(e_K(x)) = x ∀x ∈ P (e_K phải đơn ánh)  •  Kerckhoffs: Công khai thuật toán E, D — chỉ giữ bí mật KHÓA K
+    </text>
+  </svg>
+);
+
+const CryptoPrimitivesDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 300"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Đối chiếu 3 phương pháp mật mã: Đối xứng, Bất đối xứng và Hàm băm một chiều"
+  >
+    <ArrowDefs prefix="b6b" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="280"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      3 PHƯƠNG PHÁP MẬT MÃ CỐT LÕI &amp; QUY TRÌNH CHỮ KÝ SỐ (TR. 28–35)
+    </text>
+
+    {/* Column 1: Symmetric */}
+    <rect x="28" y="50" width="256" height="224" rx="12" className="fill-sky-50/85 stroke-sky-400 dark:fill-sky-950/30 dark:stroke-sky-500/70" strokeWidth="1.5" />
+    <text x="156" y="72" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[11px] font-bold">1. Đối xứng (1 khóa bí mật)</text>
+    <rect x="52" y="88" width="208" height="32" rx="8" className="fill-white stroke-sky-300 dark:fill-slate-800 dark:stroke-sky-600" strokeWidth="1.2" />
+    <text x="156" y="108" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[10px] font-semibold">Bản rõ x → Mã hóa (K)</text>
+    <line x1="156" y1="120" x2="156" y2="140" stroke="#0ea5e9" strokeWidth="1.7" markerEnd="url(#b6b-arrow-sky)" />
+    <rect x="52" y="142" width="208" height="30" rx="8" className="fill-sky-100 stroke-sky-400 dark:fill-sky-900/50 dark:stroke-sky-500" strokeWidth="1.2" />
+    <text x="156" y="161" textAnchor="middle" className="fill-sky-900 dark:fill-sky-100 text-[10px] font-bold">Bản mã y</text>
+    <line x1="156" y1="172" x2="156" y2="192" stroke="#0ea5e9" strokeWidth="1.7" markerEnd="url(#b6b-arrow-sky)" />
+    <rect x="52" y="194" width="208" height="32" rx="8" className="fill-white stroke-sky-300 dark:fill-slate-800 dark:stroke-sky-600" strokeWidth="1.2" />
+    <text x="156" y="214" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[10px] font-semibold">Giải mã (cùng K) → Bản rõ x</text>
+    <text x="156" y="248" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9.5px] font-medium">DES • 3DES • AES • RC4 • IDEA</text>
+    <text x="156" y="263" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[9px] font-semibold">Nhanh • Khó phân phối khóa bí mật</text>
+
+    {/* Column 2: Asymmetric */}
+    <rect x="302" y="50" width="256" height="224" rx="12" className="fill-emerald-50/85 stroke-emerald-400 dark:fill-emerald-950/30 dark:stroke-emerald-500/70" strokeWidth="1.5" />
+    <text x="430" y="72" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[11px] font-bold">2. Bất đối xứng (Cặp Public / Private)</text>
+    <rect x="318" y="88" width="224" height="72" rx="8" className="fill-white stroke-emerald-300 dark:fill-slate-800 dark:stroke-emerald-600" strokeWidth="1.2" />
+    <text x="430" y="106" textAnchor="middle" className="fill-emerald-800 dark:fill-emerald-200 text-[10px] font-bold">Nhánh A: Mã hóa bảo mật</text>
+    <text x="430" y="124" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">Mã: Public Key người NHẬN</text>
+    <text x="430" y="140" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">Giải: Private Key người NHẬN</text>
+    <text x="430" y="154" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.8px]">(RSA • chỉ người nhận mở được)</text>
+
+    <rect x="318" y="168" width="224" height="72" rx="8" className="fill-white stroke-amber-400 dark:fill-slate-800 dark:stroke-amber-500" strokeWidth="1.2" />
+    <text x="430" y="186" textAnchor="middle" className="fill-amber-800 dark:fill-amber-200 text-[10px] font-bold">Nhánh B: Tạo Chữ ký số (tr. 35)</text>
+    <text x="430" y="203" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">Băm m (SHA/MD5) → digest</text>
+    <text x="430" y="218" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">Ký: Private Key người GỬI</text>
+    <text x="430" y="233" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.8px]">Kiểm: Public Key người GỬI</text>
+    <text x="430" y="263" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[9px] font-semibold">Lưu ý: Diffie-Hellman là trao đổi khóa</text>
+
+    {/* Column 3: Hash */}
+    <rect x="576" y="50" width="256" height="224" rx="12" className="fill-rose-50/85 stroke-rose-400 dark:fill-rose-950/30 dark:stroke-rose-500/70" strokeWidth="1.5" />
+    <text x="704" y="72" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[11px] font-bold">3. Hàm băm một chiều (Không khóa)</text>
+    <rect x="600" y="92" width="208" height="36" rx="8" className="fill-white stroke-rose-300 dark:fill-slate-800 dark:stroke-rose-600" strokeWidth="1.2" />
+    <text x="704" y="108" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[10px] font-semibold">Thông điệp m</text>
+    <text x="704" y="122" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.8px]">(độ dài bất kỳ)</text>
+    <line x1="704" y1="128" x2="704" y2="152" stroke="#f43f5e" strokeWidth="1.8" markerEnd="url(#b6b-arrow-rose)" />
+    <rect x="600" y="155" width="208" height="36" rx="8" className="fill-rose-100 stroke-rose-400 dark:fill-rose-900/50 dark:stroke-rose-500" strokeWidth="1.2" />
+    <text x="704" y="171" textAnchor="middle" className="fill-rose-900 dark:fill-rose-100 text-[10px] font-bold">Chuỗi băm h = H(m)</text>
+    <text x="704" y="185" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[8.8px]">(độ dài cố định: MD5, SHA)</text>
+    <rect x="598" y="202" width="212" height="32" rx="8" className="fill-rose-600 dark:fill-rose-700" />
+    <text x="704" y="222" textAnchor="middle" className="fill-white text-[9.6px] font-bold">✖ KHÔNG giải ngược được từ h về m</text>
+    <text x="704" y="253" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9px] font-medium">Kiểm tra toàn vẹn &amp; tạo digest ký số</text>
+  </svg>
+);
+
+const ClassicalCiphersMapDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 300"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Sơ đồ tiến hóa 5 hệ mã cổ điển trên Z26: Shift, Affine, Substitution, Vigenère và Hill"
+  >
+    <ArrowDefs prefix="b6c" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="280"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      QUAN HỆ BAO HÀM &amp; TIẾN HÓA 5 HỆ MÃ CỔ ĐIỂN TRÊN Z₂₆ (TR. 51–81)
+    </text>
+
+    {/* Left: Nested single-alphabet family */}
+    <rect x="30" y="52" width="420" height="220" rx="14" className="fill-sky-50/80 stroke-sky-400 dark:fill-sky-950/25 dark:stroke-sky-500/70" strokeWidth="1.5" />
+    <text x="240" y="73" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[10.8px] font-bold">
+      NHÓM ĐƠN BẢNG (1 chữ gốc → 1 chữ mã cố định)
+    </text>
+    <text x="240" y="88" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[9.2px] font-semibold">
+      Điểm yếu chung: Phân tích tần suất (E, T, TH, THE...)
+    </text>
+
+    {/* Substitution outer */}
+    <rect x="48" y="98" width="384" height="158" rx="12" className="fill-white stroke-sky-500 dark:fill-slate-800 dark:stroke-sky-400" strokeWidth="1.4" />
+    <text x="64" y="117" className="fill-slate-900 dark:fill-white text-[10.5px] font-bold">Substitution Cipher</text>
+    <text x="416" y="117" textAnchor="end" className="fill-sky-700 dark:fill-sky-300 text-[9.8px] font-bold">|K| = 26! ≈ 4×10²⁶</text>
+    <text x="64" y="132" className="fill-slate-600 dark:fill-slate-300 text-[9px]">Hoán vị tự do 26 chữ • Chống vét cạn nhưng thua phân tích tần suất</text>
+
+    {/* Affine middle */}
+    <rect x="68" y="142" width="344" height="102" rx="10" className="fill-amber-50/80 stroke-amber-400 dark:fill-amber-950/35 dark:stroke-amber-500" strokeWidth="1.4" />
+    <text x="82" y="160" className="fill-amber-900 dark:fill-amber-200 text-[10.2px] font-bold">Affine Cipher: (ax + b) mod 26</text>
+    <text x="398" y="160" textAnchor="end" className="fill-amber-800 dark:fill-amber-300 text-[9.6px] font-bold">|K| = 26×12 = 312</text>
+    <text x="82" y="174" className="fill-slate-600 dark:fill-slate-300 text-[8.9px]">Bắt buộc gcd(a, 26) = 1 để song ánh &amp; tồn tại a⁻¹</text>
+
+    {/* Shift inner */}
+    <rect x="88" y="184" width="304" height="48" rx="8" className="fill-rose-50 stroke-rose-400 dark:fill-rose-950/50 dark:stroke-rose-500" strokeWidth="1.4" />
+    <text x="102" y="203" className="fill-rose-900 dark:fill-rose-200 text-[10px] font-bold">Shift / Caesar (k=3, a=1): (x+k) mod 26</text>
+    <text x="378" y="203" textAnchor="end" className="fill-rose-700 dark:fill-rose-300 text-[9.5px] font-bold">|K| = 26</text>
+    <text x="102" y="220" className="fill-slate-600 dark:fill-slate-300 text-[8.9px]">Vét cạn trung bình ~13 lần thử (vd ATTACK → RKKRTB)</text>
+
+    {/* Arrows to polyalphabetic / block */}
+    <path d="M 450 138 L 490 138 L 490 108 L 512 108" fill="none" stroke="#10b981" strokeWidth="2" markerEnd="url(#b6c-arrow-emerald)" />
+    <path d="M 450 198 L 490 198 L 490 220 L 512 220" fill="none" stroke="#a855f7" strokeWidth="2" markerEnd="url(#b6c-arrow-purple)" />
+
+    {/* Right top: Vigenère */}
+    <rect x="515" y="54" width="315" height="106" rx="12" className="fill-emerald-50/85 stroke-emerald-500 dark:fill-emerald-950/35 dark:stroke-emerald-400" strokeWidth="1.6" />
+    <text x="532" y="76" className="fill-emerald-900 dark:fill-emerald-200 text-[11px] font-bold">Vigenère (Đa bảng — chu kỳ m)</text>
+    <text x="532" y="95" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">• Chạy luân phiên m mã Shift theo từ khóa</text>
+    <text x="532" y="111" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">• |K| = 26ᵐ (vd m=5 → 1,1×10⁷ • HELLO+KEY → RIJVS)</text>
+    <text x="532" y="128" className="fill-emerald-800 dark:fill-emerald-300 text-[9.2px] font-semibold">✓ Làm phẳng tần suất ký tự đơn</text>
+    <text x="532" y="145" className="fill-rose-700 dark:fill-rose-300 text-[9.2px] font-semibold">✗ Lộ chu kỳ m ⇒ tách thành m bài toán Shift</text>
+
+    {/* Right bottom: Hill */}
+    <rect x="515" y="172" width="315" height="100" rx="12" className="fill-purple-50/85 stroke-purple-500 dark:fill-purple-950/35 dark:stroke-purple-400" strokeWidth="1.6" />
+    <text x="532" y="194" className="fill-purple-900 dark:fill-purple-200 text-[11px] font-bold">Hill (Khối tuyến tính m×m — 1929)</text>
+    <text x="532" y="213" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">• Trộn khối m chữ qua ma trận K (gcd(det(K), 26)=1)</text>
+    <text x="532" y="229" className="fill-slate-700 dark:fill-slate-200 text-[9.4px]">• Vd: HELP → DPLE (đổi 1 chữ đổi cả cặp)</text>
+    <text x="532" y="246" className="fill-emerald-800 dark:fill-emerald-300 text-[9.2px] font-semibold">✓ Giấu tần suất đơn (chống COA tốt)</text>
+    <text x="532" y="262" className="fill-rose-700 dark:fill-rose-300 text-[9.2px] font-semibold">✗ Tuyến tính ⇒ lộ m cặp KPA là giải sạch K</text>
+  </svg>
+);
+
+const StreamOtpShannonDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 280"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Luồng XOR của Mã dòng và One-Time Pad kèm 2 nguyên lý Shannon Confusion và Diffusion"
+  >
+    <ArrowDefs prefix="b6d" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="260"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      MÃ DÒNG / ONE-TIME PAD (XOR) &amp; 2 NGUYÊN LÝ SHANNON (TR. 82–93)
+    </text>
+
+    {/* Left panel: Stream/OTP */}
+    <rect x="28" y="48" width="496" height="206" rx="12" className="fill-white/90 stroke-sky-400 dark:fill-slate-800/70 dark:stroke-sky-500" strokeWidth="1.5" />
+    <text x="276" y="69" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[11px] font-bold">
+      Mã dòng nhị phân &amp; One-Time Pad (tr. 83–89)
+    </text>
+
+    <rect x="44" y="88" width="118" height="44" rx="8" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/60 dark:stroke-sky-500" strokeWidth="1.2" />
+    <text x="103" y="106" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[10px] font-bold">Bản rõ &apos;A&apos;</text>
+    <text x="103" y="122" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[9.5px] font-mono">1000001</text>
+
+    <line x1="162" y1="110" x2="188" y2="110" stroke="#0ea5e9" strokeWidth="1.8" markerEnd="url(#b6d-arrow-sky)" />
+    <circle cx="206" cy="110" r="16" className="fill-amber-100 stroke-amber-500 dark:fill-amber-950 dark:stroke-amber-400" strokeWidth="1.6" />
+    <text x="206" y="115" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[13px] font-bold">⊕</text>
+
+    <line x1="206" y1="158" x2="206" y2="128" stroke="#f59e0b" strokeWidth="1.7" markerEnd="url(#b6d-arrow-amber)" />
+
+    <line x1="222" y1="110" x2="248" y2="110" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b6d-arrow-emerald)" />
+    <rect x="251" y="88" width="112" height="44" rx="8" className="fill-emerald-50 stroke-emerald-400 dark:fill-emerald-950/60 dark:stroke-emerald-500" strokeWidth="1.2" />
+    <text x="307" y="106" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[10px] font-bold">Bản mã &apos;l&apos;</text>
+    <text x="307" y="122" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[9.5px] font-mono">1101100</text>
+
+    <line x1="363" y1="110" x2="389" y2="110" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b6d-arrow-emerald)" />
+    <circle cx="407" cy="110" r="16" className="fill-amber-100 stroke-amber-500 dark:fill-amber-950 dark:stroke-amber-400" strokeWidth="1.6" />
+    <text x="407" y="115" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[13px] font-bold">⊕</text>
+    <line x1="407" y1="158" x2="407" y2="128" stroke="#f59e0b" strokeWidth="1.7" markerEnd="url(#b6d-arrow-amber)" />
+
+    <line x1="423" y1="110" x2="444" y2="110" stroke="#0ea5e9" strokeWidth="1.8" markerEnd="url(#b6d-arrow-sky)" />
+    <rect x="447" y="88" width="64" height="44" rx="8" className="fill-sky-100 stroke-sky-500 dark:fill-sky-950/70 dark:stroke-sky-400" strokeWidth="1.2" />
+    <text x="479" y="106" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[10px] font-bold">&apos;A&apos;</text>
+    <text x="479" y="122" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[8.5px] font-mono">1000001</text>
+
+    {/* Keystream box */}
+    <rect x="148" y="160" width="316" height="28" rx="7" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/60 dark:stroke-amber-500" strokeWidth="1.2" />
+    <text x="306" y="178" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[9.6px] font-bold font-mono">
+      Dòng khóa z_i = 0101101 (cùng 1 khóa → XOR 2 lần tự hủy)
+    </text>
+
+    {/* 3 OTP gold badges */}
+    <rect x="44" y="200" width="146" height="38" rx="8" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/60 dark:stroke-emerald-500" strokeWidth="1.2" />
+    <text x="117" y="216" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.3px] font-bold">1. |K| = |P| = |C|</text>
+    <text x="117" y="230" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[8.5px]">Dài đúng bằng văn bản</text>
+
+    <rect x="203" y="200" width="146" height="38" rx="8" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/60 dark:stroke-emerald-500" strokeWidth="1.2" />
+    <text x="276" y="216" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.3px] font-bold">2. Dùng đúng 1 lần</text>
+    <text x="276" y="230" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[8.5px]">Cấm lặp lại cho tin khác</text>
+
+    <rect x="362" y="200" width="146" height="38" rx="8" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/60 dark:stroke-emerald-500" strokeWidth="1.2" />
+    <text x="435" y="216" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.3px] font-bold">3. Ngẫu nhiên thực</text>
+    <text x="435" y="230" textAnchor="middle" className="fill-slate-700 dark:fill-slate-300 text-[8.5px]">TRNG (không dùng PRNG)</text>
+
+    {/* Right panel: Shannon */}
+    <rect x="542" y="48" width="290" height="206" rx="12" className="fill-white/90 stroke-purple-400 dark:fill-slate-800/70 dark:stroke-purple-500" strokeWidth="1.5" />
+    <text x="687" y="69" textAnchor="middle" className="fill-purple-900 dark:fill-purple-200 text-[11px] font-bold">
+      Nguyên lý Shannon (tr. 90–92)
+    </text>
+
+    <rect x="560" y="84" width="254" height="72" rx="10" className="fill-rose-50 stroke-rose-400 dark:fill-rose-950/45 dark:stroke-rose-500" strokeWidth="1.3" />
+    <text x="687" y="104" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[10.5px] font-bold">Confusion (&quot;lộn xộn&quot;) → THAY THẾ</text>
+    <text x="687" y="122" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.2px]">Che giấu quan hệ giữa bản mã và khóa</text>
+    <text x="687" y="139" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[9px] font-semibold">Vd: Caesar, bảng thay thế, hộp S-box DES</text>
+
+    <rect x="560" y="168" width="254" height="72" rx="10" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/45 dark:stroke-sky-500" strokeWidth="1.3" />
+    <text x="687" y="188" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[10.5px] font-bold">Diffusion (&quot;rườm rà&quot;) → HOÁN VỊ</text>
+    <text x="687" y="206" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.2px]">Lan tỏa ảnh hưởng bản rõ ra khắp bản mã</text>
+    <text x="687" y="223" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[9px] font-semibold">Vd: đổi chỗ bit, bảng IP &amp; P trong DES</text>
+  </svg>
+);
+
+const DesFeistelOverviewDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 270"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Kiến trúc 3 giai đoạn và 16 vòng Feistel của chuẩn mã dữ liệu DES"
+  >
+    <ArrowDefs prefix="b6e" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="250"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      KIẾN TRÚC 3 GIAI ĐOẠN &amp; 16 VÒNG XÀO CHÉO FEISTEL CỦA DES (TR. 96–102, 118)
+    </text>
+
+    {/* Stage boxes left to right */}
+    <rect x="28" y="88" width="90" height="58" rx="10" className="fill-sky-100 stroke-sky-500 dark:fill-sky-950/60 dark:stroke-sky-400" strokeWidth="1.5" />
+    <text x="73" y="113" textAnchor="middle" className="fill-sky-900 dark:fill-sky-100 text-[10.5px] font-bold">Bản rõ</text>
+    <text x="73" y="130" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9.5px] font-mono">64 bit</text>
+
+    <line x1="118" y1="117" x2="138" y2="117" stroke="#0ea5e9" strokeWidth="1.8" markerEnd="url(#b6e-arrow-sky)" />
+
+    <rect x="141" y="80" width="92" height="74" rx="10" className="fill-white stroke-slate-400 dark:fill-slate-800 dark:stroke-slate-500" strokeWidth="1.4" />
+    <text x="187" y="102" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[10.5px] font-bold">Bước 1: IP</text>
+    <text x="187" y="119" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.8px]">Đổi chỗ cố định</text>
+    <text x="187" y="133" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.8px]">(bit 58 → vị trí 1)</text>
+    <text x="187" y="147" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.3px]">không khóa</text>
+
+    <line x1="233" y1="117" x2="253" y2="117" stroke="#0ea5e9" strokeWidth="1.8" markerEnd="url(#b6e-arrow-sky)" />
+
+    {/* Split */}
+    <rect x="256" y="76" width="68" height="36" rx="7" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/60 dark:stroke-sky-500" strokeWidth="1.3" />
+    <text x="290" y="99" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[9.8px] font-bold">L₀ (32b)</text>
+    <rect x="256" y="122" width="68" height="36" rx="7" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/60 dark:stroke-amber-500" strokeWidth="1.3" />
+    <text x="290" y="145" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[9.8px] font-bold">R₀ (32b)</text>
+
+    <line x1="324" y1="94" x2="346" y2="94" stroke="#0ea5e9" strokeWidth="1.6" markerEnd="url(#b6e-arrow-sky)" />
+    <line x1="324" y1="140" x2="346" y2="140" stroke="#f59e0b" strokeWidth="1.6" markerEnd="url(#b6e-arrow-amber)" />
+
+    {/* 16 Feistel rounds */}
+    <rect x="349" y="64" width="210" height="106" rx="12" className="fill-emerald-50/90 stroke-emerald-500 dark:fill-emerald-950/40 dark:stroke-emerald-400" strokeWidth="1.8" />
+    <text x="454" y="86" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10.8px] font-bold">Bước 2: 16 vòng Feistel</text>
+    <rect x="363" y="96" width="182" height="30" rx="7" className="fill-white stroke-emerald-300 dark:fill-slate-800 dark:stroke-emerald-600" strokeWidth="1.1" />
+    <text x="454" y="115" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.5px] font-mono">Lᵢ = Rᵢ₋₁</text>
+    <rect x="363" y="132" width="182" height="30" rx="7" className="fill-white stroke-emerald-300 dark:fill-slate-800 dark:stroke-emerald-600" strokeWidth="1.1" />
+    <text x="454" y="151" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.5px] font-mono">Rᵢ = Lᵢ₋₁ ⊕ f(Rᵢ₋₁, Kᵢ)</text>
+
+    <line x1="559" y1="117" x2="579" y2="117" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b6e-arrow-emerald)" />
+
+    {/* Swap R16 L16 */}
+    <rect x="582" y="82" width="76" height="70" rx="10" className="fill-rose-50 stroke-rose-400 dark:fill-rose-950/45 dark:stroke-rose-500" strokeWidth="1.4" />
+    <text x="620" y="106" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[10px] font-bold">Tráo cuối</text>
+    <text x="620" y="124" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[9.8px] font-bold font-mono">R₁₆ L₁₆</text>
+    <text x="620" y="140" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.4px]">(đổi chỗ 2 nửa)</text>
+
+    <line x1="658" y1="117" x2="678" y2="117" stroke="#f43f5e" strokeWidth="1.8" markerEnd="url(#b6e-arrow-rose)" />
+
+    <rect x="681" y="88" width="60" height="58" rx="10" className="fill-white stroke-slate-400 dark:fill-slate-800 dark:stroke-slate-500" strokeWidth="1.4" />
+    <text x="711" y="114" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[10.8px] font-bold">IP⁻¹</text>
+    <text x="711" y="130" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.4px]">ngược IP</text>
+
+    <line x1="741" y1="117" x2="758" y2="117" stroke="#0ea5e9" strokeWidth="1.8" markerEnd="url(#b6e-arrow-sky)" />
+
+    <rect x="761" y="88" width="72" height="58" rx="10" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/70 dark:stroke-emerald-400" strokeWidth="1.5" />
+    <text x="797" y="113" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-100 text-[10.5px] font-bold">Bản mã</text>
+    <text x="797" y="130" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[9.5px] font-mono">64 bit</text>
+
+    {/* Bottom decrypt reversal banner */}
+    <rect x="34" y="192" width="792" height="48" rx="10" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/45 dark:stroke-amber-600" strokeWidth="1.3" />
+    <text x="430" y="212" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.3px] font-bold">
+      Ưu điểm Feistel khi Giải mã (tr. 118): KHÔNG cần làm mạch ngược cho hàm f hay S-box!
+    </text>
+    <text x="430" y="229" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.5px]">
+      Mã hóa: nạp khóa K₁ → K₂ → ... → K₁₆   •   Giải mã: chạy đúng y hệt bộ máy đó, chỉ nạp ngược K₁₆ → K₁₅ → ... → K₁ (K₁₇₋ᵢ)
+    </text>
+  </svg>
+);
+
+const DesFAndKeyScheduleDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 318"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Chi tiết 4 bước hàm f với hộp S-box và lịch sinh 16 khóa vòng PC-1/PC-2 của DES"
+  >
+    <ArrowDefs prefix="b6f" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="298"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      BÊN TRONG HÀM f(Rᵢ₋₁, Kᵢ) &amp; LỊCH SINH 16 KHÓA VÒNG DES (TR. 103–117)
+    </text>
+
+    {/* Left: f function */}
+    <rect x="28" y="48" width="510" height="244" rx="12" className="fill-white/90 stroke-emerald-400 dark:fill-slate-800/70 dark:stroke-emerald-500" strokeWidth="1.5" />
+    <text x="283" y="70" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[11px] font-bold">
+      4 công đoạn hàm f (vào 32b + khóa 48b → ra 32b)
+    </text>
+
+    {[
+      { x: 42, t: '1. Mở rộng E', s: '32 → 48 bit', c: 'fill-sky-50 stroke-sky-400 dark:fill-sky-950/50 dark:stroke-sky-500' },
+      { x: 166, t: '2. XOR Kᵢ', s: 'chia 8 mẩu 6b', c: 'fill-amber-50 stroke-amber-400 dark:fill-amber-950/50 dark:stroke-amber-500' },
+      { x: 290, t: '3. 8 S-box', s: '6 → 4 bit (phi tuyến)', c: 'fill-rose-50 stroke-rose-400 dark:fill-rose-950/50 dark:stroke-rose-500' },
+      { x: 414, t: '4. Hoán vị P', s: '32 → 32 bit', c: 'fill-purple-50 stroke-purple-400 dark:fill-purple-950/50 dark:stroke-purple-500' },
+    ].map((b, i) => (
+      <g key={b.t}>
+        <rect x={b.x} y="88" width="108" height="58" rx="9" className={b.c} strokeWidth="1.4" />
+        <text x={b.x + 54} y="112" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[10px] font-bold">{b.t}</text>
+        <text x={b.x + 54} y="130" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.8px]">{b.s}</text>
+        {i < 3 && <line x1={b.x + 108} y1="117" x2={b.x + 122} y2="117" stroke="#10b981" strokeWidth="1.7" markerEnd="url(#b6f-arrow-emerald)" />}
+      </g>
+    ))}
+
+    {/* S-box example box */}
+    <rect x="42" y="166" width="480" height="112" rx="10" className="fill-rose-50/80 stroke-rose-300 dark:fill-rose-950/35 dark:stroke-rose-500/70" strokeWidth="1.3" />
+    <text x="282" y="186" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[10.2px] font-bold">
+      Ví dụ tra bảng S₁ (4 hàng × 16 cột) với mẩu 6 bit B₁ = 011000 (tr. 112)
+    </text>
+
+    {/* 6 bit visual */}
+    {[
+      { x: 112, bit: '0', role: 'b₁', outer: true },
+      { x: 158, bit: '1', role: 'b₂', outer: false },
+      { x: 204, bit: '1', role: 'b₃', outer: false },
+      { x: 250, bit: '0', role: 'b₄', outer: false },
+      { x: 296, bit: '0', role: 'b₅', outer: false },
+      { x: 342, bit: '0', role: 'b₆', outer: true },
+    ].map((cell) => (
+      <g key={cell.role}>
+        <rect
+          x={cell.x}
+          y="198"
+          width="40"
+          height="32"
+          rx="6"
+          className={
+            cell.outer
+              ? 'fill-rose-600 stroke-rose-700 dark:fill-rose-600 dark:stroke-rose-400'
+              : 'fill-sky-100 stroke-sky-500 dark:fill-sky-900/70 dark:stroke-sky-400'
+          }
+          strokeWidth="1.3"
+        />
+        <text x={cell.x + 20} y="219" textAnchor="middle" className={cell.outer ? 'fill-white text-[13px] font-bold font-mono' : 'fill-sky-900 dark:fill-sky-100 text-[13px] font-bold font-mono'}>
+          {cell.bit}
+        </text>
+        <text x={cell.x + 20} y="242" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.5px] font-mono">{cell.role}</text>
+      </g>
+    ))}
+
+    <text x="410" y="211" className="fill-rose-800 dark:fill-rose-200 text-[9.5px] font-bold">→ S₁(0, 12)</text>
+    <text x="410" y="227" className="fill-emerald-700 dark:fill-emerald-300 text-[10px] font-bold font-mono">= 5 = 0101₂</text>
+
+    <text x="282" y="264" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.3px]">
+      2 bit ngoài (b₁b₆) = 00₂ ⇒ <tspan className="font-bold">Hàng 0</tspan>   •   4 bit giữa (b₂b₃b₄b₅) = 1100₂ ⇒ <tspan className="font-bold">Cột 12</tspan>   (Confusion phi tuyến duy nhất!)
+    </text>
+
+    {/* Right: Key Schedule */}
+    <rect x="556" y="48" width="276" height="244" rx="12" className="fill-white/90 stroke-amber-400 dark:fill-slate-800/70 dark:stroke-amber-500" strokeWidth="1.5" />
+    <text x="694" y="70" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[11px] font-bold">
+      Lịch sinh 16 khóa con (tr. 114–117)
+    </text>
+
+    <rect x="594" y="84" width="200" height="32" rx="8" className="fill-amber-100 stroke-amber-500 dark:fill-amber-950/70 dark:stroke-amber-400" strokeWidth="1.3" />
+    <text x="694" y="104" textAnchor="middle" className="fill-amber-900 dark:fill-amber-100 text-[10px] font-bold">Khóa gốc K (64 bit)</text>
+    <line x1="694" y1="116" x2="694" y2="132" stroke="#f59e0b" strokeWidth="1.7" markerEnd="url(#b6f-arrow-amber)" />
+
+    <rect x="576" y="135" width="236" height="34" rx="8" className="fill-slate-50 stroke-slate-400 dark:fill-slate-800 dark:stroke-slate-500" strokeWidth="1.2" />
+    <text x="694" y="150" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.6px] font-bold">PC-1: Bỏ 8 bit parity (8,16,…,64)</text>
+    <text x="694" y="163" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.8px]">Còn 56 bit → C₀ (28b) | D₀ (28b)</text>
+    <line x1="694" y1="169" x2="694" y2="185" stroke="#f59e0b" strokeWidth="1.7" markerEnd="url(#b6f-arrow-amber)" />
+
+    <rect x="576" y="188" width="236" height="32" rx="8" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/50 dark:stroke-sky-500" strokeWidth="1.2" />
+    <text x="694" y="208" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[9.6px] font-bold">Dịch vòng trái LSᵢ (mỗi vòng)</text>
+    <line x1="694" y1="220" x2="694" y2="236" stroke="#f59e0b" strokeWidth="1.7" markerEnd="url(#b6f-arrow-amber)" />
+
+    <rect x="576" y="239" width="236" height="36" rx="8" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/60 dark:stroke-emerald-400" strokeWidth="1.3" />
+    <text x="694" y="255" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-100 text-[9.8px] font-bold">PC-2: Nén chọn 48 bit → Kᵢ</text>
+    <text x="694" y="269" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[8.6px]">Lặp 16 vòng (K₁..K₁₆)</text>
+
+    {/* Arrow K_i to XOR */}
+    <path d="M 576 257 L 548 257 L 548 156 L 220 156 L 220 148" fill="none" stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="5 3" markerEnd="url(#b6f-arrow-amber)" />
+  </svg>
+);
+
+const Des3DesPropertiesDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 286"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Cơ chế Triple-DES E-D-E và 3 đặc điểm nội tại của DES: Tính chất bù, khóa yếu, khóa nửa yếu"
+  >
+    <ArrowDefs prefix="b6g" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="266"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      TRIPLE-DES (E–D–E) &amp; 3 ĐẶC ĐIỂM NỘI TẠI CỦA DES (TR. 119–121)
+    </text>
+
+    {/* Top: Triple-DES E-D-E */}
+    <rect x="28" y="48" width="804" height="108" rx="12" className="fill-white/90 stroke-emerald-400 dark:fill-slate-800/70 dark:stroke-emerald-500" strokeWidth="1.5" />
+    <text x="430" y="68" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10.8px] font-bold">
+      Triple-DES với 2 khóa 56 bit (K₁, K₂): Mã hóa (E) → Giải mã (D) → Mã hóa (E) (tr. 121)
+    </text>
+
+    <rect x="46" y="82" width="110" height="44" rx="8" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/60 dark:stroke-sky-500" strokeWidth="1.2" />
+    <text x="101" y="101" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[10px] font-bold">&quot;PIN 8899&quot;</text>
+    <text x="101" y="117" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.8px]">Bản rõ P</text>
+
+    <line x1="156" y1="104" x2="180" y2="104" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b6g-arrow-emerald)" />
+
+    <rect x="183" y="80" width="132" height="48" rx="9" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/70 dark:stroke-emerald-400" strokeWidth="1.4" />
+    <text x="249" y="101" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-100 text-[10.2px] font-bold">Trạm 1: Mã E(K₁)</text>
+    <text x="249" y="117" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[8.8px]">ra chuỗi rối X₁</text>
+
+    <line x1="315" y1="104" x2="341" y2="104" stroke="#f59e0b" strokeWidth="1.8" markerEnd="url(#b6g-arrow-amber)" />
+
+    <rect x="344" y="80" width="136" height="48" rx="9" className="fill-amber-100 stroke-amber-500 dark:fill-amber-950/70 dark:stroke-amber-400" strokeWidth="1.4" />
+    <text x="412" y="101" textAnchor="middle" className="fill-amber-900 dark:fill-amber-100 text-[10.2px] font-bold">Trạm 2: Giải D(K₂)</text>
+    <text x="412" y="117" textAnchor="middle" className="fill-amber-700 dark:fill-amber-300 text-[8.8px]">K₂≠K₁ ⇒ rối thêm X₂</text>
+
+    <line x1="480" y1="104" x2="506" y2="104" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b6g-arrow-emerald)" />
+
+    <rect x="509" y="80" width="132" height="48" rx="9" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/70 dark:stroke-emerald-400" strokeWidth="1.4" />
+    <text x="575" y="101" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-100 text-[10.2px] font-bold">Trạm 3: Mã E(K₁)</text>
+    <text x="575" y="117" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[8.8px]">khóa lần 3 → C</text>
+
+    <line x1="641" y1="104" x2="665" y2="104" stroke="#0ea5e9" strokeWidth="1.8" markerEnd="url(#b6g-arrow-sky)" />
+
+    <rect x="668" y="82" width="146" height="44" rx="8" className="fill-sky-100 stroke-sky-500 dark:fill-sky-950/70 dark:stroke-sky-400" strokeWidth="1.3" />
+    <text x="741" y="101" textAnchor="middle" className="fill-sky-900 dark:fill-sky-100 text-[9.6px] font-bold">K₁ = K₂ = K</text>
+    <text x="741" y="116" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[8.6px]">⇒ Tương thích ATM DES cũ!</text>
+
+    <text x="430" y="146" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9px]">
+      Lưu ý 2 tầng: tr. 121 mô tả bản 2 khóa (112 bit) • tr. 31 ghi bản 3 khóa (168 bit danh nghĩa, an toàn hiệu dụng ~112 bit).
+    </text>
+
+    {/* Bottom: 3 DES properties cards */}
+    <rect x="28" y="170" width="256" height="90" rx="12" className="fill-rose-50/90 stroke-rose-400 dark:fill-rose-950/35 dark:stroke-rose-500" strokeWidth="1.4" />
+    <text x="156" y="191" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[10.5px] font-bold">1. Tính chất bù (tr. 119)</text>
+    <text x="156" y="210" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.6px] font-mono">E_K(P)=C ⇔ E_K̄(P̄)=C̄</text>
+    <text x="156" y="229" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9px]">Đảo bit 0↔1 giúp hacker (có CPA)</text>
+    <text x="156" y="245" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[9.2px] font-bold">giảm vét cạn 2 lần (2⁵⁶ → 2⁵⁵)</text>
+
+    <rect x="302" y="170" width="256" height="90" rx="12" className="fill-amber-50/90 stroke-amber-400 dark:fill-amber-950/35 dark:stroke-amber-500" strokeWidth="1.4" />
+    <text x="430" y="191" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.5px] font-bold">2. 4 khóa yếu (tr. 120)</text>
+    <text x="430" y="210" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.6px] font-mono">E_K(E_K(P)) = P  (E_K = D_K)</text>
+    <text x="430" y="229" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9px]">16 khóa vòng giống hệt nhau</text>
+    <text x="430" y="245" textAnchor="middle" className="fill-amber-800 dark:fill-amber-300 text-[9.2px] font-bold">Mã 2 lần bằng chính K lại tự giải mã</text>
+
+    <rect x="576" y="170" width="256" height="90" rx="12" className="fill-purple-50/90 stroke-purple-400 dark:fill-purple-950/35 dark:stroke-purple-500" strokeWidth="1.4" />
+    <text x="704" y="191" textAnchor="middle" className="fill-purple-900 dark:fill-purple-200 text-[10.5px] font-bold">3. 6 cặp khóa nửa yếu (tr. 120)</text>
+    <text x="704" y="210" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.6px] font-mono">E_K₁(E_K₂(P)) = P (E_K₁ = D_K₂)</text>
+    <text x="704" y="229" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9px]">Khóa vòng K₁ ngược y hệt K₂ (12 khóa)</text>
+    <text x="704" y="245" textAnchor="middle" className="fill-purple-800 dark:fill-purple-300 text-[9.2px] font-bold">Cho 16 khóa đặc biệt vào danh sách đen</text>
+  </svg>
+);
+
 export const SlideDiagram: React.FC<SlideDiagramProps> = ({ diagramId, caption }) => {
   const renderDiagram = () => {
     switch (diagramId) {
@@ -3789,6 +4367,20 @@ export const SlideDiagram: React.FC<SlideDiagramProps> = ({ diagramId, caption }
         return <IpsecAhEspDiagram />;
       case 'b5-wifi-wep-80211i':
         return <WifiWep80211iDiagram />;
+      case 'b6-cryptosystem-model':
+        return <CryptosystemModelDiagram />;
+      case 'b6-crypto-primitives':
+        return <CryptoPrimitivesDiagram />;
+      case 'b6-classical-ciphers-map':
+        return <ClassicalCiphersMapDiagram />;
+      case 'b6-stream-otp-shannon':
+        return <StreamOtpShannonDiagram />;
+      case 'b6-des-feistel-overview':
+        return <DesFeistelOverviewDiagram />;
+      case 'b6-des-f-and-keyschedule':
+        return <DesFAndKeyScheduleDiagram />;
+      case 'b6-des-3des-properties':
+        return <Des3DesPropertiesDiagram />;
       default:
         return null;
     }

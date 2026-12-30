@@ -212,258 +212,284 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
                   </ul>
                 )}
 
-                {section.blocks && section.blocks.length > 0 && (
-                  <div className="space-y-3.5">
-                    {section.blocks.map((block, bi) => (
-                      <div
-                        key={bi}
-                        className="rounded-2xl border border-slate-200/80 dark:border-white/10 bg-white/75 dark:bg-slate-900/45 p-4 sm:p-4.5 space-y-2.5"
-                      >
-                        <div className="flex flex-wrap items-center justify-between gap-2 pb-1.5 border-b border-slate-200/60 dark:border-white/10">
-                          <h4 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white leading-snug">
-                            <MathText text={block.title} />
-                          </h4>
-                          {block.badge && (
-                            <span className="rounded-md bg-slate-100 dark:bg-white/10 px-2 py-0.5 text-[11px] font-mono font-semibold text-slate-600 dark:text-slate-300 flex-shrink-0">
-                              {block.badge}
-                            </span>
-                          )}
-                        </div>
-
-                        {block.intro && (
-                          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                            <MathText text={block.intro} />
-                          </p>
-                        )}
-
-                        {block.items && block.items.length > 0 && (
-                          <div className="space-y-2">
-                            {block.items.map((item, ii) => {
-                              const tone = item.tone ?? 'default';
-                              const boxCls =
-                                tone === 'rose'
-                                  ? 'rounded-xl bg-rose-50/75 dark:bg-rose-950/25 border border-rose-200/80 dark:border-rose-500/30 px-3.5 py-2.5'
-                                  : tone === 'amber'
-                                    ? 'rounded-xl bg-amber-50/75 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-500/30 px-3.5 py-2.5'
-                                    : tone === 'emerald'
-                                      ? 'rounded-xl bg-emerald-50/75 dark:bg-emerald-950/25 border border-emerald-200/80 dark:border-emerald-500/30 px-3.5 py-2.5'
-                                      : tone === 'sky'
-                                        ? 'rounded-xl bg-sky-50/70 dark:bg-sky-950/25 border border-sky-200/75 dark:border-sky-500/30 px-3.5 py-2.5'
-                                        : 'px-1 py-0.5';
-                              const labelCls =
-                                tone === 'rose'
-                                  ? 'text-rose-800 dark:text-rose-200'
-                                  : tone === 'amber'
-                                    ? 'text-amber-900 dark:text-amber-200'
-                                    : tone === 'emerald'
-                                      ? 'text-emerald-800 dark:text-emerald-200'
-                                      : tone === 'sky'
-                                        ? 'text-sky-900 dark:text-sky-200'
-                                        : 'text-slate-900 dark:text-white';
-
-                              return (
-                                <div key={ii} className={boxCls}>
-                                  <div className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                                    {tone === 'default' &&
-                                      (block.ordered ? (
-                                        <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-emerald-500/15 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 mt-0.5">
-                                          {ii + 1}
-                                        </span>
-                                      ) : (
-                                        <span className="mt-2 h-1.5 w-1.5 rounded-full bg-slate-400 dark:bg-slate-500 flex-shrink-0" />
-                                      ))}
-                                    <div className="flex-1 min-w-0">
-                                      {item.label && (
-                                        <strong className={`font-bold mr-1.5 ${labelCls}`}>
-                                          <MathText text={`${item.label}:`} />
-                                        </strong>
-                                      )}
-                                      <MathText text={item.text} />
-                                    </div>
-                                  </div>
-
-                                  {item.subItems && item.subItems.length > 0 && (
-                                    <ol className="mt-2 ml-1 space-y-1.5 pl-3 border-l-2 border-slate-300/70 dark:border-white/15">
-                                      {item.subItems.map((sub, si) => {
-                                        const subColon = sub.indexOf(':');
-                                        const hasSubLabel =
-                                          subColon > 0 &&
-                                          subColon <= 70 &&
-                                          !sub.slice(0, subColon).toLowerCase().includes('http');
-                                        return (
-                                          <li
-                                            key={si}
-                                            className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"
-                                          >
-                                            <span className="flex h-4 w-4 sm:h-5 sm:w-5 flex-shrink-0 items-center justify-center rounded-full bg-slate-200/80 dark:bg-white/10 text-[10px] font-bold text-slate-700 dark:text-slate-200 mt-0.5">
-                                              {si + 1}
-                                            </span>
-                                            <span className="flex-1 min-w-0">
-                                              {hasSubLabel ? (
-                                                <>
-                                                  <strong className="font-semibold text-slate-900 dark:text-white">
-                                                    <MathText text={sub.slice(0, subColon + 1)} />
-                                                  </strong>
-                                                  <MathText text={sub.slice(subColon + 1)} />
-                                                </>
-                                              ) : (
-                                                <MathText text={sub} />
-                                              )}
-                                            </span>
-                                          </li>
-                                        );
-                                      })}
-                                    </ol>
-                                  )}
-                                </div>
-                              );
-                            })}
-                          </div>
-                        )}
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {section.twoLayerNotes && section.twoLayerNotes.length > 0 && (
-                  <div className="space-y-2.5">
-                    {section.twoLayerNotes.map((note, ni) => (
-                      <div
-                        key={ni}
-                        className="rounded-2xl bg-amber-50/75 dark:bg-amber-950/25 border border-amber-300/70 dark:border-amber-500/35 p-4 space-y-2"
-                      >
-                        <div className="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-900 dark:text-amber-200">
-                          <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400 flex-shrink-0" />
-                          <span>
-                            <MathText text={note.title} />
-                          </span>
-                        </div>
-                        <div className="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                          <div className="flex items-start gap-2">
-                            <span className="inline-flex flex-shrink-0 rounded-md bg-sky-500/15 text-sky-800 dark:text-sky-200 border border-sky-500/25 px-2 py-0.5 text-[10.5px] font-bold mt-0.5">
-                              Slide ghi gì
-                            </span>
-                            <span className="flex-1 min-w-0">
-                              <MathText text={note.slideSays} />
-                            </span>
-                          </div>
-                          <div className="flex items-start gap-2">
-                            <span className="inline-flex flex-shrink-0 rounded-md bg-emerald-500/15 text-emerald-800 dark:text-emerald-200 border border-emerald-500/25 px-2 py-0.5 text-[10.5px] font-bold mt-0.5">
-                              Bản chất chuẩn
-                            </span>
-                            <span className="flex-1 min-w-0">
-                              <MathText text={note.standardTruth} />
-                            </span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {section.diagrams && section.diagrams.length > 0 && (
-                  <div className="space-y-4">
-                    {section.diagrams.map((diag) => (
-                      <SlideDiagram key={diag.id} diagramId={diag.id} caption={diag.caption} />
-                    ))}
-                  </div>
-                )}
-
-                {!section.diagrams?.length && section.diagram && (
-                  <div className="rounded-2xl bg-slate-950/90 border border-slate-800 p-4 overflow-x-auto">
-                    <pre className="text-[11px] sm:text-xs leading-relaxed font-mono text-emerald-300 whitespace-pre">
-                      {section.diagram}
-                    </pre>
-                  </div>
-                )}
-
                 {(() => {
-                  const sectionTables = [
-                    ...(section.table ? [section.table] : []),
-                    ...(section.tables ?? []),
-                  ];
-                  if (sectionTables.length === 0) return null;
-                  return (
-                    <div className="space-y-4">
-                      {sectionTables.map((tbl, ti) => (
-                        <div key={ti} className="space-y-2">
-                          {tbl.title && (
-                            <div className="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100">
-                              {tbl.title}
+                  const renderTwoLayerNotes = (notes: NonNullable<typeof section.twoLayerNotes>) => (
+                    <div className="space-y-2.5">
+                      {notes.map((note, ni) => (
+                        <div
+                          key={ni}
+                          className="rounded-2xl bg-amber-50/75 dark:bg-amber-950/25 border border-amber-300/70 dark:border-amber-500/35 p-4 space-y-2"
+                        >
+                          <div className="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-900 dark:text-amber-200">
+                            <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400 flex-shrink-0" />
+                            <span>
+                              <MathText text={note.title} />
+                            </span>
+                          </div>
+                          <div className="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                            <div className="flex items-start gap-2">
+                              <span className="inline-flex flex-shrink-0 rounded-md bg-sky-500/15 text-sky-800 dark:text-sky-200 border border-sky-500/25 px-2 py-0.5 text-[10.5px] font-bold mt-0.5">
+                                Slide ghi gì
+                              </span>
+                              <span className="flex-1 min-w-0">
+                                <MathText text={note.slideSays} />
+                              </span>
                             </div>
-                          )}
-                          <div className="rounded-2xl border border-slate-200/80 dark:border-white/10 overflow-x-auto">
-                            <table className="w-full text-left text-xs sm:text-sm border-collapse">
-                              <thead>
-                                <tr className="bg-slate-100/90 dark:bg-white/5 text-slate-800 dark:text-slate-100 font-bold border-b border-slate-200/80 dark:border-white/10">
-                                  {tbl.headers.map((h, i) => (
-                                    <th key={i} className="px-3.5 py-2.5 whitespace-nowrap">
-                                      <MathText text={h} />
-                                    </th>
-                                  ))}
-                                </tr>
-                              </thead>
-                              <tbody className="divide-y divide-slate-200/60 dark:divide-white/10 text-slate-700 dark:text-slate-300">
-                                {tbl.rows.map((row, ri) => (
-                                  <tr key={ri} className="hover:bg-slate-50/70 dark:hover:bg-white/5 transition-colors">
-                                    {row.map((cell, ci) => (
-                                      <td
-                                        key={ci}
-                                        className={`px-3.5 py-2.5 align-top leading-relaxed ${
-                                          ci === 0 ? 'font-semibold text-slate-900 dark:text-white' : ''
-                                        }`}
-                                      >
-                                        <MathText text={cell} />
-                                      </td>
-                                    ))}
-                                  </tr>
-                                ))}
-                              </tbody>
-                            </table>
+                            <div className="flex items-start gap-2">
+                              <span className="inline-flex flex-shrink-0 rounded-md bg-emerald-500/15 text-emerald-800 dark:text-emerald-200 border border-emerald-500/25 px-2 py-0.5 text-[10.5px] font-bold mt-0.5">
+                                Bản chất chuẩn
+                              </span>
+                              <span className="flex-1 min-w-0">
+                                <MathText text={note.standardTruth} />
+                              </span>
+                            </div>
                           </div>
                         </div>
                       ))}
                     </div>
                   );
-                })()}
 
-                {section.example && (
-                  <div className="rounded-2xl bg-sky-50/80 dark:bg-sky-950/25 border border-sky-200/80 dark:border-sky-800/40 p-4 space-y-2">
-                    <div className="flex items-center gap-1.5 text-xs font-bold text-sky-700 dark:text-sky-300 uppercase tracking-wide">
-                      <Lightbulb className="h-4 w-4" />
-                      {section.example.title}
+                  const renderTables = (tblList: NonNullable<typeof section.tables>) => {
+                    if (tblList.length === 0) return null;
+                    return (
+                      <div className="space-y-4">
+                        {tblList.map((tbl, ti) => (
+                          <div key={ti} className="space-y-2">
+                            {tbl.title && (
+                              <div className="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100">
+                                {tbl.title}
+                              </div>
+                            )}
+                            <div className="rounded-2xl border border-slate-200/80 dark:border-white/10 overflow-x-auto">
+                              <table className="w-full text-left text-xs sm:text-sm border-collapse">
+                                <thead>
+                                  <tr className="bg-slate-100/90 dark:bg-white/5 text-slate-800 dark:text-slate-100 font-bold border-b border-slate-200/80 dark:border-white/10">
+                                    {tbl.headers.map((h, i) => (
+                                      <th key={i} className="px-3.5 py-2.5 whitespace-nowrap">
+                                        <MathText text={h} />
+                                      </th>
+                                    ))}
+                                  </tr>
+                                </thead>
+                                <tbody className="divide-y divide-slate-200/60 dark:divide-white/10 text-slate-700 dark:text-slate-300">
+                                  {tbl.rows.map((row, ri) => (
+                                    <tr key={ri} className="hover:bg-slate-50/70 dark:hover:bg-white/5 transition-colors">
+                                      {row.map((cell, ci) => (
+                                        <td
+                                          key={ci}
+                                          className={`px-3.5 py-2.5 align-top leading-relaxed ${
+                                            ci === 0 ? 'font-semibold text-slate-900 dark:text-white' : ''
+                                          }`}
+                                        >
+                                          <MathText text={cell} />
+                                        </td>
+                                      ))}
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    );
+                  };
+
+                  const renderExample = (ex: NonNullable<typeof section.example>) => (
+                    <div className="rounded-2xl bg-sky-50/80 dark:bg-sky-950/25 border border-sky-200/80 dark:border-sky-800/40 p-4 space-y-2">
+                      <div className="flex items-center gap-1.5 text-xs font-bold text-sky-700 dark:text-sky-300 uppercase tracking-wide">
+                        <Lightbulb className="h-4 w-4" />
+                        {ex.title}
+                      </div>
+                      {Array.isArray(ex.content) ? (
+                        <ul className="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                          {ex.content.map((item, idx) => {
+                            const colonIdx = item.indexOf(':');
+                            const hasLabel = colonIdx > 0 && colonIdx <= 65;
+                            return (
+                              <li key={idx} className="flex items-start gap-2">
+                                <span className="mt-2 h-1.5 w-1.5 rounded-full bg-sky-500 flex-shrink-0" />
+                                <span>
+                                  {hasLabel ? (
+                                    <>
+                                      <strong className="text-sky-900 dark:text-sky-200">
+                                        <MathText text={item.slice(0, colonIdx + 1)} />
+                                      </strong>
+                                      <MathText text={item.slice(colonIdx + 1)} />
+                                    </>
+                                  ) : (
+                                    <MathText text={item} />
+                                  )}
+                                </span>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      ) : (
+                        <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                          <MathText text={ex.content} />
+                        </p>
+                      )}
                     </div>
-                    {Array.isArray(section.example.content) ? (
-                      <ul className="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                        {section.example.content.map((item, idx) => {
-                          const colonIdx = item.indexOf(':');
-                          const hasLabel = colonIdx > 0 && colonIdx <= 65;
-                          return (
-                            <li key={idx} className="flex items-start gap-2">
-                              <span className="mt-2 h-1.5 w-1.5 rounded-full bg-sky-500 flex-shrink-0" />
-                              <span>
-                                {hasLabel ? (
-                                  <>
-                                    <strong className="text-sky-900 dark:text-sky-200">
-                                      <MathText text={item.slice(0, colonIdx + 1)} />
-                                    </strong>
-                                    <MathText text={item.slice(colonIdx + 1)} />
-                                  </>
-                                ) : (
-                                  <MathText text={item} />
+                  );
+
+                  const sectionTables = [
+                    ...(section.table ? [section.table] : []),
+                    ...(section.tables ?? []),
+                  ];
+
+                  return (
+                    <>
+                      {section.blocks && section.blocks.length > 0 && (
+                        <div className="space-y-3.5">
+                          {section.blocks.map((block, bi) => {
+                            const blockTables = [
+                              ...(block.table ? [block.table] : []),
+                              ...(block.tables ?? []),
+                            ];
+                            return (
+                              <div
+                                key={bi}
+                                className="rounded-2xl border border-slate-200/80 dark:border-white/10 bg-white/75 dark:bg-slate-900/45 p-4 sm:p-4.5 space-y-2.5"
+                              >
+                                <div className="flex flex-wrap items-center justify-between gap-2 pb-1.5 border-b border-slate-200/60 dark:border-white/10">
+                                  <h4 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white leading-snug">
+                                    <MathText text={block.title} />
+                                  </h4>
+                                  {block.badge && (
+                                    <span className="rounded-md bg-slate-100 dark:bg-white/10 px-2 py-0.5 text-[11px] font-mono font-semibold text-slate-600 dark:text-slate-300 flex-shrink-0">
+                                      {block.badge}
+                                    </span>
+                                  )}
+                                </div>
+
+                                {block.intro && (
+                                  <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                    <MathText text={block.intro} />
+                                  </p>
                                 )}
-                              </span>
-                            </li>
-                          );
-                        })}
-                      </ul>
-                    ) : (
-                      <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                        <MathText text={section.example.content} />
-                      </p>
-                    )}
-                  </div>
-                )}
+
+                                {block.items && block.items.length > 0 && (
+                                  <div className="space-y-2">
+                                    {block.items.map((item, ii) => {
+                                      const tone = item.tone ?? 'default';
+                                      const boxCls =
+                                        tone === 'rose'
+                                          ? 'rounded-xl bg-rose-50/75 dark:bg-rose-950/25 border border-rose-200/80 dark:border-rose-500/30 px-3.5 py-2.5'
+                                          : tone === 'amber'
+                                            ? 'rounded-xl bg-amber-50/75 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-500/30 px-3.5 py-2.5'
+                                            : tone === 'emerald'
+                                              ? 'rounded-xl bg-emerald-50/75 dark:bg-emerald-950/25 border border-emerald-200/80 dark:border-emerald-500/30 px-3.5 py-2.5'
+                                              : tone === 'sky'
+                                                ? 'rounded-xl bg-sky-50/70 dark:bg-sky-950/25 border border-sky-200/75 dark:border-sky-500/30 px-3.5 py-2.5'
+                                                : 'px-1 py-0.5';
+                                      const labelCls =
+                                        tone === 'rose'
+                                          ? 'text-rose-800 dark:text-rose-200'
+                                          : tone === 'amber'
+                                            ? 'text-amber-900 dark:text-amber-200'
+                                            : tone === 'emerald'
+                                              ? 'text-emerald-800 dark:text-emerald-200'
+                                              : tone === 'sky'
+                                                ? 'text-sky-900 dark:text-sky-200'
+                                                : 'text-slate-900 dark:text-white';
+
+                                      return (
+                                        <div key={ii} className={boxCls}>
+                                          <div className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                                            {tone === 'default' &&
+                                              (block.ordered ? (
+                                                <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-emerald-500/15 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 mt-0.5">
+                                                  {ii + 1}
+                                                </span>
+                                              ) : (
+                                                <span className="mt-2 h-1.5 w-1.5 rounded-full bg-slate-400 dark:bg-slate-500 flex-shrink-0" />
+                                              ))}
+                                            <div className="flex-1 min-w-0">
+                                              {item.label && (
+                                                <strong className={`font-bold mr-1.5 ${labelCls}`}>
+                                                  <MathText text={`${item.label}:`} />
+                                                </strong>
+                                              )}
+                                              <MathText text={item.text} />
+                                            </div>
+                                          </div>
+
+                                          {item.subItems && item.subItems.length > 0 && (
+                                            <ol className="mt-2 ml-1 space-y-1.5 pl-3 border-l-2 border-slate-300/70 dark:border-white/15">
+                                              {item.subItems.map((sub, si) => {
+                                                const subColon = sub.indexOf(':');
+                                                const hasSubLabel =
+                                                  subColon > 0 &&
+                                                  subColon <= 70 &&
+                                                  !sub.slice(0, subColon).toLowerCase().includes('http');
+                                                return (
+                                                  <li
+                                                    key={si}
+                                                    className="flex items-start gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"
+                                                  >
+                                                    <span className="flex h-4 w-4 sm:h-5 sm:w-5 flex-shrink-0 items-center justify-center rounded-full bg-slate-200/80 dark:bg-white/10 text-[10px] font-bold text-slate-700 dark:text-slate-200 mt-0.5">
+                                                      {si + 1}
+                                                    </span>
+                                                    <span className="flex-1 min-w-0">
+                                                      {hasSubLabel ? (
+                                                        <>
+                                                          <strong className="font-semibold text-slate-900 dark:text-white">
+                                                            <MathText text={sub.slice(0, subColon + 1)} />
+                                                          </strong>
+                                                          <MathText text={sub.slice(subColon + 1)} />
+                                                        </>
+                                                      ) : (
+                                                        <MathText text={sub} />
+                                                      )}
+                                                    </span>
+                                                  </li>
+                                                );
+                                              })}
+                                            </ol>
+                                          )}
+                                        </div>
+                                      );
+                                    })}
+                                  </div>
+                                )}
+
+                                {renderTables(blockTables)}
+                                {block.example && renderExample(block.example)}
+                                {block.twoLayerNotes &&
+                                  block.twoLayerNotes.length > 0 &&
+                                  renderTwoLayerNotes(block.twoLayerNotes)}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      )}
+
+                      {section.twoLayerNotes &&
+                        section.twoLayerNotes.length > 0 &&
+                        renderTwoLayerNotes(section.twoLayerNotes)}
+
+                      {section.diagrams && section.diagrams.length > 0 && (
+                        <div className="space-y-4">
+                          {section.diagrams.map((diag) => (
+                            <SlideDiagram key={diag.id} diagramId={diag.id} caption={diag.caption} />
+                          ))}
+                        </div>
+                      )}
+
+                      {!section.diagrams?.length && section.diagram && (
+                        <div className="rounded-2xl bg-slate-950/90 border border-slate-800 p-4 overflow-x-auto">
+                          <pre className="text-[11px] sm:text-xs leading-relaxed font-mono text-emerald-300 whitespace-pre">
+                            {section.diagram}
+                          </pre>
+                        </div>
+                      )}
+
+                      {renderTables(sectionTables)}
+                      {section.example && renderExample(section.example)}
+                    </>
+                  );
+                })()}
 
                 {section.mentalModel && (
                   <div className="rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/25 border border-emerald-200/80 dark:border-emerald-800/40 p-4 space-y-2">

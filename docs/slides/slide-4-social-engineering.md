@@ -285,8 +285,23 @@ Vì con người là mắt xích không thể vá bằng phần mềm, tổ ch�
 | **3 lớp kỹ thuật & Quản lý thay đổi** (`tr. 62`) | (1) **Xác thực hai thành phần (*2FA*)** thay mật khẩu tĩnh cho dịch vụ mạng nguy cơ cao như **VPN** và **Modem Pool**; (2) **Anti-Virus / Anti-Phishing nhiều lớp** tại cả **đầu cuối (endpoint)** và **Mail Gateway**; (3) **Quản lý thay đổi có văn bản hóa (*Change Management*)**, bảo mật hơn quy trình tự phát (**ad-hoc**). | Kể cả khi mật khẩu tĩnh bị lừa mất, kẻ xấu vẫn không vào được VPN; lọc email độc hại trước khi tới hộp thư nhân viên. |
 
 **Giải thích sâu — Vì sao `2FA` bảo vệ `VPN` và `Modem Pool` khi lộ mật khẩu tĩnh (`tr. 62`)?**
-- **Vì sao `VPN` và `Modem Pool` là dịch vụ nguy cơ cao:** Cả hai đều là cửa ngõ truy cập từ xa đi thẳng vào **lõi mạng nội bộ** (*VPN* tạo đường hầm từ Internet vào trong mạng doanh nghiệp; *Modem Pool* cho phép quay số *dial-up* vào thẳng mạng nội bộ, có thể vòng qua tường lửa Internet).
-- **Vì sao lộ mật khẩu tĩnh vẫn chưa vào được:** Mật khẩu tĩnh chỉ là xác thực **1 yếu tố** (*thứ bạn biết*) — rất dễ bị mất qua gọi điện giả Help Desk, *Shoulder Surfing* hay *Phishing*. Khi bật **2FA**, hệ thống bắt buộc thêm **yếu tố thứ hai khác nhóm** (*thứ bạn có*: OTP đổi mỗi 30–60 giây trên điện thoại hoặc token phần cứng). Do kẻ tấn công không sở hữu thiết bị vật lý của nhân viên, mật khẩu tĩnh một mình trở nên vô dụng. *(Lưu ý thực tế: vẫn phải đào tạo người dùng cảnh giác trước các bẫy lừa đọc mã OTP theo thời gian thực).*
+
+1. **Phân biệt mật khẩu tĩnh (1 yếu tố) và Xác thực hai thành phần (`2FA`):**
+   - **Mật khẩu tĩnh** chỉ là xác thực **1 yếu tố** (*thứ bạn biết* — *Something you know*): chuỗi mật khẩu cố định, ai biết là đăng nhập được.
+   - **Xác thực hai thành phần (`2FA` — Two-Factor Authentication)** bắt buộc kết hợp **2 yếu tố thuộc 2 nhóm khác nhau** trong 3 nhóm chuẩn:
+     - *Thứ bạn biết:* mật khẩu, mã PIN.
+     - *Thứ bạn có:* điện thoại nhận mã OTP (đổi mỗi 30 giây), thẻ thông minh, hoặc thiết bị phần cứng (*hard token* / USB bảo mật).
+     - *Thứ thuộc về bạn:* vân tay, khuôn mặt.
+2. **Vì sao `VPN` và `Modem Pool` là dịch vụ mạng nguy cơ cao?**
+   - **VPN (*Virtual Private Network*):** Là "cổng đường hầm" cho phép kết nối từ Internet bên ngoài đi thẳng vào **mạng nội bộ doanh nghiệp** (nơi đặt máy chủ, cơ sở dữ liệu). Kẻ xấu vào được VPN coi như đã ngồi sẵn bên trong văn phòng.
+   - **Modem Pool (*cụm modem quay số*):** Công nghệ truy cập từ xa thời trước (xuất hiện trong giáo trình CEH gốc) — doanh nghiệp đặt dãy modem nối đường dây điện thoại để nhân viên đi công tác quay số (*dial-up*) vào thẳng mạng nội bộ, thậm chí **đi vòng qua tường lửa Internet**.
+   - **Điểm chung:** Cả hai đều là **cửa ngõ truy cập từ xa trực tiếp vào lõi mạng nội bộ**, chỉ cần bị xuyên thủng là kẻ xấu kiểm soát sâu từ xa mà không cần đột nhập vật lý vào tòa nhà.
+3. **Tại sao kể cả khi mật khẩu tĩnh bị lừa mất, kẻ xấu vẫn không vào được VPN?**
+   - Trong tấn công Social Engineering (gọi điện giả IT Help Desk, nhìn trộm *Shoulder Surfing*, gửi email *Phishing*), thứ kẻ tấn công dễ lấy được nhất là **mật khẩu tĩnh** (*thứ nạn nhân biết*).
+   - *Nếu chỉ dùng mật khẩu tĩnh:* Kẻ xấu lừa được mật khẩu lúc sáng → tối về nhà tự gõ vào cổng VPN → **vào thẳng mạng công ty**.
+   - *Nếu bật `2FA` (Mật khẩu + OTP/Token):* Khi kẻ xấu nhập đúng mật khẩu vừa lừa được, cổng VPN lập tức chặn ở **lớp khóa thứ hai** và yêu cầu mã OTP 6 số ngẫu nhiên (chỉ có hiệu lực 30–60 giây trên điện thoại hoặc thiết bị token vật lý đang nằm trong tay nhân viên). Vì kẻ xấu **không sở hữu thiết bị vật lý đó**, mật khẩu tĩnh một mình trở nên vô dụng và phiên đăng nhập bị từ chối.
+4. **Mở rộng thực tế (vì sao `2FA` không bất bại 100%):**
+   - `2FA` chặn cực tốt kịch bản *lộ mật khẩu tĩnh*, nhưng vẫn có thể bị vượt qua nếu kẻ tấn công lừa **theo thời gian thực** (gọi điện/tạo web Phishing dụ nạn nhân đọc luôn mã OTP ngay lúc đó, hoặc gửi liên tục thông báo xác nhận *MFA Fatigue* để nạn nhân bấm nhầm *"Đồng ý"*). Vì vậy phải kết hợp đồng bộ **đào tạo nhận thức con người + `2FA` + phòng thủ nhiều lớp**, không dựa vào một biện pháp đơn lẻ.
 
 > **Lưu ý 2 tầng — Lỗi dịch trên `tr. 61–62`:**
 > - **"Tần xuất phản hồi thích hợp" (`tr. 61`):** Dịch nhầm chữ *Incident* trong **"Proper Incident Response"** — bản chất là **Ứng phó sự cố thích hợp**, không phải "tần suất".

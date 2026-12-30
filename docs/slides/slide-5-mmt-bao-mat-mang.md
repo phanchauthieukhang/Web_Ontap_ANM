@@ -112,7 +112,24 @@ Hai bên ở hai đầu mạng không thể nhìn thấy mặt nhau, còn **Trud
 #### Quy ước đọc nhanh ký hiệu khóa
 - **Chữ viết ở dưới** chỉ **chủ sở hữu khóa**: `A` là của Alice, `B` là của Bob, `T` là của Trudy, còn `A-B` là khóa bí mật dùng chung giữa Alice và Bob.
 - **Dấu ở trên** chỉ **tính chất của khóa**: dấu **`+`** (*khóa công cộng*) ai cũng biết, giống ổ khóa công khai hoặc "máy soi" kiểm tra con dấu; dấu **`-`** (*khóa riêng*) chỉ chủ nhân giữ kín, giống chìa khóa két riêng hoặc con dấu cá nhân độc quyền.
-- Ví dụ cách đọc tự nhiên: $K_{A-B}(R)$ là lấy số ngẫu nhiên $R$ khóa lại bằng khóa bí mật chung giữa Alice và Bob; $K_A^-(R)$ là Alice lấy con dấu riêng của mình đóng lên số $R$; $K_A^+(K_A^-(R)) = R$ là Bob dùng "máy soi" khóa công cộng của Alice mở gói đó ra và kiểm tra xem có trả về đúng con số $R$ ban đầu không.
+- **Cách đọc 5 biểu thức chính sang tiếng Việt:**
+  - $K_{A-B}(R)$: Lấy số ngẫu nhiên $R$ khóa lại bằng khóa bí mật dùng chung giữa Alice và Bob.
+  - $K_A^-(R)$: Alice lấy con dấu cá nhân độc quyền (khóa riêng $K_A^-$) đóng lên tờ giấy ghi số $R$.
+  - $K_A^+(K_A^-(R)) = R$: Bob đưa gói đã đóng dấu qua "máy soi" khóa công cộng $K_A^+$; nếu mở ra trả về đúng y hệt số $R$ ban đầu thì chắc chắn người tạo gói kia đang giữ khóa riêng $K_A^-$.
+  - $K_T^+(m)$ và $m = K_T^-(K_T^+(m))$: Bob tưởng nhầm $K_T^+$ là khóa của Alice nên khóa dữ liệu mật $m$; Trudy dùng khóa riêng $K_T^-$ mở ra đọc trọn $m$.
+  - $K_A^+(m)$ và $m = K_A^-(K_A^+(m))$: Trudy dùng khóa công cộng thật $K_A^+$ của Alice khóa lại $m$ gửi tiếp; Alice dùng khóa riêng $K_A^-$ mở đọc bình thường.
+
+#### Giải đáp trọng tâm: Bước chào hỏi, "Sổ đối chiếu" của Bob & Câu đố ngẫu nhiên $R$
+1. **Vai trò của bước chào hỏi (`"Tôi là Alice"` ở Lượt 1):** Chính là bước khai báo danh tính bắt buộc — tương đương nhập `username = alice` trên màn hình đăng nhập thực tế — để ngân hàng Bob biết phải lật đúng hồ sơ nào trong cơ sở dữ liệu ra đối chiếu.
+2. **"Sổ đối chiếu" của Bob thay đổi ra sao từ `ap1.0` → `ap5.0`?**
+   - `ap1.0`: Chưa có sổ đối chiếu nào.
+   - `ap2.0`: Sổ danh bạ `Alice ↔ IP 10.0.1.5`.
+   - `ap3.0` / `ap3.1`: CSDL lưu `(Alice, mật khẩu)` dạng rõ hoặc đã mã hóa.
+   - `ap4.0`: Sổ lưu khóa bí mật chung `Alice ↔ K_{A-B}` (thỏa thuận trước khi mở tài khoản).
+   - `ap5.0`: **Bỏ sổ lưu khóa trước** để hai bên chưa từng gặp nhau vẫn giao dịch được — và chính việc không có sẵn khóa của Alice trong sổ là nguyên nhân trực tiếp buộc Bob phải hỏi xin $K_A^+$ trên mạng ở Lượt 4–5, mở ra kẽ hở MITM.
+3. **$R$ là gì, tại sao cần $R$ và tại sao Bob biết trước $R$ đúng hay sai?**
+   - *Ví dụ đời thực (cuộc gọi chống băng ghi âm):* Bạn nhận cuộc gọi từ người tự xưng là Alice nhưng nghi đó là băng ghi âm giọng nói phát lại. Bạn tự nghĩ ra một con số bất kỳ viết lên giấy nháp của mình là `49271`, rồi hỏi đầu dây bên kia: *"Nếu đúng là mày đang ngồi nghe máy lúc này, đọc lại cho tao số `49271` đi!"*. Bạn hiển nhiên biết đáp án đúng phải là `49271` vì chính bạn vừa tự sinh ra nó và đang giữ trên giấy nháp / trong bộ nhớ của mình.
+   - *Chốt bản chất:* **$R$ không phải bí mật**; $R$ là *"câu đố tức thời"* (*challenge*) dùng 1 lần để chống băng ghi âm phát lại và chứng minh đối tác đang trực tuyến ngay lúc này — **cái bí mật thật sự nằm ở chiếc khóa** dùng để mã hóa ($K_{A-B}$) hoặc đóng dấu ($K_A^-$) lên $R$.
 
 #### 1. `ap1.0` — Chỉ chào hỏi tự xưng danh (`tr. 17–18`)
 - **Có sẵn trước cuộc gọi:** Ngân hàng Bob không có sổ đối chiếu hay thông tin xác minh nào.
@@ -304,11 +321,11 @@ flowchart LR
   - *Sơ đồ bên trái (phổ biến nhất — kiểu Kerberos):*
     1. **Lượt 1 (Alice → KDC):** Alice gửi `"A, B"` xin khóa phiên để nói chuyện mật với Bob.
     2. **Lượt 2 (KDC → Alice):** KDC tự sinh khóa phiên chung $K_{A,B}$, rồi đóng gói thành **2 chiếc phong bì niêm phong riêng** và **chỉ gửi trả cho một mình Alice** *(lúc này KDC chưa gửi gì cho Bob nên Bob hoàn toàn chưa có $K_{A,B}$)*: gói $K_{A-KDC}(K_{A,B})$ chỉ Alice mở được, còn gói $K_{B-KDC}(K_{A,B})$ khóa bằng chìa riêng của Bob nên Alice không mở nổi, chỉ đóng vai trò "tấm vé niêm phong" cầm chuyển hộ cho Bob.
-    3. **Lượt 3 (Alice → Bob):** Alice tự mở phong bì của mình lấy $K_{A,B}$, rồi chuyển tiếp **`[A, K_{B-KDC}(K_{A,B})]`** sang cho Bob. Bob dùng chìa riêng $K_{B-KDC}$ mở "tấm vé" ra để nhận được đúng khóa phiên $K_{A,B}$. **Bắt đầu từ sau Lượt 3**, khi cả hai đều đã có $K_{A,B}$, hai bên mới dùng $K_{A,B}(m)$ để mã hóa thông điệp trao đổi trực tiếp. *(Cách này giảm tải cho KDC không phải tự kết nối tới Bob).*
+    3. **Lượt 3 (Alice → Bob):** Alice tự mở phong bì của mình lấy $K_{A,B}$, rồi chuyển tiếp **`[A, K_{B-KDC}(K_{A,B})]`** sang cho Bob. Bob dùng chìa riêng $K_{B-KDC}$ mở "tấm vé" ra để nhận được đúng khóa phiên $K_{A,B}$. **Bắt đầu từ sau Lượt 3**, khi cả hai đều đã có $K_{A,B}$, hai bên mới dùng $K_{A,B}(m)$ để mã hóa thông điệp trao đổi trực tiếp. *(Cách này vừa giảm tải cho KDC không phải tự kết nối tới Bob, vừa tránh trường hợp gói tin từ KDC đến Bob trước khi Alice kịp kết nối khiến Bob bị bất ngờ không hiểu khóa ở đâu ra — giao luôn "tấm vé niêm phong" cho Alice cầm để khi nào Alice thực sự gõ cửa Bob mới chìa vé ra).*
   - *Sơ đồ bên phải:* KDC tự gửi thẳng phong bì $K_{A-KDC}(K_{A,B})$ cho Alice và phong bì $K_{B-KDC}(K_{A,B})$ cho Bob — không cần bước Alice chuyển hộ.
 
 #### 2. Tổ chức cấp chứng chỉ CA & Chứng chỉ số (`tr. 40–42`)
-- **Nguồn gốc cặp khóa $(K_B^+, K_B^-)$:** Không phải nhà mạng (ISP) hay CA tạo giúp — **chính Bob tự tạo cặp khóa ngay trên máy tính/máy chủ của Bob** (vd bằng công cụ OpenSSL). Bob giữ chặt **khóa riêng $K_B^-$** (không bao giờ gửi cho ai, kể cả CA hay nhà mạng để tránh lộ bí mật), và chỉ đem **khóa công cộng $K_B^+$** (giống tự chụp ảnh thẻ chân dung) kèm bằng chứng nhận dạng đến **CA** (cơ quan công chứng số như DigiCert, Let's Encrypt, VNPT-CA) để xin cấp **Chứng chỉ số** (như CCCD điện tử).
+- **Nguồn gốc cặp khóa $(K_B^+, K_B^-)$:** Không phải nhà mạng (ISP) hay CA tạo giúp — **chính Bob tự tạo cặp khóa ngay trên máy tính/máy chủ của Bob** (vd bằng công cụ OpenSSL). Bob giữ chặt **khóa riêng $K_B^-$** (không bao giờ gửi cho ai, kể cả CA hay nhà mạng — vì nếu nhà mạng hay CA tạo giúp rồi gửi cho Bob thì chính họ cũng biết mất khóa riêng $K_B^-$, hết bí mật!), và chỉ đem **khóa công cộng $K_B^+$** (giống tự chụp ảnh thẻ chân dung) kèm bằng chứng nhận dạng đến **CA** (cơ quan công chứng số như DigiCert, Let's Encrypt, VNPT-CA) để xin cấp **Chứng chỉ số** (như CCCD điện tử). Còn nhà mạng (ISP như Viettel, VNPT, FPT) chỉ làm nhiệm vụ kéo dây/truyền gói tin Internet, hoàn toàn không tham gia tạo hay cấp cặp khóa này.
 - **Giai đoạn 1 — Đăng ký & cấp chứng chỉ (`tr. 40`):** Sau khi xác minh danh tính Bob, CA dùng **khóa riêng của CA ($K_{CA}^-$)** ký số đóng dấu gắn chặt danh tính Bob với $K_B^+$, tạo thành chứng chỉ số (*"Đây chắc chắn là khóa công cộng của Bob"*).
 - **Giai đoạn 2 — Kiểm chứng chặn đứng MITM (`tr. 41`):** Khi Alice lấy chứng chỉ của Bob (từ Bob hoặc từ bất kỳ nơi nào), Alice dùng **khóa công cộng của CA ($K_{CA}^+$)** mở chữ ký trên chứng chỉ để trích ra $K_B^+$ thật. Trudy không có $K_{CA}^-$ nên không thể làm giả chứng chỉ cho khóa $K_T^+$.
 
@@ -522,13 +539,22 @@ flowchart TB
 Khảo sát trong slide nêu **85%** việc sử dụng mạng Wi-Fi không có mã hóa/chứng thực nên rất dễ bị phát hiện, nghe lén và tấn công (`tr. 66`). Chuẩn bảo mật đầu tiên **WEP (*Wired Equivalent Privacy*)** bộc lộ thiếu sót lớn và được thay bằng **IEEE 802.11i**.
 
 #### 1. Cơ chế & Lỗ hổng bẻ khóa WEP (`tr. 67–70`)
+- **Bối cảnh quán cà phê:** Laptop của Alice kết nối cục phát Wi-Fi quán cà phê (`AP`) bằng **mật khẩu đối xứng bán cố định $K_S$ dài 40-bit**, còn Trudy ngồi bàn bên cạnh bắt trọn toàn bộ sóng Wi-Fi phát ra không khí.
 - **Chứng thực kiểu `ap4.0` (`tr. 67`):** AP gửi thử thách **128-bit**, host mã hóa bằng khóa đối xứng chia sẻ rồi gửi trả; **không có cơ chế phân phối khóa**, chỉ cần biết khóa chia sẻ là qua mặt được.
-- **Mã hóa dữ liệu từng frame (`tr. 68–69`):** Laptop của Alice và AP dùng chung **mật khẩu đối xứng bán cố định $K_S$ dài 40-bit**. Với mỗi frame, máy gắn thêm một **"hạt giống" IV dài 24-bit** (*Initialization Vector*) ghép thành **khóa 64-bit** (`40 + 24 = 64`), đưa vào bộ sinh chuỗi khóa để tạo dòng khóa $k_1^{IV}, k_2^{IV}, \dots, k_{N+4}^{IV}$, rồi **XOR từng byte** dữ liệu khung + 4 byte mã `CRC`: $c_i = d_i \oplus k_i^{IV}$. Do AP bên nhận bắt buộc phải biết IV để sinh lại đúng dòng khóa đó mà giải mã, khung Wi-Fi phát ra không khí ghi rõ IV công khai: **`[802.11 header | IV (dạng rõ) | Dữ liệu + CRC đã mã hóa]`**.
-- **Ví dụ minh họa XOR 4-bit:** Phép XOR có tính tự đảo ngược (biết 2 trong 3 số là tính ra ngay số thứ 3: `c = d ⊕ k`, `d = c ⊕ k`, `k = c ⊕ d`). Giả sử Alice gửi `d = 1010`, chọn `IV = 777`, bộ sinh khóa phun ra `k = 1100` → phát gói `[IV = 777 | c = 0110]`.
+- **Tại sao WEP phải đẻ ra thêm con số `IV` 24-bit? (`tr. 68–69`):** Nếu gói nào cũng chỉ dùng mật khẩu cố định $K_S$ (40-bit) để sinh cùng 1 dãy số trộn thì rất dễ đoán. Do đó với mỗi frame, máy gắn thêm một **"hạt giống" `IV` dài 24-bit** (*Initialization Vector*) ghép thành **khóa 64-bit** (`40 + 24 = 64`), đưa vào bộ sinh chuỗi khóa để tạo dòng khóa $k_1^{IV}, k_2^{IV}, \dots, k_{N+4}^{IV}$, rồi trộn phép **XOR từng byte** dữ liệu khung + 4 byte mã `CRC`.
+- **Tại sao bắt buộc gửi `IV` ở dạng rõ ngoài vỏ gói tin?** Vì nếu giấu mất `IV` thì cục Wi-Fi (`AP`) bên nhận không biết Alice vừa chọn hạt giống nào để sinh lại đúng dòng khóa đó mà giải mã ngược lại. Khung Wi-Fi phát ra không khí luôn có dạng: **`[802.11 header | IV (dạng rõ) | Dữ liệu + CRC đã mã hóa]`**.
+- **Quy tắc 2 bit & 3 công thức tự đảo ngược của phép XOR:** 2 bit giống nhau ra `0`, khác nhau ra `1` — cứ biết 2 trong 3 số là tính ra ngay số thứ 3:
+  - *Mã hóa (Alice):* $c_i = d_i \oplus k_i^{IV}$ (bản mã = bản rõ XOR khóa).
+  - *Giải mã (AP):* $d_i = c_i \oplus k_i^{IV}$ (bản rõ = bản mã XOR khóa).
+  - *Lộ khóa (Trudy):* $k_i^{IV} = c_i \oplus d_i$ (khóa = bản mã XOR bản rõ).
 - **3 mắt xích khiến Trudy bẻ khóa WEP mà không cần biết $K_S$ (`tr. 70`):**
   1. **`IV` chỉ 24-bit nên chắc chắn phải dùng lại:** Khoảng 16,7 triệu giá trị rất nhanh cạn; cứ lặp lại `IV = 777` với cùng $K_S$ là bộ sinh khóa phun ra **y hệt dòng khóa cũ `k = 1100`**.
   2. **`IV` truyền dạng văn bản thô (không mã hóa):** Trudy ngồi bắt sóng nhìn thấy ngay lúc nào `IV = 777` lặp lại.
-  3. **Suy ngược dòng khóa từ 1 mẫu đã biết:** Ở Gói 1 (`IV = 777`), nếu Trudy biết trước bản rõ `d = 1010` (vd header gói tin cố định) và bắt được `c = 0110`, Trudy tính ngay `k = c ⊕ d = 0110 ⊕ 1010 = 1100`. Lát sau khi Alice gửi Gói 2 mật có cùng `IV = 777` với bản mã `c_mới = 0011`, Trudy XOR lại `0011 ⊕ 1100 = 1111` để đọc sạch nội dung bí mật.
+  3. **Suy ngược dòng khóa từ 1 mẫu đã biết:** Chỉ cần biết trước 1 đoạn bản rõ $d_i$ (*phần header cố định của gói tin mạng ARP/IP, hoặc Trudy tự gửi 1 email/gói tin mồi biết trước nội dung vào máy Alice để máy Alice phát qua sóng Wi-Fi*) và bắt được bản mã $c_i$ → tính ngay $k_i^{IV} = c_i \oplus d_i$ để giải mã sạch mọi frame bí mật tiếp theo lặp đúng `IV` đó.
+- **Ví dụ minh họa XOR 4-bit (3 bước):**
+  - *Gói 1:* Alice muốn gửi dữ liệu gốc `d = 1010`, chọn `IV = 777`, bộ sinh khóa phun ra dòng khóa `k = 1100`. Alice tính **`c = 1010 ⊕ 1100 = 0110`** rồi phát sóng `[Header 802.11 | IV = 777 (rõ) | c = 0110]`.
+  - *Trudy moi dòng khóa:* Trudy biết trước `d = 1010` (header ARP/IP cố định hoặc gói tin mồi tự gửi) và nghe được `c = 0110`, liền tính **`k = c ⊕ d = 0110 ⊕ 1010 = 1100`** — nắm trọn dòng khóa của `IV = 777` mà không cần dò $K_S$ 40-bit.
+  - *Gói 2 bí mật bị giải mã:* Lát sau Alice gửi Gói 2 mật vô tình lặp `IV = 777` với bản mã **`c_mới = 0011`**. Trudy thấy trùng `IV = 777`, lấy ngay `k = 1100` XOR lại **`0011 ⊕ 1100 = 1111`** để đọc sạch nội dung bí mật.
 
 #### 2. Cải tiến của IEEE 802.11i & Giao thức EAP (`tr. 71–73`)
 

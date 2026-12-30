@@ -47,11 +47,11 @@ flowchart TB
 | **Zombie** (Bot) | Độc lập | **Tự sao** *(xem lưu ý 2 tầng)* | Máy bị nhiễm virus/worm mang theo *payload* cài chương trình bot, hoặc bị chiếm quyền do lỗ hổng/mật khẩu yếu (`tr. 28`). | Chương trình bot chạy ngầm trên máy nạn nhân, chờ lệnh điều khiển từ xa trong mạng Botnet. |
 
 > **Lưu ý 2 tầng — Vai trò của `Zombie / Bot` giữa sơ đồ `tr. 10` và thực tế (`tr. 28`):**
-> - **Slide ghi gì:** Sơ đồ cây `tr. 10` (theo giáo trình William Stallings) đặt **3 loại** trong nhóm **`Tự sao`**: `Virus`, `Worm` và **`Zombie`**.
-> - **Bản chất chuẩn:** Cần tách bạch **cách đi lây lan** với **việc ngồi chờ lệnh**. Bản thân một chương trình **bot thuần túy** chỉ làm nhiệm vụ ẩn mình trên máy nạn nhân (biến máy thành zombie) rồi đợi lệnh từ kẻ tấn công (DDoS, gửi Spam) — nó **không tự đi tìm máy khác để chép mình sang**. Trong thực tế có 2 cách tạo hàng trăm nghìn zombie:
->   1. *Tách đôi vai trò (đúng như `tr. 28` mô tả):* Một con **Worm hoặc Virus** đóng vai trò "xe chở" đi lây lan, mang theo *payload* là chương trình **Bot** để thả xuống từng máy — lúc này thứ tự sao là Worm/Virus, không phải Bot.
->   2. *Gộp 2-trong-1 (lý do `tr. 10` xếp Zombie vào nhóm Tự sao):* Một số dòng botnet (như **Mirai** tấn công thiết bị IoT) tích hợp sẵn module sâu mạng ngay trong chương trình bot để máy nạn nhân vừa chờ lệnh DDoS vừa tự quét và lây sang thiết bị khác.
-> - **Khi đi thi:** Hỏi bám sát sơ đồ cây `tr. 10` (*"nhóm vừa Độc lập vừa Tự sao"*) → chọn **Worm và Zombie**; hỏi cơ chế hình thành Botnet (`tr. 28`) → nhớ Bot được cài bởi *payload* của Virus/Worm.
+> - **Slide ghi gì:** Sơ đồ cây `tr. 10` (theo giáo trình William Stallings) đặt **3 loại** trong nhóm **`Tự sao`**: `Virus`, `Worm` và **`Zombie`** (nhánh `Độc lập`).
+> - **Bản chất chuẩn:** Cần tách bạch hai câu chuyện hay bị lẫn là **cách đi lây lan** và **việc ngồi chờ lệnh**. Khi một máy bị cài chương trình **bot**, máy đó biến thành một **zombie** ("xác sống") nằm im chờ lệnh từ kẻ tấn công (ví dụ: *"Đúng 20h đồng loạt gửi truy vấn làm sập web A"* hoặc *"Gửi 5.000 thư rác"*). Bản thân một chương trình **bot thuần túy** chỉ biết nhận lệnh và làm theo — nó **không tự đi tìm máy khác để chép mình sang**. Trong thực tế có 2 cách tạo hàng trăm nghìn zombie:
+>   1. *Tách đôi vai trò (đúng như `tr. 28` mô tả):* Một con **Worm hoặc Virus** đóng vai trò "xe chở" đi lây lan, mang theo *payload* là chương trình **Bot** để thả xuống từng máy — lúc này thứ tự sao là Worm/Virus, còn Bot chỉ là phần mềm bị thả xuống để nhận lệnh.
+>   2. *Gộp 2-trong-1 (lý do `tr. 10` xếp Zombie vào nhóm Tự sao):* Một số dòng botnet (như **Mirai** tấn công camera/router IoT năm 2016) tích hợp sẵn module sâu mạng ngay trong chương trình bot để máy nạn nhân vừa chờ lệnh DDoS vừa tự động quét thiết bị xung quanh và nhân bản sang máy mới.
+> - **Khi đi thi:** Hỏi bám sát sơ đồ cây `tr. 10` (*"nhóm vừa Độc lập vừa Tự sao"*) → chọn **Worm và Zombie**; hỏi cơ chế hình thành Botnet (`tr. 28`) → nhớ Bot được cài bởi *payload* của Virus/Worm, và bản chất Zombie là máy bị điều khiển từ xa.
 
 ---
 
@@ -72,6 +72,12 @@ Bộ ba này không có khả năng tự nhân bản sang máy khác; chúng ch�
 > **Lưu ý 2 tầng — Trojan & Cổng mở (`tr. 14–15`):**
 > - **Slide ghi gì:** Mỗi Trojan sử dụng cổng `Port(s)` (`trjPort(s)`) làm dấu hiệu nhận dạng và liên lạc với hacker.
 > - **Bản chất chuẩn:** Đặc điểm này đúng với các **Trojan/RAT cổ điển kiểu mở cổng lắng nghe (bind-shell)** trên máy nạn nhân (như `Back Orifice` cổng 31337, `NetBus` cổng 12345). Đa số Trojan hiện đại dùng **kết nối ngược (reverse connection)** từ máy nạn nhân đi ra máy chủ C2 qua cổng web thông dụng (`80`, `443`) để vượt tường lửa, nên quét cổng `LISTENING` trên máy nạn nhân không phải lúc nào cũng thấy cổng lạ.
+
+| Mã độc | Nguồn gốc / Nguyên nhân bị nhiễm | Cơ chế & Đặc điểm nhận diện | Biện pháp phòng ngừa trọng tâm |
+|---|---|---|---|
+| **Trapdoor / Backdoor** (`tr. 11`) | Lập trình viên để sót cổng gỡ lỗi hoặc hacker cấy thêm sau khi xâm nhập. | Bỏ qua thủ tục xác thực thông thường; rất khó chặn ở tầng HĐH. | Quy trình phát triển an toàn (review mã) và cập nhật phần mềm tốt. |
+| **Logic Bomb** (`tr. 12`) | Nội gián/lập trình viên nhúng vào phần mềm hợp lệ hoặc hacker cài trước khi thoát để xóa chứng cứ. | Nằm im đợi đúng điều kiện (ngày giờ, sự kiện) mới kích hoạt phá hoại. | Kiểm soát mã nguồn, giám sát thay đổi/toàn vẹn hệ thống, gỡ quyền nhân sự nghỉ việc. |
+| **Trojan Horse** (`tr. 13–15`) | Người dùng tự tải & chạy phần mềm ngụy trang (game, crack, nâng cấp giả) từ nguồn không tin cậy. | 7 loại theo chức năng; ví dụ `Zeus`, `Clampi`, `Back Orifice`, `NetBus`, `QAZ`; liên lạc qua `Port(s)` / `trjPort(s)`. | Không chạy phần mềm không rõ nguồn gốc; giám sát cổng mở, tiến trình & dịch vụ lạ. |
 
 ---
 
@@ -99,7 +105,7 @@ flowchart TB
 
 > **Lưu ý 2 tầng — Phân loại các kiểu Virus (`tr. 18–22`):**
 > - **Slide ghi gì:** Liệt kê chung 6 kiểu ở `tr. 18` (*ký sinh, thường trú bộ nhớ, boot sector, lén lút, đa hình, macro*) và mở rộng thêm `Multi-partite`, `Email virus` ở `tr. 20, 22` dưới cùng một mục *"Các kiểu virus theo cách tấn công"*.
-> - **Bản chất chuẩn:** Các tên gọi này thực chất chia theo **3 góc nhìn độc lập** (vật chủ bị lây, kỹ thuật cư trú & né tránh, kênh phát tán), nên một con virus thực tế có thể kết hợp nhiều kiểu cùng lúc (ví dụ vừa ký sinh `.exe`, vừa thường trú RAM, vừa đa hình). Ba bảng dưới tách riêng từng kiểu rõ ràng và đánh dấu phần `[Mở rộng chuẩn]` ngoài slide để vừa đi thi đúng giáo trình vừa hiểu đủ bản chất.
+> - **Bản chất chuẩn:** **Lưu ý: *Thường trú bộ nhớ*, *Lén lút* và *Đa hình* là 3 kiểu hoàn toàn khác nhau — không phải 1 kiểu gộp.** Các tên gọi này thực chất chia theo **3 góc nhìn độc lập** (vật chủ bị lây, kỹ thuật cư trú & né tránh, kênh phát tán), nên một con virus thực tế có thể kết hợp nhiều kiểu cùng lúc (ví dụ vừa ký sinh `.exe`, vừa thường trú RAM, vừa đa hình). Ba bảng dưới tách riêng từng kiểu rõ ràng và đánh dấu phần `[Mở rộng chuẩn]` ngoài slide (ghi trong ngoặc đơn sau tên kiểu) để vừa đi thi đúng giáo trình vừa hiểu đủ bản chất.
 
 #### A. Theo vật chủ bị lây nhiễm
 | Kiểu virus | Nguồn gốc / Nguyên nhân bị nhiễm | Cơ chế hoạt động cốt lõi | Ví dụ / Dấu hiệu nhận diện |
@@ -189,7 +195,11 @@ Slide nêu **2 lý do phổ biến nhất** để tạo mạng Botnet (`tr. 30�
 Thay vì trông chờ duy nhất vào một phần mềm diệt virus, giáo trình xây dựng hệ thống phòng chống mã độc tổng thể trên **4 trụ cột bổ trợ nhau** (`tr. 33`), đi từ con người/quy định đến vá lỗ hổng và dựng tuyến 5 lớp kỹ thuật:
 
 1. **Chính sách (`tr. 34`):** Ban hành và phổ biến quy định bắt buộc: mọi phương tiện truyền tin (USB, ổ rời) phải **quét mã độc trước khi mang vào công ty**; tệp đính kèm email phải **lưu lại và quét trước khi mở**; ứng dụng và HĐH phải **cập nhật bản vá liên tục, kịp thời**.
-2. **Nhận thức người dùng (`tr. 35–39`):** Đào tạo định kỳ để giảm cả khả năng xảy ra lẫn mức độ nghiêm trọng (không mở email/đuôi thực thi `.com, .exe, .pif, .bat, .vbs...`, không vào web đen). Kèm **4 khuyến nghị của VNCERT (`tr. 36–39`)**: cảnh giác thư giả mạo (Gmail cá nhân gửi vào `@vncert.vn` / `@mic.gov.vn` kèm `.xls`/`.doc`); tắt **Autorun / AutoPlay Windows**; cảnh giác lừa đảo Facebook dụ bấm `F12` mở Console dán mã (*Self-XSS*, `tr. 38`) và app câu view *"Top 10 người hay lén lút vào tường bạn"* (`tr. 39`).
+2. **Nhận thức người dùng (`tr. 35–39`):** Đào tạo định kỳ để giảm cả khả năng xảy ra lẫn mức độ nghiêm trọng của sự cố (không mở email/đuôi thực thi `.com, .exe, .pif, .bat, .vbs...`, không vào web đen). Đặc biệt kèm **4 khuyến nghị thực tế của VNCERT (`tr. 36–39`)**:
+   - *Cảnh giác thư giả mạo (`tr. 36`):* Minh họa thư giả dùng Gmail cá nhân (`phungngocminh2@gmail.com`) gửi vào hộp thư cơ quan `@vncert.vn` / `@mic.gov.vn` với tiêu đề nội bộ (*"De xuat mu sam, sua chua thiet bi CNTT"*) kèm tệp `.xls` và `.doc` để dụ mở mã độc.
+   - *Tắt chức năng `Autorun / AutoPlay` trên Windows (`tr. 37`):* Tắt trong `Control Panel → AutoPlay` để ngăn mã độc tự thực thi khi cắm USB, thẻ nhớ hay đĩa rời.
+   - *Cảnh giác lừa đảo trên mạng xã hội / Facebook (`tr. 38`):* Tránh các chiêu trò đánh vào tâm lý tò mò/hiếu kỳ như dụ bấm `F12` mở **Console** trình duyệt rồi dán (`Ctrl + V`) đoạn mã JavaScript để *"tăng hàng ngàn subscriber"* (kỹ thuật *Self-XSS*), đồng thời tỉnh táo với các link lạ trên Facebook.
+   - *Cảnh giác ứng dụng câu view giả mạo (`tr. 39`):* Tránh nhấn vào các ứng dụng đánh vào tâm lý hiếu kỳ kiểu *"Top 10 người hay lén lút vào tường bạn"*.
 3. **Loại bỏ điểm yếu (`tr. 40`):** **Quản lý bản vá** (*cách phổ biến nhất* loại bỏ lỗi phần mềm/HĐH); **Cấp quyền tối thiểu** (ngăn mã độc đòi quyền quản trị); bảo vệ khác gồm bỏ dịch vụ thừa, bỏ chia sẻ file, bỏ tài khoản mặc định, xác thực trước khi truy cập.
 4. **Loại bỏ các nguy cơ — 5 lớp kỹ thuật (`tr. 41–47`):** Kết hợp phòng thủ theo chiều sâu từ biên mạng (Internet) vào tới ứng dụng trên máy trạm.
 

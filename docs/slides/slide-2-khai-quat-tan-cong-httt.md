@@ -24,6 +24,10 @@ Công nghệ càng ưu tiên giao diện thân thiện, số lượng ứng dụ
 | **Dịch vụ sẵn sàng** | Chịu đủ 2 khoản thiệt hại: **chi phí cơ hội** + **chi phí cho thời gian dịch vụ không hoạt động** |
 | **Danh tiếng** | Suy giảm niềm tin khách hàng sau sự cố lộ dữ liệu hoặc hack trang chủ |
 
+> **Tiến trình tư duy phân biệt:**
+> 1. **Thiệt hại của "Dịch vụ sẵn sàng":** Nhớ tìm đủ 2 khoản trên `tr. 10` là **chi phí cơ hội** và **chi phí cho thời gian dịch vụ không hoạt động**.
+> 2. **Số liệu lỗ hổng OS (`tr. 8`):** Không suy diễn Windows 10 an toàn tuyệt đối hơn Linux/Android; đó chỉ là thống kê tại một mốc lịch sử.
+
 ---
 
 ### Mục 2.1.2 — Nhận dạng 5 hồ sơ tội phạm & Phân loại Hacker (`tr. 13–20`)
@@ -49,6 +53,13 @@ flowchart LR
 | **Mũ xám (Grey Hat — HS 3)** | **Không** (xâm nhập trái phép) | Tự ý xâm nhập rồi cảnh báo lỗ hổng; không định gây hại | **Bốc đồng**, tỏ ra là "có ích" |
 | **Mũ đen / Cracker (HS 4)** | **Không** (xâm nhập trái phép) | Lợi dụng lỗ hổng để **gây hại**, không muốn giúp đỡ | Từ cộng đồng tội phạm tham gia |
 
+**Ví dụ tình huống phân biệt nhanh Mũ xám với Mũ trắng:** Một sinh viên tự ý dò lỗ hổng website của ngân hàng A mà không có hợp đồng hay ủy quyền, tìm thấy lỗi SQL Injection rồi gửi email báo cho ngân hàng vá mà không lấy dữ liệu. Dù có ý tốt, đây vẫn là **Hacker mũ xám** (thiếu ủy quyền); chỉ khi ngân hàng thuê công ty kiểm thử thực hiện pentest theo hợp đồng thì mới là **Hacker mũ trắng**.
+
+> **Tiến trình tư duy phân biệt:**
+> 1. **Bước 1 — Có hành vi xâm nhập kỹ thuật không?:** Nếu không, xét **Internet Scammer** (email xin quyên tiền) hoặc **Hồ sơ chợ đen** (đáp án slide là *Khủng bố*).
+> 2. **Bước 2 — Nếu có xâm nhập, có được ủy quyền không?:** Làm cho công ty hoặc khách hàng (có phép) → **Hacker mũ trắng**.
+> 3. **Bước 3 — Nếu xâm nhập trái phép, ý định là gì?:** Gây hại/trục lợi → **Hacker mũ đen (Cracker)**; bốc đồng, không định gây hại, cảnh báo lại → **Hacker mũ xám**.
+
 ---
 
 ### Mục 2.1.3 — 5 nhóm công cụ tấn công & Nguy cơ Cookies (`tr. 21–27`)
@@ -73,6 +84,12 @@ flowchart LR
 - **Cookies (`tr. 27`):** là các tệp văn bản (`text files`) lưu thông tin nhạy cảm như số thẻ tín dụng, địa chỉ hoặc tham số phiên trên máy người dùng; **KHÔNG thể tự phát tán virus hay lây nhiễm vào các tệp khác**.
 - **Ví dụ chuỗi kết hợp công cụ:** Trước khi tấn công máy chủ web, kẻ xấu chạy **Nmap** (`Port Scanner`) thấy cổng `80` và `443` mở, sau đó dùng **Acunetix** (`Vulnerability Scanner`) quét lỗ hổng ứng dụng web chạy trên cổng đó; tại quán cà phê hoặc máy công cộng, kẻ xấu bật **Wireshark/Ettercap** (`Sniffer`) hoặc cài **Keylogger** để thu thập mật khẩu.
 
+> **Tiến trình tư duy phân biệt:**
+> 1. **Đầu ra là cổng TCP/UDP đang mở & dịch vụ lắng nghe:** Port Scanner (`Nmap, Netcat, Umit`).
+> 2. **Đầu ra là danh sách điểm yếu/lỗ hổng hệ thống hoặc web:** Vulnerability Scanner (`Nessus, Acunetix, AppScan…`).
+> 3. **Đầu ra là gói tin đang truyền trên mạng:** Sniffer (`Wireshark, Ettercap`).
+> 4. **Đầu ra là phím người dùng gõ trên thiết bị đầu cuối:** Keylogger (phần cứng cần tiếp cận vật lý; phần mềm thì không).
+
 ---
 
 ### Mục 2.1.4 — Tấn công mật khẩu & Nền tảng Hash / Salt (`tr. 29–36`)
@@ -80,7 +97,8 @@ flowchart LR
 Để hiểu các kiểu bẻ mật khẩu, cần phân biệt cách hệ thống lưu mật khẩu:
 - **Mã hóa (Encryption) — đi 2 chiều như két sắt có chìa:** mật khẩu `"Abc@123"` khóa lại thành chuỗi rối mắt; ai có chìa khóa vẫn mở ngược đọc lại được nguyên văn, nên nếu lộ cả CSDL lẫn chìa thì toàn bộ mật khẩu bị lộ.
 - **Hàm băm (Hashing) — đi 1 chiều như máy xay sinh tố:** `"Abc@123"` biến thành chuỗi cố định `9f86d081...` không thể giải ngược; khi đăng nhập máy chủ chỉ băm lại chuỗi người dùng vừa gõ rồi so sánh. *(Slide `tr. 36` viết nôm na là "mã hóa sử dụng hàm băm", nhưng bản chất mật mã thì Băm là 1 chiều khác Mã hóa 2 chiều.)*
-- **Salt ("Muối"):** không có Salt thì hai người cùng đặt `"123456"` đều ra cùng hash `e10adc39...`. Khi hệ thống trộn thêm chuỗi ngẫu nhiên riêng cho từng tài khoản (vd: `x7#kP`, `m9@zQ`) trước khi băm, hai chuỗi hash lưu trong CSDL hoàn toàn khác nhau, vô hiệu hóa bảng hash tính sẵn.
+- **Salt ("Muối"):** không có Salt thì hai người cùng đặt `"123456"` đều ra cùng hash `e10adc39...`. Khi hệ thống trộn thêm chuỗi ngẫu nhiên riêng cho từng tài khoản (vd: `x7#kP` cho User A, `m9@zQ` cho User B) trước khi băm thì `Hash("123456" + "x7#kP") ≠ Hash("123456" + "m9@zQ")`, nên hai chuỗi hash lưu trong CSDL hoàn toàn khác nhau, vô hiệu hóa bảng Rainbow Table tính sẵn.
+- **Tại sao slide `tr. 32` đặt tên là `"Kết hợp"` và khác gì `Hybrid` (`tr. 31`):** slide gộp ý *"có file lưu sẵn"* của Từ điển với *"bao phủ mọi tổ hợp ký tự"* của Vét cạn nên gọi là **"Kết hợp"** (ngoài thực tế giới ATTT gọi là **Rainbow Table / Precomputed Hash Table**); khác với **Hybrid** ở `tr. 31` là lấy từ trong từ điển rồi thêm hoặc đảo ký tự (vd: `vietnam → Vietnam@2026`).
 
 | Kiểu bẻ mật khẩu | Cách hoạt động | Ví dụ minh họa | Tốc độ & điều kiện hiệu quả |
 |---|---|---|---|
@@ -92,11 +110,17 @@ flowchart LR
 - **Truy cập vật lý (`tr. 33`):** Máy văn phòng không khóa phòng/không mã hóa ổ cứng — kẻ xấu cắm USB/đĩa khởi động (**boot disk**) bỏ qua màn hình đăng nhập Windows/Linux để tạo tài khoản Admin mới, reset mật khẩu hoặc copy thẳng dữ liệu.
 - **4 biện pháp phòng chống (`tr. 36`):** đặt mật khẩu mạnh, định kỳ đổi mật khẩu, lưu mật khẩu bằng hàm băm (thực tế kết hợp Salt), và hạn chế trao đổi thông tin trên kênh không được mã hóa.
 
+> **Tiến trình tư duy phân biệt:**
+> 1. **Thử mọi tổ hợp ký tự từ đầu:** Vét cạn (`Brute-force`).
+> 2. **Dùng file từ thông dụng (có thể thêm/đảo ký tự = Hybrid):** Từ điển (`Dictionary`).
+> 3. **Tạo sẵn bảng hash mọi tổ hợp để tra vài phút:** Slide gọi `"Kết hợp"` (chuẩn quốc tế: `Rainbow Table`).
+> 4. **Dùng boot disk trực tiếp trên máy:** Truy cập vật lý.
+
 ---
 
 ### Mục 2.1.5 — Giả mạo IP, Nghe lén & Chiếm quyền (Hijacking) (`tr. 37–43`)
 
-Trong tấn công giả mạo địa chỉ (**IP Spoofing**, `tr. 37–39`), kẻ xấu ở ngoài Internet có IP thật là `192.168.0.25` nhưng sửa trường địa chỉ nguồn (`Source IP`) trên gói tin thành `100.0.0.80` thuộc dải mạng nội bộ trước khi gửi tới máy chủ `100.0.0.75`; tường lửa nhìn thấy IP nguồn nội bộ nên tưởng nhầm là lưu lượng hợp lệ và mở cửa cho lọt vào. Vì thế nguyên tắc lọc trên firewall/router biên là **chặn mọi gói tin đi từ mạng ngoài vào mạng LAN mà mang `Source IP` thuộc chính mạng nội bộ đó**.
+Trong tấn công giả mạo địa chỉ (**IP Spoofing**, `tr. 37–39`), công ty có mạng nội bộ dải `100.0.0.x` và tường lửa đặt quy tắc cho phép máy nội bộ gửi yêu cầu tới máy chủ `100.0.0.75` nhưng hạn chế máy từ Internet ngoài vào. Kẻ xấu ở ngoài Internet có IP thật là `192.168.0.25` sửa trường địa chỉ nguồn (`Source IP`) trên vỏ gói tin thành `100.0.0.80` (IP giả thuộc nội bộ LAN) rồi gửi tới `100.0.0.75`; tường lửa nhìn thấy IP nguồn nội bộ nên tưởng nhầm là máy nội bộ tin cậy và mở cửa cho lọt vào. Vì thế nguyên tắc lọc (Ingress Filter) trên firewall/router biên là **chặn mọi gói tin đi từ mạng ngoài vào mạng LAN mà mang `Source IP` thuộc chính mạng nội bộ đó**.
 
 ```mermaid
 flowchart LR
@@ -105,7 +129,7 @@ flowchart LR
     F -->|"Có Ingress Filter (tr. 39)"| X["CHẶN (DROP)<br/>Source IP thuộc LAN nội bộ"]
 ```
 
-Song song, tấn công nghe lén (**Sniffing/Eavesdropping**, `tr. 40–41`) đặt thiết bị/phần mềm trên card mạng, hub, switch, router để bắt gói tin nhạy cảm; muốn ngăn chặn cần (1) bảo vệ vật lý thiết bị & đường truyền, (2) xác thực người dùng mạnh và (3) mã hóa thông tin truyền. Còn với **Chiếm quyền (Hijacking)**, hai bên truyền thông phải **xác thực nhận dạng lẫn nhau** và **xác thực tính toàn vẹn thông điệp** (`tr. 43`).
+Song song, trong tấn công nghe lén (**Sniffing/Eavesdropping**, `tr. 40–41`), khi bạn dùng Wi-Fi công cộng hoặc mạng LAN công ty đăng nhập website chỉ dùng HTTP (không mã hóa), kẻ xấu đặt thiết bị phần cứng hoặc chạy phần mềm (`Wireshark`, `Ettercap`) trên card mạng, hub, switch, router nằm trên đường đi để bắt trọn gói tin đang chạy ngang qua. Vì gói tin truyền dưới dạng văn bản rõ, chúng đọc nguyên văn tên đăng nhập, mật khẩu, số thẻ thanh toán mà nạn nhân **không hề thấy dấu hiệu bất thường nào**. Muốn ngăn chặn cần (1) bảo vệ vật lý thiết bị & đường truyền, (2) xác thực người dùng mạnh và (3) **mã hóa đường truyền (HTTPS, SSH, VPN)** để dù bắt được gói tin kẻ xấu cũng chỉ thấy chuỗi mã vô nghĩa. Còn với **Chiếm quyền (Hijacking)**, hai bên truyền thông phải **xác thực nhận dạng lẫn nhau** và **xác thực tính toàn vẹn thông điệp** (`tr. 43`).
 
 | Kiểu Hijacking (`tr. 42`) | Cách kẻ tấn công can thiệp & hậu quả | Dấu hiệu nhận diện nhanh |
 |---|---|---|
@@ -118,7 +142,11 @@ Song song, tấn công nghe lén (**Sniffing/Eavesdropping**, `tr. 40–41`) đ�
 - **MITM:** Dùng Wi-Fi quán cà phê vào web ngân hàng; kẻ xấu giả làm router đứng giữa chuyển tiếp toàn bộ gói tin để đọc/sửa giao dịch mà bạn vẫn tưởng đang kết nối an toàn trực tiếp.
 - **Session Hijacking:** Sau khi đăng nhập, kẻ xấu đánh cắp cookie/Session ID phiên đó, đá bạn văng ra ngoài (ngắt kết nối ban đầu) rồi toàn quyền thao tác mà không cần biết mật khẩu.
 - **Browser Hijacking:** Cài nhầm phần mềm miễn phí hoặc extension độc hại tự ý sửa trang chủ và luật chuyển hướng khiến trình duyệt luôn tự đẩy sang web lạ.
-- **Replaying (Phát lại):** Chụp nguyên gói tin hợp lệ `"Chuyển 5 triệu"` bạn vừa gửi rồi phát lại thêm nhiều lần để máy chủ thực thi lặp lại.
+- **Replaying (Phát lại):** Trên hệ thống cửa điện tử hoặc cổng thanh toán cũ xác thực bằng một gói tin cố định gửi qua mạng, kẻ xấu không cần giải mã nội dung mà chỉ chụp nguyên gói tin hợp lệ `"Chuyển 5 triệu"` bạn vừa gửi rồi phát lại thêm nhiều lần để máy chủ thực thi lặp lại.
+
+> **Tiến trình tư duy phân biệt:**
+> 1. **Phân biệt 4 kiểu Hijacking:** Đứng giữa chuyển tiếp = *MITM*; tiếp quản phiên & ngắt kết nối nạn nhân = *Session Hijacking*; bẻ hướng trình duyệt = *Browser Hijacking*; gửi lại gói cũ = *Replaying*.
+> 2. **Phân biệt phòng chống Sniffing vs Hijacking:** Chống nghe lén (`tr. 41`) = vật lý + xác thực mạnh + mã hóa truyền; chống chiếm quyền (`tr. 43`) = xác thực nhận dạng hai bên + xác thực toàn vẹn thông điệp.
 
 ---
 
@@ -143,15 +171,24 @@ flowchart LR
 | **Dấu hiệu kiểm tra** | Nhìn thanh địa chỉ thấy tên miền khác lạ | Thanh địa chỉ vẫn hiện đúng tên miền thật nên rất khó phát hiện |
 
 **Ví dụ thực tế:**
-- **Social Engineering (`tr. 45`):** Trang web hiện banner đỏ *"Has your credit card number been STOLEN on the Internet?"* giục nhập số thẻ và ngày hết hạn để kiểm tra miễn phí, khiến nạn nhân tự nộp thông tin thẻ.
+- **Social Engineering (`tr. 44–45`):** Trang web hiện banner đỏ *"Has your credit card number been STOLEN on the Internet?"* giục nhập số thẻ và ngày hết hạn để kiểm tra miễn phí; hoặc kẻ xấu giả danh nhân viên IT gọi điện yêu cầu bạn đọc mật khẩu để *"khắc phục lỗi khẩn cấp"*, khiến nạn nhân tự tay giao nộp thông tin.
 - **Phishing:** Nhận email bảo bấm link `vietcombank-baomat.org` (hoặc đổi `.com` thành `.org`) để xác minh tài khoản; nhìn thanh địa chỉ vẫn thấy tên miền lạ.
-- **Pharming:** Tự tay gõ đúng `vietcombank.com.vn` vào trình duyệt nhưng DNS trên router/máy bị đầu độc nên tự động trỏ thẳng về IP máy chủ giả mạo.
+- **Pharming:** Bình thường trình duyệt phải hỏi hệ thống **DNS** (cuốn danh bạ đổi tên miền `vietcombank.com.vn` sang địa chỉ IP máy chủ). Kẻ xấu **đầu độc DNS (DNS xấu)** hoặc **sửa tệp `hosts`** trên máy/router khiến DNS trả về IP máy chủ giả mạo; vì vậy dù bạn cẩn thận tự tay gõ đúng 100% `vietcombank.com.vn` thì trình duyệt vẫn âm thầm đưa bạn vào trang giả.
+
+> **Tiến trình tư duy phân biệt:**
+> 1. **Hỏi nạn nhân có phải tự bấm vào link/tên miền giả không:** Nếu có (nhìn kỹ sẽ thấy sai đuôi `.org` thay `.com`) → **Phishing**.
+> 2. **Nếu tự gõ đúng địa chỉ thật mà vẫn bị bẻ sang web giả:** Do DNS xấu / giả mạo tên miền → **Pharming**.
 
 ---
 
 ### Mục 2.1.7 — Đảm bảo môi trường ẩn danh (`tr. 49–54`)
 
-Trước khi tấn công, kẻ xấu che giấu đường đi gói tin qua VPN, chuỗi Proxy hoặc mạng Tor (nơi mỗi nút chỉ bóc một lớp mã hóa giống vỏ củ hành để biết trạm kế tiếp, như hình `tr. 50` minh họa máy `Zombie` nối tới máy chủ `C&C` ẩn trong mạng Tor). Khi ghép đôi Tor với VPN, thứ tự đi trước hay sau quyết định chính xác ISP nhìn thấy gì và ai không biết IP thật.
+Trước khi tấn công, kẻ xấu không bao giờ kết nối thẳng từ IP nhà mình vì nhật ký (log) trên máy chủ nạn nhân sẽ tố cáo ngay danh tính; do đó bước mở đầu là dựng lớp che giấu đường đi gói tin qua 5 mô hình trong slide:
+- **VPN Tunnel (`tr. 51`):** Máy kẻ tấn công (`Endpoint A`) dựng đường hầm mã hóa xuyên Internet tới máy chủ VPN (`Endpoint B`). ISP không đọc được nội dung và mục tiêu chỉ thấy IP của VPN; đổi lại, nhà cung cấp VPN vẫn biết cả IP thật lẫn nơi truy cập nếu có lưu log.
+- **Proxy Chaining (`tr. 52`):** Lưu lượng từ `Client` đi nối đuôi qua một chuỗi nhiều máy chủ Proxy (`Proxy 1 → Proxy 2 → Proxy 3 → Web Server`). Đích chỉ thấy IP Proxy cuối; muốn truy ngược phải lần log qua từng Proxy ở nhiều nơi khác nhau.
+- **Mạng Tor — The Onion Router (`tr. 50`):** Gói tin bọc nhiều lớp mã hóa giống vỏ củ hành đi qua các nút ngẫu nhiên trong mạng Tor (hình `tr. 50` minh họa máy tính ma `Zombie` liên lạc với máy chủ `C&C` ẩn trong Tor). Mỗi nút chỉ bóc đúng một lớp nên không nút đơn lẻ nào biết đồng thời cả người gửi lẫn đích đến.
+- **`Tor to VPN` (`tr. 53`):** Đi vào mạng Tor trước rồi mới ra máy chủ VPN (`Máy → Tor → VPN → Đích`). Giúp giấu IP thật khỏi nhà cung cấp VPN và tránh web đích chặn nút ra Tor; tuy nhiên ISP tại nhà vẫn thấy bạn đang kết nối vào Tor.
+- **`VPN to Tor` (`tr. 54`):** Đi qua đường hầm VPN trước rồi từ VPN mới vào mạng Tor (`Máy → VPN → Tor → Bob`). Nhờ đó ISP chỉ thấy dùng VPN (giấu việc dùng Tor) và vẫn vào được dịch vụ ẩn Tor; bù lại nhà cung cấp VPN biết IP thật của bạn.
 
 ```mermaid
 flowchart LR
@@ -179,6 +216,15 @@ flowchart LR
 | **Tor (`tr. 50`)** | Máy → Các nút Tor → Đích | Kết nối vào mạng Tor | Đích thấy nút ra Tor; không nút nào biết cả nguồn lẫn đích |
 | **Tor to VPN (`tr. 53`)** | Máy → Tor → VPN → Đích | Vẫn thấy dùng Tor | Đích thấy IP VPN (tránh web chặn Tor); VPN không biết IP thật |
 | **VPN to Tor (`tr. 54`)** | Máy → VPN → Tor → Đích | **Chỉ thấy VPN (giấu Tor)** | Đích thấy nút ra Tor; vào được dịch vụ ẩn Tor nhưng VPN biết IP thật |
+
+**Ví dụ chọn giữa `VPN to Tor` và `Tor to VPN`:**
+- **Khi chọn `VPN to Tor` (`tr. 54`):** Người dùng ở nơi nhà mạng (ISP) theo dõi hoặc chặn kết nối trực tiếp vào mạng Tor → cho lưu lượng đi qua đường hầm VPN trước để ISP chỉ thấy kết nối VPN thông thường, rồi từ VPN mới đi vào Tor để truy cập dịch vụ ẩn (`.onion`).
+- **Khi chọn `Tor to VPN` (`tr. 53`):** Người dùng không muốn nhà cung cấp VPN biết địa chỉ IP thật của mình, đồng thời muốn truy cập các website hay chặn IP nút ra Tor (Exit Node) → đi qua mạng Tor trước để VPN chỉ thấy IP nút ra Tor, rồi ra Internet bằng IP của máy chủ VPN.
+
+> **Tiến trình tư duy phân biệt:**
+> 1. **Đọc đúng thứ tự `"A to B"` theo chiều rời khỏi máy bạn:** `A` nằm gần máy bạn nhất nên ISP nhìn thấy `A`; `B` nằm cuối cùng trước đích nên máy chủ đích thấy IP của `B`.
+> 2. **Muốn giấu ISP việc dùng Tor:** Đặt VPN sát máy mình trước → **`VPN to Tor`** (`tr. 54`).
+> 3. **Muốn giấu IP thật khỏi nhà cung cấp VPN (và tránh web chặn Tor):** Đi Tor trước → **`Tor to VPN`** (`tr. 53`).
 
 ---
 
@@ -226,6 +272,13 @@ flowchart TB
 - **GĐ 3 (`Gaining Access` → `Privilege Escalation`):** Khai thác lỗi ứng dụng / bẻ mật khẩu tài khoản `ketoan1` để vào máy với quyền thường (`Gaining Access`), rồi lợi dụng lỗi HĐH leo lên quyền `Administrator` (`Privilege Escalation`).
 - **GĐ 4 (`Pilfering` & `Creating Backdoors`):** Rút báo cáo tài chính và file mật khẩu nội bộ (`Pilfering`), cài thêm `backdoor/rootkit` để quay lại bất cứ lúc nào (`Creating Backdoors`), rồi dùng máy kế toán làm bàn đạp quét sang máy chủ CSDL lõi.
 - **GĐ 5 (`Covering Tracks`):** Xóa nhật ký đăng nhập trên Windows Event Log và log ứng dụng web, đồng thời ẩn tiến trình của `backdoor` để quản trị viên không phát hiện và hacker tiếp tục vào lại được về sau.
+
+> **Tiến trình tư duy phân biệt:**
+> 1. **Phân biệt Trinh sát thụ động vs chủ động:** Không tiếp xúc mục tiêu = *thụ động*; hễ có tương tác trực tiếp (như gọi điện thoại) = *chủ động*.
+> 2. **Phân biệt `Scanning` vs `Enumeration`:** `Scanning` xem máy nào sống/cổng nào mở/lỗ hổng nào có; `Enumeration` rút sâu ra tên máy tính, địa chỉ IP và tài khoản người dùng (cả hai đều ở cuối GĐ 1 trên `tr. 56`).
+> 3. **Nhớ ranh giới giao thoa ở `Pilfering`:** Trên `tr. 56`, `Pilfering` nằm cuối GĐ 2 ngay sau `Privilege Escalation` và trước `Creating Backdoors`; còn trên `tr. 60`, ý *"khai thác dữ liệu"* gộp chung trong GĐ 4 (Duy trì truy cập).
+> 4. **Phân biệt Trojan ở GĐ 3 vs GĐ 4:** Cài Trojan đánh cắp tài khoản để đột nhập lần đầu = *GĐ 3 (`tr. 59`)*; cài backdoor/rootkit/Trojan giữ quyền và làm bàn đạp = *GĐ 4 (`tr. 60`)*.
+> 5. **Mục đích kép của Xóa dấu vết (GĐ 5):** Vừa không bị phát hiện/chú ý, vừa tiếp tục truy cập được vào hệ thống đã kiểm soát (xóa log + ẩn mã độc).
 
 ---
 

@@ -392,7 +392,8 @@ export const SLIDES: SlideModule[] = [
         bullets: [
           'Mã hóa (Encryption) — đi 2 chiều như két sắt có chìa: mật khẩu "Abc@123" khóa lại thành chuỗi rối mắt, ai có chìa khóa vẫn mở ngược đọc lại được nguyên văn; nếu lộ cả CSDL lẫn chìa thì toàn bộ mật khẩu gốc bị lộ.',
           'Hàm băm (Hashing) — đi 1 chiều như máy xay sinh tố: "Abc@123" biến thành chuỗi cố định 9f86d081... và không thể giải ngược; khi đăng nhập máy chủ băm lại chuỗi người dùng vừa gõ rồi so sánh. (Slide tr. 36 viết nôm na là "mã hóa sử dụng hàm băm", nhưng bản chất mật mã thì băm là 1 chiều khác mã hóa 2 chiều.)',
-          'Tại sao cần thêm Salt ("Muối"): không có Salt thì hai người cùng đặt "123456" sẽ ra 2 chuỗi hash giống hệt nhau (e10adc39...), tra bảng tính sẵn là lộ ngay. Khi hệ thống trộn thêm chuỗi ngẫu nhiên riêng cho mỗi tài khoản (vd: x7#kP và m9@zQ) trước khi băm, hai chuỗi hash lưu trong CSDL sẽ hoàn toàn khác nhau, vô hiệu hóa bảng hash tính sẵn.',
+          'Tại sao cần thêm Salt ("Muối"): không có Salt thì hai người cùng đặt "123456" sẽ ra 2 chuỗi hash giống hệt nhau (e10adc39...), tra bảng tính sẵn là lộ ngay. Khi hệ thống trộn thêm chuỗi ngẫu nhiên riêng cho từng tài khoản (vd: x7#kP cho User A, m9@zQ cho User B) trước khi băm thì Hash("123456" + "x7#kP") ≠ Hash("123456" + "m9@zQ"), nên hai chuỗi hash lưu trong CSDL hoàn toàn khác nhau, làm vô hiệu hóa bảng Rainbow Table tính sẵn.',
+          'Tại sao slide tr. 32 đặt tên là "Kết hợp" và khác gì Hybrid (tr. 31): slide gộp ý "có file lưu sẵn" của Từ điển với "bao phủ mọi tổ hợp ký tự" của Vét cạn nên gọi là "Kết hợp" (ngoài thực tế giới ATTT gọi là Rainbow Table / Precomputed Hash Table); khác với Hybrid ở tr. 31 là lấy từ trong từ điển rồi thêm hoặc đảo ký tự (vd: vietnam → Vietnam@2026).',
           '4 biện pháp phòng chống (tr. 36): đặt mật khẩu đủ mạnh, định kỳ đổi mật khẩu, lưu mật khẩu bằng hàm băm (thực tế kết hợp Salt), và hạn chế trao đổi thông tin trên kênh không được mã hóa.',
         ],
         table: {
@@ -439,8 +440,8 @@ export const SLIDES: SlideModule[] = [
         summary:
           'Ba nhóm tấn công nhắm thẳng vào địa chỉ mạng, dữ liệu lưu thông trên đường truyền và phiên giao tiếp giữa hai bên sau khi kết nối đã được thiết lập.',
         bullets: [
-          'Giả mạo địa chỉ — IP Spoofing (tr. 37–39): Kẻ xấu ở ngoài Internet có IP thật 192.168.0.25 nhưng sửa trường Source IP trên gói tin thành 100.0.0.80 (một IP nội bộ LAN) rồi gửi tới máy chủ 100.0.0.75; tường lửa nhìn nhầm là lưu lượng nội bộ tin cậy nên cho lọt vào. Cách chặn là cấu hình lọc tại firewall/router biên: bất kỳ gói tin nào đi từ mạng ngoài vào LAN mà có Source IP thuộc dải nội bộ LAN đó thì chắc chắn là giả mạo và phải bị chặn.',
-          'Tấn công nghe lén — Sniffing / Eavesdropping (tr. 40–41): Dùng thiết bị phần cứng hoặc phần mềm (Wireshark, Ettercap) lắng nghe trên card mạng, hub, switch, router để bắt gói tin nhạy cảm truyền rõ như tài khoản, mật khẩu, thẻ thanh toán. Ngăn chặn bằng 3 biện pháp: bảo vệ vật lý thiết bị mạng và đường truyền, dùng xác thực người dùng mạnh, và mã hóa thông tin trên đường truyền.',
+          'Giả mạo địa chỉ — IP Spoofing (tr. 37–39): Công ty có mạng nội bộ dải 100.0.0.x và tường lửa đặt quy tắc cho phép máy nội bộ gửi yêu cầu tới máy chủ 100.0.0.75 nhưng hạn chế máy từ Internet ngoài vào. Kẻ xấu ở ngoài Internet có IP thật 192.168.0.25 sửa trường Source IP trên vỏ gói tin thành 100.0.0.80 (IP giả thuộc nội bộ LAN) rồi gửi tới 100.0.0.75; tường lửa tưởng nhầm là máy nội bộ tin cậy nên mở cửa cho lọt vào. Cách chặn là bật quy tắc lọc (Ingress Filter) tại firewall/router biên: bất kỳ gói tin nào đi từ mạng ngoài vào LAN mà có Source IP thuộc chính dải nội bộ LAN đó thì chắc chắn là giả mạo và phải chặn ngay.',
+          'Tấn công nghe lén — Sniffing / Eavesdropping (tr. 40–41): Khi bạn dùng Wi-Fi công cộng hoặc mạng LAN công ty để đăng nhập website chỉ dùng HTTP (không mã hóa), kẻ xấu đặt thiết bị phần cứng hoặc chạy phần mềm (Wireshark, Ettercap) trên card mạng, hub, switch, router nằm trên đường đi để bắt trọn gói tin đang chạy ngang qua. Vì gói tin truyền dưới dạng văn bản rõ, chúng đọc nguyên văn tên đăng nhập, mật khẩu, số thẻ thanh toán mà nạn nhân không hề thấy dấu hiệu bất thường nào. Ngăn chặn bằng 3 biện pháp: bảo vệ vật lý thiết bị mạng và đường truyền, dùng xác thực người dùng mạnh, và mã hóa đường truyền (HTTPS, SSH, VPN) để dù bắt được gói tin kẻ xấu cũng chỉ thấy chuỗi mã vô nghĩa.',
           'Phòng chống Chiếm quyền — Hijacking (tr. 43): Hai bên tham gia truyền thông phải xác thực thông tin nhận dạng của nhau và xác thực tính toàn vẹn của các thông điệp trao đổi (ngoài thực tế gắn thêm mã số dùng 1 lần/dấu thời gian để vô hiệu hóa gói phát lại).',
         ],
         diagrams: [
@@ -464,7 +465,7 @@ export const SLIDES: SlideModule[] = [
             'MITM: Dùng Wi-Fi quán cà phê để vào web ngân hàng; kẻ xấu giả làm router đứng giữa chuyển tiếp toàn bộ gói tin để đọc hoặc sửa giao dịch trong khi bạn vẫn tưởng đang kết nối trực tiếp an toàn.',
             'Session Hijacking: Vừa đăng nhập xong, kẻ xấu đánh cắp cookie/Session ID phiên của bạn, đá bạn văng ra ngoài (ngắt kết nối ban đầu) rồi toàn quyền thao tác bằng tài khoản của bạn mà không cần mật khẩu.',
             'Browser Hijacking: Cài nhầm phần mềm miễn phí hoặc extension độc hại tự ý sửa trang chủ và luật chuyển hướng, khiến mỗi lần mở trình duyệt hoặc tìm kiếm đều bị đẩy sang website lạ.',
-            'Replaying (Phát lại): Kẻ xấu không cần giải mã nội dung mà chỉ chụp nguyên gói tin hợp lệ "Chuyển 5 triệu" bạn vừa gửi rồi phát lại thêm nhiều lần để máy chủ thực thi lặp lại.',
+            'Replaying (Phát lại): Trên hệ thống cửa điện tử hoặc cổng thanh toán cũ xác thực bằng một gói tin cố định gửi qua mạng, kẻ xấu không cần giải mã nội dung mà chỉ chụp nguyên gói tin hợp lệ "Chuyển 5 triệu" bạn vừa gửi rồi phát lại thêm nhiều lần để máy chủ thực thi lặp lại.',
           ],
         },
         mentalModel: [
@@ -499,9 +500,9 @@ export const SLIDES: SlideModule[] = [
         example: {
           title: 'Ví dụ thực tế Social Engineering, Phishing và Pharming',
           content: [
-            'Social Engineering (hình tr. 45): Trang web hiện banner cảnh báo đỏ "Has your credit card number been STOLEN on the Internet?" giục nhập số thẻ và ngày hết hạn để kiểm tra miễn phí, khiến nạn nhân tự nộp thông tin thẻ.',
+            'Social Engineering (hình tr. 45): Trang web hiện banner cảnh báo đỏ "Has your credit card number been STOLEN on the Internet?" giục nhập số thẻ và ngày hết hạn để kiểm tra miễn phí; hoặc kẻ xấu giả danh nhân viên IT gọi điện yêu cầu bạn đọc mật khẩu để "khắc phục lỗi khẩn cấp", khiến nạn nhân tự tay giao nộp thông tin.',
             'Phishing: Nhận email báo tài khoản sắp bị khóa, bảo bấm link vietcombank-baomat.org (hoặc đổi .com thành .org) để xác nhận; nhìn thanh địa chỉ vẫn thấy tên miền lạ.',
-            'Pharming: Bạn cẩn thận không bấm link email mà tự tay gõ đúng vietcombank.com.vn vào trình duyệt, nhưng DNS trên router/máy bị đầu độc nên tự động trỏ thẳng về IP máy chủ giả mạo.',
+            'Pharming: Bình thường trình duyệt phải hỏi hệ thống DNS (cuốn danh bạ đổi tên miền vietcombank.com.vn sang địa chỉ IP máy chủ). Kẻ xấu đầu độc DNS (DNS xấu) hoặc sửa tệp hosts trên máy/router khiến DNS trả về IP máy chủ giả mạo; vì vậy dù bạn cẩn thận tự tay gõ đúng 100% vietcombank.com.vn thì trình duyệt vẫn âm thầm đưa bạn vào trang giả.',
           ],
         },
         mentalModel: [
@@ -536,6 +537,13 @@ export const SLIDES: SlideModule[] = [
             ['Tor (tr. 50)', 'Máy → Các nút Tor → Đích', 'Kết nối vào mạng Tor', 'Đích thấy nút ra Tor; không nút nào biết cả nguồn lẫn đích'],
             ['Tor to VPN (tr. 53)', 'Máy → Tor → VPN → Đích', 'Vẫn thấy dùng Tor', 'Đích thấy IP VPN (tránh web chặn Tor); VPN không biết IP thật'],
             ['VPN to Tor (tr. 54)', 'Máy → VPN → Tor → Đích', 'Chỉ thấy VPN (giấu Tor)', 'Đích thấy nút ra Tor; vào được dịch vụ ẩn Tor nhưng VPN biết IP thật'],
+          ],
+        },
+        example: {
+          title: 'Ví dụ chọn giữa VPN to Tor và Tor to VPN',
+          content: [
+            'Khi chọn VPN to Tor (tr. 54): Người dùng ở nơi nhà mạng (ISP) theo dõi hoặc chặn kết nối trực tiếp vào mạng Tor → cho lưu lượng đi qua đường hầm VPN trước để ISP chỉ thấy kết nối VPN thông thường, rồi từ VPN mới đi vào Tor để truy cập dịch vụ ẩn (.onion).',
+            'Khi chọn Tor to VPN (tr. 53): Người dùng không muốn nhà cung cấp VPN biết địa chỉ IP thật của mình, đồng thời muốn truy cập các website hay chặn IP nút ra Tor (Exit Node) → đi qua mạng Tor trước để VPN chỉ thấy IP nút ra Tor, rồi ra Internet bằng IP của máy chủ VPN.',
           ],
         },
         mentalModel: [
@@ -662,11 +670,57 @@ export const SLIDES: SlideModule[] = [
         title: '3.1 Khái quát về phần mềm mã độc & Hệ thống phân loại',
         slidePages: 'tr. 6–10',
         summary:
-          'Malware (Malicious software) hay mã độc là phần mềm được thiết kế, lập trình chủ đích nhằm gây hại cho máy tính hoặc làm gián đoạn môi trường hoạt động mạng (tr. 6). Kẻ tấn công dùng các "trợ thủ" như virus, worm, trojan, backdoor theo chuỗi 4 bước: thiết kế mã độc → gửi đến máy đích → mã độc tự đánh cắp dữ liệu gửi về → hacker tấn công sâu hơn vào hệ thống đích (tr. 8). Slide phân loại mã độc theo 2 trục: đặc trưng thi hành (Cần vật chủ / Độc lập) và khả năng tự sao (Tự sao / Không tự sao).',
-        bullets: [
-          'Xu hướng lịch sử (tr. 7): Các họ mã độc phát triển trong hơn 15 năm trên PC (Worm Morris 1988, Ransomware PC Cyborg 1989, Adware Zango 1992, NTRootkit 1999, Data Stealer ZeuS 2000) đã tái diễn dồn dập trên Android chỉ trong chưa đầy 2 năm (2010–2012).',
-          'Lưu ý 2 tầng về "mã độc thực thi tự chủ" (tr. 8): Slide gọi mã độc là "tập mã thực thi tự chủ, không đòi hỏi sự can thiệp của hacker" — hiểu đúng là mã độc tự chạy các lệnh đã lập trình sẵn sau khi xâm nhập; nhưng nhiều loại vẫn cần người dùng bấm mở (Trojan, Email virus) hoặc vẫn duy trì kênh nhận lệnh từ xa (RAT, Botnet).',
-          'Lưu ý 2 tầng về nhánh Zombie (tr. 10 vs tr. 28): Sơ đồ cây tr. 10 (theo William Stallings) đặt Virus, Worm và Zombie vào nhóm Tự sao. Về bản chất kỹ thuật, bot thuần túy không tự nhân bản — chính tr. 28 nêu rõ payload của Virus/Worm cài đặt chương trình bot lên máy nạn nhân. Chỉ một số dòng botnet tích hợp sẵn module sâu mạng (vd Mirai) mới tự quét và lây lan.',
+          'Malware (Malicious software) hay mã độc (Malicious code) là tên gọi chung cho các phần mềm được thiết kế, lập trình chủ đích nhằm gây hại cho máy tính hoặc làm gián đoạn môi trường hoạt động mạng (tr. 6). Thay vì thao tác thủ công từng bước, kẻ tấn công dùng các "trợ thủ" như virus, worm, trojan, backdoor theo chuỗi 4 bước: thiết kế mã độc → gửi đến máy đích → mã độc tự đánh cắp dữ liệu gửi về → hacker khai thác để tấn công sâu hơn vào hệ thống đích (tr. 8).',
+        blocks: [
+          {
+            title: 'Bản chất mã độc & Xu hướng lịch sử PC vs Android',
+            badge: 'tr. 6–8',
+            items: [
+              {
+                label: 'Chuỗi 4 bước tấn công bằng mã độc (tr. 8)',
+                text: 'Hacker thiết kế mã độc → Hacker gửi mã độc đến máy đích → Mã độc đánh cắp dữ liệu máy đích, gửi về cho hacker → Hacker tấn công hệ thống đích.',
+              },
+              {
+                tone: 'sky',
+                label: 'Xu hướng lịch sử PC vs Android (tr. 7)',
+                text: 'Các họ mã độc vốn phát triển dần suốt hơn 15 năm trên PC (từ Worm Morris 1988, Ransomware PC Cyborg 1989, Adware Zango 1992, NTRootkit 1999 đến Data Stealer ZeuS 2000) đã tái diễn dồn dập trên thiết bị di động (Android) chỉ trong chưa đầy 2 năm (2010–2012).',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Hiểu đúng cụm "mã độc thực thi tự chủ" (tr. 8)',
+                slideSays: 'Mã độc là "tập mã thực thi tự chủ, không đòi hỏi sự can thiệp của hacker".',
+                standardTruth:
+                  '"Tự chủ" ở đây nghĩa là mã độc tự động chạy các lệnh đã lập trình sẵn sau khi xâm nhập, KHÔNG có nghĩa là luôn tự kích hoạt mà không cần người dùng tương tác (Trojan, Email virus vẫn cần người dùng mở tệp), và cũng KHÔNG có nghĩa là tách rời hacker hoàn toàn (RAT Trojan, Botnet vẫn duy trì kênh nhận lệnh từ xa).',
+              },
+            ],
+          },
+          {
+            title: 'Hai trục tiêu chí phân loại & 6 họ mã độc',
+            badge: 'tr. 9–10',
+            intro:
+              'Để phân biệt các họ mã độc mà không rối tên gọi, slide dựa trên 2 trục: (1) Đặc trưng thi hành — lệ thuộc ứng dụng chủ / cần vật chủ (need to host) hay thực thi độc lập (standalone); (2) Khả năng tự sao — tự sao (tự nhân bản để lây lan) hay không tự sao (chỉ chạy tác vụ tại nơi được cài đặt).',
+            table: {
+              headers: ['Họ mã độc (tr. 10)', 'Đặc trưng thi hành', 'Khả năng tự sao (theo tr. 10)', 'Nguồn gốc / Nguyên nhân bị nhiễm', 'Cơ chế cốt lõi & Ví dụ'],
+              rows: [
+                ['Trapdoor / Backdoor (Cửa sập)', 'Cần vật chủ', 'Không tự sao', 'Lập trình viên cài để gỡ lỗi rồi quên xóa khi phát hành, hoặc hacker cấy thêm sau khi xâm nhập (tr. 11).', 'Lối vào bí mật bỏ qua thủ tục xác thực trong phần mềm (cổng gỡ lỗi ẩn).'],
+                ['Logic Bomb (Bom hẹn giờ)', 'Cần vật chủ', 'Không tự sao', 'Nội gián/lập trình viên nhúng vào phần mềm hợp lệ, hoặc hacker cài trước khi thoát hệ thống để xóa dấu vết (tr. 12).', 'Đoạn mã ẩn trong phần mềm hợp lệ, kích hoạt phá hoại khi thỏa điều kiện ngày/giờ/sự kiện.'],
+                ['Trojan Horse (Ngựa thành Troa)', 'Cần vật chủ', 'Không tự sao', 'Người dùng tự tải và chạy phần mềm ngụy trang hấp dẫn (trò chơi, crack, bản nâng cấp giả) từ nguồn không tin cậy (tr. 13).', 'Ngụy trang bề ngoài hấp dẫn nhưng chạy ngầm tác vụ độc hại (Zeus, Back Orifice).'],
+                ['Virus', 'Cần vật chủ', 'Tự sao', 'Chạy tệp thực thi nhiễm, khởi động từ đĩa/USB nhiễm boot sector, hoặc mở tệp đính kèm/tài liệu chứa macro (tr. 19–22).', 'Ghép mã vào tệp thực thi, boot sector hoặc tài liệu; nhân bản khi vật chủ chạy (Melissa, Chernobyl).'],
+                ['Worm (Sâu)', 'Độc lập', 'Tự sao', 'Hệ thống chưa vá lỗ hổng dịch vụ mạng, lạm dụng quyền hạn người dùng, hoặc lan qua email, chat room, Internet, P2P (tr. 23).', 'Tự nhân bản và phát tán qua mạng/lỗ hổng không cần tệp chủ (Morris, CodeRed).'],
+                ['Zombie (Bot)', 'Độc lập', 'Tự sao (xem lưu ý 2 tầng)', 'Máy bị nhiễm virus/worm mang theo payload cài chương trình bot, hoặc bị chiếm quyền do lỗ hổng/mật khẩu yếu (tr. 28).', 'Chương trình bot chạy ngầm trên máy nạn nhân, chờ lệnh điều khiển từ xa trong mạng Botnet.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Vai trò của Zombie / Bot giữa sơ đồ tr. 10 và thực tế (tr. 28)',
+                slideSays:
+                  'Sơ đồ cây tr. 10 (lấy từ giáo trình William Stallings) đặt 3 loại trong nhóm Tự sao: Virus, Worm và Zombie (trong đó Zombie nằm dưới nhánh Độc lập).',
+                standardTruth:
+                  'Cần tách bạch hai câu chuyện hay bị lẫn là cách đi lây lan và việc ngồi chờ lệnh. Khi một máy bị cài chương trình bot, máy đó biến thành zombie ("xác sống") nằm im chờ lệnh từ kẻ tấn công (ví dụ: "Đúng 20h đồng loạt gửi truy vấn làm sập web A" hoặc "Gửi 5.000 thư rác"). Bản thân một chương trình bot thuần túy chỉ biết nhận lệnh và làm theo — nó KHÔNG tự đi tìm máy khác để chép mình sang. Trong thực tế có 2 cách tạo hàng trăm nghìn zombie: (1) Tách đôi vai trò (đúng mô tả tr. 28): Worm/Virus đóng vai trò "xe chở" đi lây lan, mang theo payload là chương trình Bot để thả xuống từng máy — lúc này thứ tự sao là Worm/Virus, còn Bot chỉ ngồi chờ lệnh; (2) Gộp 2-trong-1 (lý do sơ đồ tr. 10 xếp Zombie vào nhóm Tự sao): một số dòng botnet (như Mirai tấn công camera/router IoT năm 2016) tích hợp sẵn module sâu mạng ngay trong bot để máy nạn nhân vừa chờ lệnh DDoS vừa tự quét và nhân bản sang thiết bị khác. Khi đi thi: hỏi sát sơ đồ cây tr. 10 ("nhóm vừa Độc lập vừa Tự sao") → chọn Worm và Zombie; hỏi cơ chế hình thành Botnet (tr. 28) → nhớ Bot được cài bởi payload của Virus/Worm.',
+              },
+            ],
+          },
         ],
         diagrams: [
           {
@@ -674,22 +728,11 @@ export const SLIDES: SlideModule[] = [
             caption: 'Hình 3.1: Hệ thống phân loại mã độc theo đặc trưng thi hành và khả năng tự sao (tr. 9–10)',
           },
         ],
-        table: {
-          headers: ['Họ mã độc (tr. 10)', 'Đặc trưng thi hành', 'Khả năng tự sao (theo tr. 10)', 'Nguồn gốc / Nguyên nhân bị nhiễm', 'Cơ chế cốt lõi & Ví dụ'],
-          rows: [
-            ['Trapdoor / Backdoor (Cửa sập)', 'Cần vật chủ', 'Không tự sao', 'Lập trình viên cài để gỡ lỗi rồi quên xóa khi phát hành, hoặc hacker cấy thêm sau khi xâm nhập (tr. 11).', 'Lối vào bí mật bỏ qua thủ tục xác thực trong phần mềm (cổng gỡ lỗi ẩn).'],
-            ['Logic Bomb (Bom hẹn giờ)', 'Cần vật chủ', 'Không tự sao', 'Nội gián/lập trình viên nhúng vào phần mềm hợp lệ, hoặc hacker cài trước khi thoát hệ thống để xóa dấu vết (tr. 12).', 'Đoạn mã ẩn trong phần mềm hợp lệ, kích hoạt phá hoại khi thỏa điều kiện ngày/giờ/sự kiện.'],
-            ['Trojan Horse (Ngựa thành Troa)', 'Cần vật chủ', 'Không tự sao', 'Người dùng tự tải và chạy phần mềm ngụy trang hấp dẫn (trò chơi, crack, bản nâng cấp giả) từ nguồn không tin cậy (tr. 13).', 'Ngụy trang bề ngoài hấp dẫn nhưng chạy ngầm tác vụ độc hại (Zeus, Back Orifice).'],
-            ['Virus', 'Cần vật chủ', 'Tự sao', 'Chạy tệp thực thi nhiễm, khởi động từ đĩa/USB nhiễm boot sector, hoặc mở tệp đính kèm/tài liệu chứa macro (tr. 19–22).', 'Ghép mã vào tệp thực thi, boot sector hoặc tài liệu; nhân bản khi vật chủ chạy (Melissa, Chernobyl).'],
-            ['Worm (Sâu)', 'Độc lập', 'Tự sao', 'Hệ thống chưa vá lỗ hổng dịch vụ mạng, lạm dụng quyền hạn người dùng, hoặc lan qua email, chat room, Internet, P2P (tr. 23).', 'Tự nhân bản và phát tán qua mạng/lỗ hổng không cần tệp chủ (Morris, CodeRed).'],
-            ['Zombie (Bot)', 'Độc lập', 'Tự sao (xem lưu ý 2 tầng)', 'Máy bị nhiễm virus/worm mang theo payload cài chương trình bot, hoặc bị chiếm quyền do lỗ hổng/mật khẩu yếu (tr. 28).', 'Chương trình bot chạy ngầm trên máy nạn nhân, chờ lệnh điều khiển từ xa trong mạng Botnet.'],
-          ],
-        },
         example: {
           title: 'Ví dụ tách bạch "cách đi lây lan" (Worm) và "vai trò chờ lệnh" (Bot / Zombie)',
           content: [
-            'Tách đôi vai trò (đúng mô tả tr. 28): Một con Worm hoặc Virus đóng vai trò "xe chở" đi lây lan, mang theo payload là chương trình Bot để thả xuống từng máy — thứ tự sao là Worm/Virus, còn Bot chỉ ngồi chờ lệnh DDoS/Spam.',
-            'Gộp 2-trong-1 (lý do sơ đồ tr. 10 đặt Zombie trong nhóm Tự sao): Một số dòng botnet như Mirai tích hợp sẵn module sâu mạng ngay trong chương trình bot để thiết bị vừa chờ lệnh DDoS vừa tự quét và lây sang thiết bị IoT khác.',
+            'Tách đôi vai trò (đúng mô tả tr. 28): Một con Worm hoặc Virus đóng vai trò "xe chở" đi lây lan, mang theo payload là chương trình Bot để thả xuống từng máy — thứ tự sao là Worm/Virus, còn Bot chỉ nằm chờ lệnh ("Đúng 20h gửi truy vấn sập web A" hoặc "Gửi 5.000 thư rác").',
+            'Gộp 2-trong-1 (lý do sơ đồ tr. 10 đặt Zombie trong nhóm Tự sao): Một số dòng botnet như Mirai (tấn công camera/router IoT năm 2016) tích hợp sẵn module sâu mạng ngay trong chương trình bot để thiết bị vừa chờ lệnh DDoS vừa tự quét và lây sang thiết bị IoT khác.',
           ],
         },
         mentalModel: [
@@ -704,26 +747,51 @@ export const SLIDES: SlideModule[] = [
         slidePages: 'tr. 11–15',
         summary:
           'Bộ ba này không có khả năng tự nhân bản sang máy khác; chúng chỉ phát huy tác hại tại nơi được lập trình sẵn hoặc được kẻ tấn công/người dùng đưa vào hệ thống.',
-        bullets: [
-          'Trapdoor / Backdoor (tr. 11): "Cửa vào" bí mật trong chương trình giúp bỏ qua thủ tục an ninh/xác thực thông thường. Từng được nhà phát triển dùng phổ biến để kiểm thử/gỡ lỗi rồi vô tình để sót. Rất khó chặn ở tầng HĐH; đòi hỏi phát triển và cập nhật phần mềm tốt.',
-          'Logic Bomb (tr. 12): Đoạn mã nhúng trong chương trình hợp lệ, tự kích hoạt khi thỏa điều kiện hẹn trước (ngày tháng, thời gian, sự kiện). Trước khi rút khỏi hệ thống, hacker thường cài lại để xóa dấu vết thâm nhập; kỹ thuật này cũng được virus khai thác như Friday, Chernobyl (24/04), Michelangelo (06/03), Valentine.',
-          'Trojan Horse (tr. 13): Bề ngoài hấp dẫn (trò chơi, bản nâng cấp) nhưng chạy ngầm tác vụ bổ sung để truy cập gián tiếp, truyền bá virus/worm, cài backdoor hoặc phá hủy dữ liệu. Gồm 7 loại: truy cập từ xa (RAT), gửi dữ liệu, hủy hoại, proxy, FTP, tắt phần mềm an ninh, DoS — tiêu biểu Zeus, Clampi, Back Orifice, NetBus, QAZ.',
-          'Trojan & Cổng (tr. 14–15 — lưu ý 2 tầng): Slide nêu mỗi Trojan dùng cổng Port(s) / trjPort(s) để nhận dạng và liên lạc với hacker (kèm quét cổng 0–65535, vd cổng 80 là HTTP). Bản chất chuẩn: đúng với RAT cổ điển kiểu bind-shell (Back Orifice, NetBus); Trojan hiện đại thường dùng kết nối ngược (reverse connection) qua cổng 80/443 để vượt tường lửa.',
+        blocks: [
+          {
+            title: 'Phân tích chi tiết 3 họ mã độc không tự sao',
+            badge: 'tr. 11–15',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Cửa sập (Trapdoor / Backdoor — tr. 11)',
+                text: 'Là "cửa vào" bí mật ẩn trong chương trình, cho phép người biết lối đi truy cập thẳng vào hệ thống mà bỏ qua toàn bộ thủ tục xác thực và an ninh thông thường. Nguồn gốc không chỉ do hacker cấy vào mà còn từng được chính nhà phát triển dùng phổ biến để kiểm thử/gỡ lỗi rồi vô tình để sót khi phát hành. Vì nằm ngay trong logic phần mềm hợp lệ, backdoor rất khó chặn ở tầng HĐH; giải pháp căn cơ là quy trình phát triển an toàn và cập nhật bản vá phần mềm tốt.',
+              },
+              {
+                tone: 'amber',
+                label: 'Bom hẹn giờ (Logic Bomb — tr. 12)',
+                text: 'Là đoạn mã độc được nhúng trong chương trình hợp lệ, nằm im cho tới khi thỏa mãn điều kiện định trước (ngày tháng, thời gian, sự kiện) mới tự kích hoạt để sửa đổi/xóa tệp hoặc phá hỏng đĩa. Trước khi rút khỏi hệ thống, hacker thường cài bom hẹn giờ nhằm xóa mọi chứng cứ, dấu vết thâm nhập; kỹ thuật này cũng được virus máy tính khai thác phổ biến làm bộ kích hoạt theo ngày như Friday, Chernobyl (24/04), Michelangelo (06/03), Valentine.',
+              },
+              {
+                tone: 'rose',
+                label: 'Ngựa thành Troa (Trojan Horse — tr. 13–15)',
+                text: 'Chương trình mang bề ngoài hấp dẫn hoặc hữu ích (trò chơi, công cụ bẻ khóa, bản nâng cấp phần mềm) nhưng ẩn tác dụng phụ độc hại khi chạy: mở quyền truy cập gián tiếp cho hacker, truyền bá virus/worm, cài backdoor hoặc trực tiếp phá hủy dữ liệu. Slide chia 7 loại Trojan theo chức năng: (1) truy cập từ xa (RAT), (2) gửi dữ liệu, (3) hủy hoại, (4) proxy, (5) FTP, (6) tắt phần mềm an ninh, (7) DoS — tiêu biểu Zeus, Clampi (tr. 13) và Back Orifice, NetBus, QAZ (tr. 15). Slide mô tả Trojan liên lạc qua Port(s)/trjPort(s) kết hợp quét cổng (0–65535) để dò dịch vụ (vd cổng 80 mở → HTTP), HĐH và tình trạng an ninh máy đích.',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Trojan & Cổng mở (tr. 14–15)',
+                slideSays: 'Mỗi Trojan sử dụng cổng Port(s) (trjPort(s)) làm dấu hiệu nhận dạng và liên lạc với hacker.',
+                standardTruth:
+                  'Đặc điểm này đúng với các Trojan/RAT cổ điển hoạt động theo kiểu mở cổng lắng nghe (bind-shell) trên máy nạn nhân (như Back Orifice cổng 31337, NetBus cổng 12345). Đa số Trojan hiện đại dùng kết nối ngược (reverse connection) từ máy nạn nhân đi ra máy chủ C2 qua cổng web thông dụng (80, 443) để vượt tường lửa, nên quét cổng LISTENING trên máy nạn nhân không phải lúc nào cũng thấy cổng lạ.',
+              },
+            ],
+            table: {
+              headers: ['Mã độc', 'Nguồn gốc / Nguyên nhân bị nhiễm', 'Cơ chế & Đặc điểm nhận diện', 'Biện pháp phòng ngừa trọng tâm'],
+              rows: [
+                ['Trapdoor / Backdoor (tr. 11)', 'Lập trình viên để sót cổng gỡ lỗi hoặc hacker cấy thêm sau khi xâm nhập.', 'Bỏ qua thủ tục xác thực thông thường; rất khó chặn ở tầng HĐH.', 'Quy trình phát triển an toàn (review mã) và cập nhật phần mềm tốt.'],
+                ['Logic Bomb (tr. 12)', 'Nội gián/lập trình viên nhúng vào phần mềm hợp lệ hoặc hacker cài trước khi thoát để xóa chứng cứ.', 'Nằm im đợi đúng điều kiện (ngày giờ, sự kiện) mới kích hoạt phá hoại.', 'Kiểm soát mã nguồn, giám sát thay đổi/toàn vẹn hệ thống, gỡ quyền nhân sự nghỉ việc.'],
+                ['Trojan Horse (tr. 13–15)', 'Người dùng tự tải & chạy phần mềm ngụy trang (game, crack, nâng cấp giả) từ nguồn không tin cậy.', '7 loại theo chức năng; ví dụ Zeus, Clampi, Back Orifice, NetBus, QAZ; liên lạc qua Port(s)/trjPort(s).', 'Không chạy phần mềm không rõ nguồn gốc; giám sát cổng mở, tiến trình & dịch vụ lạ.'],
+              ],
+            },
+          },
         ],
-        table: {
-          headers: ['Mã độc', 'Nguồn gốc / Nguyên nhân bị nhiễm', 'Cơ chế & Đặc điểm nhận diện', 'Biện pháp phòng ngừa trọng tâm'],
-          rows: [
-            ['Trapdoor / Backdoor (tr. 11)', 'Lập trình viên để sót cổng gỡ lỗi hoặc hacker cấy thêm sau khi xâm nhập.', 'Bỏ qua thủ tục xác thực thông thường; rất khó chặn ở tầng HĐH.', 'Quy trình phát triển an toàn (review mã) và cập nhật phần mềm tốt.'],
-            ['Logic Bomb (tr. 12)', 'Nội gián/lập trình viên nhúng vào phần mềm hợp lệ hoặc hacker cài trước khi thoát để xóa chứng cứ.', 'Nằm im đợi đúng điều kiện (ngày giờ, sự kiện) mới kích hoạt phá hoại.', 'Kiểm soát mã nguồn, giám sát thay đổi/toàn vẹn hệ thống, gỡ quyền nhân sự nghỉ việc.'],
-            ['Trojan Horse (tr. 13–15)', 'Người dùng tự tải & chạy phần mềm ngụy trang (game, crack, nâng cấp giả) từ nguồn không tin cậy.', '7 loại theo chức năng; ví dụ Zeus, Clampi, Back Orifice, NetBus, QAZ; liên lạc qua Port(s)/trjPort(s).', 'Không chạy phần mềm không rõ nguồn gốc; giám sát cổng mở, tiến trình & dịch vụ lạ.'],
-          ],
-        },
         example: {
           title: 'Ví dụ tình huống thực tế cho từng loại trong nhóm không tự sao',
           content: [
-            'Backdoor: Lập trình viên viết sẵn tài khoản debug_admin/123456 trong firmware router để bảo trì nhưng quên gỡ trước khi xuất xưởng; kẻ tấn công dịch ngược firmware và đăng nhập thẳng quyền quản trị.',
-            'Logic Bomb: Quản trị viên bất mãn chèn script vào tác vụ sao lưu hằng đêm: nếu mã nhân viên bị xóa khỏi bảng lương quá 7 ngày thì tự xóa sạch CSDL khách hàng.',
-            'Trojan Horse: Nhân viên tải "phần mềm tối ưu PC miễn phí"; giao diện dọn rác vẫn chạy nhưng ngầm mở RAT Trojan (kiểu Back Orifice) theo dõi màn hình và đánh cắp thông tin ngân hàng (kiểu Zeus).',
+            'Backdoor: Lập trình viên viết sẵn tài khoản debug_admin/123456 trong firmware router để bảo trì nhưng quên gỡ trước khi xuất xưởng; kẻ tấn công dịch ngược firmware phát hiện chuỗi này và đăng nhập thẳng quyền quản trị mà không cần mật khẩu người dùng.',
+            'Logic Bomb: Quản trị viên bất mãn chèn đoạn script vào tác vụ sao lưu hằng đêm: "Nếu mã nhân viên của tôi không còn trong bảng lương công ty quá 7 ngày, tự động xóa sạch cơ sở dữ liệu khách hàng".',
+            'Trojan Horse: Nhân viên tải "phần mềm tối ưu tốc độ PC miễn phí" từ trang không chính thống; giao diện dọn rác vẫn chạy bình thường nhưng ngầm mở RAT Trojan (như Back Orifice) cho kẻ tấn công theo dõi màn hình và đánh cắp mật khẩu ngân hàng (như Zeus).',
           ],
         },
         mentalModel: [
@@ -737,51 +805,90 @@ export const SLIDES: SlideModule[] = [
         title: '3.3 Virus máy tính: Vòng đời 4 pha & Phân loại các kiểu virus',
         slidePages: 'tr. 16–22',
         summary:
-          'Virus máy tính là đoạn mã thực thi tự ghép vào chương trình chủ và giành quyền điều khiển khi vật chủ thực thi, trải qua 4 pha: Không hoạt động → Lan truyền → Kích hoạt → Thực thi. Slide gom chung 6 kiểu ở tr. 18 (cùng Multi-partite, Email virus ở tr. 20, 22); về bản chất chúng chia theo 3 góc nhìn độc lập nên một con virus có thể kết hợp nhiều kiểu cùng lúc.',
+          'Virus máy tính là đoạn mã thực thi tự ghép vào chương trình chủ và giành quyền điều khiển khi vật chủ thực thi, nhằm nhân bản, né tránh phát hiện, phá hỏng/thay đổi dữ liệu, hiển thị thông điệp hoặc làm HĐH chạy sai lệch (tr. 16).',
+        blocks: [
+          {
+            title: 'Vòng đời 4 pha hoạt động của Virus',
+            badge: 'tr. 17',
+            ordered: true,
+            intro: 'Một con virus điển hình trải qua 4 pha (chi tiết phụ thuộc vào từng máy và hệ điều hành cụ thể):',
+            items: [
+              {
+                label: 'Không hoạt động (Dormant)',
+                text: 'Nằm im trong hệ thống, chờ sự kiện kích hoạt (không phải virus nào cũng có pha này).',
+              },
+              {
+                label: 'Lan truyền (Propagation)',
+                text: 'Tự sao chép bản thân (hoặc biến thể) tới các chương trình hoặc vùng đĩa khác.',
+              },
+              {
+                label: 'Kích hoạt (Triggering)',
+                text: 'Gặp sự kiện/điều kiện định trước (ngày tháng, số lần chạy, hành động người dùng) để chuyển sang phá hoại.',
+              },
+              {
+                label: 'Thực thi (Execution)',
+                text: 'Chạy phần mã tác vụ độc hại (payload) — xóa file, mã hóa, hiện thông điệp hoặc gây lỗi hệ thống.',
+              },
+            ],
+          },
+          {
+            title: 'Phân loại các kiểu Virus theo 3 góc nhìn độc lập',
+            badge: 'tr. 18–22',
+            twoLayerNotes: [
+              {
+                title: 'Thường trú bộ nhớ, Lén lút, Đa hình là 3 kiểu riêng biệt — và 3 góc nhìn độc lập',
+                slideSays:
+                  'Liệt kê chung 6 kiểu ở tr. 18 (ký sinh, thường trú bộ nhớ, boot sector, lén lút, đa hình, macro) và mở rộng thêm Multi-partite, Email virus ở tr. 20, 22 dưới cùng một mục "Các kiểu virus theo cách tấn công".',
+                standardTruth:
+                  'Lưu ý: Thường trú bộ nhớ, Lén lút và Đa hình là 3 kiểu hoàn toàn khác nhau — không phải 1 kiểu gộp. Thực tế các tên gọi này chia theo 3 góc nhìn độc lập (vật chủ bị lây, kỹ thuật cư trú & né tránh, kênh phát tán), nên một con virus có thể kết hợp nhiều kiểu cùng lúc (vd vừa ký sinh .exe, vừa thường trú RAM, vừa đa hình). Ba bảng dưới tách riêng từng kiểu rõ ràng và bổ sung các kiểu Mở rộng chuẩn (ghi nguồn trong ngoặc đơn sau tên kiểu) để vừa đi thi đúng slide vừa hiểu đủ thực tế.',
+              },
+            ],
+            tables: [
+              {
+                title: 'A. Theo vật chủ bị lây nhiễm',
+                headers: ['Kiểu virus', 'Nguồn gốc / Nguyên nhân bị nhiễm', 'Cơ chế hoạt động cốt lõi', 'Ví dụ / Dấu hiệu nhận diện'],
+                rows: [
+                  ['Virus ký sinh (Slide tr. 19)', 'Tải/chép và chạy tệp thực thi (.com, .exe, .pif, .scr, .dll) từ nguồn không tin cậy, hoặc lây chéo từ chương trình nhiễm trên máy.', 'Ghép mã vào đầu, giữa hoặc cuối tệp thực thi. Khi chạy host: Pay-load nắm CPU → Vir-code thực thi phá hoại dùng Vir-data → trả CPU về ứng dụng chủ.', 'File .exe tăng kích thước bất thường hoặc có độ trễ ngắn trước khi ứng dụng mở lên.'],
+                  ['Boot virus (Slide tr. 20)', 'Khởi động (boot) máy tính khi còn cắm đĩa mềm, USB hoặc ổ cứng ngoài có boot sector bị nhiễm.', 'Nhiễm vào mẫu tin khởi động (boot record — 512 byte): đĩa mềm tại side 0, track 0, sector 0; đĩa cứng tại MBR (side 0, track 0, sector 0) hoặc Partition Boot Record (sector đầu mỗi phân khu luận lý).', 'Chạy trước cả khi HĐH nạp xong; lây lan ngay khi boot từ thiết bị nhiễm.'],
+                  ['Multi-partite (Slide tr. 20)', 'Chạy tệp thực thi bị nhiễm hoặc khởi động từ thiết bị có boot sector nhiễm; dễ tái nhiễm khi diệt sót một bên.', 'Tổ hợp cả virus ký sinh lẫn boot virus, nhiễm đồng thời cả tệp thực thi lẫn boot sector nên khó diệt triệt để hơn.', 'Diệt sạch file .exe nhưng quên làm sạch MBR → khởi động lại máy vẫn tái nhiễm.'],
+                  ['Macro / Data virus (Slide tr. 21)', 'Mở tệp tài liệu/script (từ email, mạng, USB) và cho phép ứng dụng chạy Macro/Script nhúng sẵn.', 'Đính vào tệp dữ liệu có sử dụng macro/script; tự động thực thi khi tệp dữ liệu nhiễm được mở bởi ứng dụng chủ.', '.doc (Word), .xls (Excel), .ppt (PowerPoint), .pdf (Adobe Reader), .vbs, .js, .bat.'],
+                ],
+              },
+              {
+                title: 'B. Theo kỹ thuật cư trú & né tránh phát hiện',
+                headers: ['Kiểu virus', 'Cơ chế hoạt động cốt lõi', 'Ví dụ / Ý nghĩa thực tế'],
+                rows: [
+                  ['Thường trú bộ nhớ (Memory-resident — Slide tr. 18)', 'Tự nạp vào RAM ngay khi vật chủ chạy và nằm lì trong bộ nhớ để liên tục lây sang mọi tệp hợp lệ được mở sau đó (ngược với Không thường trú / Direct-action: chạy xong lây vài tệp rồi thoát RAM).', 'Chạy nhầm 1 tệp nhiễm đầu ngày → cả ngày mở chương trình nào lên cũng bị lây theo.'],
+                  ['Lén lút (Stealth — Slide tr. 18)', 'Can thiệp/chặn lời gọi hệ thống (system calls) để che giấu dấu vết sửa đổi trước HĐH và phần mềm diệt virus.', 'Khi trình diệt virus đọc kích thước/nội dung file nhiễm, virus chặn lại và trả về ảnh của file sạch ban đầu.'],
+                  ['Đa hình (Polymorphic — Slide tr. 18)', 'Mỗi lần nhân bản sang tệp mới, tự mã hóa thân mã bằng khóa khác nhau và đổi cấu trúc đoạn giải mã (decryptor) để né quét chữ ký tĩnh.', 'Hai máy nhiễm cùng một họ virus nhưng mã nhị phân (hash MD5/SHA) hoàn toàn khác nhau.'],
+                  ['Mã hóa (Encrypted — Mở rộng chuẩn)', 'Tiền thân đơn giản hơn của đa hình: mã hóa phần thân mã độc nhưng giữ nguyên một đoạn giải mã cố định qua mọi lần lây.', 'Dễ bị AV phát hiện hơn đa hình vì chỉ cần nhận diện chữ ký của đoạn giải mã cố định.'],
+                  ['Biến hình (Metamorphic — Mở rộng chuẩn)', 'Cao cấp hơn đa hình: viết lại toàn bộ cấu trúc mã máy sau mỗi lần lây (đảo lệnh, chèn lệnh rác, đổi thanh ghi) mà không cần lớp mã hóa + giải mã cố định.', 'Hình dạng mã đổi hoàn toàn cả trên đĩa lẫn trong RAM, cực khó bắt bằng chữ ký.'],
+                  ['Không tệp (Fileless / In-memory — Mở rộng chuẩn)', 'Không ghi tệp thực thi lên ổ đĩa mà sống trực tiếp trong RAM, registry hoặc lạm dụng công cụ có sẵn của HĐH (PowerShell, WMI).', 'Qua mặt trình diệt virus chỉ quét tệp trên đĩa; phải giám sát hành vi bộ nhớ/tiến trình.'],
+                ],
+              },
+              {
+                title: 'C. Theo kênh phát tán',
+                headers: ['Kênh phát tán', 'Cơ chế lây lan', 'Ví dụ thực tế'],
+                rows: [
+                  ['Email virus (Slide tr. 22)', 'Lan qua tệp đính kèm nhiễm macro hoặc kích hoạt ngay khi xem thư nhờ tính năng kịch bản (script) trong email client (đặc biệt Microsoft Outlook).', 'Virus Melissa tự gửi tệp Word nhiễm macro tới danh bạ Outlook của nạn nhân.'],
+                  ['Thiết bị lưu trữ rời — USB / Ổ ngoài (Mở rộng chuẩn, liên hệ tr. 37)', 'Tự kích hoạt khi cắm USB qua cơ chế Autorun / AutoPlay hoặc ngụy trang shortcut thư mục trên USB.', 'Nhóm mã độc lây qua USB (Conficker, Stuxnet); VNCERT khuyến nghị tắt Autorun Windows (tr. 37).'],
+                  ['Web & Tải xuống tự động (Drive-by download — Mở rộng chuẩn)', 'Chèn mã khai thác vào web bị chiếm quyền hoặc quảng cáo độc hại (malvertising); trình duyệt có lỗ hổng truy cập vào sẽ tự tải và chạy mã độc ngầm.', 'Vào trang web có mã khai thác trình duyệt bị tiêm mã độc âm thầm không cần bấm tải.'],
+                  ['Chia sẻ mạng nội bộ & P2P (Mở rộng chuẩn, liên hệ tr. 23, 40)', 'Phát tán qua thư mục chia sẻ mạng nội bộ (SMB mở quyền ghi rộng) hoặc đính kèm trong tệp crack tải qua mạng ngang hàng (P2P/Torrent).', 'Tải phần mềm lậu qua Torrent nhiễm virus rồi lan tiếp vào thư mục dùng chung phòng ban.'],
+                ],
+              },
+            ],
+          },
+        ],
         diagrams: [
           {
             id: 'b3-virus-lifecycle',
             caption: 'Hình 3.2: Vòng đời 4 pha của Virus (tr. 17) và cơ chế chiếm/trả CPU của Virus ký sinh (tr. 19)',
           },
         ],
-        tables: [
-          {
-            title: 'A. Theo vật chủ bị lây nhiễm',
-            headers: ['Kiểu virus', 'Nguồn gốc / Nguyên nhân bị nhiễm', 'Cơ chế hoạt động cốt lõi', 'Ví dụ / Dấu hiệu nhận diện'],
-            rows: [
-              ['Virus ký sinh (Slide tr. 19)', 'Tải/chép và chạy tệp thực thi (.com, .exe, .pif, .scr, .dll) từ nguồn không tin cậy, hoặc lây chéo từ chương trình nhiễm trên máy.', 'Ghép mã vào đầu, giữa hoặc cuối tệp thực thi. Khi chạy host: Pay-load nắm CPU → Vir-code thực thi phá hoại dùng Vir-data → trả CPU về ứng dụng chủ.', 'File .exe tăng kích thước bất thường hoặc có độ trễ ngắn trước khi ứng dụng mở lên.'],
-              ['Boot virus (Slide tr. 20)', 'Khởi động (boot) máy tính khi còn cắm đĩa mềm, USB hoặc ổ cứng ngoài có boot sector bị nhiễm.', 'Nhiễm vào mẫu tin khởi động (boot record — 512 byte): đĩa mềm tại side 0, track 0, sector 0; đĩa cứng tại MBR (side 0, track 0, sector 0) hoặc Partition Boot Record (sector đầu mỗi phân khu luận lý).', 'Chạy trước cả khi HĐH nạp xong; lây lan ngay khi boot từ thiết bị nhiễm.'],
-              ['Multi-partite (Slide tr. 20)', 'Chạy tệp thực thi bị nhiễm hoặc khởi động từ thiết bị có boot sector nhiễm; dễ tái nhiễm khi diệt sót một bên.', 'Tổ hợp cả virus ký sinh lẫn boot virus, nhiễm đồng thời cả tệp thực thi lẫn boot sector nên khó diệt triệt để hơn.', 'Diệt sạch file .exe nhưng quên làm sạch MBR → khởi động lại máy vẫn tái nhiễm.'],
-              ['Macro / Data virus (Slide tr. 21)', 'Mở tệp tài liệu/script (từ email, mạng, USB) và cho phép ứng dụng chạy Macro/Script nhúng sẵn.', 'Đính vào tệp dữ liệu có sử dụng macro/script; tự động thực thi khi tệp dữ liệu nhiễm được mở bởi ứng dụng chủ.', '.doc (Word), .xls (Excel), .ppt (PowerPoint), .pdf (Adobe Reader), .vbs, .js, .bat.'],
-            ],
-          },
-          {
-            title: 'B. Theo kỹ thuật cư trú & né tránh phát hiện',
-            headers: ['Kiểu virus', 'Cơ chế hoạt động cốt lõi', 'Ví dụ / Ý nghĩa thực tế'],
-            rows: [
-              ['Thường trú bộ nhớ (Memory-resident — Slide tr. 18)', 'Tự nạp vào RAM ngay khi vật chủ chạy và nằm lì trong bộ nhớ để liên tục lây sang mọi tệp hợp lệ được mở sau đó (ngược với Không thường trú / Direct-action: chạy xong lây vài tệp rồi thoát RAM).', 'Chạy nhầm 1 tệp nhiễm đầu ngày → cả ngày mở chương trình nào lên cũng bị lây theo.'],
-              ['Lén lút (Stealth — Slide tr. 18)', 'Can thiệp/chặn lời gọi hệ thống (system calls) để che giấu dấu vết sửa đổi trước HĐH và phần mềm diệt virus.', 'Khi trình diệt virus đọc kích thước/nội dung file nhiễm, virus chặn lại và trả về ảnh của file sạch ban đầu.'],
-              ['Đa hình (Polymorphic — Slide tr. 18)', 'Mỗi lần nhân bản sang tệp mới, tự mã hóa thân mã bằng khóa khác nhau và đổi cấu trúc đoạn giải mã (decryptor) để né quét chữ ký tĩnh.', 'Hai máy nhiễm cùng một họ virus nhưng mã nhị phân (hash MD5/SHA) hoàn toàn khác nhau.'],
-              ['Mã hóa (Encrypted — Mở rộng chuẩn)', 'Tiền thân đơn giản hơn của đa hình: mã hóa phần thân mã độc nhưng giữ nguyên một đoạn giải mã cố định qua mọi lần lây.', 'Dễ bị AV phát hiện hơn đa hình vì chỉ cần nhận diện chữ ký của đoạn giải mã cố định.'],
-              ['Biến hình (Metamorphic — Mở rộng chuẩn)', 'Cao cấp hơn đa hình: viết lại toàn bộ cấu trúc mã máy sau mỗi lần lây (đảo lệnh, chèn lệnh rác, đổi thanh ghi) mà không cần lớp mã hóa + giải mã cố định.', 'Hình dạng mã đổi hoàn toàn cả trên đĩa lẫn trong RAM, cực khó bắt bằng chữ ký.'],
-              ['Không tệp (Fileless / In-memory — Mở rộng chuẩn)', 'Không ghi tệp thực thi lên ổ đĩa mà sống trực tiếp trong RAM, registry hoặc lạm dụng công cụ có sẵn của HĐH (PowerShell, WMI).', 'Qua mặt trình diệt virus chỉ quét tệp trên đĩa; phải giám sát hành vi bộ nhớ/tiến trình.'],
-            ],
-          },
-          {
-            title: 'C. Theo kênh phát tán',
-            headers: ['Kênh phát tán', 'Cơ chế lây lan', 'Ví dụ thực tế'],
-            rows: [
-              ['Email virus (Slide tr. 22)', 'Lan qua tệp đính kèm nhiễm macro hoặc kích hoạt ngay khi xem thư nhờ tính năng kịch bản (script) trong email client (đặc biệt Microsoft Outlook).', 'Virus Melissa tự gửi tệp Word nhiễm macro tới danh bạ Outlook của nạn nhân.'],
-              ['Thiết bị lưu trữ rời — USB / Ổ ngoài (Mở rộng chuẩn, liên hệ tr. 37)', 'Tự kích hoạt khi cắm USB qua cơ chế Autorun / AutoPlay hoặc ngụy trang shortcut thư mục trên USB.', 'Nhóm mã độc lây qua USB (Conficker, Stuxnet); VNCERT khuyến nghị tắt Autorun Windows (tr. 37).'],
-              ['Web & Tải xuống tự động (Drive-by download — Mở rộng chuẩn)', 'Chèn mã khai thác vào web bị chiếm quyền hoặc quảng cáo độc hại (malvertising); trình duyệt có lỗ hổng truy cập vào sẽ tự tải và chạy mã độc ngầm.', 'Vào trang web có mã khai thác trình duyệt bị tiêm mã độc âm thầm không cần bấm tải.'],
-              ['Chia sẻ mạng nội bộ & P2P (Mở rộng chuẩn, liên hệ tr. 23, 40)', 'Phát tán qua thư mục chia sẻ mạng nội bộ (SMB mở quyền ghi rộng) hoặc đính kèm trong tệp crack tải qua mạng ngang hàng (P2P/Torrent).', 'Tải phần mềm lậu qua Torrent nhiễm virus rồi lan tiếp vào thư mục dùng chung phòng ban.'],
-            ],
-          },
-        ],
         example: {
           title: 'Ví dụ Email + Macro Virus — Cơ chế của Melissa (tr. 22)',
           content:
-            'Nhân viên nhận email tiêu đề "Bảng lương quý 4" trên Microsoft Outlook kèm tệp BangLuong.doc. Khi mở tệp và bật Macro, mã độc tự chạy, đọc sổ địa chỉ Outlook rồi gửi bản sao tệp này tới hàng loạt đồng nghiệp. Nguy hiểm hơn, một số email virus có thể kích hoạt ngay khi xem thư nếu trình đọc thư bật tính năng kịch bản (script).',
+            'Nhân viên nhận email tiêu đề "Bảng lương quý 4" trên Microsoft Outlook kèm tệp BangLuong.doc. Khi mở tệp và bật Macro, mã độc tự chạy, đọc sổ địa chỉ Outlook rồi gửi bản sao tệp này tới 50 đồng nghiệp đầu tiên. Nguy hiểm hơn, một số email virus có thể kích hoạt ngay khi xem thư nếu trình đọc thư bật tính năng kịch bản (script).',
         },
         mentalModel: [
           'Hỏi "Virus bám vào vật chủ nào?": .exe/.dll/.com → Ký sinh; boot record 512 byte (MBR/Partition) → Boot virus; cả hai → Multi-partite; .doc/.xls/.ppt/.pdf → Macro/Data virus.',
@@ -795,11 +902,59 @@ export const SLIDES: SlideModule[] = [
         slidePages: 'tr. 23–27',
         summary:
           'Khác với nhóm Virus phải bám tệp hoặc vùng khởi động chủ, nhóm mã độc này tập trung vào lây lan độc lập qua mạng (Worm), chiếm đặc quyền lõi để tàng hình (Rootkit), do thám/quảng cáo (Spyware/Adware) và tống tiền trực tiếp người dùng (Ransomware).',
-        bullets: [
-          'Worm (tr. 23 — lưu ý 2 tầng): Tự nhân bản & tự lây độc lập không cần file chủ, gồm 2 loại (Network service worm và Mass Mailing worm). Slide ghi chú "không thể dùng các phần mềm quét virus diệt worm" — phản ánh bối cảnh trình quét tĩnh cổ điển; hiện nay AV/EDR hiện đại kết hợp tường lửa/IPS diệt được nhiều loại worm, nhưng vẫn bắt buộc vá lỗ hổng và lọc lưu lượng để cắt lây lan triệt để.',
-          'Rootkit (tr. 24): Bộ công cụ (kit) chiếm quyền cao nhất (root) bằng cách sửa kernel/driver, thay thế công cụ hệ thống dùng chung, hoặc cài như công cụ quản trị máy ảo (hypervisor) nạp toàn bộ OS nạn nhân vào trong khiến AV không phát hiện được.',
-          'Spyware & Adware (tr. 25 — lưu ý 2 tầng): Spyware lây qua download phần mềm, gây 3 tác hại (rò rỉ thông tin cá nhân, tiêu thụ tài nguyên máy, mất ổn định hệ thống). Slide gọi gọn Adware là "spyware quảng cáo"; chuẩn thực tế phân tách phần mềm quảng cáo hợp pháp (PUP) với Spyware bí mật đánh cắp dữ liệu.',
-          'Ransomware (tr. 26–27): Lây tương tự sâu mạng rồi hạn chế truy cập máy/tệp để đòi tiền chuộc (vd CryptoLocker đòi $300 qua Bitcoin/MoneyPak). Slide nhấn mạnh 2 thực tế: có dạng không thực sự khóa truy cập (chỉ hù dọa giả để lừa trả tiền), và trả tiền chuộc vẫn có thể không gỡ bỏ được hạn chế.',
+        blocks: [
+          {
+            title: 'Phân tích chi tiết 4 nhóm mã độc độc lập & hiện đại',
+            badge: 'tr. 23–27',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Sâu mạng (Worm — tr. 23)',
+                text: 'Chương trình độc hại có khả năng tự nhân bản và tự lây nhiễm trong hệ thống mà không cần file chủ. Mục tiêu: lãng phí băng thông, xóa tệp, tạo backdoor, thả keylogger và được hacker dùng rộng rãi để tạo zombie. Lan truyền qua email, chat room, Internet, P2P bằng cách lợi dụng quyền người dùng hoặc khai thác lỗ hổng hệ thống. Chia 2 loại:',
+                subItems: [
+                  'Network service worm (sâu dịch vụ mạng): tự quét mạng và khai thác lỗ hổng dịch vụ để lây mà không cần người dùng bấm gì (vd Morris, Code Red, WannaCry qua SMB).',
+                  'Mass Mailing worm (sâu gửi thư hàng loạt): tự thu thập sổ địa chỉ email trên máy nạn nhân và đồng loạt phát tán bản sao qua thư điện tử (vd ILOVEYOU, MyDoom).',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Rootkit (tr. 24)',
+                text: 'Bộ công cụ (kit) giúp hacker khống chế hệ thống ở mức cao nhất (root) và ẩn mình trước HĐH lẫn phần mềm bảo mật qua 2 kỹ thuật điển hình:',
+                subItems: [
+                  'Sửa đổi các khối cơ sở của OS như kernel, driver liên lạc, hoặc thay thế các chương trình hệ thống dùng chung (như ps, netstat) bằng phiên bản rootkit để che giấu tiến trình và kết nối độc hại.',
+                  'Cài đặt ở tầng thấp hơn cả HĐH như công cụ quản trị máy ảo (hypervisor), sau đó nạp toàn bộ OS nạn nhân vào chạy bên trong máy ảo đó (kiểu Blue Pill), khiến anti-virus chạy bên trong OS không thể phát hiện.',
+                ],
+              },
+              {
+                tone: 'amber',
+                label: 'Spyware & Adware (tr. 25)',
+                text: 'Spyware (phần mềm gián điệp) rất đa dạng, thường lây nhiễm khi người dùng tải xuống (download) phần mềm không rõ nguồn gốc, gây 3 tác hại: (1) rò rỉ thông tin cá nhân, (2) tiêu thụ tài nguyên máy đích, (3) làm hệ thống mất ổn định. Adware được slide định nghĩa ngắn gọn là "spyware quảng cáo".',
+              },
+              {
+                tone: 'rose',
+                label: 'Phần mềm tống tiền (Ransomware — tr. 26–27)',
+                text: 'Lây nhiễm tương tự sâu mạng rồi hạn chế người dùng truy cập vào máy tính hoặc các tập tin (khóa màn hình hoặc mã hóa dữ liệu) để đòi tiền chuộc (vd CryptoLocker tr. 27 hiện "Your personal files are encrypted!", đếm ngược thời gian hủy khóa và đòi $300 qua Bitcoin/MoneyPak). Slide nhấn mạnh 2 thực tế rất hay ra thi:',
+                subItems: [
+                  'Một số hình thức ransomware không thực sự hạn chế truy cập hay mã hóa tệp, chỉ hiện thông điệp đe dọa giả (scareware) để lừa người dùng trả tiền.',
+                  'Với một số ransomware, trả tiền chuộc vẫn không giúp gỡ bỏ hạn chế; ngược lại trong một số trường hợp có thể khắc phục mà không cần trả tiền (nhờ bản sao lưu ngoại tuyến hoặc công cụ giải mã công khai).',
+                ],
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Câu "không thể dùng các phần mềm quét virus diệt worm" (tr. 23)',
+                slideSays: 'Slide tr. 23 ghi nguyên văn "(không thể dùng các phần mềm quét virus diệt worm)".',
+                standardTruth:
+                  'Câu này phản ánh bối cảnh trình quét virus (AV) cổ điển chỉ quét tệp thực thi tĩnh trên ổ đĩa nên bất lực trước sâu mạng chỉ chạy trên RAM (như Code Red, SQL Slammer) hoặc liên tục lây lại qua lỗ hổng mạng. Thực tế hiện nay, AV/EDR hiện đại kết hợp phân tích hành vi và tường lửa hoàn toàn có thể phát hiện và loại bỏ nhiều loại worm; tuy nhiên để cắt lây lan triệt để vẫn bắt buộc vá lỗ hổng hệ thống và chặn lưu lượng qua Firewall/IPS (tr. 44–46).',
+              },
+              {
+                title: 'Adware có đồng nhất hoàn toàn với Spyware không? (tr. 25)',
+                slideSays: 'Slide tr. 25 xếp gọn Adware là "spyware quảng cáo".',
+                standardTruth:
+                  'Hai nhóm thường giao thoa (cùng theo dõi thói quen duyệt web), nhưng không phải mọi Adware đều bí mật đánh cắp dữ liệu nhạy cảm — một số phần mềm miễn phí hợp pháp dùng Adware minh bạch để thu doanh thu (nhóm PUP — Potentially Unwanted Program), còn Spyware cố ý ẩn mình thu thập dữ liệu cá nhân không có sự đồng ý.',
+              },
+            ],
+          },
         ],
         table: {
           headers: ['Nhóm mã độc (tr. 23–31)', 'Nguồn gốc / Nguyên nhân bị nhiễm', 'Cơ chế cốt lõi', 'Tác hại / Mục tiêu chính', 'Ví dụ tình huống / Minh họa trên slide'],
@@ -807,14 +962,14 @@ export const SLIDES: SlideModule[] = [
             ['Worm (Sâu) (tr. 23)', 'Hệ thống chưa vá lỗ hổng dịch vụ mạng (Network service worm), lạm dụng quyền người dùng, hoặc lan qua email hàng loạt (Mass Mailing worm), chat room, Internet, P2P.', 'Tự nhân bản & tự lây độc lập mà không cần file chủ.', 'Ngốn băng thông, xóa file, mở backdoor, thả keylogger, tạo zombie.', 'Sâu khai thác lỗ hổng dịch vụ mạng tự lây sang cả phòng máy dù không ai mở file đính kèm.'],
             ['Rootkit (tr. 24)', 'Hacker đã chiếm quyền quản trị cài vào để tàng hình bám trụ, hoặc đi kèm trình điều khiển/phần mềm từ nguồn không tin cậy (tr. 55–56).', 'Sửa kernel/driver, thay công cụ hệ thống hoặc chạy ở tầng hypervisor chiếm quyền cao nhất (root).', 'Che giấu mã độc, vô hiệu hóa phát hiện của AV, duy trì điều khiển từ xa lâu dài.', 'Rootkit nạp cả HĐH nạn nhân vào máy ảo nên AV chạy trong HĐH không phát hiện được.'],
             ['Spyware & Adware (tr. 25)', 'Người dùng tải xuống (download) và cài phần mềm miễn phí/không rõ nguồn gốc bị đính kèm ngầm, hoặc truy cập web/quảng cáo không tin cậy.', 'Âm thầm thu thập thông tin cá nhân hoặc nhúng quảng cáo (Adware — "spyware quảng cáo").', 'Rò rỉ thông tin cá nhân, tiêu thụ tài nguyên máy, làm hệ thống mất ổn định.', 'Tải bộ cài phần mềm miễn phí bị cài ngầm thanh công cụ quảng cáo và trình ghi lịch sử duyệt web.'],
-            ['Ransomware (tr. 26–27)', 'Lây nhiễm giống sâu mạng (khai thác lỗ hổng mạng chưa vá), mở tệp đính kèm/liên kết email lừa đảo, hoặc tải phần mềm nhiễm mã độc.', 'Khóa quyền truy cập máy/tệp (mã hóa dữ liệu) hoặc hiện thông điệp hù dọa giả để đòi tiền chuộc.', 'Tê liệt quyền truy cập dữ liệu; mất tiền chuộc mà chưa chắc gỡ được hạn chế.', 'CryptoLocker (tr. 27) mã hóa tệp cá nhân, đếm ngược hủy khóa và đòi $300 qua Bitcoin/MoneyPak.'],
+            ['Ransomware (tr. 26–27)', 'Lây nhiễm giống sâu mạng (khai thác lỗ hổng mạng chưa vá), mở tệp đính kèm/liên kết email lừa đảo, hoặc tải phần mềm nhiễm mã độc.', 'Khóa quyền truy cập máy/tệp (mã hóa dữ liệu) hoặc hiện thông điệp hù dọa giả (scareware) để đòi tiền chuộc.', 'Tê liệt quyền truy cập dữ liệu; mất tiền chuộc mà chưa chắc gỡ được hạn chế.', 'CryptoLocker (tr. 27) mã hóa tệp cá nhân, đếm ngược hủy khóa và đòi $300 qua Bitcoin/MoneyPak.'],
             ['Bot / Zombie / Botnet (tr. 28–31)', 'Máy bị nhiễm virus hoặc worm mang theo payload cài chương trình bot, hoặc bị chiếm quyền qua lỗ hổng/mật khẩu yếu.', 'Bot chạy ngầm biến máy thành zombie đợi lệnh điều khiển từ xa; hàng trăm nghìn zombie họp thành botnet.', 'Thực hiện tấn công DDoS (ngập lụt mạng) và gửi Spam từ hàng nghìn nguồn khó chặn.', 'Hàng trăm nghìn PC zombie nhận lệnh đồng loạt đánh sập www.store.com hoặc phát tán thư "Viagra!".'],
           ],
         },
         example: {
           title: 'Ví dụ phân biệt Rootkit tầng kernel & Ransomware tống tiền',
           content: [
-            'Rootkit: Sau khi chiếm quyền root máy chủ Linux, hacker cài rootkit sửa hàm đọc tiến trình và kết nối; quản trị viên gõ ps hay netstat không thấy backdoor lẫn cổng lạ dù dữ liệu vẫn đang bị tuồn ra ngoài.',
+            'Rootkit: Sau khi chiếm quyền quản trị máy chủ Linux, kẻ tấn công cài rootkit tầng kernel sửa hàm đọc tiến trình và kết nối; quản trị viên gõ ps hay netstat không thấy tiến trình backdoor lẫn cổng lạ nào dù máy chủ vẫn đang âm thầm rò rỉ dữ liệu.',
             'Ransomware (CryptoLocker tr. 27): Màn hình khóa hiển thị "Your personal files are encrypted!", đồng hồ đếm ngược hủy khóa bí mật và đòi $300 qua Bitcoin hoặc MoneyPak — nhưng nộp tiền vẫn không có gì đảm bảo sẽ nhận được khóa.',
           ],
         },
@@ -831,15 +986,34 @@ export const SLIDES: SlideModule[] = [
         slidePages: 'tr. 28–31',
         summary:
           'Payload của virus hoặc worm cài đặt chương trình bot xuống máy nạn nhân, biến máy đó thành zombie âm thầm đợi lệnh điều khiển từ xa. Tập hợp rất nhiều zombie (thường hàng trăm nghìn PC) tạo thành mạng botnet phục vụ hai mục tiêu chính: tấn công DDoS và gửi Spam.',
+        blocks: [
+          {
+            title: 'Chuỗi hình thành & 2 mục tiêu tạo mạng Botnet',
+            badge: 'tr. 28–31',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Chuỗi Bot → Zombie → Botnet (tr. 28–29)',
+                text: 'Payload của Virus hoặc Worm cài chương trình bot lên máy nạn nhân → máy biến thành zombie chạy ngầm chờ lệnh từ chương trình điều khiển của kẻ tấn công (Botmaster / C2) → hàng trăm nghìn PC zombie kết nối chung tạo thành mạng botnet.',
+              },
+              {
+                tone: 'rose',
+                label: '1. Tấn công DDoS (tr. 30)',
+                text: 'Kẻ tấn công phát một lệnh đồng loạt ("Tấn công www.store.com"), hàng trăm nghìn zombie đổ lưu lượng dữ liệu cực lớn làm ngập lụt băng thông và đánh sập máy chủ nạn nhân.',
+              },
+              {
+                tone: 'amber',
+                label: '2. Gửi thư rác — Spam (tr. 31)',
+                text: 'Kẻ tấn công đẩy mẫu thư ("Gửi bản tin này: Tiêu đề: Viagra!...") xuống mạng botnet để đồng loạt phát tán. Lý do rất khó bị chặn là vì thư xuất phát từ hàng nghìn địa chỉ IP / người gửi hợp pháp khác nhau thay vì một nguồn đơn lẻ.',
+              },
+            ],
+          },
+        ],
         diagrams: [
           {
             id: 'b3-botnet-attacks',
             caption: 'Hình 3.3: Chuỗi hình thành mạng Botnet và 2 kịch bản tấn công DDoS / Spam (tr. 28–31)',
           },
-        ],
-        bullets: [
-          'Tấn công DDoS (tr. 30): Kẻ tấn công phát lệnh đồng loạt ("Tấn công www.store.com"), hàng trăm nghìn zombie đổ lưu lượng dữ liệu cực lớn làm ngập lụt mạng/máy chủ nạn nhân.',
-          'Gửi Spam (tr. 31): Đẩy mẫu thư ("Tiêu đề: Viagra!...") xuống mạng zombie để phát tán. Điểm khiến spam từ botnet rất khó bị chặn là vì xuất phát từ hàng nghìn người gửi / địa chỉ IP khác nhau.',
         ],
         example: {
           title: 'Ví dụ thực tế — Sàn thương mại điện tử bị đánh sập ngày khuyến mãi',
@@ -857,11 +1031,79 @@ export const SLIDES: SlideModule[] = [
         title: '3.6 Giải pháp tổng thể phòng chống mã độc — 4 trụ cột & 5 lớp kỹ thuật',
         slidePages: 'tr. 32–47',
         summary:
-          'Phòng chống mã độc hiệu quả phải kết hợp 4 trụ cột bổ trợ nhau: Chính sách (tr. 34), Nhận thức người dùng kèm khuyến nghị VNCERT (tr. 35–39), Loại bỏ điểm yếu (tr. 40) và Loại bỏ nguy cơ qua 5 lớp kỹ thuật từ biên mạng tới ứng dụng (tr. 41–47).',
-        bullets: [
-          'Trụ cột 1 — Chính sách (tr. 34): Quét phương tiện truyền tin (USB) trước khi mang vào công ty; lưu và quét file đính kèm email trước khi mở; cập nhật bản vá ứng dụng & HĐH liên tục, kịp thời.',
-          'Trụ cột 2 — Nhận thức người dùng & VNCERT (tr. 35–39): Đào tạo định kỳ (không mở email/đuôi thực thi .com, .exe, .pif, .bat, .vbs, không vào web đen). 4 khuyến nghị VNCERT: cảnh giác thư giả mạo (Gmail cá nhân gửi vào @vncert.vn/@mic.gov.vn); tắt Autorun/AutoPlay Windows; cảnh giác lừa đảo Facebook dụ bấm F12 mở Console dán mã (Self-XSS) và app câu view "Top 10 người lén vào tường bạn".',
-          'Trụ cột 3 — Loại bỏ điểm yếu (tr. 40): Quản lý bản vá là cách phổ biến nhất để loại bỏ lỗi phần mềm/HĐH; Cấp quyền tối thiểu ngăn mã độc đòi quyền quản trị; bảo vệ khác gồm bỏ dịch vụ thừa, bỏ chia sẻ file, bỏ tài khoản mặc định, bắt buộc xác thực trước khi truy cập.',
+          'Thay vì trông chờ duy nhất vào một phần mềm diệt virus, giáo trình xây dựng hệ thống phòng chống mã độc tổng thể trên 4 trụ cột bổ trợ nhau (tr. 33): Chính sách, Nhận thức người dùng (kèm 4 khuyến nghị VNCERT), Loại bỏ điểm yếu và Loại bỏ nguy cơ qua 5 lớp kỹ thuật.',
+        blocks: [
+          {
+            title: 'Trụ cột 1 — Chính sách',
+            badge: 'tr. 34',
+            items: [
+              {
+                text: 'Quét các phương tiện truyền tin (USB, ổ đĩa rời) để loại bỏ mã độc trước khi mang vào công ty sử dụng.',
+              },
+              {
+                text: 'Các tệp đính kèm trong email phải được lưu lại và quét mã độc trước khi mở trên máy tính.',
+              },
+              {
+                text: 'Các ứng dụng và hệ điều hành phải được cập nhật bản vá liên tục, kịp thời.',
+              },
+            ],
+          },
+          {
+            title: 'Trụ cột 2 — Nhận thức người dùng & 4 khuyến nghị thực tế của VNCERT',
+            badge: 'tr. 35–39',
+            items: [
+              {
+                label: 'Đào tạo định kỳ & nguyên tắc cơ bản (tr. 35)',
+                text: 'Giảm cả khả năng xảy ra lẫn mức độ nghiêm trọng của sự cố: không mở email/file đính kèm đáng ngờ, không vào trang web đen/không tin cậy, và không mở các tệp có đuôi thực thi được (.com, .exe, .pif, .bat, .vbs...).',
+              },
+              {
+                tone: 'amber',
+                label: '4 khuyến nghị thực tế của VNCERT (tr. 36–39)',
+                text: 'Các tình huống lừa đảo và lây nhiễm điển hình tại Việt Nam được trích trực tiếp trong slide:',
+                subItems: [
+                  'Cảnh giác thư giả mạo (tr. 36): Minh họa thư giả dùng Gmail cá nhân (phungngocminh2@gmail.com) gửi vào hộp thư cơ quan @vncert.vn / @mic.gov.vn với tiêu đề nội bộ "De xuat mu sam, sua chua thiet bi CNTT" kèm tệp .xls và .doc để dụ mở mã độc.',
+                  'Tắt chức năng Autorun / AutoPlay Windows (tr. 37): Tắt trong Control Panel → AutoPlay để ngăn mã độc tự thực thi khi cắm USB, thẻ nhớ hay đĩa rời.',
+                  'Lừa đảo trên mạng xã hội / Facebook (tr. 38): Tránh chiêu trò đánh vào tâm lý tò mò/hiếu kỳ dụ nhấn F12 mở Console trình duyệt rồi dán (Ctrl + V) đoạn mã JavaScript để "tăng hàng ngàn subscriber" (kỹ thuật Self-XSS), đồng thời tỉnh táo với link lạ trên Facebook.',
+                  'Ứng dụng câu view giả mạo (tr. 39): Tránh nhấn vào các app đánh vào tính hiếu kỳ kiểu "Top 10 người hay lén lút vào tường bạn".',
+                ],
+              },
+            ],
+          },
+          {
+            title: 'Trụ cột 3 — Loại bỏ điểm yếu (Hardening)',
+            badge: 'tr. 40',
+            items: [
+              {
+                tone: 'emerald',
+                label: 'Quản lý bản vá (Patch Management)',
+                text: 'Là cách phổ biến nhất để loại bỏ các lỗi đã phát hiện trên phần mềm hoặc hệ điều hành.',
+              },
+              {
+                tone: 'sky',
+                label: 'Cấp quyền tối thiểu (Least Privilege)',
+                text: 'Chỉ duy trì mức cấp phép vừa đủ cho người dùng và tiến trình hoạt động — ngăn mã độc vì chúng thường cần quyền quản trị hệ thống.',
+              },
+              {
+                label: 'Các phương pháp bảo vệ hệ thống khác',
+                text: 'Loại bỏ các dịch vụ không cần thiết, bỏ các chia sẻ file, bỏ các tài khoản mặc định, và yêu cầu xác thực trước khi truy cập dịch vụ/tài nguyên.',
+              },
+            ],
+          },
+          {
+            title: 'Trụ cột 4 — Loại bỏ nguy cơ qua 5 lớp kỹ thuật',
+            badge: 'tr. 41–47',
+            intro: 'Kết hợp phòng thủ theo chiều sâu từ biên mạng (Internet) vào tới từng ứng dụng trên máy trạm:',
+            table: {
+              headers: ['Lớp kỹ thuật (tr. 42–47)', 'Vị trí & Vai trò bảo vệ', 'Điểm đặc trưng / Ví dụ trên slide'],
+              rows: [
+                ['1. Bộ định tuyến (Router, tr. 46)', 'Thường đứng trước tường lửa để kết nối Internet.', 'Kiểm tra đơn giản lọc đầu vào/đầu ra; cấu hình chặn một số hành vi phát tán worm qua dịch vụ mạng cụ thể.'],
+                ['2. Tường lửa (Firewall, tr. 45)', 'Bảo vệ mạng/hệ thống khỏi đe dọa ngoài và mục tiêu AV/IPS không theo dõi.', 'Chặn mã độc theo IP cụ thể (vd worm tải Trojan); Host Firewall ngăn mã độc phát tán (vd gửi nhiều email đồng thời).'],
+                ['3. Hệ thống IPS (tr. 44)', 'Phân tích lưu lượng bằng chữ ký + phân tích mạng và giao thức.', 'Chặn mối đe dọa chưa biết; bảo vệ thành phần AV không bảo vệ như DNS; chặn lưu lượng lớn do worm sinh ra.'],
+                ['4. Phần mềm diệt virus (AV, tr. 42) & Công cụ chuyên biệt (tr. 43)', 'AV là phương pháp phổ biến nhất loại bỏ nguy cơ mã độc; công cụ chuyên biệt lấp khoảng trống AV bỏ sót.', 'AV: Windows Defender, KasperskyAV, Avira, Norton, BKAV. Chuyên biệt trị Spyware/Rootkit: SrvMan, ProcessHacker, netstat, Autorun, Starter, currport, TCPView.'],
+                ['5. Cấu hình ứng dụng (tr. 47)', 'Khóa chặt tính năng thừa trên email client, trình duyệt Web, soạn thảo văn bản.', 'Chặn file đính kèm đáng ngờ, lọc spam, lọc nội dung Web, hạn chế Web cookie, chặn Web pop-up.'],
+              ],
+            },
+          },
         ],
         diagrams: [
           {
@@ -869,20 +1111,10 @@ export const SLIDES: SlideModule[] = [
             caption: 'Hình 3.4: 4 trụ cột phòng chống mã độc và tuyến 5 lớp kỹ thuật bảo vệ (tr. 33–47)',
           },
         ],
-        table: {
-          headers: ['Lớp kỹ thuật (tr. 42–47)', 'Vị trí & Vai trò bảo vệ', 'Điểm đặc trưng / Ví dụ trên slide'],
-          rows: [
-            ['1. Bộ định tuyến (Router, tr. 46)', 'Thường đứng trước tường lửa để kết nối Internet.', 'Kiểm tra đơn giản lọc đầu vào/đầu ra; cấu hình chặn một số hành vi phát tán worm qua dịch vụ mạng cụ thể.'],
-            ['2. Tường lửa (Firewall, tr. 45)', 'Bảo vệ mạng/hệ thống khỏi đe dọa ngoài và mục tiêu AV/IPS không theo dõi.', 'Chặn mã độc theo IP cụ thể (vd worm tải Trojan); Host Firewall ngăn mã độc phát tán (vd gửi nhiều email đồng thời).'],
-            ['3. Hệ thống IPS (tr. 44)', 'Phân tích lưu lượng bằng chữ ký + phân tích mạng và giao thức.', 'Chặn mối đe dọa chưa biết; bảo vệ thành phần AV không bảo vệ như DNS; chặn lưu lượng lớn do worm sinh ra.'],
-            ['4. Phần mềm diệt virus (AV, tr. 42) & Công cụ chuyên biệt (tr. 43)', 'AV là phương pháp phổ biến nhất loại bỏ nguy cơ mã độc; công cụ chuyên biệt lấp khoảng trống AV bỏ sót.', 'AV: Windows Defender, KasperskyAV, Avira, Norton, BKAV. Chuyên biệt trị Spyware/Rootkit: SrvMan, ProcessHacker, netstat, Autorun, Starter, currport, TCPView.'],
-            ['5. Cấu hình ứng dụng (tr. 47)', 'Khóa chặt tính năng thừa trên email client, trình duyệt Web, soạn thảo văn bản.', 'Chặn file đính kèm đáng ngờ, lọc spam, lọc nội dung Web, hạn chế Web cookie, chặn Web pop-up.'],
-          ],
-        },
         example: {
           title: 'Ví dụ phối hợp 4 trụ cột tại Công ty X',
           content:
-            'Quy định quét USB & vá lỗi hằng tuần (Chính sách + Loại bỏ điểm yếu) + tập huấn nhận diện thư giả mạo và tắt AutoPlay (Nhận thức + VNCERT) + tuyến kỹ thuật Router lọc cổng SMB → Firewall chặn IP C2 → IPS chặn lưu lượng worm bất thường → AV + chặn Macro/đính kèm trên Outlook (Loại bỏ nguy cơ).',
+            'Quy định quét USB & vá lỗi hằng tuần (Chính sách + Loại bỏ điểm yếu) + tập huấn nhận diện thư giả mạo và tắt AutoPlay (Nhận thức + VNCERT) + tuyến kỹ thuật Router lọc cổng SMB → Firewall chặn IP C2 → IPS phát hiện lưu lượng worm bất thường → AV + cấu hình chặn Macro/đính kèm trên Outlook (Loại bỏ nguy cơ).',
         },
         mentalModel: [
           'Phân biệt cặp "phổ biến nhất": Cách phổ biến nhất để loại bỏ lỗi phần mềm/HĐH (điểm yếu) = Quản lý bản vá (tr. 40); phương pháp phổ biến nhất để loại bỏ nguy cơ mã độc = Phần mềm diệt virus (tr. 42).',
@@ -895,14 +1127,14 @@ export const SLIDES: SlideModule[] = [
         title: '3.7 11 kỹ thuật nhận biết hệ thống bị nhiễm mã độc & Bản đồ công cụ',
         slidePages: 'tr. 49–57',
         summary:
-          'Khi nghi ngờ hệ thống đã bị lọt mã độc (đặc biệt Trojan, Rootkit ẩn mình), cần rà soát theo 11 hạng mục kiểm tra (tr. 50–51). Slide gắn trực tiếp công cụ thực hành cho 8 nhóm rà soát đầu tiên (tr. 52–57) và nêu 3 nhóm quét tổng thể cuối cùng.',
+          'Khi nghi ngờ hệ thống đã bị lọt mã độc (đặc biệt Trojan, Rootkit ẩn mình), quản trị viên cần rà soát theo 11 hạng mục kiểm tra (tr. 50–51). Slide gắn trực tiếp công cụ thực hành cho 8 nhóm rà soát đầu tiên (tr. 52–57) và nêu 3 nhóm quét tổng thể cuối cùng.',
         table: {
           headers: ['STT', 'Hạng mục rà soát (tr. 50–57)', 'Hành vi mã độc cần phát hiện', 'Công cụ đặc trưng trên slide'],
           rows: [
             ['1', 'Cổng mở đáng ngờ (tr. 52)', 'Trojan mở cổng rảnh rỗi duy trì kết nối tới địa chỉ IP lạ.', 'netstat, currport, TCPView'],
             ['2', 'Tiến trình chạy đáng ngờ (tr. 53)', 'Trojan ngụy trang dịch vụ hoặc tiêm mã vào tiến trình khác tạo tiến trình ẩn.', 'Task Manager (slide gõ "Tast manager"), What is running?'],
             ['3', 'Registry đáng ngờ (tr. 54)', 'Trojan chèn lệnh vào khóa tự chạy của Windows khi khởi động.', 'regshot'],
-            ['4', 'Trình điều khiển thiết bị — Driver (tr. 55)', 'Trojan cài kèm driver không tin cậy; cần xác minh chính hãng.', 'Driverview, Driverscanner'],
+            ['4', 'Trình điều khiển thiết bị — Driver (tr. 55)', 'Trojan cài kèm driver từ nguồn không tin cậy; cần xác minh chính hãng.', 'Driverview, Driverscanner'],
             ['5', 'Dịch vụ đang chạy — Service (tr. 56)', 'Trojan tạo service giả giống tên chuẩn; dùng rootkit khóa registry ẩn tiến trình.', 'SrvMan, Process Hacker'],
             ['6', 'Chương trình khởi động — Startup (tr. 57)', 'Mã độc cài vào danh sách tự chạy cùng HĐH sau khi reboot.', 'Autorun, Starter'],
             ['7', 'Tập tin & thư mục đáng ngờ (tr. 57)', 'Kiểm tra tính toàn vẹn (integrity) xem file có bị sửa/chèn mã không.', 'Tripwire, Sigverif, WinMD5'],
@@ -915,7 +1147,7 @@ export const SLIDES: SlideModule[] = [
         example: {
           title: 'Ví dụ chuỗi rà soát một máy trạm chạy chậm bất thường',
           content:
-            'Quản trị viên mở TCPView / netstat phát hiện kết nối ra IP lạ → dùng Process Hacker / SrvMan tìm ra dịch vụ đổi tên gần giống svchost → kiểm tra Autorun và regshot thấy khóa khởi động bị chèn thêm → đối chiếu mã băm toàn vẹn bằng WinMD5 / Tripwire để khoanh vùng tệp bị sửa đổi.',
+            'Quản trị viên mở TCPView / netstat phát hiện kết nối ra IP lạ → dùng Process Hacker / SrvMan tìm ra dịch vụ đổi tên gần giống svchost nhưng không chính hãng → kiểm tra Autorun và regshot thấy khóa khởi động bị chèn thêm → đối chiếu mã băm toàn vẹn bằng WinMD5 / Tripwire để khoanh vùng tệp bị sửa đổi.',
         },
         mentalModel: [
           'Nhóm Mạng & Cổng: Cổng mở → netstat, currport, TCPView; Lưu lượng mạng → Capsa NetworkAnalyzer.',
@@ -928,7 +1160,66 @@ export const SLIDES: SlideModule[] = [
         title: '3.8 Vòng đời ứng phó, xử lý và loại trừ mã độc — 4 Pha',
         slidePages: 'tr. 58–68',
         summary:
-          'Xử lý sự cố mã độc tuân theo vòng đời khép kín 4 pha (tr. 58): Chuẩn bị → Phát hiện & Phân tích → Ngăn chặn, Loại bỏ & Khôi phục → Hoạt động sau sự cố (phản hồi ngược lại Pha 1). Trong Pha 2 cần tương quan 3 nguồn dữ liệu chính: báo cáo người dùng, báo cáo IT và công cụ bảo mật (AV/IDS/IPS).',
+          'Xử lý sự cố mã độc tuân theo vòng đời khép kín 4 pha (tr. 58, theo chuẩn NIST SP 800-61 / SP 800-83): Chuẩn bị → Phát hiện & Phân tích → Ngăn chặn, Loại bỏ & Khôi phục → Hoạt động sau sự cố (phản hồi ngược lại Pha 1).',
+        blocks: [
+          {
+            title: 'Pha 1 — Chuẩn bị (trước khi sự cố xảy ra)',
+            badge: 'tr. 59–60',
+            items: [
+              { text: 'Xây dựng chính sách và thủ tục xử lý sự cố mã độc cụ thể, xác định rõ vai trò và trách nhiệm của từng cá nhân/tập thể.' },
+              { text: 'Thường xuyên tổ chức đào tạo, thực hành và duy trì kỹ năng xử lý mã độc (hiểu phương pháp lây nhiễm & công cụ phát hiện).' },
+              { text: 'Chỉ định trước nhóm điều phối và lập cơ chế truyền thông giữa 4 bên: đội xử lý sự cố — cán bộ kỹ thuật — quản lý — người dùng.' },
+              { tone: 'amber', label: 'Điểm liên lạc xác minh cảnh báo', text: 'Thiết lập một điểm liên lạc chính thức để trả lời câu hỏi về tính hợp pháp của các cảnh báo mã độc.' },
+              { text: 'Chuẩn bị sẵn các công cụ phần cứng và phần mềm cần thiết để hỗ trợ xử lý sự cố.' },
+            ],
+          },
+          {
+            title: 'Pha 2 — Phát hiện & Phân tích',
+            badge: 'tr. 61–63',
+            items: [
+              {
+                tone: 'rose',
+                label: '9 nhóm dấu hiệu bất thường trên slide (tr. 61–62)',
+                text: '(1) Web server bị đánh sập; (2) truy cập Internet chậm, cạn kiệt tài nguyên, đọc đĩa/khởi động chậm; (3) AV báo host nhiễm sâu; (4) tên tệp có ký tự khác thường; (5) nhật ký host ghi thay đổi cấu hình kiểm tra; (6) mở trình duyệt Web làm máy tự khởi động lại; (7) lượng lớn email bị trả về có nội dung đáng ngờ; (8) AV và tường lửa cá nhân bị vô hiệu hóa trên host; (9) lưu lượng mạng lệch bất thường.',
+              },
+              {
+                tone: 'sky',
+                label: 'Giám sát tiền thân & Tương quan 3 nguồn (tr. 63)',
+                text: 'Liên tục giám sát công cụ cảnh báo (AV, IPS) để bắt tiền thân sự cố, đồng thời tương quan dữ liệu giữa 3 nguồn chính: báo cáo người dùng, báo cáo nhân viên IT, và công cụ bảo mật (AV, IDS).',
+              },
+            ],
+          },
+          {
+            title: 'Pha 3 — Ngăn chặn, Loại bỏ & Khôi phục',
+            badge: 'tr. 64–67',
+            items: [
+              {
+                tone: 'amber',
+                label: '3A. Ngăn chặn (Containment — tr. 64–65)',
+                text: '2 mục tiêu cốt lõi: ngăn sự lây lan & ngăn thiệt hại thêm. Thực hiện qua 4 biện pháp: (1) người dùng tham gia (hướng dẫn nhận biết máy nhiễm); (2) công cụ tự động (AV, lọc email, IPS — phải chuẩn bị công cụ khác nếu sự cố lớn chưa có bản cập nhật AV); (3) vô hiệu hóa dịch vụ bị mã độc lợi dụng (lưu ý phải hiểu rõ hậu quả của việc tắt dịch vụ); (4) vô hiệu hóa kết nối mạng.',
+              },
+              {
+                tone: 'rose',
+                label: '3B. Loại bỏ (Eradication — tr. 66)',
+                text: 'Xóa sạch mã độc khỏi hệ thống đã nhiễm (có thể kéo dài hàng tuần): kết hợp nhiều biện pháp đồng thời, chuẩn bị cấu hình lại hệ thống (cài lại HĐH, ứng dụng) và khôi phục dữ liệu từ nguồn lưu trữ sạch.',
+              },
+              {
+                tone: 'emerald',
+                label: '3C. Khôi phục (Recovery — tr. 67)',
+                text: '2 khía cạnh song song: (1) khôi phục chức năng và dữ liệu (luôn xét trước kịch bản xấu nhất); (2) xác định thời điểm dỡ bỏ các biện pháp ngăn chặn tạm thời (mở lại dịch vụ, kết nối đã tạm đình chỉ sau khi đã sạch).',
+              },
+            ],
+          },
+          {
+            title: 'Pha 4 — Hoạt động sau sự cố (phản hồi ngược về Pha 1)',
+            badge: 'tr. 68',
+            items: [
+              { text: 'Nắm được bài học kinh nghiệm sau quá trình xử lý sự cố mã độc.' },
+              { text: 'Thay đổi chính sách bảo mật và thay đổi cấu hình phần mềm.' },
+              { text: 'Cải tiến trong việc phát hiện phần mềm độc hại và triển khai phần mềm phòng chống.' },
+            ],
+          },
+        ],
         diagrams: [
           {
             id: 'b3-incident-lifecycle',
@@ -939,11 +1230,11 @@ export const SLIDES: SlideModule[] = [
           headers: ['Pha ứng phó (tr. 58–68)', 'Mục tiêu trọng tâm', 'Hành động cốt lõi cần nhớ'],
           rows: [
             ['1. Chuẩn bị (tr. 59–60)', 'Sẵn sàng năng lực trước khi sự cố xảy ra.', 'Chính sách/vai trò rõ ràng, đào tạo định kỳ, nhóm điều phối & cơ chế truyền thông, điểm liên lạc xác minh tính hợp pháp của cảnh báo, công cụ sẵn sàng.'],
-            ['2. Phát hiện & Phân tích (tr. 61–63)', 'Nhận biết sớm & xác nhận chính xác sự cố.', 'Bắt 9 dấu hiệu (web sập, máy/đĩa chậm, AV báo sâu, tên file lạ, đổi cấu hình kiểm tra, mở trình duyệt tự reboot, nhiều email trả về, AV/FW cá nhân bị tắt, lưu lượng lệch chuẩn) và tương quan 3 nguồn (người dùng, nhân viên IT, AV/IDS).'],
-            ['3A. Ngăn chặn (Containment, tr. 64–65)', 'Ngăn lây lan & ngăn thiệt hại thêm.', '4 biện pháp: người dùng tham gia; công cụ tự động (chuẩn bị công cụ khác nếu chưa có bản cập nhật AV); vô hiệu hóa dịch vụ (phải hiểu hậu quả); vô hiệu hóa kết nối mạng.'],
-            ['3B. Loại bỏ (Eradication, tr. 66)', 'Xóa sạch mã độc khỏi hệ thống nhiễm.', 'Kết hợp nhiều biện pháp đồng thời (có thể kéo dài hàng tuần); cấu hình lại HĐH/ứng dụng và khôi phục dữ liệu từ nguồn sạch.'],
-            ['3C. Khôi phục (Recovery, tr. 67)', 'Đưa hệ thống trở lại vận hành an toàn.', '2 khía cạnh: khôi phục chức năng/dữ liệu (xét kịch bản xấu nhất) và xác định khi nào dỡ bỏ các biện pháp ngăn chặn tạm thời.'],
-            ['4. Hoạt động sau sự cố (tr. 68)', 'Củng cố phòng thủ (vòng lặp về Pha 1).', 'Rút bài học kinh nghiệm, đổi chính sách bảo mật, đổi cấu hình phần mềm, cải tiến phát hiện & triển khai phòng chống.'],
+            ['2. Phát hiện & Phân tích (tr. 61–63)', 'Nhận biết sớm & xác nhận chính xác sự cố.', 'Bắt 9 dấu hiệu bất thường và tương quan 3 nguồn (người dùng, nhân viên IT, AV/IDS).'],
+            ['3A. Ngăn chặn (Containment, tr. 64–65)', 'Ngăn lây lan & ngăn thiệt hại thêm.', 'Người dùng tham gia, công cụ tự động, vô hiệu hóa dịch vụ (hiểu hậu quả), vô hiệu hóa kết nối mạng.'],
+            ['3B. Loại bỏ (Eradication, tr. 66)', 'Xóa sạch mã độc khỏi hệ thống nhiễm.', 'Kết hợp nhiều biện pháp đồng thời (có thể hàng tuần); cài lại HĐH/ứng dụng & khôi phục từ nguồn sạch.'],
+            ['3C. Khôi phục (Recovery, tr. 67)', 'Đưa hệ thống trở lại vận hành an toàn.', 'Khôi phục chức năng/dữ liệu (xét kịch bản xấu nhất) & xác định khi nào gỡ biện pháp ngăn chặn tạm thời.'],
+            ['4. Hoạt động sau sự cố (tr. 68)', 'Củng cố phòng thủ (vòng lặp về Pha 1).', 'Rút bài học, đổi chính sách bảo mật, đổi cấu hình phần mềm, cải tiến phát hiện & triển khai phòng chống.'],
           ],
         },
         example: {
@@ -1039,23 +1330,94 @@ export const SLIDES: SlideModule[] = [
         title: '4.1 Bản chất, lỗ hổng con người & Vì sao Social Engineering hiệu quả',
         slidePages: 'tr. 4–9',
         summary:
-          'Social Engineering (SE) là nghệ thuật thuyết phục con người tiết lộ thông tin bí mật, chi tiết ủy quyền và chi tiết truy cập — đánh thẳng vào mắt xích không thể vá bằng phần mềm hay phần cứng.',
-        bullets: [
-          'Châm ngôn mở đầu (tr. 4): "Không có bất kỳ bản vá lỗi nào đối với một con người ngu ngốc" — con người luôn là mắt xích dễ bị tác động nhất.',
-          '5 hành vi/cơ chế tâm lý dễ bị khai thác (tr. 6): Sự tin tưởng (nền tảng cốt lõi) + sự thiếu hiểu biết về SE; từ đó kẻ tấn công tung 3 đòn: đe dọa tổn thất nghiêm trọng, hấp dẫn bằng lời hứa hẹn, hoặc nhờ trợ giúp đánh vào cảm giác nghĩa vụ.',
-          '4 yếu tố khiến doanh nghiệp dễ bị tấn công (tr. 7): Thiếu đào tạo an ninh; thiếu chính sách an ninh rõ ràng; thông tin dễ bị truy cập; và cơ cấu có nhiều đơn vị tổ chức phân tán (khó biết mặt hết đồng nghiệp và khó xác minh người gọi từ chi nhánh khác).',
-          '4 lý do SE đặc biệt hiệu quả (tr. 8): Không có phần mềm/phần cứng nào một mình chống được SE; hệ thống mạnh đến đâu cũng bị xuyên thủng tại mắt xích yếu nhất là con người; SE rất khó phát hiện vì ẩn dưới giao tiếp đời thường; không có phương pháp đơn lẻ nào đảm bảo an ninh tuyệt đối.',
-          'Lưu ý 2 tầng (tr. 8): Slide ghi "Chính sách bảo mật mạnh cũng sẽ là liên kết yếu nhất..." — bản chất chuẩn (gốc CEH) là "chính sách bảo mật chỉ mạnh ngang bằng với mắt xích yếu nhất của nó, và con người là mắt xích yếu nhất/nhạy cảm nhất".',
-          '6 dấu hiệu nhận biết sớm (tr. 9): Không cung cấp số gọi lại; yêu cầu phi chính thức; viện dẫn thẩm quyền và đe dọa; gắn với tình huống khẩn cấp; bất ngờ khen tặng/ca ngợi; tỏ ra khó chịu khi bị đặt câu hỏi.',
+          'Social Engineering (Kỹ nghệ xã hội) là nghệ thuật thuyết phục mọi người tiết lộ thông tin bí mật — dựa trên những điều mà nạn nhân không biết rõ tầm quan trọng và bất cẩn trong việc bảo vệ. Trong khi phần mềm có bản vá (patch) và mạng có tường lửa, SE đánh thẳng vào mắt xích không thể vá bằng mã lệnh: tâm lý con người.',
+        blocks: [
+          {
+            title: 'Bản chất & 3 nhóm đích nhắm cốt lõi',
+            badge: 'tr. 4–5',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Châm ngôn mở đầu (tr. 4)',
+                text: '"Không có bất kỳ bản vá lỗi nào đối với một con người ngu ngốc" — con người luôn là mắt xích không thể vá bằng bản cập nhật phần mềm hay thiết bị phần cứng.',
+              },
+              {
+                tone: 'sky',
+                label: '3 nhóm đích nhắm cốt lõi (tr. 5)',
+                text: 'Kẻ tấn công nhắm vào thông tin bí mật (confidential information), chi tiết việc ủy quyền (authorization details) và chi tiết truy cập (access details — mật khẩu, thẻ ra vào, tài khoản đăng nhập).',
+              },
+            ],
+          },
+          {
+            title: 'Lỗ hổng con người & Điểm yếu quản trị doanh nghiệp',
+            badge: 'tr. 6–8',
+            items: [
+              {
+                tone: 'amber',
+                label: '5 hành vi / cơ chế tâm lý dễ bị khai thác (tr. 6)',
+                text: 'Sự tin tưởng là nền tảng cơ bản nhất, cộng thêm sự thiếu hiểu biết của nhân viên về SE và hậu quả của nó. Từ nền tảng đó, kẻ tấn công tung 3 đòn tâm lý: đe dọa tổn thất nghiêm trọng nếu không tuân thủ (fear/intimidation), hấp dẫn bằng lời hứa hẹn lợi ích (greed/enticement), hoặc nhờ trợ giúp đánh vào cảm giác nghĩa vụ/thiện chí (helpfulness/obligation).',
+              },
+              {
+                tone: 'rose',
+                label: '4 yếu tố khiến doanh nghiệp dễ thành mục tiêu (tr. 7)',
+                text: 'Thiếu đào tạo an ninh cho nhân viên; thiếu chính sách an ninh rõ ràng; thông tin nội bộ quá dễ truy cập; và cơ cấu có nhiều đơn vị tổ chức phân tán (khiến nhân viên không biết hết mặt đồng nghiệp, khó xác minh người mạo danh từ chi nhánh hoặc bộ phận khác).',
+              },
+              {
+                tone: 'sky',
+                label: '4 lý do khiến SE đặc biệt hiệu quả (tr. 8)',
+                text: 'Không có phần mềm hay phần cứng nào một mình chống được SE; hệ thống bảo mật mạnh đến đâu cũng bị xuyên thủng tại mắt xích yếu nhất là con người; SE rất khó phát hiện vì núp bóng giao tiếp đời thường hợp lệ; và không có một phương pháp đơn lẻ nào đảm bảo an ninh tuyệt đối trước SE.',
+              },
+            ],
+          },
+          {
+            title: '6 dấu hiệu nhận biết sớm một cuộc tấn công SE',
+            badge: 'tr. 9',
+            ordered: true,
+            items: [
+              {
+                label: 'Không cung cấp số gọi lại',
+                text: 'Né tránh việc nạn nhân xác minh ngược qua tổng đài hoặc danh bạ nội bộ chính thức.',
+              },
+              {
+                label: 'Yêu cầu phi chính thức',
+                text: 'Bỏ qua quy trình phê duyệt chuẩn, nhờ xử lý nhanh ngoài luồng qua điện thoại hoặc nhắn tin.',
+              },
+              {
+                label: 'Viện dẫn thẩm quyền và đe dọa',
+                text: 'Dùng danh nghĩa cấp trên hoặc đe dọa hậu quả nghiêm trọng nếu không cung cấp thông tin.',
+              },
+              {
+                label: 'Thường gắn với tình huống khẩn cấp',
+                text: 'Tạo áp lực thời gian để nạn nhân không kịp suy xét hay kiểm chứng.',
+              },
+              {
+                label: 'Bất ngờ khen tặng hoặc ca ngợi',
+                text: 'Đánh vào cái tôi nhằm hạ thấp mức độ cảnh giác của nạn nhân.',
+              },
+              {
+                label: 'Tỏ ra khó chịu khi bị đặt câu hỏi',
+                text: 'Gắt gỏng nhằm cắt ngang nỗ lực kiểm chứng danh tính từ phía nạn nhân.',
+              },
+            ],
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Câu dịch gãy "liên kết yếu nhất" (tr. 8)',
+            slideSays:
+              '"Chính sách bảo mật mạnh cũng sẽ là liên kết yếu nhất và con người là yếu tố nhạy cảm nhất."',
+            standardTruth:
+              'Đây là lỗi dịch gãy từ nguyên tắc kinh điển "A security policy is only as strong as its weakest link, and humans are the weakest/most susceptible link" — nghĩa đúng là chính sách bảo mật chỉ mạnh ngang bằng với mắt xích yếu nhất của nó, và con người chính là mắt xích yếu nhất / dễ bị tác động nhất.',
+          },
         ],
         example: {
-          title: 'Ví dụ thực tế — Cuộc gọi lúc 17h15 chiều thứ Sáu tới bộ phận kế toán',
+          title: 'Ví dụ tình huống thực tế — Cuộc gọi lúc 17h15 chiều thứ Sáu tới bộ phận kế toán',
           content:
-            'Một người gọi xưng trợ lý Giám đốc chi nhánh phía Nam (khai thác cơ cấu nhiều đơn vị tổ chức), khen nhân viên làm việc chuyên nghiệp (khen tặng), báo sếp đang ký gấp hợp đồng cần xác nhận thông tin tài khoản trong 5 phút kẻo mất khách (khẩn cấp + đe dọa), nhưng khi kế toán xin số máy bàn nội bộ để gọi lại xác minh thì gắt gỏng nói sếp đang bận (khó chịu khi bị hỏi + không cho số gọi lại).',
+            'Một người gọi xưng là trợ lý Giám đốc chi nhánh phía Nam (lợi dụng cơ cấu nhiều đơn vị tổ chức), mở lời khen nhân viên làm việc nhanh nhẹn, chuyên nghiệp (khen tặng), báo sếp đang họp ký gấp hợp đồng cần xác nhận thông tin tài khoản nội bộ trong 5 phút kẻo công ty mất khách (khẩn cấp + đe dọa), nhưng khi kế toán xin số máy bàn nội bộ để gọi lại xác minh thì gắt gỏng nói sếp đang bận không tiện nghe máy (khó chịu khi bị hỏi + không cung cấp số gọi lại).',
         },
         mentalModel: [
           'Bước 1 — Chốt đích nhắm: Không có phần mềm/tường lửa nào chặn triệt để được SE vì nó đi xuyên qua yếu tố con người hợp pháp.',
-          'Bước 2 — Phân biệt 3 nhóm ở tr. 6, tr. 7 và tr. 9: tr. 6 = tâm lý cá nhân (tin tưởng, thiếu hiểu biết, đe dọa, hứa hẹn, nghĩa vụ); tr. 7 = lỗ hổng quản trị doanh nghiệp (thiếu đào tạo/chính sách, dễ truy cập, nhiều đơn vị tổ chức); tr. 9 = 6 dấu hiệu hành vi của kẻ đang liên hệ.',
+          'Bước 2 — Phân biệt 3 nhóm ở tr. 6, tr. 7 và tr. 9: tr. 6 = tâm lý cá nhân (tin tưởng, thiếu hiểu biết, đe dọa, hứa hẹn, nghĩa vụ); tr. 7 = lỗ hổng quản trị doanh nghiệp (thiếu đào tạo/chính sách, dễ truy cập, nhiều đơn vị tổ chức); tr. 9 = 6 dấu hiệu hành vi bất thường của kẻ đang liên hệ.',
         ],
       },
       {
@@ -1063,28 +1425,54 @@ export const SLIDES: SlideModule[] = [
         title: '4.2 Tiến trình tấn công & Hậu quả lên tổ chức',
         slidePages: 'tr. 10–11',
         summary:
-          'Tấn công SE bài bản diễn ra theo 3 pha lớn (Nghiên cứu → Phát triển → Khai thác) cụ thể hóa thành 4 bước liên hoàn và gây ra 6 hậu quả quanh tâm điểm mất sự riêng tư.',
+          'Một cuộc tấn công Social Engineering bài bản không phải lừa đảo ngẫu hứng mà diễn ra theo 3 pha lớn (Nghiên cứu → Phát triển → Khai thác), cụ thể hóa thành 4 bước liên hoàn và có thể giáng 6 hậu quả lên tổ chức quanh tâm điểm mất sự riêng tư.',
         diagrams: [
           {
             id: 'b4-se-lifecycle',
             caption: 'Hình 4.1: Tiến trình 3 pha/4 bước tấn công Social Engineering và 6 hậu quả lên tổ chức (tr. 10–11)',
           },
         ],
-        bullets: [
-          '6 hậu quả lên tổ chức (tr. 11): Xoay quanh tâm điểm mất sự riêng tư (Loss of privacy), gồm mất mát kinh tế, tổn hại uy tín, kiện tụng và thủ tục pháp lý, tạm thời hoặc vĩnh viễn đóng cửa, và nguy cơ bị lợi dụng cho hành vi phá hoại/khủng bố.',
-          'Lưu ý 2 tầng (tr. 11): Slide ghi một ô là "chính sách khủng bố" — bản gốc CEH là "Terrorism" (nguy cơ dữ liệu/hạ tầng bị khai thác cho mục đích khủng bố, phá hoại).',
+        blocks: [
+          {
+            title: '3 pha lớn & 4 bước tấn công liên hoàn',
+            badge: 'tr. 10',
+            table: {
+              headers: ['Pha lớn', 'Bước cụ thể', 'Mục tiêu & Hành động cốt lõi (tr. 10)', 'Ví dụ minh họa'],
+              rows: [
+                ['Nghiên cứu', '1. Nghiên cứu công ty mục tiêu', 'Thu thập dữ liệu nền qua Dumpster diving (bới rác), website công ty, danh sách nhân sự, lịch trình làm việc...', 'Đọc cơ cấu lãnh đạo trên website, nhặt lịch trực và hóa đơn nhà cung cấp bị vứt không hủy.'],
+                ['Nghiên cứu / Chuẩn bị', '2. Lựa chọn nạn nhân', 'Khoanh vùng những cá nhân dễ thao túng nhất, đặc biệt là nhân viên bất mãn / không hài lòng với chính sách công ty.', 'Phát hiện một nhân viên IT vừa bị cắt thưởng, thường than phiền trên diễn đàn hoặc mạng xã hội.'],
+                ['Phát triển', '3. Phát triển mối quan hệ', 'Chủ động tiếp cận, tạo thiện cảm và xây dựng lòng tin với nhân viên đã chọn.', 'Giả làm người cùng ngành đồng cảm, trò chuyện và mời cà phê nhiều ngày để trở nên quen thuộc.'],
+                ['Khai thác', '4. Khai thác mối quan hệ', 'Lợi dụng lòng tin để rút thông tin tài khoản nhạy cảm, thông tin tài chính và kiến trúc công nghệ hiện tại.', 'Nhờ nạn nhân gửi cấu hình mạng hoặc kể tên phần mềm diệt virus, cổng VPN công ty đang dùng.'],
+              ],
+            },
+          },
+          {
+            title: '6 hậu quả lên tổ chức khi tấn công thành công',
+            badge: 'tr. 11',
+            items: [
+              {
+                tone: 'rose',
+                label: 'Tâm điểm',
+                text: 'Mất sự riêng tư (Loss of privacy) — dẫn tới rò rỉ dữ liệu khách hàng, nhân viên và bí mật doanh nghiệp.',
+              },
+              {
+                label: '5 hậu quả bao quanh',
+                text: 'Mất mát về kinh tế; tổn hại uy tín (goodwill); các vụ kiện và thủ tục pháp lý; tạm thời hoặc vĩnh viễn đóng cửa doanh nghiệp; và nguy cơ bị lợi dụng cho mục đích phá hoại/khủng bố.',
+              },
+            ],
+          },
         ],
-        table: {
-          headers: ['Pha lớn', 'Bước cụ thể', 'Mục tiêu & Hành động cốt lõi (tr. 10)', 'Ví dụ minh họa'],
-          rows: [
-            ['Nghiên cứu', '1. Nghiên cứu công ty mục tiêu', 'Thu thập dữ liệu nền qua Dumpster diving, website công ty, danh sách nhân sự, lịch trình làm việc...', 'Đọc cơ cấu lãnh đạo trên website, nhặt lịch trực và hóa đơn vứt bỏ chưa hủy.'],
-            ['Nghiên cứu / Chuẩn bị', '2. Lựa chọn nạn nhân', 'Xác định cá nhân dễ khai thác nhất, đặc biệt là nhân viên bất mãn/không hài lòng với chính sách công ty.', 'Khoanh vùng nhân viên IT vừa bị cắt thưởng, thường than phiền trên mạng xã hội.'],
-            ['Phát triển', '3. Phát triển mối quan hệ', 'Chủ động tiếp cận, tạo thiện cảm và xây dựng lòng tin với nhân viên đã chọn.', 'Giả làm người cùng ngành đồng cảm, trò chuyện và mời cà phê nhiều ngày để thân quen.'],
-            ['Khai thác', '4. Khai thác mối quan hệ', 'Lợi dụng lòng tin để thu thập tài khoản nhạy cảm, thông tin tài chính và kiến trúc công nghệ hiện tại.', 'Nhờ nạn nhân gửi cấu hình mạng hoặc tiết lộ phần mềm bảo mật, cổng VPN đang dùng.'],
-          ],
-        },
+        twoLayerNotes: [
+          {
+            title: 'Cụm từ "Chính sách khủng bố" (tr. 11)',
+            slideSays:
+              'Một trong 6 ô lục giác mô tả hậu quả lên tổ chức ghi là "chính sách khủng bố".',
+            standardTruth:
+              'Bản gốc giáo trình CEH ghi "Terrorism" — tức nguy cơ dữ liệu hoặc quyền truy cập bị kẻ xấu lợi dụng cho hành vi khủng bố / phá hoại an ninh (đặc biệt với hạ tầng trọng yếu). Đi thi theo slide nhớ đúng nhãn nhưng về bản chất phải hiểu là nguy cơ bị lợi dụng để phá hoại/khủng bố.',
+          },
+        ],
         mentalModel: [
-          'Nhớ đúng thứ tự 4 bước: Phải Nghiên cứu công ty mục tiêu TRƯỚC mới khoanh vùng được nhân viên bất mãn để Lựa chọn nạn nhân, rồi mới Phát triển quan hệ → Khai thác quan hệ.',
+          'Nhớ đúng thứ tự 4 bước: Phải Nghiên cứu công ty mục tiêu TRƯỚC mới khoanh vùng được nhân viên bất mãn để Lựa chọn nạn nhân, rồi mới Phát triển mối quan hệ → Khai thác mối quan hệ.',
           'Tâm điểm 6 hậu quả (tr. 11): Mất sự riêng tư (Loss of privacy).',
         ],
       },
@@ -1093,28 +1481,73 @@ export const SLIDES: SlideModule[] = [
         title: '4.3 Ba kênh tiếp cận & Các nhóm mục tiêu phổ biến',
         slidePages: 'tr. 12–15',
         summary:
-          'Kẻ tấn công tiếp cận mục tiêu qua 3 kênh Online, Telephone và Personal Approaches, thường mượn tên nội bộ để tạo lòng tin chéo và nhắm mạnh vào lễ tân/Help Desk, quản trị viên, nhà cung cấp (Vendors), user/client và nhân viên văn phòng.',
-        bullets: [
-          'Lưu ý 2 tầng (tr. 12): Slide đặt tiêu đề "Tấn công bằng các câu lênh Injection" nhưng toàn bộ nội dung là 3 kênh Online, Telephone, Personal Approaches — đây là lỗi ghép nhầm tiêu đề, hoàn toàn thuộc Social Engineering và KHÔNG liên quan tới SQL/Command Injection.',
-          '5 nhóm mục tiêu chung (tr. 14–15): (1) Nhân viên tiếp tân & hỗ trợ (Help Desk) — nghề đòi hỏi niềm nở, sẵn lòng giúp đỡ; (2) Giám đốc hỗ trợ kỹ thuật & Quản trị hệ thống — nắm quyền cao và cấu trúc mạng; (3) "Người bán hàng của tổ chức mục tiêu" (gốc CEH: Vendors — bản chất là nhà cung cấp/đối tác cung ứng thiết bị, dịch vụ); (4) User và Client; (5) Nhân viên văn phòng nói chung.',
-          '4 loại dữ liệu nhạy cảm dễ bị rút từ nhân viên văn phòng (tr. 15): Chính sách bảo mật, tài liệu nhạy cảm, cấu trúc mạng văn phòng và mật khẩu.',
+          'Để thu thập thông tin trong thực tế, kẻ tấn công triển khai qua 3 kênh Online, Telephone và Personal Approaches; thường mượn tên nội bộ để tạo lòng tin chéo và nhắm vào 5 nhóm mục tiêu trọng yếu cùng nhân viên văn phòng nói chung.',
+        blocks: [
+          {
+            title: '3 kênh tiếp cận thu thập thông tin',
+            badge: 'tr. 12',
+            table: {
+              headers: ['Kênh tiếp cận (tr. 12)', 'Cơ chế thực hiện', 'Ví dụ minh họa'],
+              rows: [
+                ['Online (Trực tuyến)', 'Tận dụng Internet từ nguồn ẩn danh để tiếp cận nhân viên và thuyết phục cung cấp thông tin thông qua vỏ bọc người dùng đáng tin cậy.', 'Gửi email/tin nhắn nội bộ giả danh đồng nghiệp nhờ gửi bảng danh bạ hoặc đường dẫn đăng nhập.'],
+                ['Telephone (Điện thoại)', 'Giả mạo người dùng hợp pháp (có quyền truy cập hệ thống điện thoại hoặc truy cập máy tính từ xa) để yêu cầu cấp lại thông tin/mật khẩu.', 'Gọi tới bộ phận IT Help Desk giả làm nhân viên đi công tác quên mật khẩu VPN.'],
+                ['Personal Approaches (Tiếp cận trực tiếp)', 'Tiếp cận mặt đối mặt với đối tượng mục tiêu và trực tiếp đặt câu hỏi khai thác thông tin.', 'Bắt chuyện với lễ tân tại sảnh hoặc đồng nghiệp tại căn-tin để dò tên quản lý, quy trình ra vào.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Tiêu đề "Tấn công bằng các câu lênh Injection" (tr. 12)',
+                slideSays:
+                  'Trang tr. 12 đặt tiêu đề là "Tấn công bằng các câu lênh Injection", nhưng toàn bộ nội dung bên dưới lại mô tả 3 kênh Online, Telephone, Personal Approaches.',
+                standardTruth:
+                  'Đây là lỗi đánh máy / ghép nhầm tiêu đề của người biên soạn slide (bản gốc CEH là Information Gathering / How Social Engineers Approach Targets). Nội dung này thuộc Social Engineering thuần túy, hoàn toàn KHÔNG liên quan tới SQL Injection hay Command Injection.',
+              },
+            ],
+          },
+          {
+            title: '5 nhóm mục tiêu phổ biến & 4 dữ liệu văn phòng bị nhắm tới',
+            badge: 'tr. 14–15',
+            ordered: true,
+            items: [
+              {
+                label: 'Nhân viên tiếp tân và nhân viên hỗ trợ (Receptionists & Help Desk)',
+                text: 'Nghề nghiệp đòi hỏi thái độ niềm nở, luôn sẵn lòng giúp đỡ nên rất dễ bị khai thác thiện chí.',
+              },
+              {
+                label: 'Giám đốc hỗ trợ kỹ thuật & Người quản trị hệ thống',
+                text: 'Technical Support Executives & System Administrators nắm quyền hạn cao, cấu trúc mạng và mật khẩu quản trị — chỉ cần lừa được 1 người là mở toang toàn hệ thống.',
+              },
+              {
+                label: 'Người bán hàng của tổ chức mục tiêu (Vendors)',
+                text: 'Đối tác bên ngoài nhưng nắm thông tin về quy trình, thiết bị hoặc có thẻ ra vào công ty.',
+              },
+              {
+                label: 'User và Client (Người dùng và Khách hàng)',
+                text: 'Số lượng đông đảo, trình độ nhận thức bảo mật không đồng đều.',
+              },
+              {
+                label: 'Nhân viên văn phòng nói chung (tr. 15)',
+                text: 'Dù doanh nghiệp trang bị tường lửa, IDS và diệt virus tối tân nhất, kẻ tấn công chỉ cần đóng giả nhân viên hợp pháp để moi trực tiếp 4 loại dữ liệu nhạy cảm: chính sách bảo mật, tài liệu nhạy cảm, cấu trúc mạng văn phòng và mật khẩu.',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Cụm từ "Người bán hàng của tổ chức mục tiêu" (tr. 14)',
+                slideSays: '"Người bán hàng của tổ chức mục tiêu."',
+                standardTruth:
+                  'Dịch sát nghĩa từ "Vendors of the target organization" — trong bối cảnh ATTT đây là nhà cung cấp / đối tác cung ứng dịch vụ, thiết bị (đơn vị bảo trì máy chủ, điều hòa, phần mềm, chuyển phát...) cho tổ chức mục tiêu, không chỉ là nhân viên bán lẻ (salesperson).',
+              },
+            ],
+          },
         ],
-        table: {
-          headers: ['Kênh tiếp cận (tr. 12)', 'Cơ chế thực hiện', 'Ví dụ minh họa'],
-          rows: [
-            ['Online (Trực tuyến)', 'Tiếp cận nhân viên qua Internet từ nguồn ẩn danh và thuyết phục cung cấp thông tin dưới vỏ bọc người dùng đáng tin cậy.', 'Gửi email/tin nhắn mạo danh đồng nghiệp nhờ gửi danh bạ hoặc đường dẫn nội bộ.'],
-            ['Telephone (Điện thoại)', 'Giả mạo người dùng hợp pháp (có quyền truy cập hệ thống điện thoại hoặc từ xa) để yêu cầu cấp thông tin/mật khẩu.', 'Gọi tới IT Help Desk giả làm nhân viên đi công tác cần đặt lại mật khẩu VPN.'],
-            ['Personal Approaches (Trực tiếp)', 'Tiếp cận mặt đối mặt với đối tượng mục tiêu và đặt câu hỏi moi thông tin.', 'Bắt chuyện với lễ tân tại sảnh hoặc đồng nghiệp ở căn-tin dò tên quản lý, quy trình ra vào.'],
-          ],
-        },
         example: {
-          title: 'Chiến thuật mượn tên nội bộ — Tình huống Rebecca & Jessica (tr. 13)',
+          title: 'Chiến thuật mượn tên nội bộ để tạo lòng tin chéo — Rebecca & Jessica (tr. 13)',
           content:
-            'Kẻ tấn công tìm hiểu trước thông tin về Rebecca (nhân viên ngân hàng), sau đó tiếp cận mục tiêu dễ khai thác hơn là Jessica (lễ tân) và hỏi xác nhận: "Có phải trong công ty cô có chị Rebecca không?". Chỉ một cái tên thật đủ khiến đối phương tin rằng kẻ hỏi là người quen nội bộ và tiếp tục tiết lộ thông tin.',
+            'Kẻ tấn công tìm hiểu trước thông tin về Rebecca (làm tại ngân hàng), sau đó tiếp cận một mục tiêu dễ khai thác hơn là Jessica (nhân viên tiếp tân) và hỏi thăm kiểu xác nhận: "Có phải trong công ty cô có chị Rebecca không?". Chỉ một cái tên thật đủ khiến đối phương lầm tưởng người hỏi là người quen nội bộ và dễ dàng tiết lộ thêm thông tin.',
         },
         mentalModel: [
           'Bẫy tiêu đề tr. 12: Cứ thấy bộ 3 Online / Telephone / Personal Approaches → đây là kênh tiếp cận Social Engineering, không phải SQL/Command Injection.',
-          'Đừng chỉ nghĩ SysAdmin là mục tiêu: Tiếp tân & Help Desk lại là mục tiêu hàng đầu vì tính chất công việc luôn sẵn lòng giúp đỡ.',
+          'Đừng chỉ nghĩ SysAdmin là mục tiêu: Tiếp tân & Help Desk lại là mục tiêu hàng đầu vì tính chất công việc luôn niềm nở, sẵn sàng giúp đỡ (như tình huống Rebecca & Jessica).',
         ],
       },
       {
@@ -1122,43 +1555,89 @@ export const SLIDES: SlideModule[] = [
         title: '4.4 Kỹ thuật Social Engineering dựa trên con người (Human-based)',
         slidePages: 'tr. 17–28',
         summary:
-          'Human-based SE khai thác trực tiếp tương tác con người qua sự tin tưởng, sợ hãi và lòng muốn giúp đỡ — nổi bật là 5 vỏ bọc mạo danh (Impersonation) cùng 7 kỹ thuật thu thập thụ động, xâm nhập vật lý và Reverse Social Engineering.',
+          'Slide chia toàn bộ kỹ thuật SE thành 2 nhánh lớn (tr. 17): Human-based (trực tiếp qua tương tác con người: sự tin tưởng, sự sợ hãi và lòng muốn giúp đỡ) và Computer-based (thực hiện với sự trợ giúp của máy tính, phần mềm và mạng). Trong nhánh Human-based nổi bật nhất là 5 vỏ bọc mạo danh và 7 kỹ thuật thu thập thụ động, xâm nhập vật lý & Reverse SE.',
         diagrams: [
           {
             id: 'b4-se-techniques',
             caption: 'Hình 4.2: Cây phân loại hai nhánh kỹ thuật Social Engineering: Human-based và Computer-based (tr. 17–34)',
           },
         ],
-        bullets: [
-          'Phân nhánh lớn (tr. 17): Human-based (trực tiếp qua con người: tin tưởng, sợ hãi, giúp đỡ) vs Computer-based (qua máy tính, phần mềm, mạng).',
-          'Quy luật tâm lý chung của 5 vỏ bọc mạo danh (tr. 18–22, 25): Luôn đánh vào 1 trong 3 đòn — lòng thương cảm (người dùng đầu cuối sợ mất dự án/bị đuổi việc), nỗi sợ quyền lực hoặc kiểm tra bất ngờ (VIP, kiểm soát viên, bên ủy quyền thứ ba như CFO Mr. George), hoặc vỏ bọc chuyên môn (giả kỹ thuật viên Aircon dùng thuật ngữ HVAC).',
-          'Lưu ý 2 tầng — Tailgating vs Piggybacking (tr. 25–26): Ranh giới cốt lõi theo chuẩn quốc tế là sự đồng thuận (consent). Tailgating = bám đuôi lẻn vào mà người có thẩm quyền không biết/không đồng ý (slide kèm chi tiết đeo thẻ ID giả); Piggybacking = người có thẩm quyền biết rõ và chủ động giữ cửa mở giúp sau khi bị thuyết phục ("Tôi quên thẻ ID ở nhà").',
-          'Lưu ý 2 tầng — Eavesdropping (tr. 23): Slide xếp vào nhánh Human-based nhưng mở rộng sang đường dây điện thoại, email, tin nhắn tức thời. Đi thi vẫn chọn Human-based theo slide, nhưng về bản chất đây là thu thập thụ động và khi áp dụng lên email/mạng thì giao thoa với Sniffing/Wiretapping.',
-          'Phim kinh điển minh họa SE (tr. 27–28): The Italian Job, Catch Me If You Can, và Matchstick Men (2003, Nicolas Cage đóng vai kẻ lừa bán xổ số/máy lọc nước thu hơn 1 triệu USD).',
+        blocks: [
+          {
+            title: 'Nhóm 1 — Mạo danh vai trò (Impersonation) & Quy luật 3 đòn tâm lý',
+            badge: 'tr. 18–22, 25',
+            intro:
+              'Dù thay đổi vỏ bọc nào, kẻ tấn công đều đánh vào 1 trong 3 đòn tâm lý cốt lõi: lòng thương cảm (sợ mất dự án, sợ bị đuổi việc), nỗi sợ quyền lực / kiểm tra bất ngờ (VIP, kiểm soát viên, Giám đốc tài chính), hoặc vỏ bọc chuyên môn (chủ đích dùng thuật ngữ kỹ thuật như HVAC để tạo uy tín giả).',
+            items: [
+              {
+                label: 'Giả làm người dùng đầu cuối hợp pháp (tr. 18–19)',
+                text: 'Gọi điện cho bàn trợ giúp (Help Desk) kêu quên mật khẩu ("Đây là Hùng từ bộ phận X, tôi quên password..."), thêm áp lực cảm xúc như sợ mất dự án quảng cáo lớn và sợ bị sếp đuổi việc (tr. 19) khiến nhân viên động lòng reset mật khẩu và vô tình mở cửa vào mạng nội bộ.',
+              },
+              {
+                label: 'Giả làm người dùng quan trọng / VIP (tr. 18)',
+                text: 'Đóng vai thư ký giám đốc kinh doanh hoặc khách hàng VIP đang chạy dự án cấp bách bị mất mật khẩu, tận dụng tâm lý ngại làm phật ý lãnh đạo để ép xử lý vượt quy trình.',
+              },
+              {
+                label: 'Giả làm nhân viên hỗ trợ kỹ thuật (tr. 18)',
+                text: 'Chủ động gọi điện báo tối qua hệ thống bị sập và yêu cầu người dùng đọc ID cùng Password để kiểm tra xem dữ liệu có bị mất hay khôi phục dữ liệu không.',
+              },
+              {
+                tone: 'sky',
+                label: 'Giả mạo cơ quan/đơn vị hỗ trợ & đối tác — 3 kịch bản mẫu (tr. 20–22)',
+                text: '(1) Giả kiểm soát viên tiến hành kiểm tra bất ngờ kế hoạch khắc phục thảm họa, ép bộ phận nạn nhân trả lời cách khôi phục website trong 10 phút (tr. 20); (2) Giả đại diện bán hàng văn phòng New York dẫn đoàn khách hàng tiềm năng tới tham quan nhằm dò hỏi biện pháp an ninh sau tin đồn website bị xâm nhập (tr. 21); (3) Giả kỹ thuật viên Aircon báo phòng máy tính quá nóng nên cần kiểm tra hệ thống HVAC (Heating, Ventilation, and Air Conditioning — sưởi, thông gió, điều hòa) để lẻn vào phòng máy chủ (tr. 22).',
+              },
+              {
+                label: 'Mạo danh bên ủy quyền thứ ba (tr. 25)',
+                text: 'Viện dẫn tên một lãnh đạo cấp cao ("Mr. George, Giám đốc tài chính, đã yêu cầu tôi lấy bản báo cáo tài chính") để ép nhân viên giao tài liệu mà không qua xác minh.',
+              },
+            ],
+          },
+          {
+            title: 'Nhóm 2 — 7 kỹ thuật thu thập thụ động, xâm nhập vật lý & Reverse SE',
+            badge: 'tr. 23–26',
+            table: {
+              headers: ['Kỹ thuật', 'Cơ chế cốt lõi (theo Slide)', 'Ví dụ minh họa'],
+              rows: [
+                ['Eavesdropping (tr. 23)', 'Nghe lén hoặc đọc trộm trái phép hội thoại, tin nhắn dưới mọi hình thức (âm thanh, video, văn bản) qua đường dây điện thoại, email, tin nhắn tức thời.', 'Đứng sát bàn nghe nhân viên trao đổi thông tin mật qua điện thoại, hoặc chặn đọc tin nhắn tức thời.'],
+                ['Shoulder Surfing (tr. 23)', 'Nhìn trộm qua vai hoặc quan sát từ xa bằng ống nhòm để lấy mật khẩu, số CMND, số tài khoản...', 'Đứng phía sau quan sát nạn nhân gõ mật khẩu tại quán cà phê hoặc bàn làm việc.'],
+                ['Dumpster Diving (tr. 24)', '"Tìm kiếm kho báu của người khác trong thùng rác" — lục thùng rác, hộp thư, thùng giấy máy in, mảnh ghi chú để gom hóa đơn điện thoại, thông tin liên lạc, hoạt động và tài chính.', 'Nhặt bảng in danh sách máy chủ hỏng hoặc hóa đơn giao dịch bị vứt nguyên vẹn chưa qua máy hủy giấy.'],
+                ['In Person (tr. 25)', 'Trực tiếp xuất hiện và khảo sát tại công ty để thu thập thông tin về công nghệ hiện tại và thông tin liên lạc.', 'Đóng vai khách đến liên hệ công tác để quan sát thiết bị mạng, nhãn máy in và bảng danh bạ treo hành lang.'],
+                ['Tailgating (tr. 25)', 'Kẻ giả mạo bám theo người có thẩm quyền (slide mô tả kèm đeo thẻ ID giả) để lọt qua cánh cửa kiểm soát an ninh vào khu vực bảo vệ chặt chẽ.', 'Đi sát sau lưng nhân viên vừa quẹt thẻ từ và lách vào trước khi cửa kịp đóng khóa.'],
+                ['Piggybacking (tr. 26)', 'Người có thẩm quyền chủ động cho phép người không có thẩm quyền đi vào bằng cách giữ cửa mở sau khi bị thuyết phục ("Tôi quên thẻ ID ở nhà. Vui lòng hãy giúp tôi").', 'Ôm thùng tài liệu vờ bận tay, nhờ nhân viên quẹt thẻ và giữ cửa thang máy/phòng máy giúp.'],
+                ['Reverse SE (tr. 26)', 'Đảo ngược thế chủ động: đóng giả người ở vị trí quyền lực/chuyên gia kỹ thuật qua 3 bước: phá hoại (sabotage) → tiếp thị (advertising) → hỗ trợ công nghệ (assisting), khiến chính nhân viên tự tìm đến và giao thông tin.', 'Lén làm gián đoạn mạng nội bộ, rồi để lại số hotline hỗ trợ kỹ thuật để nhân viên tự gọi cầu cứu và đọc mật khẩu.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Phân biệt Tailgating (tr. 25) vs Piggybacking (tr. 26)',
+                slideSays:
+                  'Tailgating mô tả người giả mạo đeo thẻ ID giả đi qua cửa an ninh cùng/như người có thẩm quyền; Piggybacking mô tả người có thẩm quyền chủ động giữ cửa mở cho người nói "quên thẻ ID ở nhà".',
+                standardTruth:
+                  'Theo chuẩn CEH/quốc tế, ranh giới phân biệt cốt lõi là sự đồng thuận (consent): Tailgating là bám đuôi lẻn vào mà người có thẩm quyền không biết / không đồng ý; còn Piggybacking là người có thẩm quyền biết rõ và chủ động giúp/giữ cửa do bị thuyết phục.',
+              },
+              {
+                title: 'Vị trí của Eavesdropping (tr. 23)',
+                slideSays:
+                  'Xếp Eavesdropping trong nhánh Human-based nhưng ghi mở rộng "cũng sử dụng với đường dây điện thoại, email, tin nhắn tức thời".',
+                standardTruth:
+                  'Khi thi theo slide vẫn xếp Eavesdropping vào nhóm Human-based, nhưng cần hiểu nó là thu thập thụ động (không cần giao tiếp thuyết phục nạn nhân) và khi áp dụng lên email/đường truyền thì đã giao thoa sang kỹ thuật chặn bắt mạng (Sniffing / Wiretapping).',
+              },
+            ],
+          },
+          {
+            title: '3 bộ phim kinh điển minh họa tâm lý thao túng SE',
+            badge: 'tr. 27–28',
+            items: [
+              {
+                text: 'The Italian Job, Catch Me If You Can, và Matchstick Men (2003 — Nicolas Cage đóng vai kẻ lừa đảo tại Los Angeles chuyên bán xổ số và máy lọc nước giá cắt cổ, thu về hơn 1 triệu USD mà khách hàng không hề nghi ngờ).',
+              },
+            ],
+          },
         ],
-        table: {
-          headers: ['Kỹ thuật', 'Cơ chế cốt lõi (theo Slide)', 'Ví dụ minh họa'],
-          rows: [
-            ['Eavesdropping (tr. 23)', 'Nghe lén hoặc đọc trộm trái phép hội thoại, tin nhắn (âm thanh, video, văn bản) qua điện thoại, email, tin nhắn tức thời.', 'Đứng sát bàn nghe nhân viên trao đổi mã hợp đồng qua điện thoại hoặc đọc trộm tin nhắn.'],
-            ['Shoulder Surfing (tr. 23)', 'Nhìn trộm qua vai hoặc quan sát từ xa bằng ống nhòm để lấy mật khẩu, số CMND, số tài khoản...', 'Đứng sau lưng quan sát nạn nhân gõ mật khẩu tại quán cà phê hoặc bàn làm việc.'],
-            ['Dumpster Diving (tr. 24)', '"Tìm kiếm kho báu của người khác trong thùng rác" — lục thùng rác, hộp thư, thùng giấy máy in, ghi chú gom hóa đơn và thông tin liên lạc/tài chính.', 'Nhặt bảng in danh sách máy chủ hỏng hoặc hóa đơn vứt bỏ chưa qua máy hủy giấy.'],
-            ['In Person (tr. 25)', 'Trực tiếp xuất hiện và khảo sát tại công ty để thu thập thông tin công nghệ hiện tại và thông tin liên lạc.', 'Đóng vai khách liên hệ công tác, quan sát thiết bị mạng, nhãn máy in và bảng danh bạ.'],
-            ['Tailgating (tr. 25)', 'Kẻ giả mạo bám theo người có thẩm quyền (slide kèm đeo thẻ ID giả) lọt qua cửa kiểm soát vào khu vực an ninh.', 'Đi sát sau lưng nhân viên vừa quẹt thẻ từ và lách vào trước khi cửa kịp khóa.'],
-            ['Piggybacking (tr. 26)', 'Người có thẩm quyền chủ động giữ cửa mở cho người không có thẩm quyền sau khi bị thuyết phục ("quên thẻ ID ở nhà").', 'Ôm thùng tài liệu vờ bận tay, nhờ nhân viên quẹt thẻ và giữ cửa thang máy/phòng máy giúp.'],
-            ['Reverse SE (tr. 26)', 'Đảo ngược thế chủ động qua 3 bước: phá hoại (sabotage) → tiếp thị (advertising) → hỗ trợ công nghệ (assisting), khiến nhân viên tự tìm đến giao thông tin.', 'Lén làm gián đoạn mạng nội bộ rồi để lại số hotline hỗ trợ kỹ thuật để nhân viên tự gọi cầu cứu.'],
-          ],
-        },
-        example: {
-          title: '3 kịch bản mạo danh đối tác/đơn vị hỗ trợ nổi bật (tr. 20–22)',
-          content: [
-            '1. Kiểm soát viên kiểm tra bất ngờ kế hoạch khắc phục thảm họa, ép bộ phận nạn nhân trả lời trong 10 phút (tr. 20).',
-            '2. Đại diện bán hàng văn phòng New York dẫn đoàn khách hàng tham quan để dò hỏi biện pháp an ninh sau tin đồn website bị xâm nhập (tr. 21).',
-            '3. Kỹ thuật viên Aircon báo phòng máy tính quá nóng nên cần kiểm tra hệ thống HVAC (Heating, Ventilation, and Air Conditioning — sưởi, thông gió, điều hòa) nhằm lẻn vào phòng máy chủ (tr. 22).',
-          ],
-        },
         mentalModel: [
+          'Phân nhánh tổng quan (tr. 17): Tương tác thuyết phục trực tiếp giữa người với người (gọi điện, nói chuyện, nhìn vai, bới rác, qua cửa) = Human-based; dùng công cụ phần mềm/mạng/email/pop-up/SMS = Computer-based.',
           'Phân biệt Tailgating vs Piggybacking bằng 1 câu hỏi: Người có thẩm quyền có biết và chủ động giữ cửa giúp không? Không = Tailgating; Có = Piggybacking.',
-          'Nhận diện Reverse SE: Không phải nạn nhân lừa ngược hacker — mà kẻ tấn công tạo sự cố trước → quảng bá → chờ nạn nhân tự tìm đến nộp thông tin.',
+          'Nhận diện Reverse SE: Không phải nạn nhân lừa ngược hacker — mà kẻ tấn công tạo sự cố trước (phá hoại → tiếp thị → hỗ trợ) để nạn nhân tự tìm đến nộp thông tin.',
         ],
       },
       {
@@ -1166,27 +1645,53 @@ export const SLIDES: SlideModule[] = [
         title: '4.5 Kỹ thuật Social Engineering dựa trên máy tính & Di động (Computer-based)',
         slidePages: 'tr. 29–34',
         summary:
-          'Khai thác email, cửa sổ bật lên (pop-up), chat trực tuyến và tin nhắn SMS để dụ dỗ nạn nhân cung cấp tài khoản hoặc tự tải mã độc trên quy mô rộng.',
-        bullets: [
-          'Tách rõ 2 kịch bản SMS (tr. 33 vs tr. 34): tr. 33 (ngân hàng ACB) là Smishing kết hợp Vishing nhằm lừa nạn nhân tự đọc số thẻ; tr. 34 ("Fake SMS Spying Tool") là Email spam / Baiting dụ người tò mò tải mã độc Trojan.',
-          'Lưu ý 2 tầng (tr. 34): Tiêu đề slide gõ nhầm "Face SMS Spying Tool", các tệp thực thi đi kèm gồm SMS.exe, freetraial.exe, smstrrap.exe — bản chất là "Fake SMS Spying Tool" (công cụ gián điệp SMS giả mạo).',
+          'Nhánh Computer-based khai thác email, cửa sổ bật lên (pop-up), trò chuyện trực tuyến và tin nhắn di động để dụ dỗ nạn nhân cung cấp tài khoản hoặc tự tải mã độc trên quy mô rộng.',
+        blocks: [
+          {
+            title: '8 kỹ thuật Computer-based & Di động',
+            badge: 'tr. 29–34',
+            table: {
+              headers: ['Kỹ thuật', 'Cơ chế thực hiện', 'Mục tiêu / Ví dụ minh họa'],
+              rows: [
+                ['Pop-up Windows (tr. 29–30)', 'Cửa sổ tự bật lên khi lướt web yêu cầu đăng nhập/đăng ký, hoặc giả trúng thưởng / cảnh báo virus giả (Scareware) khi bấm liên kết.', 'Pop-up "1 Millionth visitor" hoặc "Internet Antivirus Pro Warning" chuyển hướng sang web giả hoặc dụ tải Keylogger, Trojan, Spyware.'],
+                ['Hoax Letters (tr. 29)', 'Email cảnh báo giả về virus, Trojan, sâu máy tính có thể làm hại máy người dùng.', 'Gây hoang mang để nạn nhân tự xóa tệp hệ thống quan trọng hoặc phát tán tin giả.'],
+                ['Chain Letters (tr. 29)', 'Thư dây chuyền hứa tặng quà miễn phí (tiền, phần mềm) kèm điều kiện người nhận phải chuyển tiếp cho nhiều người khác.', 'Thu thập danh sách địa chỉ email thật và gây nghẽn băng thông/hộp thư.'],
+                ['Instant Chat Messenger (tr. 29)', 'Chủ động trò chuyện trực tuyến với mục tiêu đã lựa chọn sẵn.', 'Khai thác dần thông tin cá nhân như họ tên, ngày sinh... qua hội thoại thân mật.'],
+                ['Spam Email (tr. 29)', 'Email rác không mong muốn, không liên quan được gửi hàng loạt.', 'Thu thập thông tin tài chính, số an sinh xã hội và thông tin mạng.'],
+                ['Phishing (tr. 31–32)', 'Email giả mạo hợp pháp tự nhận từ ngân hàng/tổ chức uy tín kèm link hoặc pop-up dẫn sang trang web giả giống hệt trang thật.', 'Giả mạo Citibank, MasterCard, HSBC, NatWest, Barclays yêu cầu "re-validate account" để cướp tài khoản và số thẻ.'],
+                ['Tấn công qua SMS / Smishing (tr. 33)', 'Gửi SMS khẩn cấp giả danh bộ phận bảo mật ngân hàng để lừa nạn nhân tự gọi vào số tổng đài ghi âm giả (Smishing kết hợp Vishing).', 'Tình huống chị Sang nhận SMS giả ngân hàng ACB yêu cầu gọi gấp rồi đọc số thẻ tín dụng/debit cho hệ thống ghi âm giả.'],
+                ['Fake SMS Spying Tool (tr. 34)', 'Gửi email spam (Baiting) dụ người dùng tò mò tải ứng dụng hứa hẹn đọc trộm SMS của người khác để cài mã độc Trojan.', 'Gói tải về chứa các tệp thực thi độc hại xen kẽ như SMS.exe, freetraial.exe, smstrrap.exe.'],
+              ],
+            },
+          },
+          {
+            title: 'Làm rõ: Tách biệt 2 kịch bản SMS (tr. 33 vs tr. 34)',
+            badge: 'tr. 33–34',
+            items: [
+              {
+                tone: 'sky',
+                label: 'SMS giả ngân hàng ACB (tr. 33) — Smishing kết hợp Vishing',
+                text: 'Không cài mã độc mà gửi SMS báo khẩn cấp để lừa nạn nhân tự gọi vào số điện thoại ghi âm giả và đọc trực tiếp số thẻ tín dụng/debit.',
+              },
+              {
+                tone: 'amber',
+                label: 'Fake SMS Spying Tool (tr. 34) — Email spam / Baiting cài Trojan',
+                text: 'Ảnh chụp màn hình trên slide ghi rõ "Screenshot of a spammed email" — đánh vào tính tò mò muốn đọc trộm SMS người khác để dụ tải và chạy các tệp thực thi độc hại (SMS.exe, freetraial.exe, smstrrap.exe).',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Lỗi chính tả "Face SMS Spying Tool" (tr. 34)',
+                slideSays: 'Tiêu đề ghi "Face SMS Spying Tool", các tệp thực thi ghi SMS.exe, freetraial.exe, smstrrap.exe.',
+                standardTruth:
+                  'Đây là lỗi gõ chữ của "Fake SMS Spying Tool" (công cụ gián điệp SMS giả mạo) — đánh vào sự tò mò để lừa tải Trojan qua email spam.',
+              },
+            ],
+          },
         ],
-        table: {
-          headers: ['Kỹ thuật', 'Cơ chế thực hiện', 'Mục tiêu / Ví dụ minh họa'],
-          rows: [
-            ['Pop-up Windows (tr. 29–30)', 'Cửa sổ tự bật khi lướt web đòi đăng nhập/đăng ký, hoặc giả trúng thưởng / cảnh báo virus giả (Scareware).', '"1 Millionth visitor" hoặc "Internet Antivirus Pro Warning" dẫn tới web giả hoặc tải Keylogger, Trojan, Spyware.'],
-            ['Hoax Letters (tr. 29)', 'Email cảnh báo giả về virus, Trojan, sâu máy tính có thể gây hại cho hệ thống người dùng.', 'Gây hoang mang để nạn nhân tự xóa tệp hệ thống hoặc phát tán tin giả.'],
-            ['Chain Letters (tr. 29)', 'Thư dây chuyền hứa tặng quà miễn phí (tiền, phần mềm) kèm điều kiện chuyển tiếp cho nhiều người khác.', 'Thu thập danh sách địa chỉ email thật và gây nghẽn băng thông/hộp thư.'],
-            ['Instant Chat Messenger (tr. 29)', 'Chủ động trò chuyện trực tuyến với mục tiêu đã lựa chọn sẵn.', 'Khai thác dần thông tin cá nhân như họ tên, ngày sinh... qua hội thoại thân mật.'],
-            ['Spam Email (tr. 29)', 'Email rác không mong muốn, không liên quan được gửi hàng loạt.', 'Thu thập thông tin tài chính, số an sinh xã hội và thông tin mạng.'],
-            ['Phishing (tr. 31–32)', 'Email giả mạo hợp pháp tự nhận từ ngân hàng/tổ chức uy tín kèm link hoặc pop-up chuyển hướng tới trang web giả.', 'Giả mạo Citibank, MasterCard, HSBC, NatWest, Barclays yêu cầu "re-validate account" để cướp tài khoản/thẻ.'],
-            ['SMS / Smishing (tr. 33)', 'Gửi SMS khẩn cấp giả danh bộ phận bảo mật ngân hàng để lừa nạn nhân tự gọi vào số ghi âm giả (Smishing + Vishing).', 'Chị Sang nhận SMS giả ngân hàng ACB gọi gấp rồi đọc số thẻ tín dụng/debit cho hệ thống ghi âm giả.'],
-            ['Fake SMS Spying Tool (tr. 34)', 'Gửi email spam (Baiting) dụ tải ứng dụng hứa hẹn đọc trộm SMS người khác để cài mã độc Trojan.', 'Tệp tải về chứa mã độc xen kẽ: SMS.exe, freetraial.exe, smstrrap.exe.'],
-          ],
-        },
         mentalModel: [
           'Phân biệt nhanh 4 bẫy email/web: Cảnh báo virus giả = Hoax • Hứa quà ép chuyển tiếp = Chain Letters • Cửa sổ bật lên/Scareware = Pop-up • Email ngân hàng dẫn tới web nhái = Phishing.',
-          'Phân biệt 2 bẫy SMS: Dụ gọi điện đọc số thẻ (ACB) = Smishing/Vishing; Dụ tải tool xem trộm SMS = Trojan qua Email spam.',
+          'Phân biệt 2 bẫy SMS: Dụ gọi điện đọc số thẻ (ACB) = Smishing + Vishing; Dụ tải tool xem trộm SMS = Trojan qua Email spam.',
         ],
       },
       {
@@ -1194,32 +1699,76 @@ export const SLIDES: SlideModule[] = [
         title: '4.6 Mối đe dọa nội bộ (Insider Threat) & Ma trận xâm nhập – phòng chống',
         slidePages: 'tr. 35–38',
         summary:
-          '60% các cuộc tấn công xảy ra phía sau tường lửa; tấn công nội bộ gồm 2 động cơ chính (Spying và Revenge), đối ứng với 6 lớp phòng thủ đồng bộ và bảng 8 cặp chiến thuật – phòng chống theo từng khu vực rủi ro.',
+          'Slide nhấn mạnh thống kê then chốt: 60% các cuộc tấn công xảy ra phía sau tường lửa; tấn công từ bên trong dễ khởi động, dễ thành công và rất khó phòng chống — cần kết hợp đồng bộ 6 lớp phòng thủ và nắm rõ ma trận 8 cặp chiến thuật – phòng chống theo từng khu vực rủi ro.',
         diagrams: [
           {
             id: 'b4-insider-defense',
             caption: 'Hình 4.3: Hai động cơ mối đe dọa nội bộ (60% sau tường lửa, Steganography) và 6 lớp ngăn chặn (tr. 35–37)',
           },
         ],
-        bullets: [
-          '2 động cơ tấn công nội bộ (tr. 35–36): (1) Gián điệp (Spying) — đối thủ cài người vượt qua vòng phỏng vấn để thâm nhập hợp pháp; (2) Trả thù (Revenge) / Nhân viên bất mãn — cá nhân sống nội tâm, khó đối phó căng thẳng, tuồn bí mật và sở hữu trí tuệ ra ngoài (minh họa tr. 36 dùng kỹ thuật giấu tin Steganography).',
-          '6 biện pháp ngăn chặn (tr. 37): Tách biệt và luân phiên nhiệm vụ; Tối thiểu đặc quyền (Least Privilege); Kiểm soát truy cập; Ghi nhật ký và kiểm toán (Logging & Auditing); Pháp lý và chính sách; Lưu trữ dữ liệu quan trọng. Không có một giải pháp đơn lẻ nào đủ để chặn Insider.',
-          'Lưu ý 2 tầng (tr. 37–38): "Đăng nhập và kiểm toán" là lỗi dịch của "Logging and Auditing" (Ghi nhật ký hệ thống, không phải Login); "Gán mã PIN cho mỗi nhân viên bàn hỗ trợ giúp đỡ" (gốc CEH: each employee that the help desk supports) nghĩa là cấp PIN cho từng nhân viên/người dùng mà bàn hỗ trợ phục vụ; "đính kèm một số giao thức" = "attach a protocol analyzer" (gắn thiết bị phân tích giao thức/nghe lén mạng).',
+        blocks: [
+          {
+            title: '2 động cơ chính của tấn công nội bộ (60% phía sau tường lửa)',
+            badge: 'tr. 35–36',
+            items: [
+              {
+                tone: 'rose',
+                label: '1. Gián điệp (Spying)',
+                text: 'Đối thủ cạnh tranh muốn đánh cắp bí mật kinh doanh hoặc phá hoại doanh nghiệp chỉ cần cài người vượt qua vòng phỏng vấn để trở thành nhân sự hợp pháp ngay trong lòng tổ chức.',
+              },
+              {
+                tone: 'rose',
+                label: '2. Trả thù (Revenge) / Nhân viên bất mãn',
+                text: 'Thường khởi nguồn từ cá nhân sống nội tâm, khó đối phó căng thẳng hay xung đột và thất vọng với công việc. Họ có thể tuồn bí mật công ty và sở hữu trí tuệ ra ngoài cho đối thủ — sơ đồ tr. 36 minh họa gửi dữ liệu qua kỹ thuật giấu tin Steganography để qua mặt bộ lọc.',
+              },
+            ],
+          },
+          {
+            title: '6 lớp ngăn chặn mối đe dọa nội bộ',
+            badge: 'tr. 37',
+            intro: 'Kết luận cốt lõi: Không có một giải pháp đơn lẻ nào ngăn chặn triệt để được mối đe dọa từ bên trong.',
+            items: [
+              {
+                tone: 'emerald',
+                text: 'Tách biệt và luân phiên nhiệm vụ (Separation & Rotation of Duties) • Tối thiểu đặc quyền (Least Privilege) • Kiểm soát truy cập (Access Control) • Ghi nhật ký và kiểm toán (Logging & Auditing) • Pháp lý và chính sách (Legal, Policies) • Lưu trữ dữ liệu quan trọng.',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Lỗi dịch "Đăng nhập và kiểm toán" (tr. 37)',
+                slideSays: 'Một trong 6 biện pháp chống mối đe dọa nội bộ ghi là "Đăng nhập và kiểm toán".',
+                standardTruth:
+                  'Lỗi dịch máy từ "Logging and Auditing" — trong ATTT, Logging là Ghi nhật ký hệ thống (lưu vết hành vi người dùng để truy xuất/điều tra khi có sự cố), hoàn toàn KHÔNG phải hành động "đăng nhập" (Login).',
+              },
+            ],
+          },
+          {
+            title: 'Ma trận 8 cặp chiến thuật xâm nhập & chiến lược phòng chống theo khu vực',
+            badge: 'tr. 38',
+            table: {
+              headers: ['Lĩnh vực rủi ro', 'Chiến thuật của kẻ tấn công (tr. 38)', 'Chiến lược phòng chống tương ứng (tr. 38)'],
+              rows: [
+                ['Điện thoại (bàn trợ giúp)', 'Mạo danh hoặc thuyết phục', 'Đào tạo nhân viên bàn trợ giúp không tiết lộ mật khẩu cũng như các thông tin khác qua điện thoại.'],
+                ['Lối ra vào', 'Truy cập vật lý trái phép (slide ghi: "Không được phép truy cập vật lý")', 'Quản lý thẻ an ninh chặt chẽ, đào tạo nhân viên và nhân viên an ninh.'],
+                ['Văn phòng', 'Shoulder surfing', 'Không gõ mật khẩu khi có người đứng gần (nếu buộc phải gõ thì thao tác thật nhanh).'],
+                ['Điện thoại (bàn trợ giúp)', 'Mạo danh các cuộc gọi trợ giúp', 'Gán một mã PIN xác thực cho mỗi nhân viên mà bàn hỗ trợ phục vụ.'],
+                ['Văn phòng', 'Lang thang qua các phòng tìm phòng đang mở', 'Hộ tống tất cả các khách ra vào công ty.'],
+                ['Mail room (Phòng thư tín)', 'Chèn các bản ghi nhớ giả mạo', 'Khóa và theo dõi chặt Mail Room.'],
+                ['Phòng máy / Phòng điện thoại riêng', 'Truy cập trái phép, tháo dỡ thiết bị hoặc gắn thiết bị phân tích giao thức / nghe lén để lấy dữ liệu mật', 'Luôn khóa phòng server, phòng điện thoại riêng và cập nhật kiểm kê thiết bị.'],
+                ['Điện thoại và hệ thống PBX', 'Ăn cắp số điện thoại để truy cập', 'Kiểm soát cuộc gọi quốc tế/đường dài, truy vết cuộc gọi và từ chối chuyển tiếp cuộc gọi.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Làm rõ 3 lỗi dịch dễ hiểu ngược trong Bảng tr. 38',
+                slideSays:
+                  '"Gán một mã PIN cho mỗi nhân viên bàn hỗ trợ giúp đỡ" • "Không được phép truy cập vật lý" • "đính kèm một số giao thức".',
+                standardTruth:
+                  '(1) Nguyên gốc CEH: "Assign a PIN to each employee that the help desk supports" — cấp mã PIN xác thực cho từng nhân viên/người dùng mà bàn hỗ trợ phục vụ để xác minh khi gọi xin reset mật khẩu, KHÔNG phải cấp PIN cho riêng người trực tổng đài. (2) "Unauthorized physical access" = Truy cập vật lý trái phép. (3) "attach a protocol analyzer" = gắn thiết bị phân tích giao thức / nghe lén mạng trong phòng máy chủ.',
+              },
+            ],
+          },
         ],
-        table: {
-          title: 'Ma trận 8 cặp chiến thuật xâm nhập & chiến lược phòng chống theo khu vực (tr. 38)',
-          headers: ['Lĩnh vực rủi ro', 'Chiến thuật kẻ tấn công', 'Chiến lược phòng chống tương ứng'],
-          rows: [
-            ['Điện thoại (bàn trợ giúp)', 'Mạo danh hoặc thuyết phục', 'Đào tạo nhân viên bàn trợ giúp không tiết lộ mật khẩu và thông tin khác qua điện thoại.'],
-            ['Lối ra vào', 'Truy cập vật lý trái phép', 'Quản lý thẻ an ninh chặt chẽ, đào tạo nhân viên và nhân viên an ninh.'],
-            ['Văn phòng', 'Shoulder surfing', 'Không gõ mật khẩu khi có người đứng gần (nếu buộc phải gõ thì thao tác thật nhanh).'],
-            ['Điện thoại (bàn trợ giúp)', 'Mạo danh các cuộc gọi trợ giúp', 'Gán một mã PIN xác thực cho mỗi nhân viên mà bàn hỗ trợ phục vụ.'],
-            ['Văn phòng', 'Lang thang qua các phòng tìm phòng đang mở', 'Hộ tống tất cả các khách ra vào công ty.'],
-            ['Mail room (Phòng thư tín)', 'Chèn các bản ghi nhớ giả mạo', 'Khóa và theo dõi chặt Mail Room.'],
-            ['Phòng máy / Điện thoại riêng', 'Truy cập, tháo dỡ thiết bị hoặc gắn thiết bị phân tích giao thức / nghe lén', 'Luôn khóa phòng server, phòng điện thoại riêng và cập nhật kiểm kê thiết bị.'],
-            ['Điện thoại và hệ thống PBX', 'Ăn cắp số điện thoại để truy cập', 'Kiểm soát cuộc gọi quốc tế/đường dài, truy vết cuộc gọi và từ chối chuyển tiếp cuộc gọi.'],
-          ],
-        },
         mentalModel: [
           'Nhớ con số vàng tr. 35: 60% các cuộc tấn công xảy ra phía sau tường lửa; nhân viên bất mãn có thể dùng Steganography giấu dữ liệu tuồn ra ngoài.',
           'Tra nhanh bảng tr. 38: Mạo danh gọi Help Desk → mã PIN cho từng nhân viên được hỗ trợ; Lang thang phòng mở → hộ tống tất cả khách; Chèn ghi nhớ giả → khóa & theo dõi Mail Room; PBX → kiểm soát gọi quốc tế/đường dài & từ chối chuyển tiếp.',
@@ -1230,28 +1779,53 @@ export const SLIDES: SlideModule[] = [
         title: '4.7 Mạo danh trên Mạng xã hội & Ăn cắp danh tính (Identity Theft)',
         slidePages: 'tr. 39–57',
         summary:
-          'Mạng xã hội làm lộ dữ liệu cá nhân và phát tán sâu Koobface; ăn cắp danh tính (75% nhắm vào thẻ tín dụng) có thể hợp thức hóa bằng lái xe thật qua 3 bước như case study Steven Charles.',
+          'Mạng xã hội là kho dữ liệu mở làm lộ thông tin cá nhân và phát tán sâu Koobface; ăn cắp danh tính (75% nhắm vào thẻ tín dụng) có thể lợi dụng hóa đơn phụ để hợp thức hóa bằng lái xe thật qua 3 bước như case study Steven Charles.',
         diagrams: [
           {
             id: 'b4-identity-theft',
             caption: 'Hình 4.4: Quy trình 3 bước ăn cắp danh tính Steven Charles và 5 con số thống kê (tr. 49–56)',
           },
         ],
-        bullets: [
-          '5 nền tảng mạng xã hội minh họa (tr. 41–45): LinkedIn (hồ sơ nghề nghiệp Chris Stone), Facebook (lập nhóm giả "nhân viên công ty" moi ngày sinh, trường lớp, vợ/chồng để xâm nhập tòa nhà), Twitter (lộ SĐT qua "Let others find me by my phone number"), Orkut và MySpace.',
-          'Rủi ro kép với doanh nghiệp (tr. 46): Nhân viên dễ tin tài khoản giống đồng nghiệp nên lộ mã nguồn/lịch trình/quy trình; đồng thời mạng xã hội phát tán mã độc rất nhanh (sâu Koobface) hoặc cài cửa hậu vào mạng nội bộ.',
-          'Khái niệm & 5 số liệu Identity Theft (tr. 49–50): Đánh cắp tên và thông tin nhận dạng (SSN, bằng lái xe...) để gian lận. Thống kê spendonlife.com: 11.1 triệu người trưởng thành là nạn nhân; $54 tỷ thiệt hại; 75% nhắm vào thẻ tín dụng; 13% tự biết mình bị mất; 4.8% tỷ lệ nạn nhân bị lừa đảo Identity.',
-          'Lưu ý 2 tầng (tr. 52): Slide gõ nhầm "Sotolen Email" — bản chất là "Stolen Mail" (trộm thư tín giấy chứa hóa đơn điện, nước, điện thoại từ hộp thư vật lý).',
+        blocks: [
+          {
+            title: 'Mạo danh trên 5 nền tảng mạng xã hội & Rủi ro kép cho doanh nghiệp',
+            badge: 'tr. 39–46',
+            items: [
+              {
+                label: '5 nền tảng minh họa (tr. 41–45)',
+                text: 'LinkedIn (hồ sơ nghề nghiệp chi tiết của Chris Stone: vị trí hiện tại, quá khứ công tác, học vấn, đồng nghiệp đề xuất); Facebook (lập nhóm giả "nhân viên của công ty", kết bạn moi ngày sinh, trường lớp, quê quán, vợ/chồng để xâm nhập tòa nhà); Twitter (lộ SĐT qua "Let others find me by my phone number"), Orkut và MySpace (email, ngày sinh, tình trạng hôn nhân, nơi ở).',
+              },
+              {
+                tone: 'rose',
+                label: '2 rủi ro kép với doanh nghiệp (tr. 46)',
+                text: 'Nhân viên dễ tin thông điệp từ tài khoản giống đồng nghiệp nên vô tình lộ thông tin mật (mã nguồn phần mềm, lịch trình, quy trình); đồng thời mạng xã hội phát tán mã độc tốc độ cao (slide nêu đích danh sâu Koobface) hoặc cài cửa hậu mở đường vào mạng nội bộ.',
+              },
+            ],
+          },
+          {
+            title: 'Ăn cắp danh tính (Identity Theft), 5 số liệu thống kê & Case study Steven Charles',
+            badge: 'tr. 47–57',
+            intro:
+              'Xảy ra khi kẻ gian đánh cắp tên và thông tin nhận dạng cá nhân (như số an sinh xã hội SSN, bằng lái xe...) để sử dụng cho mục đích gian lận (tr. 50). Theo thống kê spendonlife.com (tr. 49): 11.1 triệu người trưởng thành là nạn nhân; $54 tỷ tổng thiệt hại gian lận; 75% nhắm vào tài khoản thẻ tín dụng; chỉ 13% nạn nhân tự biết mình bị mất; và 4.8% tỷ lệ nạn nhân bị lừa đảo Identity.',
+            table: {
+              title: 'Quy trình 3 bước ăn cắp danh tính — Case study Steven Charles (San Diego CA 92130, tr. 51–56)',
+              headers: ['Bước', 'Hành động của kẻ tấn công', 'Kết quả đạt được'],
+              rows: [
+                ['Bước 1 — Thu thập bằng chứng phụ (tr. 52)', 'Lấy hóa đơn điện thoại, điện, nước của Steven qua Dumpster Diving, trộm thư tín giấy (Stolen Mail), hoặc trộm tại chỗ.', 'Có tên đầy đủ, địa chỉ gốc và hóa đơn tiện ích mang tên Steven làm bằng chứng phụ.'],
+                ['Bước 2 — Hợp thức hóa giấy tờ (tr. 53–54)', 'Đến Sở giao thông (DMV) báo mất bằng lái, chìa hóa đơn trộm được làm bằng chứng, khai vừa chuyển địa chỉ mới, điền 2 mẫu đơn (cấp lại + đổi địa chỉ) và chụp ảnh mặt mình.', 'Được cấp bằng lái xe THẬT mang tên Steven Charles + địa chỉ mới + ảnh gương mặt kẻ tấn công.'],
+                ['Bước 3 — Khai thác tài chính (tr. 55–56)', 'Tới ngân hàng nơi Steven đã có TK, báo "không nhớ số tài khoản" nhờ tìm theo tên và địa chỉ, xuất trình bằng lái mới (khớp ảnh mặt mình) để mở thẻ tín dụng mới.', 'Mua sắm hàng ngàn USD, vay mua xe, xin hộ chiếu mới, mở TK ngân hàng... Steven thật nhận sao kê nợ thẻ $40,000.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Lỗi chính tả "Sotolen Email" (tr. 52)',
+                slideSays: '"sử dụng Dumpster Diving, Sotolen Email, hoặc ăn chộm tại chỗ."',
+                standardTruth:
+                  'Lỗi chính tả của "Stolen Mail" — trộm thư tín giấy từ hộp thư vật lý chứa hóa đơn điện, nước, điện thoại (không chỉ là email điện tử).',
+              },
+            ],
+          },
         ],
-        table: {
-          title: 'Quy trình 3 bước ăn cắp danh tính — Case study Steven Charles (San Diego CA 92130, tr. 51–56)',
-          headers: ['Bước', 'Hành động của kẻ tấn công', 'Kết quả đạt được'],
-          rows: [
-            ['Bước 1 — Thu thập bằng chứng phụ (tr. 52)', 'Lấy hóa đơn điện thoại, điện, nước của Steven qua Dumpster Diving, trộm thư tín giấy (Stolen Mail), hoặc trộm tại chỗ.', 'Có tên đầy đủ, địa chỉ gốc và hóa đơn tiện ích mang tên Steven.'],
-            ['Bước 2 — Hợp thức hóa giấy tờ (tr. 53–54)', 'Đến Sở giao thông (DMV) báo mất bằng lái, chìa hóa đơn trộm được làm bằng chứng, điền 2 mẫu đơn (cấp lại + đổi địa chỉ) và chụp ảnh mặt mình.', 'Được cấp bằng lái xe THẬT mang tên Steven Charles + địa chỉ mới + ảnh kẻ tấn công.'],
-            ['Bước 3 — Khai thác tài chính (tr. 55–56)', 'Tới ngân hàng nơi Steven có TK, nói "không nhớ số tài khoản" nhờ tìm theo tên/địa chỉ, xuất trình bằng lái mới mở thẻ tín dụng mới.', 'Mua sắm, vay mua xe, xin hộ chiếu mới... Steven thật nhận sao kê nợ thẻ $40,000.'],
-          ],
-        },
         mentalModel: [
           'Điểm mấu chốt case Steven Charles: Kẻ gian KHÔNG tự làm giả bằng lái bằng Photoshop — mà dùng hóa đơn trộm được để Sở giao thông cấp bằng lái THẬT gắn ảnh mình.',
           'Nhớ sâu mạng xã hội trên tr. 46: Koobface. Nhớ nhóm nạn nhân lớn nhất của Identity Theft (tr. 49): Thẻ tín dụng (75%).',
@@ -1262,28 +1836,105 @@ export const SLIDES: SlideModule[] = [
         title: '4.8 Hệ thống biện pháp đối phó Social Engineering & Ăn cắp danh tính',
         slidePages: 'tr. 58–66',
         summary:
-          'Phối hợp 3 tầng phòng thủ: Chính sách & Đào tạo, 4 trụ cột quản trị + 3 lớp kỹ thuật (2FA cho VPN/Modem Pool, AV/Anti-Phishing nhiều lớp, Change Management văn bản hóa), và nhận diện Email Phishing (Netcraft, PhishTank) cùng 9 nguyên tắc chống Identity Theft.',
+          'Vì con người là mắt xích không thể vá bằng phần mềm, tổ chức phải phối hợp đồng bộ 3 tầng phòng thủ: Chính sách & Đào tạo, 4 trụ cột quản trị + 3 lớp kỹ thuật (2FA cho VPN/Modem Pool, AV/Anti-Phishing nhiều lớp, Change Management văn bản hóa), và nhận diện Email Phishing (Netcraft, PhishTank) cùng 9 nguyên tắc chống Identity Theft.',
         diagrams: [
           {
             id: 'b4-se-countermeasures',
             caption: 'Hình 4.5: Kiến trúc phòng thủ 3 tầng chống Social Engineering, Phishing và Identity Theft (tr. 59–66)',
           },
         ],
-        bullets: [
-          'Vì sao 2FA bảo vệ VPN và Modem Pool (tr. 62): Cả VPN và Modem Pool đều là cửa ngõ truy cập từ xa trực tiếp vào lõi mạng nội bộ. Mật khẩu tĩnh chỉ là 1 yếu tố (thứ bạn biết) — dễ bị mất qua SE/Phishing. Khi bật 2FA (thêm yếu tố thứ 2: OTP/token vật lý đổi mỗi 30–60 giây), kẻ xấu dù lừa được mật khẩu tĩnh vẫn bị chặn ở lớp khóa thứ hai vì không có thiết bị của nhân viên (chỉ lưu ý đào tạo thêm để không lừa đọc OTP theo thời gian thực).',
-          'Lưu ý 2 tầng (tr. 61–62): "Tần xuất phản hồi thích hợp" dịch nhầm chữ Incident trong "Proper Incident Response" (bản chất: Ứng phó sự cố thích hợp). "Thay đổi công tác quản lý" là "Change Management" — quy trình có văn bản hóa bảo mật hơn tự phát (ad-hoc).',
-          '5 dấu hiệu phát hiện Email giả mạo (tr. 63): (1) Link dẫn tới web giả đòi nhập thông tin cá nhân (hover qua link www.hsbc.com/... lộ IP lạ 108.214.65.147); (2) Giả danh ngân hàng/tổ chức tài chính/MXH; (3) Giả người quen trong danh bạ; (4) Đòi gọi số điện thoại đọc tài khoản/mật khẩu; (5) Sao chép logo, nội dung từ web hợp pháp.',
-          '2 công cụ chống lừa đảo (tr. 64–65): Netcraft (netcraft.com — thanh công cụ trình duyệt đánh giá rủi ro, tuổi đời và nơi lưu trữ website) và PhishTank (phishtank.com — CSDL cộng đồng cho phép Submit, Verify, tra cứu "Is it a phish?" và tích hợp API).',
-          '9 biện pháp cá nhân chống Identity Theft (tr. 66): Xé nhỏ tài liệu cá nhân; giữ hòm thư an toàn/dọn nhanh; xóa tên khỏi danh sách tiếp thị; nghi ngờ và xác minh mọi yêu cầu dữ liệu; kiểm tra sao kê thường xuyên; không để thẻ tín dụng ngoài tầm nhìn; bảo vệ dữ liệu khi công bố công khai; không đưa thông tin cá nhân qua điện thoại; không hiển thị số TK/liên lạc trừ khi bắt buộc.',
+        blocks: [
+          {
+            title: 'Kiến trúc phòng thủ 3 tầng cho tổ chức',
+            badge: 'tr. 59–62',
+            table: {
+              headers: ['Tầng đối phó', 'Biện pháp cụ thể theo Slide (tr. 59–62)', 'Mục đích chính'],
+              rows: [
+                ['Chính sách & Đào tạo (tr. 59–60)', 'Xây dựng chính sách bảo mật rõ ràng (phân quyền, xác minh danh tính trước khi cung cấp thông tin, tiêu hủy tài liệu); đào tạo nhận thức SE định kỳ; thiết lập nguyên tắc hoạt động bảo vệ thông tin nhạy cảm & ủy quyền tài nguyên.', 'Giúp nhân viên nhận diện kịch bản mạo danh, hiểu đúng quy trình xác minh và không xử lý ngoài luồng.'],
+                ['4 trụ cột quản trị vận hành (tr. 61)', '(1) Phân loại thông tin 4 mức: tối mật, độc quyền, sử dụng nội bộ, sử dụng công cộng; (2) Đặc quyền truy cập đúng thẩm quyền; (3) Kiểm tra lý lịch nhân viên & xử lý đình chỉ đúng đắn (thu hồi quyền khi thôi việc vì dễ bị mua chuộc); (4) Ứng phó sự cố thích hợp*.', 'Ngăn người không đủ thẩm quyền tiếp cận tài liệu mật và bịt nhanh lỗ hổng nhân sự nghỉ việc/bị kỷ luật.'],
+                ['3 lớp kỹ thuật & Quản lý thay đổi (tr. 62)', '(1) Xác thực hai thành phần (2FA) thay mật khẩu tĩnh cho dịch vụ nguy cơ cao như VPN và Modem Pool; (2) Anti-Virus / Anti-Phishing nhiều lớp tại cả người dùng đầu cuối (endpoint) và Mail Gateway; (3) Quản lý thay đổi có văn bản hóa (Change Management), bảo mật hơn tự phát (ad-hoc).', 'Kể cả khi mật khẩu tĩnh bị lừa mất vẫn chưa vào được VPN; lọc email độc hại trước khi tới hộp thư nhân viên.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Lỗi dịch "tần xuất phản hồi thích hợp" (tr. 61)',
+                slideSays: 'Ô thứ tư trong 4 trụ cột quản trị ghi là "tần xuất phản hồi thích hợp".',
+                standardTruth:
+                  'Dịch nhầm chữ Incident trong "Proper Incident Response" — bản chất là Ứng phó sự cố thích hợp (có quy trình phản ứng kịp thời khi phát hiện nỗ lực SE), không phải "tần suất".',
+              },
+              {
+                title: 'Lỗi dịch "Thay đổi công tác quản lý" (tr. 62)',
+                slideSays: '"Thay đổi công tác quản lý: việc thay đổi quy trình quản lý tài liệu sẽ bảo mật hơn quá trình ad-hoc."',
+                standardTruth:
+                  'Nguyên gốc CEH: "Change Management: A documented change management process is more secure than an ad-hoc process" — nghĩa là quy trình quản lý thay đổi được văn bản hóa bảo mật hơn xử lý tùy tiện/tự phát (ad-hoc).',
+              },
+            ],
+          },
+          {
+            title: 'Giải đáp làm rõ: 2FA, vì sao VPN & Modem Pool nguy cơ cao và tại sao lộ mật khẩu vẫn an toàn hơn?',
+            badge: 'tr. 62 • Làm rõ',
+            items: [
+              {
+                tone: 'sky',
+                label: '1. Mật khẩu tĩnh (1 yếu tố) vs Xác thực hai thành phần (2FA)',
+                text: 'Mật khẩu tĩnh chỉ là 1 yếu tố (thứ bạn biết — chuỗi cố định, ai biết là đăng nhập được). 2FA bắt buộc kết hợp 2 yếu tố thuộc 2 nhóm khác nhau trong 3 nhóm chuẩn: Thứ bạn biết (mật khẩu, mã PIN) • Thứ bạn có (điện thoại nhận OTP đổi mỗi 30 giây, thẻ thông minh, hard token / USB bảo mật) • Thứ thuộc về bạn (vân tay, khuôn mặt).',
+              },
+              {
+                tone: 'rose',
+                label: '2. Vì sao VPN và Modem Pool là dịch vụ mạng nguy cơ cao?',
+                text: 'VPN (Virtual Private Network) là "cổng đường hầm" từ Internet đi thẳng vào mạng nội bộ doanh nghiệp (máy chủ, CSDL) — vào được VPN coi như ngồi sẵn trong văn phòng. Modem Pool (cụm modem quay số) là công nghệ truy cập từ xa thời trước (trong giáo trình CEH gốc), đặt dãy modem nối đường dây điện thoại để quay số dial-up vào thẳng mạng nội bộ, thậm chí đi vòng qua tường lửa Internet. Cả hai đều là cửa ngõ truy cập trực tiếp vào lõi mạng từ xa.',
+              },
+              {
+                tone: 'emerald',
+                label: '3. Tại sao lộ mật khẩu tĩnh vẫn chưa vào được VPN?',
+                text: 'Trong SE (gọi giả Help Desk, Shoulder Surfing, Phishing), thứ dễ mất nhất là mật khẩu tĩnh. Khi bật 2FA, cổng VPN chặn ngay ở lớp khóa thứ hai và đòi mã OTP 6 số ngẫu nhiên (chỉ sống 30–60 giây trên điện thoại/token trong tay nhân viên). Vì kẻ xấu không sở hữu thiết bị vật lý đó, mật khẩu tĩnh một mình trở nên vô dụng và phiên đăng nhập bị từ chối.',
+              },
+              {
+                tone: 'amber',
+                label: '4. Mở rộng thực tế — 2FA không bất bại 100%',
+                text: '2FA chặn cực tốt kịch bản lộ mật khẩu tĩnh, nhưng vẫn có thể bị vượt qua nếu kẻ xấu lừa theo thời gian thực (gọi điện/tạo web Phishing dụ đọc luôn mã OTP ngay lúc đó, hoặc gửi dồn dập thông báo xác nhận MFA Fatigue để bấm nhầm "Đồng ý"). Do đó bắt buộc kết hợp đào tạo nhận thức + 2FA + phòng thủ nhiều lớp.',
+              },
+            ],
+            example: {
+              title: 'Đối chiếu nhanh 2 kịch bản khi nhân viên bị lừa mất mật khẩu lúc sáng',
+              content: [
+                'Chỉ dùng mật khẩu tĩnh: Tối về nhà kẻ xấu tự gõ mật khẩu vào cổng VPN → đăng nhập thẳng vào mạng công ty.',
+                'Đã bật 2FA (Mật khẩu + OTP/Token): Kẻ xấu gõ đúng mật khẩu → cổng VPN chặn ở lớp khóa thứ 2 đòi mã OTP 6 số trên điện thoại nhân viên → không có thiết bị → bị từ chối.',
+              ],
+            },
+          },
+          {
+            title: '5 dấu hiệu phát hiện Email Phishing & 2 công cụ chống lừa đảo',
+            badge: 'tr. 63–65',
+            items: [
+              {
+                label: '5 dấu hiệu nhận diện Email giả mạo (tr. 63)',
+                text: '(1) Chứa liên kết dẫn tới trang web giả đòi nhập thông tin cá nhân (mẹo hover link trong ảnh: hiển thị www.hsbc.com/user/verification.aspx nhưng URL đích thật là địa chỉ IP lạ 108.214.65.147); (2) Giả danh ngân hàng, tổ chức tài chính, công ty hoặc MXH; (3) Giả người quen trong danh bạ email; (4) Yêu cầu gọi một số điện thoại để đọc số tài khoản, số điện thoại, mật khẩu; (5) Sao chép nguyên logo và nội dung từ web hợp pháp.',
+              },
+              {
+                tone: 'sky',
+                label: 'Netcraft (netcraft.com, tr. 64) & PhishTank (phishtank.com, tr. 65)',
+                text: 'Netcraft là thanh công cụ trình duyệt đánh giá mức độ rủi ro, tuổi đời và máy chủ lưu trữ trang web đang mở. PhishTank là cơ sở dữ liệu cộng đồng cho phép gửi (Submit) link nghi ngờ, xác minh chéo (Verify), tra cứu "Is it a phish?" và tích hợp API miễn phí.',
+              },
+            ],
+          },
+          {
+            title: '9 biện pháp cá nhân đối phó đánh cắp Identity',
+            badge: 'tr. 66',
+            ordered: true,
+            items: [
+              { text: 'Bảo quản hoặc xé nhỏ mọi tài liệu chứa thông tin cá nhân.' },
+              { text: 'Giữ hòm thư an toàn, lấy và dọn thư nhanh chóng.' },
+              { text: 'Bảo đảm tên không nằm trong danh sách của người tiếp thị.' },
+              { text: 'Luôn nghi ngờ và xác minh lại mọi yêu cầu cung cấp dữ liệu cá nhân.' },
+              { text: 'Kiểm tra các bản sao kê thẻ tín dụng thường xuyên.' },
+              { text: 'Không bao giờ để thẻ tín dụng ngoài tầm nhìn của bạn.' },
+              { text: 'Bảo vệ thông tin cá nhân khi được công bố công khai.' },
+              { text: 'Không bao giờ đưa bất cứ thông tin cá nhân nào qua điện thoại.' },
+              { text: 'Không hiển thị số tài khoản hoặc thông tin liên lạc trừ khi bắt buộc.' },
+            ],
+          },
         ],
-        table: {
-          headers: ['Tầng đối phó', 'Biện pháp cụ thể theo Slide (tr. 59–62)', 'Mục đích chính'],
-          rows: [
-            ['Chính sách & Đào tạo (tr. 59–60)', 'Chính sách bảo mật rõ ràng (phân quyền, xác minh, tiêu hủy tài liệu); đào tạo nhận thức SE định kỳ; nguyên tắc hoạt động bảo vệ thông tin & ủy quyền tài nguyên.', 'Nâng cao cảnh giác con người, triệt tiêu thói quen xử lý ngoài luồng.'],
-            ['4 trụ cột quản trị (tr. 61)', 'Phân loại thông tin 4 mức (tối mật, độc quyền, sử dụng nội bộ, sử dụng công cộng); đặc quyền truy cập đúng thẩm quyền; kiểm tra lý lịch & xử lý đình chỉ đúng đắn; ứng phó sự cố thích hợp*.', 'Ngăn truy cập vượt quyền và bịt lỗ hổng nhân sự nghỉ việc/bị sa thải.'],
-            ['3 lớp kỹ thuật & thay đổi (tr. 62)', 'Xác thực 2FA cho VPN & Modem Pool; phòng thủ AV/Anti-Phishing ở cả Endpoint và Mail Gateway; Change Management có văn bản hóa (> ad-hoc).', 'Giảm thiểu thiệt hại khi lộ mật khẩu tĩnh và lọc bẫy trước khi tới người dùng.'],
-          ],
-        },
         mentalModel: [
           'Nhớ cặp số: 4 mức phân loại thông tin (tối mật, độc quyền, nội bộ, công cộng) • 2 dịch vụ ưu tiên 2FA (VPN & Modem Pool) • 2 điểm đặt AV/Anti-Phishing (Endpoint & Mail Gateway).',
           'Phân biệt công cụ: Netcraft = thanh công cụ trình duyệt đánh giá web; PhishTank = CSDL cộng đồng gửi & xác minh link Phishing.',
@@ -1294,31 +1945,56 @@ export const SLIDES: SlideModule[] = [
         title: '4.9 Thử nghiệm xâm nhập Social Engineering (Penetration Testing)',
         slidePages: 'tr. 67–74',
         summary:
-          'Đánh giá sức mạnh yếu tố con người và nâng cao nhận thức nhân viên, bắt buộc mở đầu bằng sự ủy quyền quản lý rõ ràng và triển khai qua 3 mũi Email (ReadNotify), Điện thoại (7 kịch bản) và Trực tiếp In-Person (5 kịch bản).',
+          'Thử nghiệm xâm nhập SE đánh giá sức mạnh yếu tố con người trong chuỗi bảo mật và nâng cao nhận thức nhân viên — bắt buộc mở đầu bằng sự ủy quyền quản lý rõ ràng và triển khai qua 3 mũi Email (ReadNotify), Điện thoại (7 kịch bản) và Trực tiếp In-Person (5 kịch bản).',
         diagrams: [
           {
             id: 'b4-se-pentest',
             caption: 'Hình 4.6: Lưu đồ chuẩn bị, 3 mũi kiểm thử và báo cáo tổng hợp thử nghiệm xâm nhập SE (tr. 68–72)',
           },
         ],
-        bullets: [
-          'Mục tiêu & đạo đức pháp lý (tr. 68): Kiểm tra sức mạnh con người trong chuỗi bảo mật và nâng cao nhận thức; Pen Tester phải cẩn trọng, chuyên nghiệp vì đụng chạm pháp lý và quyền riêng tư.',
-          '4 kỹ năng Pen Tester (tr. 68): Làm việc tốt giữa các cá nhân; giao tiếp tốt; trò chuyện thân thiện tự nhiên; và sáng tạo.',
-          'Quy trình chuẩn bị bắt buộc (tr. 69): Có ủy quyền quản lý rõ ràng → Xác định phạm vi (phòng ban, nhân viên, mức xâm nhập vật lý) → Nhận danh sách liên lạc định trước → Nếu chưa hợp lệ thì bổ sung bằng Dumpster diving, đoán email, USENET, công cụ tìm kiếm, Email Extractor và Footprinting → Tạo kịch bản cụ thể.',
-          'Lưu ý 2 tầng (tr. 70): Nhánh YES ghi "Tất cả các tài liệu được phục hồi thông tin và tương ứng với từng nạn nhân" — lỗi dịch động từ "Document" trong "Document all extracted info and corresponding targets" (bản chất: lập tài liệu ghi nhận toàn bộ thông tin trích xuất gắn với từng nạn nhân).',
+        blocks: [
+          {
+            title: 'Mục tiêu, ràng buộc pháp lý & 4 kỹ năng Pen Tester',
+            badge: 'tr. 68',
+            items: [
+              {
+                label: 'Mục tiêu & ràng buộc đạo đức – pháp lý',
+                text: 'Thử nghiệm sức mạnh yếu tố con người và nâng cao nhận thức bảo mật. Vì đụng chạm trực tiếp đến pháp lý, quyền riêng tư và có thể gây tình huống lúng túng cho doanh nghiệp, Pen Tester phải hết sức cẩn trọng và chuyên nghiệp.',
+              },
+              {
+                tone: 'sky',
+                label: '4 kỹ năng bắt buộc của Pen Tester',
+                text: 'Kỹ năng làm việc tốt giữa các cá nhân • Kỹ năng giao tiếp tốt • Trò chuyện và thân thiện một cách tự nhiên • Sáng tạo.',
+              },
+            ],
+          },
+          {
+            title: 'Quy trình chuẩn bị bắt buộc & 3 phương thức thực thi',
+            badge: 'tr. 69–72',
+            intro:
+              'Chuỗi chuẩn bị bắt buộc (tr. 69): Có được sự ủy quyền quản lý rõ ràng → Xác định phạm vi thử nghiệm (phòng ban, nhân viên, mức xâm nhập vật lý) → Nhận danh sách email/liên lạc định trước → Nếu chưa đủ/chưa hợp lệ thì bổ sung bằng Dumpster diving, đoán email, USENET, công cụ tìm kiếm, Email Extractor và Footprinting → Tạo kịch bản với bối cảnh cụ thể.',
+            table: {
+              headers: ['Kênh thử nghiệm', 'Kịch bản triển khai theo Slide', 'Công cụ / Ghi nhận kết quả'],
+              rows: [
+                ['Sử dụng Email (tr. 70)', '(1) Giả quản trị mạng/HTKT hoặc bộ phận khác viện lý do khẩn cấp xin mật khẩu; (2) Gửi tệp đính kèm độc hại giả lập và theo dõi ai mở tệp; (3) Gửi email lừa đảo giả ngân hàng (phải có sự cho phép).', 'ReadNotify theo dõi phản ứng mở email/tệp đính kèm; lập tài liệu ghi nhận thông tin trích xuất gắn với từng nạn nhân.'],
+                ['Sử dụng Điện thoại (tr. 71)', '7 kịch bản: giả đồng nghiệp → giả người dùng quan trọng (VIP) → giả nhân viên HTKT → viện dẫn lãnh đạo → hứa phần thưởng đổi thông tin cá nhân → đe dọa vô hiệu hóa tài khoản → áp dụng Reverse Social Engineering.', 'Đánh giá mức độ tuân thủ quy trình xác minh danh tính qua điện thoại của nhân viên và Help Desk.'],
+                ['Trực tiếp / In-Person (tr. 72)', '5 kịch bản: kết bạn tại quán ăn tự phục vụ (cafeteria) để moi tin → giả kiểm toán viên bên ngoài vào trụ sở → giả nhân viên kỹ thuật → vượt cổng sau bằng thẻ ID giả hoặc Piggyback → nghe trộm (Eavesdropping) và Shoulder Surfing.', 'Tổng hợp mọi bằng chứng tìm thấy thành một báo cáo hoàn chỉnh; luôn kiểm tra tính hợp pháp từng bước.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Lỗi dịch "Tất cả các tài liệu được phục hồi thông tin" (tr. 70)',
+                slideSays:
+                  'Nhánh YES trên tr. 70 ghi "Tất cả các tài liệu được phục hồi thông tin và tương ứng với từng nạn nhân".',
+                standardTruth:
+                  'Lỗi dịch máy động từ "Document" trong "Document all extracted info and corresponding targets" — nghĩa đúng là ghi chép / lập tài liệu báo cáo toàn bộ thông tin trích xuất được gắn với từng nạn nhân để tổ chức khắc phục và đào tạo lại.',
+              },
+            ],
+          },
         ],
-        table: {
-          title: '3 phương thức thực thi thử nghiệm xâm nhập Social Engineering (tr. 70–72)',
-          headers: ['Kênh thử nghiệm', 'Kịch bản triển khai theo Slide', 'Công cụ / Ghi nhận'],
-          rows: [
-            ['Sử dụng Email (tr. 70)', '(1) Giả quản trị mạng/HTKT viện lý do khẩn cấp xin mật khẩu; (2) Gửi file đính kèm độc hại giả lập; (3) Gửi email Phishing giả ngân hàng (phải có phép).', 'ReadNotify (theo dõi mở email/tệp); lập tài liệu báo cáo gắn với từng nạn nhân.'],
-            ['Sử dụng Điện thoại (tr. 71)', '7 kịch bản: giả đồng nghiệp → giả VIP → giả HTKT → viện dẫn lãnh đạo → hứa phần thưởng → đe dọa khóa TK → Reverse Social Engineering.', 'Đánh giá mức độ tuân thủ quy trình xác minh qua điện thoại của nhân viên & Help Desk.'],
-            ['Trực tiếp / In-Person (tr. 72)', '5 kịch bản: kết bạn tại cafeteria → giả kiểm toán viên → giả nhân viên kỹ thuật → thẻ ID giả / Piggyback → Eavesdropping & Shoulder Surfing.', 'Tổng hợp mọi bằng chứng vào 1 báo cáo hoàn chỉnh; luôn kiểm tra tính hợp pháp.'],
-          ],
-        },
         mentalModel: [
-          'Điều kiện tiên quyết số 1 của PenTest SE: Có ủy quyền quản lý rõ ràng & xác định phạm vi TRƯỚC mọi thao tác.',
-          'Phân biệt cặp công cụ: Email Extractor = thu thập địa chỉ email ở bước chuẩn bị (tr. 69); ReadNotify = theo dõi mục tiêu có mở email/file đính kèm không (tr. 70).',
+          'Điều kiện tiên quyết số 1 của PenTest SE: Có ủy quyền quản lý rõ ràng & xác định phạm vi TRƯỚC mọi thao tác thu thập hay gửi email giả lập.',
+          'Phân biệt cặp công cụ: Email Extractor = thu thập địa chỉ email ở bước chuẩn bị (tr. 69); ReadNotify = theo dõi mục tiêu có mở email/tệp đính kèm không (tr. 70).',
         ],
       },
     ],
@@ -1609,6 +2285,33 @@ export const SLIDES: SlideModule[] = [
                   'K_T+(m) và m = K_T-(K_T+(m)): Bob tưởng nhầm K_T+ là khóa Alice nên khóa tin m; Trudy dùng khóa riêng K_T- mở ra đọc trọn m.',
                   'K_A+(m) và m = K_A-(K_A+(m)): Trudy lấy khóa công cộng thật của Alice khóa lại m gửi tiếp; Alice dùng khóa riêng K_A- mở đọc bình thường.',
                 ],
+              },
+            ],
+          },
+          {
+            title: 'Giải đáp trọng tâm: Bước chào hỏi, "Sổ đối chiếu" của Bob & Câu đố ngẫu nhiên R',
+            items: [
+              {
+                tone: 'sky',
+                label: '1. Vai trò của bước chào hỏi ("Tôi là Alice" ở Lượt 1)',
+                text: 'Chính là bước khai báo danh tính bắt buộc — tương đương nhập username = alice trên màn hình đăng nhập thực tế — để ngân hàng Bob biết phải lật đúng hồ sơ nào trong cơ sở dữ liệu ra đối chiếu.',
+              },
+              {
+                tone: 'amber',
+                label: '2. "Sổ đối chiếu" của Bob thay đổi ra sao từ ap1.0 → ap5.0?',
+                text: 'Mỗi phiên bản nâng cấp loại thông tin Bob phải lưu sẵn trước cuộc gọi:',
+                subItems: [
+                  'ap1.0: Chưa có sổ đối chiếu nào.',
+                  'ap2.0: Sổ danh bạ Alice ↔ IP 10.0.1.5.',
+                  'ap3.0 / ap3.1: CSDL lưu (Alice, mật khẩu) dạng rõ hoặc đã mã hóa.',
+                  'ap4.0: Sổ lưu khóa bí mật chung Alice ↔ K_A-B (thỏa thuận trước khi mở tài khoản).',
+                  'ap5.0: Bỏ sổ lưu khóa trước để hai bên chưa từng gặp nhau vẫn giao dịch được — và chính việc không có sẵn khóa của Alice trong sổ là nguyên nhân trực tiếp buộc Bob phải hỏi xin K_A+ trên mạng ở Lượt 4–5, mở ra kẽ hở MITM.',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: '3. R là gì, tại sao cần R và tại sao Bob biết trước R đúng hay sai?',
+                text: 'Ví dụ đời thực (cuộc gọi chống băng ghi âm): Bạn nhận cuộc gọi từ người tự xưng là Alice nhưng nghi đó là băng ghi âm giọng nói phát lại. Bạn tự nghĩ ra một con số bất kỳ viết lên giấy nháp của mình là 49271, rồi hỏi đầu dây bên kia: "Nếu đúng là mày đang ngồi nghe máy lúc này, đọc lại cho tao số 49271 đi!". Bạn hiển nhiên biết đáp án đúng phải là 49271 vì chính bạn vừa tự sinh ra nó và đang giữ trên giấy nháp / trong bộ nhớ của mình. Chốt bản chất: R không phải bí mật; R là "câu đố tức thời" (challenge) dùng 1 lần để chống băng ghi âm phát lại và chứng minh đối tác đang trực tuyến ngay lúc này — cái bí mật thật sự nằm ở chiếc khóa dùng để mã hóa (K_A-B) hoặc đóng dấu (K_A-) lên R.',
               },
             ],
           },
@@ -1970,7 +2673,7 @@ export const SLIDES: SlideModule[] = [
                   'Lượt 1 (Alice → KDC): Alice gửi yêu cầu "(A, B)" xin khóa phiên để nói chuyện mật với Bob.',
                   'Lượt 2 (KDC → Alice): KDC tự sinh khóa phiên chung K_A,B, đóng thành 2 phong bì niêm phong riêng và CHỈ gửi trả cho một mình Alice (lúc này Bob hoàn toàn chưa có K_A,B!): gói K_A-KDC(K_A,B) chỉ Alice mở được; gói K_B-KDC(K_A,B) khóa bằng chìa riêng của Bob nên Alice không mở nổi, chỉ cầm như "tấm vé niêm phong" chuyển hộ.',
                   'Lượt 3 (Alice → Bob): Alice tự mở phong bì của mình lấy K_A,B, rồi chuyển tiếp [A, K_B-KDC(K_A,B)] sang cho Bob. Bob dùng chìa riêng K_B-KDC mở "tấm vé" ra để lấy đúng khóa phiên K_A,B.',
-                  'Sau Lượt 3: Khi cả hai đều đã cầm K_A,B trong tay, lúc này hai bên mới dùng K_A,B(m) để mã hóa tin nhắn trao đổi trực tiếp. (Cách này giảm tải cho KDC không phải tự kết nối tới Bob).',
+                  'Sau Lượt 3: Khi cả hai đều đã cầm K_A,B trong tay, lúc này hai bên mới dùng K_A,B(m) để mã hóa tin nhắn trao đổi trực tiếp. (Cách này vừa giảm tải cho KDC không phải tự kết nối tới Bob, vừa tránh trường hợp gói tin từ KDC đến Bob trước khi Alice kịp kết nối khiến Bob bị bất ngờ không hiểu khóa ở đâu ra — giao luôn "tấm vé niêm phong" cho Alice cầm để khi nào Alice thực sự gõ cửa Bob mới chìa vé ra).',
                 ],
               },
               {
@@ -1987,7 +2690,7 @@ export const SLIDES: SlideModule[] = [
               {
                 tone: 'sky',
                 label: 'Nguồn gốc cặp khóa (K_B+, K_B-) — ai tạo ra?',
-                text: 'KHÔNG phải nhà mạng (ISP) và cũng KHÔNG phải CA tạo giúp! Chính Bob (chủ sở hữu) tự tạo cặp khóa ngay trên máy tính/máy chủ của Bob (vd bằng OpenSSL). Bob giữ chặt khóa riêng K_B- tuyệt đối không gửi cho ai (kể cả CA hay nhà mạng để tránh lộ bí mật), và chỉ đem khóa công cộng K_B+ (giống tự chụp ảnh thẻ chân dung) kèm bằng chứng nhận dạng đến CA (DigiCert, Let\'s Encrypt, VNPT-CA) xin cấp chứng chỉ số.',
+                text: 'KHÔNG phải nhà mạng (ISP) và cũng KHÔNG phải CA tạo giúp! Chính Bob (chủ sở hữu) tự tạo cặp khóa ngay trên máy tính/máy chủ của Bob (vd bằng OpenSSL). Bob giữ chặt khóa riêng K_B- tuyệt đối không gửi cho ai (kể cả CA hay nhà mạng — vì nếu nhà mạng hay CA tạo giúp rồi gửi cho Bob thì chính họ cũng biết mất khóa riêng K_B-, hết bí mật!), và chỉ đem khóa công cộng K_B+ (giống tự chụp ảnh thẻ chân dung) kèm bằng chứng nhận dạng đến CA (DigiCert, Let\'s Encrypt, VNPT-CA) xin cấp chứng chỉ số. Còn nhà mạng (ISP như Viettel, VNPT, FPT) chỉ làm nhiệm vụ kéo dây/truyền gói tin Internet, hoàn toàn không tham gia tạo hay cấp cặp khóa này.',
               },
               {
                 label: 'Giai đoạn 1 — Đăng ký & cấp chứng chỉ (tr. 40)',
@@ -2381,7 +3084,7 @@ export const SLIDES: SlideModule[] = [
               {
                 tone: 'sky',
                 label: 'Tại sao WEP phải đẻ ra thêm IV 24-bit?',
-                text: 'Nếu gói nào cũng chỉ dùng mật khẩu cố định K_S (40-bit) để sinh cùng 1 dãy số trộn thì rất dễ đoán. Do đó với mỗi frame, máy gắn thêm "hạt giống" IV dài 24-bit ghép thành khóa 64-bit (40 + 24 = 64) đưa vào bộ sinh chuỗi khóa k_1^IV, k_2^IV, ... rồi trộn phép XOR từng byte dữ liệu + 4 byte mã CRC.',
+                text: 'Bối cảnh quán cà phê: Laptop của Alice kết nối cục phát Wi-Fi quán cà phê (AP) bằng mật khẩu đối xứng cố định K_S (40-bit), còn Trudy ngồi bàn bên cạnh bắt toàn bộ sóng Wi-Fi. Nếu gói nào cũng chỉ dùng K_S (40-bit) để sinh cùng 1 dãy số trộn thì rất dễ đoán. Do đó với mỗi frame, máy gắn thêm "hạt giống" IV dài 24-bit ghép thành khóa 64-bit (40 + 24 = 64) đưa vào bộ sinh chuỗi khóa k_1^IV, k_2^IV, ... rồi trộn phép XOR từng byte dữ liệu + 4 byte mã CRC.',
               },
               {
                 tone: 'amber',
@@ -2417,7 +3120,7 @@ export const SLIDES: SlideModule[] = [
               {
                 tone: 'rose',
                 label: '3. Biết 1 bản rõ mẫu là moi được dòng khóa cho gói sau',
-                text: 'Chỉ cần biết trước 1 đoạn d_i (header quen thuộc của IP/TCP hoặc gói tin mồi) và bắt bản mã c_i → tính ngay k_i^IV = c_i ⊕ d_i rồi giải mã sạch mọi frame bí mật tiếp theo lặp đúng IV đó!',
+                text: 'Chỉ cần biết trước 1 đoạn d_i (phần header cố định của gói tin mạng ARP/IP hoặc Trudy tự gửi 1 email/gói tin mồi biết trước nội dung vào máy Alice để máy Alice phát qua sóng Wi-Fi) và bắt bản mã c_i → tính ngay k_i^IV = c_i ⊕ d_i rồi giải mã sạch mọi frame bí mật tiếp theo lặp đúng IV đó!',
               },
             ],
           },
@@ -2466,7 +3169,7 @@ export const SLIDES: SlideModule[] = [
           title: 'Ví dụ XOR 4-bit minh họa cách Trudy bẻ khóa WEP mà không cần biết K_S',
           content: [
             'Gói 1: Alice muốn gửi dữ liệu gốc d = 1010, máy chọn IV = 777; bộ sinh khóa từ (K_S + IV=777) phun ra dòng khóa k = 1100. Alice tính c = 1010 ⊕ 1100 = 0110 rồi phát sóng [Header 802.11 | IV = 777 (rõ) | c = 0110].',
-            'Lộ dòng khóa: Giả sử Trudy biết trước d = 1010 (header cố định hoặc gói tin tự gửi để mồi) và nghe được c = 0110. Trudy áp công thức đảo ngược: k = c ⊕ d = 0110 ⊕ 1010 = 1100 — nắm trọn dòng khóa của IV = 777 mà không cần dò mật khẩu 40-bit K_S!',
+            'Lộ dòng khóa: Giả sử Trudy biết trước d = 1010 (phần header cố định của gói tin mạng ARP/IP hoặc Trudy tự gửi 1 email/gói tin mồi biết trước nội dung vào máy Alice để máy Alice phát qua sóng Wi-Fi) và nghe được c = 0110. Trudy áp công thức đảo ngược: k = c ⊕ d = 0110 ⊕ 1010 = 1100 — nắm trọn dòng khóa của IV = 777 mà không cần dò mật khẩu 40-bit K_S!',
             'Gói 2 (tin nhắn bí mật): Vô tình dùng lại IV = 777 và phát ra c_mới = 0011. Trudy thấy trùng IV = 777 liền lấy đúng dòng khóa k = 1100 XOR vào: 0011 ⊕ 1100 = 1111 → đọc sạch nội dung bí mật của Alice!',
           ],
         },
@@ -2556,11 +3259,1098 @@ export const SLIDES: SlideModule[] = [
     shortTitle: 'Bài 4',
     title: 'Các hệ mật mã',
     pdfFile: 'bai_4_cac_he_mat_ma.pdf',
-    status: 'locked',
+    pageCount: 122,
+    status: 'ready',
     topology: 'cryptography',
-    summary: 'Mật mã cổ điển, đối xứng, bất đối xứng, hàm băm và chữ ký số (chờ cùng ôn và chốt nội dung).',
-    sections: [],
-    examTraps: [],
+    summary:
+      'Tổng quan ATTT & bộ 5 hệ mật mã (P, C, K, E, D), các hệ mã hóa cổ điển (Shift, Substitution, Affine, Vigenère, Hill), mã dòng XOR / One-Time Pad / nguyên lý Shannon và chuẩn mã dữ liệu DES cùng Triple-DES.',
+    sections: [
+      {
+        id: 'b6-s1',
+        title: '6.1 Hệ thống, mối đe dọa, mục tiêu ATTT & chiến lược bảo vệ',
+        slidePages: 'tr. 4–18',
+        summary:
+          'Trong bối cảnh Internet mở rộng khả năng truy cập, thông tin trở thành tài sản cốt lõi của tổ chức; mọi tổn hại lên thông tin không chỉ ảnh hưởng một cá nhân hay ứng dụng mà kéo theo hệ lụy cho toàn tổ chức (tr. 4). Hệ thống gồm tập hợp máy tính, phần cứng, phần mềm và dữ liệu tích lũy theo thời gian với 6 nhóm tài sản cần bảo vệ (tr. 5).',
+        blocks: [
+          {
+            title: '1. Tài sản, Đối tượng, Hình thức đe dọa & Biện pháp ngăn chặn',
+            badge: 'tr. 5–9',
+            items: [
+              {
+                tone: 'sky',
+                label: '6 nhóm tài sản hệ thống (tr. 5)',
+                text: 'Phần cứng, phần mềm, dữ liệu, truyền thông giữa các máy tính, môi trường làm việc và con người.',
+              },
+              {
+                tone: 'rose',
+                label: '3 nhóm đối tượng đe dọa (tr. 7)',
+                text: 'Người bên trong có quyền hợp pháp (insider), kẻ tấn công bên ngoài qua kết nối mạng (hacker/cracker) và phần mềm độc hại chạy trên hệ thống như spyware, adware.',
+              },
+              {
+                tone: 'amber',
+                label: '3 hình thức đe dọa chủ yếu (tr. 6)',
+                text: 'Tác động trực tiếp lên phần cứng, phần mềm và luồng tin:',
+                subItems: [
+                  'Phá hoại: làm hỏng thiết bị phần cứng hoặc phần mềm.',
+                  'Sửa đổi: thay đổi trái phép tài sản như mật khẩu, phân quyền khiến hệ thống sai lệch chức năng.',
+                  'Can thiệp: truy cập trái phép hoặc ngăn chặn, sửa đổi luồng truyền thông.',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: '3 hướng điều khiển ngăn chặn (tr. 9)',
+                text: 'Kết hợp điều khiển qua phần mềm (cơ chế bảo mật HĐH, thuật toán mật mã), qua phần cứng (cứng hóa thuật toán mật mã thành thiết bị chuyên dụng) và qua chính sách của tổ chức.',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Phân loại đe dọa (tr. 6 & hình khối 3D tr. 8)',
+                slideSays:
+                  'Ở tr. 6, "Can thiệp" gộp cả hành vi truy cập trái phép lẫn ngăn chặn, sửa đổi đường truyền. Sang tr. 8, slide đặt thêm hình khối 3D gồm 3 mức (người sử dụng, kiểm soát, quản lý) × 3 lớp (hạ tầng, dịch vụ, ứng dụng) đối ứng 8 chiều bảo mật chống 5 nguy cơ (Phá hủy, Sửa đổi, Cắt bỏ, Bóc/tiết lộ, Gián đoạn).',
+                standardTruth:
+                  'Hình tr. 8 thực chất là kiến trúc bảo mật ITU-T X.805, còn 3 nhóm ở tr. 6 là cách gom rút gọn của 4 dạng đe dọa cổ điển (Interruption, Interception, Modification, Fabrication). Đi thi nhớ 3 tên Phá hoại – Sửa đổi – Can thiệp khi hỏi theo tr. 6, và hiểu rõ nghe lén (vi phạm bí mật) khác sửa đổi (vi phạm toàn vẹn).',
+              },
+            ],
+          },
+          {
+            title: '2. Mục tiêu của ATTT: Tam giác CIA & 2 thuộc tính bổ sung',
+            badge: 'tr. 10–12',
+            items: [
+              { label: 'Tính bí mật (Confidentiality)', text: 'Thông tin không bị truy cập bất hợp pháp (dùng thuật ngữ privacy khi bảo vệ thông tin cá nhân).' },
+              { label: 'Tính toàn vẹn (Integrity)', text: 'Thông tin không bị sửa đổi bất hợp pháp.' },
+              { label: 'Tính sẵn dùng (Availability)', text: 'Tài sản luôn sẵn sàng cho người có thẩm quyền sử dụng.' },
+              {
+                tone: 'sky',
+                label: '2 thuộc tính bổ sung (tr. 12)',
+                text: 'Tính xác thực (Authentication) và Tính không thể chối bỏ (Non-repudation — người gửi hay nhận không thể chối bỏ trách nhiệm sau khi giao dịch).',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Định nghĩa Tính xác thực — Authentication (tr. 12)',
+                slideSays:
+                  '"Tính xác thực (Authentication): Đảm bảo rằng dữ liệu nhận được chắc chắn là dữ liệu gốc ban đầu."',
+                standardTruth:
+                  'Xác thực cốt lõi là chứng minh danh tính chủ thể hoặc nguồn gốc hợp pháp ("đúng người gửi/đúng tài khoản"), còn đảm bảo nội dung không bị chỉnh sửa so với bản gốc thuộc về Tính toàn vẹn (Integrity). Chữ ký số và MAC thường bảo đảm đồng thời cả hai nên slide diễn đạt gộp.',
+              },
+            ],
+          },
+          {
+            title: '3. 6 chiến lược an toàn & 6 mức bảo vệ trên mạng',
+            badge: 'tr. 13–17',
+            tables: [
+              {
+                title: '6 chiến lược an toàn hệ thống (tr. 13–14)',
+                headers: ['Chiến lược (theo slide)', 'Bản chất & Cách áp dụng', 'Ghi chú thuật ngữ / Điểm dễ nhầm'],
+                rows: [
+                  ['Giới hạn quyền hạn tối thiểu (slide ghi: Last Privilege)', 'Mỗi đối tượng chỉ được cấp đúng quyền cần thiết trên tài nguyên, không cấp thừa.', 'Tên chuẩn là Least Privilege (Last Privilege là lỗi chính tả trên slide).'],
+                  ['Bảo vệ theo chiều sâu (Defence In Depth)', 'Không đặt cược vào một cơ chế duy nhất dù rất mạnh; dựng nhiều lớp bảo vệ tương hỗ lẫn nhau.', 'Nếu lớp ngoài bị xuyên thủng, lớp trong vẫn chặn hoặc làm chậm kẻ tấn công.'],
+                  ['Nút thắt (Choke Point)', 'Tạo một "cửa khẩu" hẹp duy nhất ép toàn bộ lưu lượng đi qua để dễ giám sát và lọc.', 'Ví dụ đặt tường lửa biên hoặc proxy tại cổng ra vào duy nhất của mạng nội bộ.'],
+                  ['Điểm nối yếu nhất (Weakest Link)', 'Độ vững của hệ thống bị quyết định bởi khâu yếu nhất, không phải khâu mạnh nhất.', 'Slide gõ "chắc tại mắt duy nhất"; chuẩn là chỉ chắc bằng mắt xích yếu nhất (vd mật khẩu yếu).'],
+                  ['Tính toàn cục', 'An toàn phải bao quát đồng bộ toàn hệ thống, không chỉ bảo vệ rời rạc từng cụm cục bộ.', 'Một nhánh mạng cục bộ lỏng lẻo sẽ kéo sụp an toàn chung của cả hệ thống.'],
+                  ['Tính đa dạng bảo vệ', 'Dùng các biện pháp/công nghệ khác nhau cho các hệ thống khác nhau để tránh lỗi dây chuyền.', 'Nếu dùng đồng nhất một phần mềm, vượt được 1 máy sẽ đánh sập hàng loạt.'],
+                ],
+              },
+              {
+                title: '6 mức bảo vệ trên mạng (tr. 15–17)',
+                headers: ['Mức bảo vệ', 'Vai trò & Phạm vi kiểm soát'],
+                rows: [
+                  ['Quyền truy nhập', 'Lớp bảo vệ TRONG CÙNG, kiểm soát chi tiết tài nguyên mạng và quyền thao tác trên tài nguyên đó (đọc/ghi/xóa).'],
+                  ['Đăng ký tên / mật khẩu', 'Kiểm soát truy nhập ở MỨC HỆ THỐNG (xác minh người dùng trước khi vào hệ thống, khác mức thông tin chi tiết).'],
+                  ['Mã hóa dữ liệu', 'Biến đổi dữ liệu sang dạng không đọc được trên đường truyền/lưu trữ và giải mã ngược tại nơi nhận.'],
+                  ['Bảo vệ vật lý', 'Ngăn chặn tiếp cận trái phép trực tiếp vào máy chủ, dây cáp, phòng máy.'],
+                  ['Tường lửa (Firewall)', 'Chặn thâm nhập trái phép và lọc bỏ gói tin không mong muốn để bảo vệ một máy hoặc cả mạng nội bộ (intranet).'],
+                  ['Quản trị mạng', 'Vận hành khoa học: duy trì hoạt động giờ làm việc, hệ thống dự phòng, sao lưu (backup) định kỳ, bảo dưỡng định kỳ, phân quyền và tổ chức nhóm làm việc.'],
+                ],
+              },
+            ],
+            example: {
+              title: 'Ví dụ tình huống — Ngân hàng kết hợp chiến lược & mức bảo vệ',
+              content:
+                'Ngân hàng đặt duy nhất một cụm cổng ra vào có tường lửa lọc lưu lượng (Choke Point), yêu cầu nhân viên đăng nhập bằng tài khoản phân quyền vừa đủ công việc (Least Privilege), mã hóa dữ liệu truyền đi đồng thời khóa chặt phòng máy chủ (Defense in Depth + nhiều mức bảo vệ). Nếu vẫn để nhân viên dùng chung mật khẩu 123456 thì mật khẩu đó chính là Weakest Link làm sụp đổ cả hệ thống.',
+            },
+          },
+        ],
+        mentalModel: [
+          'Tách rõ 2 nhóm: 6 chiến lược = nguyên lý tư duy thiết kế; 6 mức bảo vệ mạng = công cụ/lớp triển khai cụ thể.',
+          'Lớp bảo vệ trong cùng trên mạng = Quyền truy nhập (mức tài nguyên/thông tin); Đăng ký tên/mật khẩu = mức hệ thống.',
+        ],
+      },
+      {
+        id: 'b6-s2',
+        title: '6.2 Mật mã học & Mô hình toán học Hệ mật mã (P, C, K, E, D)',
+        slidePages: 'tr. 18–27',
+        summary:
+          'Hai phương pháp bảo mật cốt lõi trên slide (tr. 18) là viết mật mã (giữ bí mật truyền thông) và xác thực quyền. Mật mã học chia thành Lập mã (Cryptography: mã hóa/giải mã, tạo hệ mật, hàm băm, chữ ký số, quản lý khóa) và Phá mã (Cryptanalysis: thám mã, giả mạo chữ ký, tấn công hàm băm/giao thức) (tr. 19).',
+        blocks: [
+          {
+            title: '1. Hai phương thức cơ bản & 3 vai trò của hệ mật mã',
+            badge: 'tr. 22–23',
+            items: [
+              { label: 'Thay thế (Substitution)', text: 'Đổi từng ký tự hoặc nhóm ký tự bản rõ sang ký hiệu khác theo quy tắc và khóa.' },
+              { label: 'Hoán vị (Transposition / Permutation)', text: 'Giữ nguyên tập ký tự nhưng sắp xếp lại vị trí của chúng.' },
+              {
+                tone: 'sky',
+                label: '3 vai trò hệ mật mã (tr. 23)',
+                text: 'Che giấu nội dung bản rõ (Plaintext), tạo yếu tố xác thực thông tin (Authenticity), và tổ chức sơ đồ chữ ký điện tử chống giả mạo.',
+              },
+            ],
+          },
+          {
+            title: '2. Quy ước ký hiệu bộ 5 (P, C, K, E, D) — chữ IN HOA vs chữ thường',
+            badge: 'tr. 24–27',
+            intro:
+              'Để đọc các phần sau nhẹ đầu, bạn chỉ cần nắm 1 quy tắc viết hoa – viết thường và 3 ký hiệu toán học hay gặp:',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Chữ IN HOA (P, C, K, E, D)',
+                text: 'Là cả cái "tập hợp / chiếc túi" chứa toàn bộ các khả năng có thể có.',
+              },
+              {
+                tone: 'emerald',
+                label: 'Chữ thường (x, y, k, e_k, d_k)',
+                text: 'Là 1 thứ cụ thể bạn bốc ra từ cái túi đó để dùng ngay lúc này.',
+              },
+              {
+                label: '3 ký hiệu toán học hay gặp',
+                text: 'Dùng xuyên suốt cả bài:',
+                subItems: [
+                  '∈ đọc là "thuộc / lấy từ" (ví dụ x ∈ P: lấy 1 bản rõ x nằm trong túi P).',
+                  '→ đọc là "biến thành" (ví dụ e_k : P → C: hàm e_k lấy đầu vào từ túi P rồi biến thành đầu ra trong túi C).',
+                  '∀ đọc là "với mọi".',
+                ],
+              },
+              {
+                label: 'Nghĩa của "khóa độc lập với bản rõ"',
+                text: 'Đơn giản là dù bạn nhắn chữ A, B hay Z thì chìa khóa k = 3 vẫn đứng riêng, không phụ thuộc nội dung bạn gõ.',
+              },
+            ],
+            table: {
+              title: 'Dịch nghĩa bộ 5 (P, C, K, E, D) qua ví dụ Mã Caesar (k = 3)',
+              headers: ['Ký hiệu', 'Tên gọi', 'Nghĩa dễ hiểu', 'Ví dụ cụ thể (Mã Caesar)'],
+              rows: [
+                ['P và x', 'Không gian bản rõ (Plaintext)', 'P là túi chứa mọi nội dung gốc hợp lệ; x là 1 chữ/tin cụ thể sắp gửi.', 'P = {A, B, ..., Z}. Bạn chọn gửi x = A.'],
+                ['C và y', 'Không gian bản mã (Ciphertext)', 'C là túi chứa mọi kết quả sau mã hóa; y là 1 kết quả cụ thể thu được.', 'C = {A, B, ..., Z}. Sau mã hóa ra y = D.'],
+                ['K và k', 'Không gian khóa (Key)', 'K là túi chứa mọi chìa khóa có thể chọn; k là 1 khóa cụ thể hai bên thống nhất.', 'K = {0, 1, ..., 25}. Hai bên chọn k = 3.'],
+                ['E và e_k', 'Tập quy tắc mã hóa (Encrypt)', 'E là cả bộ công thức; cắm khóa k vào được 1 hàm mã hóa cụ thể e_k.', 'Với k = 3, e_3 là "dịch tiến 3 chữ": e_3(A) = D.'],
+                ['D và d_k', 'Tập quy tắc giải mã (Decrypt)', 'D là cả bộ công thức giải mã; cắm khóa k vào được hàm giải mã cụ thể d_k.', 'Với k = 3, d_3 là "dịch lùi 3 chữ": d_3(D) = A.'],
+              ],
+            },
+          },
+          {
+            title: '3. Cách đọc công thức d_k(e_k(x)) = x  ∀x ∈ P (từ trong ngoặc ra ngoài)',
+            badge: 'tr. 26',
+            ordered: true,
+            items: [
+              {
+                label: 'Bên trong e_k(x)',
+                text: 'Lấy bản rõ x đem đi mã hóa bằng khóa k → ra bản mã y (ví dụ Caesar k = 3: e_3(A) = D).',
+              },
+              {
+                label: 'Bên ngoài d_k(...)',
+                text: 'Lấy chính bản mã đó đem đi giải mã bằng khóa k (d_3(D) = A).',
+              },
+              {
+                tone: 'emerald',
+                label: 'Kết quả = x với ∀x ∈ P',
+                text: 'Bắt buộc trả về đúng nguyên vẹn bản rõ x ban đầu, đúng cho mọi chữ x trong túi P (gộp thành 1 dòng: d_3(e_3(A)) = A).',
+              },
+            ],
+          },
+          {
+            title: '4. Ánh xạ ngược & Đơn ánh (xem phản ví dụ hỏng để hiểu ngay)',
+            badge: 'tr. 26',
+            items: [
+              {
+                label: 'Ánh xạ ngược (d_k ngược của e_k)',
+                text: 'Hai phép làm "chiều đi" và "chiều về" khử nhau hoàn toàn — giống như cộng 3 rồi trừ 3, hoặc khóa cửa rồi mở khóa về đúng trạng thái cũ.',
+              },
+              {
+                tone: 'amber',
+                label: 'Đơn ánh (không được "đụng hàng" đầu ra)',
+                text: 'Xem ví dụ hỏng để thấy vì sao bắt buộc phải có tính chất này:',
+                subItems: [
+                  'Thử tưởng tượng một quy tắc mã hóa bị lỗi: biến chữ A → X, đồng thời cũng biến chữ B → X.',
+                  'Khi người nhận nhận được chữ X, họ bó tay không biết ban đầu bạn viết A hay B — lúc đó không thể có hàm giải mã d_k nào khôi phục chính xác được nữa.',
+                  'Vì vậy, với cùng một khóa k, mỗi bản rõ khác nhau bắt buộc phải cho ra một bản mã khác nhau (đơn ánh; nếu túi P và túi C có kích thước bằng nhau thì trở thành tương ứng 1–1 trọn vẹn, gọi là song ánh).',
+                ],
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Kích thước bản mã (tr. 24)',
+                slideSays: 'Thường xét phương pháp mã hóa không làm thay đổi kích thước bản rõ (bản rõ và bản mã có cùng độ dài).',
+                standardTruth:
+                  'Điều này đúng với mã cổ điển và mã dòng cơ bản; tuy nhiên ở hệ mật hiện đại, bản mã thường dài hơn bản rõ vì thêm đệm (padding để tròn khối), vector khởi tạo (IV/Nonce) hoặc thẻ xác thực (MAC/Tag).',
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b6-cryptosystem-model',
+            caption: 'Hình 6.1: Mô hình truyền tin mật mã bộ 5 (P, C, K, E, D) và Nguyên lý Kerckhoffs (tr. 26–27, 40–41)',
+          },
+        ],
+        mentalModel: [
+          'Chữ IN HOA = cả tập hợp (túi); chữ thường = 1 phần tử cụ thể lấy ra dùng.',
+          'Đọc công thức d_k(e_k(x)) = x từ trong ra ngoài: mã hóa rồi giải mã lại phải trả đúng bản gốc x.',
+          'e_k bắt buộc đơn ánh (không được 2 bản rõ khác nhau cùng mã ra 1 bản mã).',
+        ],
+      },
+      {
+        id: 'b6-s3',
+        title: '6.3 Phân loại phương pháp mật mã & Cơ chế xác thực quyền',
+        slidePages: 'tr. 28–37',
+        summary:
+          'Slide chia hệ mật theo cấu trúc khóa thành 2 nhóm (đối xứng và bất đối xứng, tr. 28) và mở rộng sang 3 phương pháp chính gồm mã hóa đối xứng, mã hóa bất đối xứng và hàm băm một chiều, cùng ứng dụng tạo chữ ký số và danh sách các cơ chế xác thực quyền (tr. 29–37).',
+        blocks: [
+          {
+            title: '1. So sánh 3 phương pháp mật mã cốt lõi',
+            badge: 'tr. 28–34',
+            table: {
+              title: 'So sánh 3 phương pháp mật mã cốt lõi (tr. 28–35)',
+              headers: ['Tiêu chí', 'Mã hóa đối xứng (Khóa bí mật)', 'Mã hóa bất đối xứng (Khóa công khai)', 'Hàm băm một chiều (Hash Function)'],
+              rows: [
+                ['Cơ chế khóa', 'Dùng cùng 1 khóa K cho cả mã hóa và giải mã; khóa giữ bí mật tuyệt đối.', 'Dùng 1 cặp Public Key & Private Key không suy ngược được từ nhau.', 'Không dùng khóa; biến m độ dài bất kỳ thành chuỗi băm h = H(m) cố định.'],
+                ['Khả năng giải ngược', 'Giải mã về bản rõ bằng đúng khóa bí mật K.', 'Giải mã được bằng khóa còn lại trong cùng cặp khóa.', 'Một chiều — không thể tính ngược lại m từ h.'],
+                ['Ví dụ (trên slide)', 'DES, Triple DES/DESX/GDES/RDES (168b), RC2/RC4/RC5 (tới 2048b), IDEA (128b, nền PGP), AES.', 'RSA (Rivest–Shamir–Adleman, 1978), Diffie-Hellman (xem lưu ý 2 tầng).', 'MD5, SHA (tr. 34–35).'],
+                ['Vai trò thực tế', 'Bảo mật dữ liệu khối lượng lớn nhờ tốc độ nhanh.', 'Trao đổi khóa, mã hóa gói tin nhỏ, tạo chữ ký số.', 'Kiểm tra toàn vẹn dữ liệu, tạo giá trị đại diện (digest) cho chữ ký số.'],
+              ],
+            },
+            twoLayerNotes: [
+              {
+                title: 'Hàm băm không phải "mã hóa" (tr. 29, 34)',
+                slideSays: 'Liệt kê hàm băm trong "3 phương pháp chính cho việc mã hóa và giải mã".',
+                standardTruth:
+                  'Hàm băm không có khóa và không giải mã ngược được (tr. 34 cũng nêu rõ tính một chiều). Nó thuộc nhóm nguyên thủy mật mã phục vụ kiểm tra toàn vẹn, không phải thuật toán mã hóa dữ liệu.',
+              },
+              {
+                title: 'Diffie-Hellman không trực tiếp mã hóa dữ liệu (tr. 28)',
+                slideSays: 'Xếp Diffie-Hellman (ghi nhầm "Diffle-Hellman") cùng RSA là "thuật toán mã hóa công khai".',
+                standardTruth:
+                  'Diffie-Hellman là giao thức trao đổi khóa công khai (tạo khóa phiên đối xứng chung qua kênh mở), không trực tiếp mã hóa bản tin như RSA.',
+              },
+              {
+                title: 'Khóa Private thuộc về ai? (tr. 28 vs tr. 33)',
+                slideSays: 'tr. 28 ghi Public mã hóa, Private giải mã; nhưng tr. 33 lại viết "Khóa private chỉ được biết đến bởi người gửi" và "Khóa public dùng bởi nhóm người đáng tin cậy".',
+                standardTruth:
+                  'Khi mã hóa bảo mật: mã bằng Public Key người NHẬN, giải bằng Private Key người NHẬN. Khi ký số (tr. 35): ký bằng Private Key người GỬI, kiểm bằng Public Key người GỬI. Khóa công khai được công bố rộng rãi cho mọi người.',
+              },
+            ],
+          },
+          {
+            title: '2. Quy trình tạo Chữ ký số',
+            badge: 'tr. 35',
+            ordered: true,
+            items: [
+              { text: 'Thông điệp gốc đi qua hàm băm (SHA, MD5) để rút gọn thành giá trị đại diện kích thước nhỏ (slide dịch nhầm là "thông báo sau khi luật hóa" — gốc là message digest).' },
+              { text: 'Dùng Private Key của người ký mã hóa bất đối xứng (như RSA) lên giá trị băm đó để tạo chữ ký số.' },
+              { text: 'Gắn kèm chữ ký vào văn bản gốc tạo thành tài liệu đã ký (Signed Document).' },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Thông số khóa 3DES & kích thước chữ ký (tr. 31, 35, 121)',
+                slideSays: 'tr. 31 ghi Triple DES dùng khóa 168 bit; tr. 35 ghi "(Typically 128 bits)" cạnh Signed Document.',
+                standardTruth:
+                  '168 bit ứng với bản 3 khóa (3×56, an toàn thực tế ~112 bit do meet-in-the-middle), trong khi tr. 121 mô tả bản 2 khóa 56 bit (112 bit). Còn 128 bits là độ dài mã băm MD5, không phải độ dài chữ ký RSA (vd 1024–2048 bit).',
+              },
+            ],
+          },
+          {
+            title: '3. Các cơ chế xác thực quyền phổ biến',
+            badge: 'tr. 36–37',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Cơ bản & Hệ thống',
+                text: 'Password; Kerberos (mã hóa & xác thực trong Active Directory của Windows); SRP (Secure Remote Password — xác thực truy cập từ xa); Hardware Token; SSL/TLS Certificate Based Client Authentication (VPN, Web).',
+              },
+              {
+                tone: 'emerald',
+                label: 'Chuẩn chứng thư & Chữ ký khóa công khai',
+                text: 'X.509 Public Key, PGP Public Key, SPKI Public Key, XKMS Public Key và XML Digital Signature.',
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b6-crypto-primitives',
+            caption: 'Hình 6.2: So sánh 3 phương pháp mật mã cốt lõi và luồng tạo chữ ký số (tr. 28–35)',
+          },
+        ],
+        mentalModel: [
+          'Không giải ngược + độ dài cố định → Hàm băm (MD5, SHA).',
+          'Giải ngược bằng 1 khóa chung → Đối xứng (DES, 3DES, AES, RC4, IDEA).',
+          'Giải ngược bằng cặp khóa khác nhau → Bất đối xứng (RSA); nhớ tách chiều Bảo mật (khóa người nhận) vs Ký số (khóa người gửi).',
+        ],
+      },
+      {
+        id: 'b6-s4',
+        title: '6.4 Tiêu chuẩn đánh giá, Nguyên lý Kerckhoffs & Các kiểu tấn công',
+        slidePages: 'tr. 38–43',
+        summary:
+          'Hệ mật mã được đánh giá qua 3 tiêu chí (Độ an toàn, Tốc độ, Phân phối khóa) và đặt trên triết lý nền tảng là Nguyên lý Kerckhoffs: công khai thuật toán, chỉ giữ bí mật khóa. Dựa vào thông tin kẻ nghe trộm Eve nắm được, slide phân 3 kiểu tấn công thám mã tăng dần lợi thế (tr. 42) và nêu 5 ứng dụng phổ biến (tr. 43).',
+        blocks: [
+          {
+            title: '1. Ba tiêu chuẩn đánh giá hệ mật mã',
+            badge: 'tr. 38–39',
+            ordered: true,
+            items: [
+              {
+                tone: 'emerald',
+                label: 'Độ an toàn (tiêu chí đầu tiên)',
+                text: 'Chỉ dựa trên sự bí mật của khóa trong khi thuật toán công khai; bản mã C không có đặc điểm gây nghi ngờ. Hệ mật tạm thời an toàn khi chi phí phá > giá trị thông tin, thời gian phá quá lâu, hoặc lượng dữ liệu cần thu thập để phá quá lớn.',
+              },
+              { label: 'Tốc độ mã hóa và giải mã', text: 'Xử lý càng nhanh càng tốt để đáp ứng truyền thông thực tế.' },
+              { label: 'Phân phối khóa', text: 'Phân phối khóa bí mật (đối xứng) tốn chi phí cao hơn so với hệ mật khóa công khai.' },
+            ],
+          },
+          {
+            title: '2. Nguyên lý Kerckhoffs & 5 ứng dụng phổ biến',
+            badge: 'tr. 40–41, 43',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Nguyên lý Kerckhoffs (1835–1903)',
+                text: 'Toàn bộ cơ chế mã hóa và giải mã — trừ khóa — đều được coi là công khai, kẻ địch biết rõ. Độ an toàn chỉ dựa vào tính bí mật của khóa.',
+              },
+              {
+                tone: 'sky',
+                label: '5 ứng dụng phổ biến (tr. 43)',
+                text: 'Bảo mật thư điện tử (Securing Email), hệ thống xác thực (Authentication System), thương mại điện tử an toàn (Secure E-commerce), mạng riêng ảo (VPN) và mã hóa mạng không dây (Wireless Encryption).',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Tên và diễn đạt "luật Kirchoff" (tr. 41)',
+                slideSays:
+                  'Ghi "luật Kirchoff (1835–1903)" và nêu ý nghĩa: "sự an toàn của các hệ mã mật không phải dựa vào sự phức tạp của thuật toán mã hóa sử dụng".',
+                standardTruth:
+                  'Tác giả đúng là nhà mật mã học Auguste Kerckhoffs (1835–1903) — không phải Kirchhoff trong định luật mạch điện. Ý nghĩa cốt lõi là không dựa vào việc giấu bí mật thuật toán (security through obscurity), mà dựa hoàn toàn vào bí mật của khóa.',
+              },
+            ],
+          },
+          {
+            title: '3. So sánh 3 kiểu tấn công thám mã theo quyền hạn của Eve',
+            badge: 'tr. 42',
+            table: {
+              title: 'So sánh 3 kiểu tấn công thám mã trên slide (tr. 42) + mở rộng CCA',
+              headers: ['Kiểu tấn công', 'Kẻ tấn công Eve (E) biết / làm được gì?', 'Ví dụ tình huống thực tế', 'Mức độ nguy hiểm / Khó phá'],
+              rows: [
+                ['Ciphertext-only (COA — Chỉ biết bản mã)', 'Chỉ chặn thu được các bản mã Y trên kênh truyền.', 'Bắt gói tin đã mã hóa trên Wi-Fi mà không biết nội dung gốc.', 'Ít thông tin nhất → khó phá nhất cho kẻ địch.'],
+                ['Known-plaintext (KPA — Biết bản rõ)', 'Biết trước một số cặp (X, Y) tương ứng.', 'Biết các file mã hóa luôn mở đầu bằng tiêu đề cố định như PDF-1.7 hoặc From:.', 'Lợi thế trung bình; dùng cặp (X, Y) để dò khóa K.'],
+                ['Chosen-plaintext (CPA — Chọn bản rõ)', 'Tự soạn bản rõ X bất kỳ và thu bản mã Y tương ứng.', 'Gửi email chứa chuỗi tự chọn qua cổng mã hóa tự động rồi bắt bản mã đầu ra.', 'Chủ động và nguy hiểm nhất trong 3 kiểu trên slide.'],
+              ],
+            },
+          },
+        ],
+        mentalModel: [
+          'Chỉ có Y → COA (khó phá nhất). Có sẵn vài cặp (X, Y) → KPA. Tự chọn được X để lấy Y → CPA (chủ động nhất).',
+          'Mở rộng chuẩn mật mã học: còn mức thứ 4 mạnh hơn là Chosen-ciphertext attack (CCA — tự chọn Y để nhận X).',
+        ],
+      },
+      {
+        id: 'b6-s5',
+        title: '6.5 Số học Modulo, gcd & Số nghịch đảo',
+        slidePages: 'tr. 45–50, 71–72',
+        summary:
+          'Các hệ mật mã không dùng số thực vô hạn mà "cuộn tròn" mọi phép tính vào tập hữu hạn Z_N = {0, 1, ..., N-1} gọi là số học modulo — giống mặt đồng hồ 12 giờ (14 giờ quay vòng về 2 giờ). Trên vành Z_N, 0 là phần tử trung hòa phép cộng và 1 là phần tử đơn vị phép nhân (tr. 48–49).',
+        blocks: [
+          {
+            title: '1. Phép modulo & cách xử lý số âm',
+            badge: 'tr. 45–47',
+            items: [
+              { label: 'Tính chất', text: 'Giữ nguyên tính giao hoán, kết hợp, phân phối và cho phép lấy mod ngay ở từng bước trung gian để số không phình to.' },
+              { label: 'Xử lý số âm (tr. 46)', text: 'Cộng thêm bội của N cho đến khi kết quả dương: -42 mod 9 → -42 ≡ -6 ≡ -6 + 9 = 3 (mod 9).' },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Cách diễn đạt phần dư (tr. 45)',
+                slideSays: '"Nếu a và b dương và a nhỏ hơn n, chúng ta có thể gọi a là phần dư của b khi chia cho n."',
+                standardTruth:
+                  'Hai chữ a và b bị ghi hơi ngược so với cách viết a ≡ b (mod n). Hiểu chuẩn: khi 0 ≤ b < n thì b mới là phần dư (thặng dư) của a khi chia cho n (vd 42 ≡ 6 mod 9 thì 6 là phần dư).',
+              },
+            ],
+          },
+          {
+            title: '2. Hiểu nhanh gcd, Số nghịch đảo & Euclide mở rộng',
+            badge: 'tr. 50, 71–72',
+            items: [
+              {
+                tone: 'sky',
+                label: 'gcd là gì?',
+                text: 'Greatest Common Divisor = Ước số chung lớn nhất (ƯCLN) của hai số (tr. 50):',
+                subItems: [
+                  'Ví dụ: gcd(6, 9) = 3 (cả 6 và 9 đều chia hết cho 3).',
+                  'Ví dụ: gcd(5, 26) = 1 (không cùng chia hết cho số nào ngoài 1 → gọi là nguyên tố cùng nhau).',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Tại sao mật mã bắt buộc gcd(a, 26) = 1?',
+                text: 'Thử phản ví dụ khi gcd khác 1 (chọn a = 2, có chung ước 2 với 26) với công thức y = 2x mod 26:',
+                subItems: [
+                  'Chữ A (vị trí 0) → 2×0 mod 26 = 0 (chữ A).',
+                  'Chữ N (vị trí 13) → 2×13 mod 26 = 26 mod 26 = 0 (cũng chữ A!).',
+                  'Hai chữ khác nhau bị đụng hàng thành một nên người nhận thấy chữ A sẽ bó tay không giải ngược được.',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Số nghịch đảo a⁻¹ & Thuật toán Euclide mở rộng',
+                text: 'Trên mặt đồng hồ không có phép chia phân số; muốn gỡ phép nhân a phải nhân với số nghịch đảo a⁻¹ sao cho (a × a⁻¹) mod N = 1 (tr. 50):',
+                subItems: [
+                  'Điều kiện sống còn: chỉ tồn tại nghịch đảo duy nhất khi gcd(a, N) = 1.',
+                  'Ví dụ trên Z_26: số nghịch đảo của 5 là 21 vì 5 × 21 = 105 = 4×26 + 1 (dư đúng 1).',
+                  'Thuật toán Euclide mở rộng (tr. 71–72): vừa kiểm tra gcd(a, N) = 1, vừa tính nhanh ra số nghịch đảo a⁻¹ khi N lớn.',
+                ],
+              },
+            ],
+            example: {
+              title: 'Ví dụ thực tế trên "mặt đồng hồ 26 chữ" Z_26',
+              content:
+                'Bảng chữ cái A=0..Z=25 chính là Z_26. Nếu mã hóa bằng cách nhân vị trí chữ với 5, máy giải mã dùng Euclide mở rộng tìm ra số nghịch đảo của 5 trên Z_26 là 21 (vì 5 × 21 = 105 = 4×26 + 1, dư đúng 1) để nhân quay ngược về chữ gốc.',
+            },
+          },
+        ],
+        mentalModel: [
+          'Gặp số âm trong mod N → cộng thêm N cho đến khi nằm trong {0..N-1} (vd -42 mod 9 = 3).',
+          'Muốn có nghịch đảo nhân trên Z_N → bắt buộc kiểm tra gcd(a, N) = 1.',
+        ],
+      },
+      {
+        id: 'b6-s6',
+        title: '6.6 Nhóm mã thay thế đơn bảng: Shift (Caesar), Substitution & Affine',
+        slidePages: 'tr. 51–70',
+        summary:
+          'Cả 3 hệ mã đều đổi cố định mỗi chữ bản rõ sang đúng một chữ bản mã xuyên suốt văn bản, và lồng vào nhau theo quan hệ bao hàm Shift ⊂ Affine ⊂ Substitution (tr. 64).',
+        blocks: [
+          {
+            title: '1. Mã dịch vòng — Shift Cipher (k = 3 là Caesar)',
+            badge: 'tr. 51–55',
+            items: [
+              { label: 'Đặc trưng', text: 'Xoay đều toàn bộ bảng chữ cái tiến k vị trí (giải mã lùi k vị trí). Không gian khóa chỉ 26 (Z_26) nên vét cạn trung bình 13 lần thử là phá được.' },
+              { label: 'Ví dụ thực tế (tr. 55)', text: 'Với k = 17, mệnh lệnh ATTACK xoay tiến 17 nấc thành RKKRTB (lưu ý tr. 54–55 gõ nhầm d_k(x) thay vì d_k(y) và gọi nhầm ATTACK là "bản mã").' },
+            ],
+          },
+          {
+            title: '2. Mã thay thế tổng quát — Substitution Cipher',
+            badge: 'tr. 56–63',
+            items: [
+              {
+                label: 'Khác Shift ở đâu & vì sao vét cạn bất khả thi?',
+                text: 'Cơ chế tự lập bảng quy đổi riêng không theo quy luật cộng đều:',
+                subItems: [
+                  'Mã Shift phải đẩy cả bảng đều nhau (đẩy A → D thì B buộc phải → E, C → F...) nên chỉ có 26 cách.',
+                  'Substitution cho phép bạn tự tráo lộn xộn bảng chữ cái thành bảng riêng (tr. 61), ví dụ: E → Q, T → M, H → Z, A → K...',
+                  'Vì 26 chữ có thể xếp tráo theo 26! = 26 × 25 × ... × 1 ≈ 4 × 10²⁶ cách, máy tính thử mò từng bảng (vét cạn) chạy hàng tỷ năm cũng không xong (tr. 58, 62).',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Vì sao 26! khóa vẫn gãy nhanh trước phân tích tần suất?',
+                text: 'Xuyên suốt cả bức thư, 1 chữ gốc luôn đổi thành đúng 1 chữ mã cố định:',
+                subItems: [
+                  'Trong tiếng Anh, chữ E xuất hiện nhiều nhất và cụm 3 chữ THE lặp lại dày đặc (tr. 59–63).',
+                  'Khi mã hóa đoạn văn dài bằng bảng trên, chữ Q sẽ xuất hiện dày đặc nhất bản mã và cụm MZQ cứ lặp đi lặp lại khắp nơi.',
+                  'Kẻ thám mã chẳng cần thử 26! khóa — chỉ cần đếm số lần xuất hiện là đoán ngay Q = E, MZQ = THE, rồi lần lượt đoán ra cả bức thư như giải trò chơi ô chữ (giống mật thư trong Hình nhân nhảy múa của Sherlock Holmes).',
+                ],
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Thứ tự tần suất ký tự đơn tiếng Anh (tr. 63)',
+                slideSays: 'Ký tự đơn E > T > R > N > I > O > A > S (2 ký tự: TH > HE > IN > ER > RE > ON > AN > EN; 3 ký tự: THE > AND > TIO > ATI > FOR > THA > TER > RES).',
+                standardTruth: 'Thống kê tiếng Anh chuẩn phổ biến (ETAOIN SHRDLU) là E > T > A > O > I > N > S > H > R. Điểm cốt lõi chung là E và T luôn đứng đầu bảng.',
+              },
+            ],
+          },
+          {
+            title: '3. Mã tuyến tính — Affine Cipher',
+            badge: 'tr. 64–70',
+            items: [
+              { label: 'Đặc trưng', text: 'Dùng cặp khóa (a, b): vừa nhân a vừa dịch b theo (ax + b) mod 26 (khi a = 1 quay về Shift). Bắt buộc gcd(a, 26) = 1 để e_k là song ánh. Trên Z_26 có đúng φ(26) = 12 số a hợp lệ nên không gian khóa là 26 × 12 = 312 — vẫn nhỏ và dễ bị phân tích tần suất.' },
+              { label: 'Ví dụ hoạt động (tr. 68)', text: 'Chọn (a = 5, b = 3): chữ N (13) → (5×13 + 3) mod 26 = 16 = Q. Đầu nhận dùng nghịch đảo của 5 là 21 tính ngược 21 × (16 − 3) mod 26 = 13 → ra lại N.' },
+            ],
+          },
+        ],
+        mentalModel: [
+          'Nhớ quan hệ bao hàm: Shift (26 khóa, a=1) ⊂ Affine (312 khóa, gcd(a,26)=1) ⊂ Substitution (26! khóa).',
+          'Không gian khóa 26! chỉ chống được vét cạn — không chống được phân tích tần suất.',
+        ],
+      },
+      {
+        id: 'b6-s7',
+        title: '6.7 Mã đa bảng Vigenère & Mã khối tuyến tính Hill',
+        slidePages: 'tr. 73–81',
+        summary:
+          'Để phá vỡ thế "1 chữ gốc luôn đổi thành 1 chữ mã cố định" khiến nhóm đơn bảng sụp đổ, Vigenère dùng từ khóa lặp theo chu kỳ m, còn Hill gom khối m chữ rồi trộn bằng ma trận khóa m×m khả nghịch.',
+        blocks: [
+          {
+            title: '1. Mã đa bảng Vigenère',
+            badge: 'tr. 73–75',
+            items: [
+              { label: 'Đặc trưng', text: 'Blaise de Vigenère (thế kỷ 16): dùng từ khóa dài m chữ lặp theo chu kỳ (chạy luân phiên m mã Shift), không gian khóa |K| = nᵐ (vd m = 5 → 26⁵ ≈ 1,1×10⁷). Trong ví dụ HELLO + KEY bên dưới, 2 chữ L giống hệt nhau nhưng chữ đầu thành J, chữ sau thành V → đếm tần suất trên cả chuỗi mã RIJVS bị nhiễu hoàn toàn.' },
+              {
+                tone: 'amber',
+                label: 'Tại sao "lộ độ dài m sẽ quy về m bài toán Shift"?',
+                text: 'Nếu kẻ tấn công đoán ra từ khóa dài m = 3 (như KEY, cứ cách 3 chữ lại dùng chung một chữ khóa), họ chỉ việc nhặt tách bức thư mã thành 3 nhóm riêng:',
+                subItems: [
+                  'Nhóm 1 (chữ ở vị trí 1, 4, 7, 10...): tất cả đều bị dịch đúng +10 (chữ K) → hệt như 1 bài toán Shift Cipher đơn lẻ.',
+                  'Nhóm 2 (chữ ở vị trí 2, 5, 8, 11...): tất cả đều bị dịch +4 (chữ E) → bài toán Shift thứ 2.',
+                  'Nhóm 3 (chữ ở vị trí 3, 6, 9, 12...): tất cả đều bị dịch +24 (chữ Y) → bài toán Shift thứ 3.',
+                  'Mỗi nhóm chỉ có đúng 26 kiểu dịch nên phá từng nhóm là lộ ngay 3 chữ khóa K, E, Y!',
+                ],
+              },
+            ],
+            table: {
+              title: 'Ví dụ ngắn Vigenère: HELLO + từ khóa KEY (m = 3)',
+              headers: ['Vị trí', '1', '2', '3', '4', '5'],
+              rows: [
+                ['Bản rõ', 'H (7)', 'E (4)', 'L (11)', 'L (11)', 'O (14)'],
+                ['Từ khóa KEY lặp', 'K (+10)', 'E (+4)', 'Y (+24)', 'K (+10)', 'E (+4)'],
+                ['Cộng mod 26 → Bản mã', '17 = R', '8 = I', '35 mod 26 = 9 = J', '21 = V', '18 = S'],
+              ],
+            },
+            example: {
+              title: 'Ví dụ Vigenère trên slide (tr. 75)',
+              content: 'Với từ khóa 6 chữ CIPHER (k = 2, 8, 15, 7, 4, 17), bản rõ thiscryptosystemisnotsecure biến thành vpxzgiaxivwoubttmjpwizitwzt — hai chữ s nằm dưới các chữ khóa khác nhau ra chữ mã hoàn toàn khác nhau.',
+            },
+          },
+          {
+            title: '2. Mã khối tuyến tính Hill (1929)',
+            badge: 'tr. 76–81',
+            items: [
+              {
+                label: 'Hill trộn chữ kiểu gì? (ví dụ HELP → DPLE)',
+                text: 'Lester S. Hill (1929) cắt bản rõ thành từng cặp 2 chữ (hoặc khối m chữ) rồi pha trộn qua bảng khóa ma trận vuông K (bắt buộc gcd(det(K), n) = 1). Với K có cột 1 là (3, 2) và cột 2 là (3, 5):',
+                subItems: [
+                  'Lấy cặp HE (H = 7, E = 4) → chữ mã thứ nhất theo cột 1: (7 × 3 + 4 × 2) = 29, trừ 26 còn 3 → D.',
+                  'Chữ mã thứ hai theo cột 2: (7 × 3 + 4 × 5) = 41, trừ 26 còn 15 → P ⇒ HE → DP (tương tự LP → LE, ra bản mã DPLE).',
+                  'Nếu đổi nhẹ HE thành HF (chỉ đổi 1 chữ E → F), cả 2 chữ mã đều biến đổi (DP → FU) nên đếm tần suất từng chữ đơn không còn tác dụng.',
+                ],
+              },
+              {
+                tone: 'rose',
+                label: 'Tại sao "tuyến tính nên dễ bị phá bằng KPA"?',
+                text: 'KPA (Known-Plaintext Attack, mục 6.4) là khi kẻ tấn công biết sẵn một vài cặp bản rõ – bản mã (vd biết "HELP" tương ứng "DPLE"):',
+                subItems: [
+                  '"Tuyến tính" nghĩa là công thức tạo bản mã chỉ dùng phép nhân với hệ số rồi cộng (y hệt hệ phương trình bậc nhất học ở phổ thông).',
+                  'Vì khóa 2×2 chỉ có 4 số bí mật (k₁₁, k₁₂, k₂₁, k₂₂), khi biết HE (7, 4) → DP (3, 15) và LP (11, 15) → LE (11, 4), kẻ địch đặt ẩn và giải hệ: 7·k₁₁ + 4·k₂₁ ≡ 3 (mod 26) và 11·k₁₁ + 15·k₂₁ ≡ 11 (mod 26) → ra ngay k₁₁ = 3, k₂₁ = 2 (tương tự tìm ra k₁₂ = 3, k₂₂ = 5).',
+                  'Nói gọn: chỉ cần lộ đúng m cặp bản rõ–bản mã độc lập là kẻ địch giải hệ phương trình lấy sạch khóa K, không cần dò mò gì cả!',
+                ],
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Lỗi in kết quả giải mã Hill (tr. 81)',
+                slideSays: 'In kết quả giải mã "DP" là (3, 15) = "HE".',
+                standardTruth: '(3, 15) là bản mã "DP", còn phép nhân đúng với K⁻¹ trả về (7, 4) = "HE".',
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b6-classical-ciphers-map',
+            caption: 'Hình 6.3: Quan hệ bao hàm & tiến hóa 5 hệ mã cổ điển trên Z₂₆ (tr. 51–81)',
+          },
+        ],
+        table: {
+          title: 'So sánh nhanh 5 hệ mã cổ điển trên Z_26 (tr. 51–81)',
+          headers: ['Hệ mã', 'Đặc trưng hoạt động', 'Điều kiện khóa', 'Không gian khóa |K|', 'Điểm yếu chí mạng'],
+          rows: [
+            ['Shift (Caesar k=3)', 'Xoay đều cả bảng chữ tiến k bước', 'k ∈ {0..25}', '26', 'Vét cạn cực nhanh (~13 lần thử).'],
+            ['Substitution', 'Tráo tự do từng chữ theo bảng hoán vị', 'Hoán vị 26 chữ', '26! ≈ 4×10²⁶', 'Dễ gãy trước phân tích tần suất.'],
+            ['Affine', 'Nhân a rồi dịch b trên từng chữ', 'gcd(a, 26) = 1', '26 × 12 = 312', 'Khóa nhỏ + dễ bị phân tích tần suất.'],
+            ['Vigenère', 'Dịch vòng luân phiên theo từ khóa dài m', 'Từ khóa dài m', '26ᵐ', 'Lộ độ dài m sẽ quy về m bài toán Shift.'],
+            ['Hill', 'Gom khối m chữ, trộn bằng ma trận m×m', 'gcd(det(K), 26) = 1', 'Tập ma trận khả nghịch', 'Tuyến tính nên dễ bị phá bằng KPA.'],
+          ],
+        },
+        mentalModel: [
+          'Nhớ điều kiện khả nghịch Hill là gcd(det(K), 26) = 1 (không chỉ det(K) ≠ 0).',
+          'Vigenère sợ lộ chu kỳ m; Hill giấu tần suất đơn tốt nhưng sợ KPA vì bản chất tuyến tính.',
+        ],
+      },
+      {
+        id: 'b6-s8',
+        title: '6.8 Mã dòng, One-Time Pad (OTP), Shannon & 2 mức độ an toàn',
+        slidePages: 'tr. 82–93',
+        summary:
+          'Từ mã khối chuyển sang mã dòng (XOR từng bit như băng chuyền), trạng thái lý tưởng One-Time Pad đạt an toàn không điều kiện, 2 kỹ thuật Confusion/Diffusion của Shannon và phân biệt 2 cấp độ an toàn mật mã học.',
+        blocks: [
+          {
+            title: '1. Mã dòng (Stream Cipher) & Phép XOR',
+            badge: 'tr. 82–86',
+            items: [
+              {
+                label: 'Hình dung thực tế: "Băng chuyền" vs "Xe tải chở hàng"',
+                text: 'Phân biệt ngay với mã khối:',
+                subItems: [
+                  'Mã khối (như Hill, DES) giống xe tải chở hàng: phải đợi gom đủ một thùng dữ liệu (vd 64 bit) mới khóa lại gửi đi.',
+                  'Mã dòng giống băng chuyền: dữ liệu chảy tới bit nào (0 hay 1), máy mã hóa ngay bit đó tức thì (nên rất hợp cho gọi thoại, livestream, truyền gói Wi-Fi). Từ mật khẩu gốc K, bộ sinh khóa (F) nhả liên tục từng bit khóa (L) chạy song song dữ liệu — mở rộng bộ 5 thành bộ 7 (P, C, K, L, F, E, D).',
+                ],
+              },
+              {
+                tone: 'sky',
+                label: 'Phép XOR giống hệt công tắc đèn (xem bảng từng cột bit bên dưới)',
+                text: '2 bit giống nhau → 0, khác nhau → 1: bấm 1 lần thì đảo (mã hóa), bấm thêm lần nữa với đúng dòng khóa đó sẽ bật về trạng thái cũ (giải mã). Nhìn cột thứ 2 từ trái sang ở bảng chữ \'A\' bên dưới: 0 XOR 1 ra 1; sang bước giải mã lấy 1 XOR lại đúng bit khóa 1 lại ra 0 — nên mã hóa và giải mã chỉ cần đúng 1 mạch XOR duy nhất.',
+              },
+            ],
+            table: {
+              title: 'Ví dụ xếp từng cột bit phép XOR: Mã hóa chữ \'A\' (65 = 1000001₂) ↔ \'l\' (1101100₂) (tr. 86)',
+              headers: ['Quá trình', 'Bit 1', 'Bit 2', 'Bit 3', 'Bit 4', 'Bit 5', 'Bit 6', 'Bit 7', 'Ký tự'],
+              rows: [
+                ['Mã hóa — Bản rõ', '1', '0', '0', '0', '0', '0', '1', '\'A\''],
+                ['Mã hóa — Dòng khóa', '0', '1', '0', '1', '1', '0', '1', 'zᵢ'],
+                ['Mã hóa — Kết quả (XOR)', '1', '1', '0', '1', '1', '0', '0', '\'l\''],
+                ['Giải mã — Bản mã', '1', '1', '0', '1', '1', '0', '0', '\'l\''],
+                ['Giải mã — Dòng khóa', '0', '1', '0', '1', '1', '0', '1', 'zᵢ'],
+                ['Giải mã — Kết quả (XOR)', '1', '0', '0', '0', '0', '0', '1', '\'A\' (đúng gốc!)'],
+              ],
+            },
+          },
+          {
+            title: '2. One-Time Pad (OTP / Vernam Cipher) & Thực tế thời nay',
+            badge: 'tr. 87–89',
+            items: [
+              {
+                tone: 'emerald',
+                label: '3 điều kiện vàng để đạt "an toàn không điều kiện"',
+                text: 'Là thuật toán duy nhất chứng minh được không thể phá kể cả với năng lực tính toán vô hạn khi đủ 3 điều kiện:',
+                subItems: [
+                  'Khóa dài đúng bằng văn bản cần mã hóa (|P| = |C| = |K|): ở mã thường, khóa ngắn nên phải lặp lại hoặc giãn ra; ở OTP, văn bản dài 4 chữ (hay 10 GB) thì khóa cũng dài đúng 4 chữ (hay 10 GB) ngẫu nhiên hoàn toàn, mỗi ký tự/bit có 1 khóa riêng. Dấu |...| là kích thước tập hợp (số lượng khóa có thể chọn bằng đúng số lượng bản rõ có thể có). Ví dụ bắt được bản mã 4 chữ XQZM, khi vét cạn mọi khóa sẽ ra cả "LOVE", "HATE", "BANK", "KILL"... mọi từ có nghĩa dài 4 chữ đều hợp lý ngang nhau nên không có manh mối phân biệt tin thật!',
+                  'Khóa chỉ dùng đúng 1 lần duy nhất (dùng lại cho 2 bản tin sẽ lộ ngay quan hệ giữa hai bản rõ).',
+                  'Khóa là số ngẫu nhiên thực từ thiết bị TRNG (nguồn vật lý như phân rã hạt nhân, bức xạ nền vũ trụ). Nếu thay bằng bộ giả ngẫu nhiên PRNG, mức bảo mật tụt xuống gần bằng không hoặc cùng lắm ngang RC4 (tr. 89).',
+                ],
+              },
+              {
+                tone: 'amber',
+                label: 'File 10 GB có cần khóa OTP 10 GB không? Sao không ứng dụng rộng rãi?',
+                text: 'Đúng chính xác 100%! Phải có khóa ngẫu nhiên thật nặng đúng 10 GB chuyển giao an toàn từ trước rồi dùng xong hủy bỏ ngay. Vì quá bất tiện nên ngay trên tr. 89 slide kết luận "việc sử dụng OTP trong thực tế là không khả thi". Ngày nay OTP gần như chỉ làm chuẩn mực lý thuyết hoặc dùng ở vài kênh tối mật quân sự/ngoại giao đặc biệt (đường dây nóng Moscow – Washington thời Chiến tranh Lạnh, hoặc thử nghiệm kết hợp phân phối khóa lượng tử QKD cho bản tin cực ngắn).',
+              },
+              {
+                tone: 'rose',
+                label: 'Tránh nhầm với "mã OTP ngân hàng" dùng hằng ngày!',
+                text: 'Hai thứ trùng 3 chữ viết tắt OTP nhưng hoàn toàn khác nhau:',
+                subItems: [
+                  'OTP trong Bài 4 (One-Time Pad — sổ mã dùng một lần): thuật toán mã hóa dữ liệu bằng khóa ngẫu nhiên dài bằng văn bản.',
+                  'OTP ở ngân hàng / SMS / Google Authenticator (One-Time Password — mật khẩu dùng một lần): dãy 6 số tự hết hạn sau 30–60 giây để xác thực đăng nhập (2FA), không dùng để mã hóa file.',
+                ],
+              },
+              {
+                tone: 'sky',
+                label: 'Vậy thời nay mã hóa file 10 GB thế nào cho hợp lý?',
+                text: 'Thực tế chấp nhận hạ một bậc từ an toàn không điều kiện xuống an toàn tính toán (đủ an toàn hàng tỷ năm trước máy tính hiện nay) nhưng đổi lại cực gọn nhẹ:',
+                subItems: [
+                  'Kế thừa ý tưởng XOR của OTP bằng Mã dòng hiện đại (ChaCha20, AES-CTR/GCM): hai bên chỉ cần chia sẻ 1 khóa siêu nhỏ 128 hoặc 256 bit (vài chục ký tự) kèm số Nonce không lặp lại; bộ thuật toán tự "giãn nở" khóa ngắn đó thành dòng bit giả ngẫu nhiên dài đúng 10 GB rồi XOR với file.',
+                  'Mã hóa lai (Hybrid Encryption trong HTTPS, VPN, mã hóa đĩa): dùng mật mã bất đối xứng (RSA / Diffie-Hellman) trao đổi khóa ngắn 128–256 bit qua mạng công cộng, sau đó dùng khóa ngắn chạy AES hoặc ChaCha20 mã hóa trọn 10 GB dữ liệu.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '3. Hai nguyên lý thiết kế của Shannon: Confusion & Diffusion',
+            badge: 'tr. 90–92',
+            items: [
+              {
+                tone: 'rose',
+                label: 'Confusion (slide dịch: "kỹ thuật lộn xộn") — gắn với Thay thế',
+                text: 'Che giấu dấu vết liên hệ giữa bản mã và khóa — giống pha trộn đổi chất để nhìn thành phẩm không đoán được công thức.',
+              },
+              {
+                tone: 'sky',
+                label: 'Diffusion (slide dịch: "kỹ thuật rườm rà") — gắn với Hoán vị / đổi chỗ',
+                text: 'Lan tỏa sự thay đổi của từng ký tự bản rõ ra khắp bản mã — giống nhỏ 1 giọt mực rồi khuấy đều cả chậu nước: chỉ sửa 1 chữ gốc là hàng loạt vị trí trong bản mã biến đổi theo.',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Confusion ("lộn xộn") & Diffusion ("rườm rà") của Shannon (tr. 90–92)',
+                slideSays:
+                  'Dịch Confusion là "kỹ thuật lộn xộn" (gõ nhầm "giữa bản rõ và gốc", gắn với thay thế như Caesar) và Diffusion là "kỹ thuật rườm rà" (gắn với hoán vị / đổi chỗ).',
+                standardTruth:
+                  'Confusion (Xáo trộn) che giấu quan hệ giữa BẢN MÃ và KHÓA (qua thay thế phi tuyến như S-box). Diffusion (Khuếch tán) dàn trải thống kê BẢN RÕ ra khắp bản mã (như nhỏ 1 giọt mực khuấy đều cả chậu nước — qua hoán vị). Đi thi nhớ đúng cặp neo: Confusion = lộn xộn = thay thế; Diffusion = rườm rà = hoán vị.',
+              },
+            ],
+          },
+          {
+            title: '4. Hình dung 2 tiêu chí: An toàn tính toán vs An toàn không điều kiện',
+            badge: 'tr. 93',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Két sắt 1 — Độ an toàn tính toán (Computational Security)',
+                text: '"Phá được về lý thuyết, nhưng tính quá lâu nên không kịp phá": gom hết siêu máy tính trên Trái Đất thử hàng tỷ năm cũng không dò xong lúc bí mật còn giá trị. Vẫn phụ thuộc sức mạnh máy tính (vd DES 56-bit xưa an toàn, nay bị phá trong chớp mắt).',
+              },
+              {
+                tone: 'emerald',
+                label: 'Két sắt 2 — Độ an toàn không điều kiện (Unconditional Security)',
+                text: '"Cho năng lực tính toán vô hạn cũng không phá được": bản mã hoàn toàn không chứa thông tin nào để phân biệt đáp án đúng hay sai (như XQZM giải ra cả "LOVE" lẫn "HATE" hợp lệ ngang nhau). Dù thử xong mọi khóa trong 0,0001 giây vẫn không biết tin thật là gì.',
+              },
+            ],
+            table: {
+              title: 'So sánh Độ an toàn tính toán vs Độ an toàn không điều kiện (tr. 93)',
+              headers: ['Tiêu chí', 'Độ an toàn tính toán (Computational)', 'Độ an toàn không điều kiện (Unconditional)'],
+              rows: [
+                ['Hình ảnh dễ hiểu', 'Két sắt mật khẩu quá dài: phá được về lý thuyết nhưng thử hàng tỷ năm cũng không kịp trước khi tin hết giá trị.', 'Két sắt không chứa manh mối phân biệt thật/giả: dù thử xong mọi khóa trong 0,0001 giây (vd XQZM ra LOVE lẫn HATE) vẫn không biết tin thật.'],
+                ['Phụ thuộc máy tính', 'Có — máy mạnh lên hoặc tìm ra thuật toán phá mới sẽ làm sụp đổ (vd DES 56-bit).', 'Không — an toàn tuyệt đối kể cả với năng lực tính toán vô hạn.'],
+                ['Ví dụ thực tế', 'AES, RSA, RC4 (và DES trước đây).', 'Duy nhất One-Time Pad (OTP) khi đủ cả 3 điều kiện vàng.'],
+              ],
+            },
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b6-stream-otp-shannon',
+            caption: 'Hình 6.4: Luồng XOR của Mã dòng / OTP và 2 nguyên lý Shannon (tr. 82–93)',
+          },
+        ],
+        mentalModel: [
+          'Kiểm tra OTP chuẩn qua 3 chốt: dài bằng bản rõ (|K|=|P|)? Chỉ dùng 1 lần? Dùng TRNG (không phải PRNG)?',
+          'Đừng nhầm One-Time Pad (mã hóa) với One-Time Password (OTP ngân hàng 2FA).',
+          'Confusion = "lộn xộn" = thay thế; Diffusion = "rườm rà" = hoán vị.',
+        ],
+      },
+      {
+        id: 'b6-s9',
+        title: '6.9 Bối cảnh ra đời, thông số & Kiến trúc Feistel của DES',
+        slidePages: 'tr. 95–102, 118',
+        summary:
+          'Đầu thập niên 1970, các mã cổ điển quá yếu còn OTP không khả thi ngoài đời. Ngày 13/5/1973, NBS Mỹ kêu gọi chuẩn mã quốc gia chạy nhanh trên phần cứng; IBM phát triển từ hệ mã Lucifer và công bố DES (Data Encryption Standard) năm 1975 (tr. 95).',
+        blocks: [
+          {
+            title: '1. Bối cảnh ra đời & Hình dung "chiếc máy DES" từ bên ngoài',
+            badge: 'tr. 95–96, 114',
+            items: [
+              {
+                label: 'Vì sao thập niên 1970 phải tạo ra DES?',
+                text: 'Các ngân hàng, hãng hàng không và chính phủ Mỹ bắt đầu truyền dữ liệu tài chính qua mạng nhưng gặp thế kẹt: mã cổ điển (Caesar, Vigenère, Hill) bị máy tính bẻ quá nhanh, còn One-Time Pad bất khả thi ngoài đời (file 10 GB cần khóa 10 GB). Ngày 13/5/1973 chính phủ Mỹ kêu gọi chuẩn mã toàn quốc chạy nhanh trên vi mạch phần cứng → IBM phát triển từ Lucifer và công bố DES năm 1975.',
+              },
+              {
+                tone: 'sky',
+                label: 'Hình dung chiếc máy trộn đóng gói theo thùng',
+                text: 'Cắt dữ liệu thành từng "thùng" 64 bit (8 ký tự), nhả ra thùng bản mã cũng 64 bit. Chìa khóa đút vào dài 64 bit nhưng chỉ dùng 56 bit để mã hóa — 8 bit ở vị trí 8, 16, ..., 64 đóng vai trò "tem kiểm lỗi" (parity, mỗi byte có số lẻ bit 1) phát hiện sai lệch lúc truyền/chép khóa, kiểm xong thì vứt đi.',
+              },
+            ],
+            table: {
+              title: 'Bộ thông số cốt lõi của DES (tr. 96, 114)',
+              headers: ['Thông số', 'Giá trị cần nhớ', 'Ý nghĩa dễ hiểu'],
+              rows: [
+                ['Loại thuật toán', 'Mã hóa khối đối xứng', 'Cắt dữ liệu thành từng khối cố định; mã hóa & giải mã chung 1 khóa.'],
+                ['Kích thước khối vào / ra', '64 bit', 'Nhận khối 64 bit (8 ký tự), nhả ra bản mã đúng 64 bit.'],
+                ['Khóa gốc K', '64 bit (56b thật + 8b lỗi)', '8 bit ở vị trí 8, 16, ..., 64 là bit kiểm tra lẻ (parity) phát hiện lỗi; bỏ đi khi sinh khóa vòng.'],
+                ['Số vòng lặp', '16 vòng', 'Trộn lặp lại 16 lượt theo kiến trúc Feistel.'],
+                ['Khóa con mỗi vòng Kᵢ', '48 bit', 'Sinh ra K₁..K₁₆ từ 56 bit khóa thực dùng.'],
+                ['Môi trường tối ưu', 'Phần cứng', 'Các bảng đảo bit (IP, P, PC-1, PC-2) chạy cực nhanh trên vi mạch.'],
+              ],
+            },
+          },
+          {
+            title: '2. Ba giai đoạn hoạt động của DES (ý tưởng "Xào 2 nửa bộ bài")',
+            badge: 'tr. 97–102, 118',
+            ordered: true,
+            items: [
+              {
+                label: 'Bước 1 — Hoán vị khởi tạo IP & Tách đôi L₀ / R₀ (tr. 99–100)',
+                text: 'Khối 64 bit bản rõ qua bảng đổi chỗ cố định IP (không khóa, giúp nối dây phần cứng 1970s gọn) rồi cắt đôi thành L₀ (32b trái) và R₀ (32b phải). Cách đọc bảng IP qua ví dụ 4 ghế ngồi:',
+                subItems: [
+                  'Ban đầu 4 người (bản rõ) ngồi: Ghế 1 = A, Ghế 2 = B, Ghế 3 = C, Ghế 4 = D. Bảng đổi chỗ IP ghi [3, 1, 4, 2].',
+                  'Ô đầu ghi số 3 nghĩa là "nhấc người ở ghế 3 (C) đưa lên ngồi ghế 1" của chuỗi kết quả sau IP (thành C, A, D, B).',
+                  'Áp vào DES: ô đầu ghi 58 nghĩa là nhấc bit thứ 58 của bản rõ đặt vào vị trí 1 của CHUỖI TRUNG GIAN SAU IP (chưa phải bản mã cuối cùng — còn phải cắt L₀/R₀, chạy 16 vòng trộn rồi qua IP⁻¹ mới ra bản mã!).',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Bước 2 — 16 vòng "Xào chéo" Feistel (tr. 97–98, 101, 118)',
+                text: 'Lᵢ = Rᵢ₋₁ và Rᵢ = Lᵢ₋₁ ⊕ f(Rᵢ₋₁, Kᵢ). Xem ví dụ thu nhỏ 4-bit (Trái = 1010, Phải = 0110) để hiểu vì sao giải mã không cần làm máy mới:',
+                subItems: [
+                  'Chiều mã hóa: Trái mới giữ nguyên Phải cũ (0110). Phải mới đưa Phải cũ (0110) + khóa vòng vào "máy xay f" (giả sử ra 1100), rồi lấy Trái cũ XOR 1100 → 1010 ⊕ 1100 = 0110.',
+                  'Chiều gỡ ngược (giải mã): muốn tìm lại Trái cũ (1010), ta đã có sẵn Phải cũ (0110, đang nằm ở Trái mới!). Chạy lại 0110 qua đúng máy xay f (lại ra 1100), đem XOR ngược với Phải mới (0110 ⊕ 1100) → bật nguyên vẹn về 1010!',
+                  'Ý nghĩa thực tế: dù hàm f phức tạp và không đảo ngược được, khi giải mã kỹ sư KHÔNG phải chế tạo bộ mạch ngược — chỉ cần nạp 16 khóa vòng theo thứ tự ngược từ K₁₆ về K₁ vào đúng y hệt bộ máy mã hóa!',
+                ],
+              },
+              {
+                tone: 'amber',
+                label: 'Bước 3 — Đổi chỗ cuối R₁₆ L₁₆ & Hoán vị ngược IP⁻¹ (tr. 102)',
+                text: 'Hết vòng 16, đổi chỗ nửa Phải lên trước nửa Trái (ghép R₁₆ L₁₆ để khớp đối xứng khi giải mã) rồi qua IP⁻¹ (hủy bước sắp dây IP đầu) xuất ra bản mã 64 bit.',
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Chiều đọc bảng IP (tr. 100)',
+                slideSays: '"Chuyển bit 1 thành bit 58, bit 2 thành bit 50, bit 3 thành bit 42..."',
+                standardTruth:
+                  'Thực tế bảng IP nhấc bit ở vị trí 58 của bản rõ đưa lên vị trí 1 của chuỗi trung gian sau IP (bit 1 bị đẩy xuống vị trí 40). IP và IP⁻¹ không dùng khóa nên không làm tăng độ mật.',
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b6-des-feistel-overview',
+            caption: 'Hình 6.5: Kiến trúc 3 giai đoạn & 16 vòng xào chéo Feistel của DES (tr. 96–102, 118)',
+          },
+        ],
+        mentalModel: [
+          'Nhớ bộ số vàng DES: Khối 64b • Khóa 64b (56b thật + 8b parity) • 16 vòng • Khóa vòng 48b.',
+          'Giải mã DES = đúng y hệt mạch mã hóa, chỉ đảo thứ tự nạp khóa K₁₆ → K₁ (không đảo ngược hàm f).',
+        ],
+      },
+      {
+        id: 'b6-s10',
+        title: '6.10 "Máy xay f" (E, 8 hộp S-box, P) & Lịch sinh 16 khóa vòng',
+        slidePages: 'tr. 103–117',
+        summary:
+          'Khác mã Hill tuyến tính dễ bị giải hệ phương trình, hàm f(Rᵢ₋₁, Kᵢ) của DES (32b + 48b → 32b) phối hợp chặt cả thay thế phi tuyến (Confusion) lẫn hoán vị đổi chỗ (Diffusion) qua 4 công đoạn, đi kèm bộ xoay sinh 16 khóa con.',
+        blocks: [
+          {
+            title: '1. Bốn công đoạn trong hàm f(Rᵢ₋₁, Kᵢ)',
+            badge: 'tr. 103–113',
+            ordered: true,
+            items: [
+              { label: 'Mở rộng E (32 → 48 bit)', text: 'Nhân đôi 16 bit ở biên để kéo giãn nửa Phải 32b thành 48b vừa khớp khóa Kᵢ, đồng thời giúp 1 bit tác động sang 2 hộp S-box.' },
+              { label: 'XOR Kᵢ & chia 8 mẩu 6 bit', text: 'Tính E(Rᵢ₋₁) ⊕ Kᵢ ra 48 bit rồi chặt đều thành 8 mẩu B₁..B₈ (mỗi mẩu 6 bit).' },
+              {
+                tone: 'rose',
+                label: '8 hộp S-box (48 → 32 bit) — Linh hồn của DES',
+                text: 'Là bộ phận phi tuyến DUY NHẤT của DES (tạo Confusion, chặn đứng kiểu phá tuyến tính như Hill). Mỗi hộp là bảng 4 hàng (0..3) × 16 cột (0..15) nén 6 bit → 4 bit. Quy tắc tra bảng: 2 bit ngoài cùng (b₁b₆) = số HÀNG; 4 bit kẹp giữa (b₂b₃b₄b₅) = số CỘT.',
+              },
+              { label: 'Hoán vị P (32 → 32 bit)', text: 'Đảo lộn vị trí 32 bit sau 8 hộp S-box để khuếch tán (Diffusion) sang các hộp khác ở vòng kế tiếp.' },
+            ],
+            example: {
+              title: 'Ví dụ tra bảng S₁ với mẩu 6 bit B₁ = 011000 (tr. 112)',
+              content:
+                '2 bit ngoài cùng b₁b₆ = 00₂ = Hàng 0; 4 bit kẹp giữa b₂b₃b₄b₅ = 1100₂ = Cột 12. Tra ô (Hàng 0, Cột 12) trong bảng S₁ gặp số 5 → đổi sang 4 bit nhị phân là 0101.',
+            },
+          },
+          {
+            title: '2. Bộ xoay sinh 16 khóa vòng (giống ổ khóa vali số)',
+            badge: 'tr. 114–118',
+            ordered: true,
+            items: [
+              { text: 'PC-1: nhận khóa gốc K (64 bit), vứt bỏ 8 bit kiểm tra lẻ (vị trí 8, 16, ..., 64), giữ 56 bit thực dùng tách đôi thành C₀ (28b) và D₀ (28b).' },
+              { text: 'Dịch vòng trái (LSᵢ) cả hai băng mỗi vòng để tạo tổ hợp bit mới (Cᵢ, Dᵢ).' },
+              { text: 'PC-2: rút chọn 48 bit làm khóa vòng Kᵢ. Giải mã dùng ngược K₁₇₋ᵢ (K₁₆ → K₁, tr. 118).' },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b6-des-f-and-keyschedule',
+            caption: 'Hình 6.6: Chi tiết 4 bước hàm f (kèm ví dụ S₁) và lịch sinh 16 khóa vòng DES (tr. 103–117)',
+          },
+        ],
+        mentalModel: [
+          'Tra S-box nhớ 1 câu: 2 bit ngoài = Hàng (0..3); 4 bit giữa = Cột (0..15).',
+          '8 hộp S-box = thành phần phi tuyến duy nhất (Confusion); bảng P = khuếch tán (Diffusion).',
+        ],
+      },
+      {
+        id: 'b6-s11',
+        title: '6.11 3 đặc điểm nội tại của DES & Bản vá Triple-DES',
+        slidePages: 'tr. 119–121',
+        summary:
+          'Khi kiểm chứng thực tế, DES lộ 3 đặc điểm nội tại (Tính chất bù, 4 khóa yếu, 6 cặp khóa nửa yếu). Sang thập niên 1990, Triple-DES (3DES) ra đời chạy 3 trạm E–D–E trên chip DES sẵn có để tăng độ an toàn mà vẫn tương thích ngược thiết bị cũ.',
+        blocks: [
+          {
+            title: '1. Tính chất bù (Complementation) & 3 cách hacker thực hiện CPA',
+            badge: 'tr. 119',
+            items: [
+              {
+                label: 'Phần bù & quy luật lật bit của DES',
+                text: 'Phần bù (đảo bit) là đổi sạch 0 → 1 và 1 → 0 (vd 1010 thành 0101). Với DES, nếu khóa K mã hóa P ra C thì khi lật ngược sạch bit cả P lẫn K, máy DES chắc chắn nhả ra đúng bản mã bị lật ngược: E_K(P) = C ⇔ E_K̄(P̄) = C̄.',
+              },
+              {
+                tone: 'rose',
+                label: 'Ví dụ thu nhỏ khóa 2 bit (00, 01, 10, 11 — cặp đảo bit: 00↔11, 01↔10)',
+                text: 'Cách hacker giảm công sức vét cạn xuống một nửa (bớt 1 bit: 2⁵⁶ → 2⁵⁵):',
+                subItems: [
+                  'Vì có quyền chọn bản rõ (CPA), hacker lừa hệ thống nạn nhân mã hóa 2 bản tin ngược bit nhau: P₁ = 1010 (thu C₁) và P₂ = 0101 (thu C₂).',
+                  'Về nhà, hacker chỉ cần thử khóa 00 trên P₁: nếu khớp C₁ → trúng khóa 00; nếu không khớp, lật ngược kết quả đem so luôn với C₂ — khớp chứng tỏ khóa thật là khóa ngược 11 mà KHÔNG cần chạy thử khóa 11!',
+                  'Thay vì chạy đủ 4 khóa, hacker chỉ chạy 2 lần (00 và 01) là quét xong cả 4 khóa.',
+                ],
+              },
+              {
+                tone: 'amber',
+                label: 'Bằng cách nào hacker thực hiện CPA ngoài đời? (3 cách đời thường)',
+                text: 'Xảy ra ở bất kỳ hệ thống nào nhận dữ liệu người ngoài, tự động mã hóa bằng khóa bí mật K rồi lộ bản mã ra (không cần động vào K):',
+                subItems: [
+                  '1. Gửi 2 email/tin nhắn vào hệ thống chuyển tiếp tự động: cổng công ty nhận email ngoài, mã hóa bằng K rồi chuyển sang chi nhánh khác. Hacker nghe lén đường mạng giữa hai chi nhánh, gửi 2 email chứa P₁ và P̄₁ rồi chặn bắt C₁ và C₂.',
+                  '2. Gõ dữ liệu tự chọn vào ô nhập liệu (Web, Cookie, Ghi chú giao dịch): máy chủ lấy nội dung người dùng nhập (tên đăng nhập, ghi chú chuyển khoản, tham số API...), mã hóa bằng K rồi trả ngược về trình duyệt dưới dạng cookie/token hoặc đẩy qua mạng. Hacker tự gửi P₁ và P̄₁ rồi đọc luôn C₁ và C₂.',
+                  '3. Cầm thiết bị phần cứng (Thẻ chip, USB Token, Bộ đàm quân sự): khóa K đúc cứng trong chip chống đọc. Nếu nhặt được hoặc mượn tạm vài phút, hacker nạp thẳng P₁ cho chip chạy ra C₁, nạp tiếp P̄₁ ra C₂ — rồi mang về máy tính dò khóa với công sức giảm một nửa.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '2. 4 khóa yếu (Weak Keys) — "Bấm Mã hóa 2 lần lại tự thành Giải mã!"',
+            badge: 'tr. 120',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Cơ chế & ví dụ "CHUYEN 100TR"',
+                text: 'Xem từng bước để hiểu tại sao E_K = D_K:',
+                subItems: [
+                  'Bình thường: lấy khóa K mã hóa "CHUYEN 100TR" ra chuỗi rối X; nếu lỡ tay bấm Mã hóa lần thứ hai bằng chính K lên X thì phải ra chuỗi rối mới Y.',
+                  'Với 4 chìa khóa đặc biệt (vd sau khi bỏ 8 bit kiểm lỗi thì toàn bộ 56 bit đều là 0 hoặc đều là 1): xoay dịch trái bao nhiêu vòng vẫn ra y nguyên ⇒ cả 16 khóa vòng giống hệt nhau (K₁ = K₂ = ... = K₁₆).',
+                  'Vì vậy chiều xuôi (K₁ → K₁₆, Mã hóa) trùng hệt chiều ngược (K₁₆ → K₁, Giải mã): bấm Mã hóa lần 2 lên X bằng chính khóa đó lại tự mở ngược về "CHUYEN 100TR"!',
+                ],
+              },
+            ],
+          },
+          {
+            title: '3. 6 cặp khóa nửa yếu (Semi-Weak Keys) — "Khóa A mã hóa, khóa B bấm Mã hóa lại mở ra!"',
+            badge: 'tr. 120',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Cơ chế & cách xử lý ngoài đời',
+                text: 'Khác khóa yếu là đi thành cặp 2 khóa (K₁, K₂):',
+                subItems: [
+                  'DES có đúng 6 cặp như vậy (= 12 khóa riêng lẻ). 16 khóa vòng sinh ra từ K₁ đảo ngược thứ tự y hệt 16 khóa vòng sinh ra từ K₂ (vòng 1 của K₁ trùng vòng 16 của K₂, vòng 2 trùng vòng 15...).',
+                  'Hậu quả: lấy K₁ Mã hóa "CHUYEN 100TR" ra X, sau đó lấy K₂ bấm Mã hóa lên X lại tự động Giải mã trả về "CHUYEN 100TR" (E_K₁ = D_K₂).',
+                  'Xử lý thực tế: trên tổng số 2⁵⁶ (hơn 72 triệu tỷ) khóa, chỉ có 4 + 12 = 16 khóa bị hai tật này → phần mềm chỉ cần cho 16 khóa đó vào danh sách đen để né ra khi chọn khóa.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '4. Bản vá Triple-DES — "Vì sao chạy Mã – Giải – Mã chứ không Mã – Mã – Mã?"',
+            badge: 'tr. 121',
+            items: [
+              {
+                label: 'Bối cảnh đời thật (thập niên 1990)',
+                text: 'Máy tính mạnh lên khiến khóa 56 bit của DES dễ bị vét cạn, nhưng các ngân hàng toàn thế giới đã gắn sẵn chip phần cứng DES trong hàng trăm nghìn cây ATM và máy chủ — đập bỏ thay mới quá tốn kém.',
+              },
+              {
+                tone: 'emerald',
+                label: 'Cách hoạt động 3 trạm với 2 khóa K₁, K₂ (ví dụ gửi mã "PIN 8899")',
+                text: 'Tận dụng chính chip DES chạy nối tiếp 3 bước:',
+                subItems: [
+                  'Trạm 1 — Mã hóa bằng K₁: "PIN 8899" biến thành chuỗi rối X₁.',
+                  'Trạm 2 — Giải mã bằng K₂: vì K₂ KHÁC K₁ (sai chìa khóa!), việc bấm "Giải mã" không mở được X₁ mà làm dữ liệu rối tung thêm lớp nữa thành X₂.',
+                  'Trạm 3 — Mã hóa lần nữa bằng K₁: trộn thêm lượt 3 ra bản mã cuối cùng C. (Đầu nhận đi ngược: Giải K₁ → Mã K₂ → Giải K₁ → ra đúng "PIN 8899".)',
+                ],
+              },
+              {
+                tone: 'sky',
+                label: 'Lý do bước giữa là "Giải mã" (E–D–E): tương thích ngược máy ATM cũ!',
+                text: 'Khi máy chủ mới chạy Triple-DES cần giao tiếp với 1 cây ATM đời cũ chỉ biết 1 khóa DES đơn K, kỹ sư chỉ nhập cùng khóa K vào cả hai ô K₁ = K và K₂ = K:',
+                subItems: [
+                  'Trạm 1: Mã hóa "PIN 8899" bằng K → ra X₁.',
+                  'Trạm 2: Giải mã X₁ bằng đúng K → hủy sạch Trạm 1, quay về đúng "PIN 8899".',
+                  'Trạm 3: Mã hóa "PIN 8899" bằng K → xuất ra đúng bản mã DES đơn mà cây ATM cũ hiểu được! (Nếu thiết kế E–E–E thì đặt K₁ = K₂ thành mã 3 lần, không tương thích ngược được.)',
+                ],
+              },
+            ],
+            twoLayerNotes: [
+              {
+                title: 'Số khóa & độ dài khóa Triple-DES (tr. 31 vs tr. 121)',
+                slideSays: 'Chương 1 (tr. 31) ghi Triple DES có khóa 168 bit; cuối Chương 3 (tr. 121) mô tả Triple-DES dùng 2 khóa 56 bit (112 bit).',
+                standardTruth:
+                  'Cả hai đều là biến thể thật của 3DES: 2-key 3DES (K₁, K₂, K₁ → 112 bit) và 3-key 3DES (K₁, K₂, K₃ → 168 bit danh nghĩa, an toàn hiệu dụng ~112 bit do meet-in-the-middle). Hiện nay cả DES và 3DES đều đã nhường chỗ cho AES.',
+              },
+            ],
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b6-des-3des-properties',
+            caption: 'Hình 6.7: Luồng 3 trạm Triple-DES (E–D–E) & 3 đặc điểm nội tại của DES (tr. 119–121)',
+          },
+        ],
+        table: {
+          title: 'Tóm tắt 3 đặc điểm nội tại của DES & Bản vá Triple-DES (tr. 119–121)',
+          headers: ['Đặc điểm', 'Bản chất & Công thức', 'Hệ quả thực tế'],
+          rows: [
+            ['Tính chất bù (tr. 119)', 'E_K(P) = C ⇔ E_K̄(P̄) = C̄', 'Giảm 2 lần công sức vét cạn (giảm 1 bit: 2⁵⁶ → 2⁵⁵) khi có CPA.'],
+            ['4 khóa yếu (tr. 120)', 'E_K(E_K(P)) = P  (E_K = D_K)', '16 khóa vòng giống hệt nhau; dễ kiểm tra loại bỏ khi sinh khóa.'],
+            ['6 cặp khóa nửa yếu (tr. 120)', 'E_K₁(E_K₂(P)) = P  (E_K₁ = D_K₂)', 'Gồm 12 khóa riêng lẻ; cho cùng 4 khóa yếu vào danh sách đen (16 khóa).'],
+            ['Triple-DES / 3DES (tr. 121)', 'Mã(K₁) → Giải(K₂) → Mã(K₁) (E–D–E)', 'Tăng độ mạnh khóa mà vẫn tương thích ngược DES đơn khi K₁ = K₂.'],
+          ],
+        },
+        mentalModel: [
+          'Nhớ số lượng: 4 khóa yếu (E_K = D_K) và 6 cặp khóa nửa yếu (12 khóa, E_K₁ = D_K₂).',
+          '3DES = E–D–E để tương thích ngược DES đơn khi đặt K₁ = K₂.',
+        ],
+      },
+    ],
+    examTraps: [
+      {
+        trap: 'Đảo vai trò khóa Public/Private giữa mã hóa bảo mật và ký số',
+        howToThink: 'tr. 33 ghi "private chỉ biết bởi người gửi" chỉ đúng khi ký số; khi mã hóa bảo mật phải dùng Public Key người nhận để mã và Private Key người nhận để giải.',
+        slidePage: 'tr. 28, 33, 35',
+      },
+      {
+        trap: 'Hiểu sai Nguyên lý Kerckhoffs ("luật Kirchoff") là phải giữ bí mật thuật toán',
+        howToThink: 'An toàn mật mã hiện đại công khai hoàn toàn thuật toán — chỉ giữ bí mật KHÓA.',
+        slidePage: 'tr. 40–41',
+      },
+      {
+        trap: 'Đánh đồng hàm băm (MD5/SHA) là thuật toán mã hóa 2 chiều',
+        howToThink: 'Hàm băm không có khóa và là hàm một chiều, không thể giải ngược từ h về m.',
+        slidePage: 'tr. 29, 34',
+      },
+      {
+        trap: 'Nhầm lẫn giữa "Quyền truy nhập" và "Đăng ký tên/mật khẩu"',
+        howToThink: 'Quyền truy nhập là lớp bảo vệ TRONG CÙNG ở mức tài nguyên/thông tin; Tên/mật khẩu là mức hệ thống.',
+        slidePage: 'tr. 15',
+      },
+      {
+        trap: 'Nghĩ tấn công Chỉ biết bản mã (COA) dễ phá nhất',
+        howToThink: 'COA cho kẻ địch ít dữ kiện nhất nên khó phá nhất; CPA (chọn bản rõ) chủ động và nguy hiểm nhất trong 3 loại trên slide.',
+        slidePage: 'tr. 42',
+      },
+      {
+        trap: 'Quên điều kiện gcd(a, 26) = 1 trong hệ mã Affine',
+        howToThink: 'Trên Z_26 chỉ có 12 giá trị a hợp lệ nên không gian khóa Affine là 26 × 12 = 312 (không phải 676 hay 650).',
+        slidePage: 'tr. 65–70',
+      },
+      {
+        trap: 'Thấy 26! khóa tưởng mã thay thế đơn bảng Substitution an toàn tuyệt đối',
+        howToThink: '26! chỉ chống được vét cạn; vẫn gãy nhanh trước phân tích tần suất ngôn ngữ (E, T, TH, THE).',
+        slidePage: 'tr. 58–63',
+      },
+      {
+        trap: 'Quên cộng bù số âm modulo & nhầm điều kiện khả nghịch Hill',
+        howToThink: '-42 mod 9 = 3 (không dừng ở -6); Hill bắt buộc gcd(det(K), 26) = 1 (không chỉ det(K) ≠ 0) và rất dễ bị phá bằng KPA do tuyến tính.',
+        slidePage: 'tr. 46, 77–80',
+      },
+      {
+        trap: 'Đánh đồng OTP dùng PRNG là an toàn không điều kiện hoặc nhầm với OTP ngân hàng',
+        howToThink: 'Thay TRNG bằng PRNG làm OTP rớt xuống gần 0 / ngang RC4; One-Time Pad (mã hóa) khác hẳn One-Time Password (2FA).',
+        slidePage: 'tr. 87–89',
+      },
+      {
+        trap: 'Đảo cặp thuật ngữ dịch Shannon ("lộn xộn" vs "rườm rà")',
+        howToThink: 'Confusion = "lộn xộn" = thay thế (S-box); Diffusion = "rườm rà" = hoán vị / đổi chỗ (IP, P).',
+        slidePage: 'tr. 90–92',
+      },
+      {
+        trap: 'Nhầm độ dài khóa gốc 64 bit của DES với không gian khóa thực dùng 56 bit',
+        howToThink: '8 bit ở vị trí 8, 16, ..., 64 là bit kiểm tra lẻ (parity) bị bỏ đi khi sinh khóa vòng ⇒ khóa hiệu dụng = 56 bit (2⁵⁶).',
+        slidePage: 'tr. 96, 114',
+      },
+      {
+        trap: 'Lộn hàng và cột khi tra bảng S-box của DES',
+        howToThink: 'Với 6 bit b₁b₂b₃b₄b₅b₆: 2 bit ngoài cùng (b₁b₆) = HÀNG (0..3); 4 bit kẹp giữa (b₂b₃b₄b₅) = CỘT (0..15).',
+        slidePage: 'tr. 107, 112',
+      },
+      {
+        trap: 'Tưởng giải mã DES cần đảo ngược S-box/hàm f & quên tráo R₁₆L₁₆',
+        howToThink: 'Nhờ Feistel + XOR, giải mã chạy y hệt bộ máy mã hóa nhưng nạp khóa ngược K₁₆→K₁; cuối vòng 16 phải đổi chỗ R₁₆L₁₆ trước IP⁻¹.',
+        slidePage: 'tr. 102, 118',
+      },
+      {
+        trap: 'Đảo số khóa yếu / nửa yếu & nhầm Triple-DES là E–E–E',
+        howToThink: 'DES có 4 khóa yếu (E_K = D_K) và 6 cặp nửa yếu (12 khóa); 3DES chạy E–D–E để tương thích ngược DES đơn khi K₁ = K₂.',
+        slidePage: 'tr. 31, 120–121',
+      },
+    ],
   },
   {
     id: 'slide-7',

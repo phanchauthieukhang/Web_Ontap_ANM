@@ -29,5 +29,5 @@
 | 3 | Chương 2.3: Phần mềm mã độc | `chuong_2_-_3._phan_mem_ma_doc.pdf` | ✅ Đã chốt & lên Web | 24 |
 | 4 | Bài 3: Social Engineering | `bai_3._social_engineering.pdf` | ✅ Đã chốt & lên Web | 24 |
 | 5 | Chương 3 Extra: MMT & Bảo mật mạng | `chuong_3_-_extra_-_mmt_bao_mat_mang.pdf` | ✅ Đã chốt & lên Web | 24 |
-| 6 | Bài 4: Các hệ mật mã | `bai_4_cac_he_mat_ma.pdf` | ⏳ Chưa bắt đầu | — |
+| 6 | Bài 4: Các hệ mật mã | `bai_4_cac_he_mat_ma.pdf` | ✅ Đã chốt & lên Web | 24 |
 | 7 | Bài 5: Quản lý và chính sách | `bai_5_quan_ly_va_chinh_sach.pdf` | ⏳ Chưa bắt đầu | — |

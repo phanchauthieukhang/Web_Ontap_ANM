@@ -27,6 +27,10 @@ export interface SlideSubBlock {
   intro?: string;
   ordered?: boolean;
   items?: SlideSubBlockItem[];
+  twoLayerNotes?: SlideTwoLayerNote[];
+  table?: SlideTheoryTable;
+  tables?: SlideTheoryTable[];
+  example?: SlideTheoryExample;
 }
 
 export interface SlideTwoLayerNote {
