@@ -1,0 +1,2091 @@
+[
+  {
+    "id": 5001,
+    "originalQuestion": "Trong mô hình Alice–Bob–Trudy, hành vi nào là tấn công thụ động đe dọa tính bảo mật?",
+    "displayQuestion": "Trong mô hình Alice–Bob–Trudy, hành vi nào là tấn công thụ động đe dọa tính bảo mật?",
+    "originalAnswer": "Nghe lén các gói tin truyền qua đường mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-network-fundamentals",
+    "conceptName": "Nền tảng bảo mật mạng & Alice–Bob–Trudy",
+    "tier": 1,
+    "sectionId": "b5-s1",
+    "sequenceOrder": 1,
+    "options": [
+      {
+        "id": "A",
+        "text": "Nghe lén các gói tin truyền qua đường mạng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chèn thêm thông điệp mới vào luồng kết nối",
+        "isCorrect": false,
+        "distractorRationale": "Chèn thông điệp là tấn công chủ động, trực tiếp làm mất tính toàn vẹn dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Giả mạo địa chỉ nguồn trong phần đầu gói IP",
+        "isCorrect": false,
+        "distractorRationale": "Giả danh địa chỉ IP nguồn là tấn công chủ động nhắm vào thuộc tính chứng thực."
+      },
+      {
+        "id": "D",
+        "text": "Cướp quyền điều khiển phiên truyền đang mở",
+        "isCorrect": false,
+        "distractorRationale": "Cướp phiên là tấn công chủ động thay thế người gửi/nhận, đe dọa chứng thực và toàn vẹn."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 4 và tr. 7, nghe lén (eavesdropping) là hành vi chặn đọc thụ động không làm thay đổi luồng truyền, trực tiếp đe dọa sự bảo mật (chỉ người gửi/nhận mới hiểu nội dung). Bốn hành vi còn lại gồm chèn thông điệp, giả danh, cướp phiên và từ chối dịch vụ đều là tấn công chủ động.",
+      "keyTakeaway": "Nghe lén = thụ động (mất Bảo mật) | Chèn, Giả danh, Cướp phiên, DoS = chủ động."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 4, 7"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5002,
+    "originalQuestion": "Khi Alice muốn gửi thông điệp bí mật m tới Bob bằng mật mã khóa công cộng, cặp khóa nào được sử dụng đúng thứ tự ở phía gửi và phía nhận?",
+    "displayQuestion": "Khi Alice muốn gửi thông điệp bí mật m tới Bob bằng mật mã khóa công cộng, cặp khóa nào được sử dụng đúng thứ tự ở phía gửi và phía nhận?",
+    "originalAnswer": "Alice mã hóa bằng K_B+, Bob giải mã bằng K_B-",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-crypto-principles",
+    "conceptName": "Nguyên lý mã hóa đối xứng & công cộng",
+    "tier": 2,
+    "sectionId": "b5-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alice mã hóa bằng K_B-, Bob giải mã bằng K_B+",
+        "isCorrect": false,
+        "distractorRationale": "Alice không thể nắm giữ khóa riêng K_B- của Bob, và cách này không giữ bí mật vì ai cũng có K_B+."
+      },
+      {
+        "id": "B",
+        "text": "Alice mã hóa bằng K_B+, Bob giải mã bằng K_B-",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Alice mã hóa bằng K_A-, Bob giải mã bằng K_A+",
+        "isCorrect": false,
+        "distractorRationale": "Cơ chế dùng K_A- rồi mở bằng K_A+ dùng cho chữ ký số hoặc chứng thực Alice, không đảm bảo tính bí mật."
+      },
+      {
+        "id": "D",
+        "text": "Alice mã hóa bằng K_A+, Bob giải mã bằng K_A-",
+        "isCorrect": false,
+        "distractorRationale": "Bob không có khóa riêng K_A- của Alice nên không thể giải mã được thông điệp."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 14–15, trong mã hóa khóa công cộng, người gửi dùng khóa công cộng của người nhận (K_B+) để mã hóa thông điệp m. Vì chỉ duy nhất Bob giữ khóa riêng K_B-, Bob giải mã theo công thức m = K_B-(K_B+(m)) mà hai bên không cần chia sẻ trước khóa bí mật.",
+      "keyTakeaway": "Giữ bí mật gửi cho Bob = mã hóa bằng K_B+ (công cộng người nhận), giải mã bằng K_B-."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 14-15"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5003,
+    "originalQuestion": "Cặp thông số độ dài khối dữ liệu và độ dài khóa đối xứng của hai chuẩn DES và AES được trình bày trong giáo trình là gì?",
+    "displayQuestion": "Cặp thông số độ dài khối dữ liệu và độ dài khóa đối xứng của hai chuẩn DES và AES được trình bày trong giáo trình là gì?",
+    "originalAnswer": "DES khối 64-bit, khóa 56-bit; AES khối 128-bit, khóa 128/192/256-bit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-crypto-principles",
+    "conceptName": "Nguyên lý mã hóa đối xứng & công cộng",
+    "tier": 3,
+    "sectionId": "b5-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "DES khối 56-bit, khóa 64-bit; AES khối 192-bit, khóa 128/192/256-bit",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo giữa kích thước khối (64-bit) và độ dài khóa (56-bit) của DES, đồng thời sai khối chuẩn của AES."
+      },
+      {
+        "id": "B",
+        "text": "DES khối 64-bit, khóa 64-bit; AES khối 256-bit, khóa 128/192/256-bit",
+        "isCorrect": false,
+        "distractorRationale": "Khóa DES chỉ 56-bit hữu hiệu (8 bit chẵn lẻ không tính), và AES có kích thước khối cố định 128-bit."
+      },
+      {
+        "id": "C",
+        "text": "DES khối 64-bit, khóa 56-bit; AES khối 128-bit, khóa 128/192/256-bit",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "DES khối 128-bit, khóa 56-bit; AES khối 128-bit, khóa 56/128/256-bit",
+        "isCorrect": false,
+        "distractorRationale": "DES xử lý khối 64-bit chứ không phải 128-bit, và AES không sử dụng khóa ngắn 56-bit."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 12–13, DES (NIST 1993) xử lý khối đầu vào 64-bit với khóa đối xứng 56-bit (có thể tăng bảo mật bằng 3-DES hoặc liên kết khối mã). AES (NIST tháng 11/2001) thay thế DES, xử lý khối cố định 128-bit với 3 mức khóa 128, 192 hoặc 256-bit.",
+      "keyTakeaway": "DES: khối 64-bit, khóa 56-bit | AES: khối 128-bit, khóa 128/192/256-bit."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 12-13"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 12 ghi mốc DES là [NIST 1993] và liệt kê cách gia cố là 3-DES cùng liên kết khối mã (CBC). Thực tế DES được NIST ban hành gốc năm 1977 (FIPS 46), còn 1993 là lần tái xác nhận FIPS 46-2; CBC giúp chống lộ mẫu khối lặp kiểu ECB chứ không làm tăng độ dài khóa 56-bit; hiện nay 3-DES cũng đã bị ngừng khuyến nghị để chuyển hẳn sang AES.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 5004,
+    "originalQuestion": "Trong giao thức chứng thực ap3.1, mặc dù Alice đã mã hóa mật khẩu trước khi gửi cho Bob, vì sao Trudy vẫn đăng nhập giả mạo thành công?",
+    "displayQuestion": "Trong giao thức chứng thực ap3.1, mặc dù Alice đã mã hóa mật khẩu trước khi gửi cho Bob, vì sao Trudy vẫn đăng nhập giả mạo thành công?",
+    "originalAnswer": "Trudy ghi nhớ bản mã cố định rồi phát lại y nguyên cho Bob",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-auth-protocols",
+    "conceptName": "Giao thức chứng thực ap1.0–ap5.0 & MITM",
+    "tier": 3,
+    "sectionId": "b5-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trudy giải mã mật khẩu bằng phương pháp phân tích tần suất chữ cái",
+        "isCorrect": false,
+        "distractorRationale": "Phân tích tần suất chỉ áp dụng với mật mã thay thế ký tự đơn cổ điển, không phải lý do ap3.1 thất bại."
+      },
+      {
+        "id": "B",
+        "text": "Trudy đánh tráo khóa công cộng K_A+ của Alice thành khóa K_T+",
+        "isCorrect": false,
+        "distractorRationale": "Đánh tráo khóa công cộng là lỗ hổng Man-in-the-Middle của ap5.0, không phải ap3.1."
+      },
+      {
+        "id": "C",
+        "text": "Trudy khai thác việc Bob không hề kiểm tra mật khẩu người gửi",
+        "isCorrect": false,
+        "distractorRationale": "Việc Bob không kiểm chứng thông tin nào là đặc điểm của ap1.0, còn ap3.1 có đối chiếu mật khẩu đã mã hóa."
+      },
+      {
+        "id": "D",
+        "text": "Trudy ghi nhớ bản mã cố định rồi phát lại y nguyên cho Bob",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 23–24, Trudy không cần giải mã mật khẩu bên trong gói tin của Alice. Do chuỗi mật khẩu đã mã hóa là giá trị tĩnh không đổi qua các phiên, Trudy chỉ cần ghi nhớ và phát lại nguyên vẹn bản sao đó (Replay Attack) là Bob vẫn chấp nhận.",
+      "keyTakeaway": "Mã hóa chuỗi tĩnh KHÔNG chống được tấn công phát lại (Replay Attack)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 23-24"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5005,
+    "originalQuestion": "Trong giao thức ap4.0, việc Bob tự sinh số ngẫu nhiên dùng một lần R (nonce) gửi cho Alice nhằm giải quyết trực tiếp vấn đề nào?",
+    "displayQuestion": "Trong giao thức ap4.0, việc Bob tự sinh số ngẫu nhiên dùng một lần R (nonce) gửi cho Alice nhằm giải quyết trực tiếp vấn đề nào?",
+    "originalAnswer": "Chống tấn công phát lại và xác nhận Alice đang trực tuyến",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-auth-protocols",
+    "conceptName": "Giao thức chứng thực ap1.0–ap5.0 & MITM",
+    "tier": 2,
+    "sectionId": "b5-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chống tấn công phát lại và xác nhận Alice đang trực tuyến",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Loại bỏ yêu cầu chia sẻ trước khóa đối xứng bí mật K_A-B",
+        "isCorrect": false,
+        "distractorRationale": "ap4.0 vẫn bắt buộc Alice và Bob phải chia sẻ trước khóa đối xứng K_A-B; đây chính là nhược điểm của ap4.0."
+      },
+      {
+        "id": "C",
+        "text": "Ngăn chặn hoàn toàn kẻ tấn công ẩn đánh tráo khóa công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Nonce R không chống được MITM; muốn xác thực chủ sở hữu khóa công cộng phải cần tới CA."
+      },
+      {
+        "id": "D",
+        "text": "Ngăn chặn kẻ xấu giả mạo địa chỉ IP bằng cách mã hóa header",
+        "isCorrect": false,
+        "distractorRationale": "ap4.0 không mã hóa header gói tin IP; việc mã hóa tầng mạng là chức năng của giao thức IPsec ESP."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 25, Bob tự sinh số R chỉ dùng một lần trong phiên hoạt động (lưu tạm trong bộ nhớ để đối chiếu) và yêu cầu Alice trả về K_A-B(R). Do R mới ở mỗi phiên, bản ghi âm cũ trở nên vô dụng — giúp chống phát lại và chứng minh Alice đang 'sống' (trực tuyến).",
+      "keyTakeaway": "Nonce R = chống phát lại (Replay) + chứng minh tính tươi mới | Nhược điểm ap4.0 = cần chia sẻ trước K_A-B."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 25"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5006,
+    "originalQuestion": "Giao thức ap5.0 kết hợp số ngẫu nhiên dùng một lần R với mã hóa khóa công cộng đã ngăn chặn hoàn toàn được tấn công kẻ đứng giữa (Man-in-the-Middle).",
+    "displayQuestion": "Giao thức ap5.0 kết hợp số ngẫu nhiên dùng một lần R với mã hóa khóa công cộng đã ngăn chặn hoàn toàn được tấn công kẻ đứng giữa (Man-in-the-Middle).",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-auth-protocols",
+    "conceptName": "Giao thức chứng thực ap1.0–ap5.0 & MITM",
+    "tier": 3,
+    "sectionId": "b5-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì ap5.0 không xác minh được khóa công cộng gửi qua mạng có thật sự thuộc về Alice hay do Trudy tráo vào."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 27–28 chỉ rõ ap5.0 dính lỗ hổng 'kẻ tấn công ẩn' (Man-in-the-Middle): Trudy đứng giữa mạo danh Alice với Bob (gửi K_T-(R) và K_T+) và mạo danh Bob với Alice (thu lấy K_A+), từ đó đọc trộm toàn bộ thông điệp bí mật m.",
+      "keyTakeaway": "ap5.0 chống được Replay Attack nhưng thất bại trước MITM vì thiếu bên thứ ba tin cậy (CA)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 26-28"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5007,
+    "originalQuestion": "Trong cuộc tấn công Man-in-the-Middle nhắm vào giao thức ap5.0, vì sao cả Alice và Bob đều khó phát hiện ra sự hiện diện của Trudy?",
+    "displayQuestion": "Trong cuộc tấn công Man-in-the-Middle nhắm vào giao thức ap5.0, vì sao cả Alice và Bob đều khó phát hiện ra sự hiện diện của Trudy?",
+    "originalAnswer": "Trudy đọc trộm m rồi mã hóa lại bằng K_A+ chuyển tiếp nguyên vẹn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-auth-protocols",
+    "conceptName": "Giao thức chứng thực ap1.0–ap5.0 & MITM",
+    "tier": 3,
+    "sectionId": "b5-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trudy làm nghẽn toàn bộ kênh truyền khiến phiên giao dịch tự động ngắt",
+        "isCorrect": false,
+        "distractorRationale": "Nếu kênh truyền bị ngắt hoặc nghẽn thì cả Alice và Bob đều phát hiện bất thường ngay, đó là DoS chứ không phải MITM."
+      },
+      {
+        "id": "B",
+        "text": "Trudy đọc trộm m rồi mã hóa lại bằng K_A+ chuyển tiếp nguyên vẹn",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Trudy giữ nguyên gói tin K_T+(m) không giải mã rồi chuyển thẳng tới Alice",
+        "isCorrect": false,
+        "distractorRationale": "Alice không có khóa riêng K_T- nên nếu nhận thẳng K_T+(m) sẽ không thể giải mã và sẽ lập tức phát hiện lỗi."
+      },
+      {
+        "id": "D",
+        "text": "Trudy đánh cắp trực tiếp khóa riêng K_A- ngay từ máy tính của Alice",
+        "isCorrect": false,
+        "distractorRationale": "Trong kịch bản ap5.0, Trudy không chạm tới khóa riêng K_A- mà chỉ lợi dụng việc tráo khóa công cộng K_T+."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 27–28, sau khi lừa Bob tin K_T+ là khóa của Alice, Bob gửi K_T+(m). Trudy dùng khóa riêng K_T- giải mã đọc trọn m, rồi mã hóa lại m bằng khóa công cộng thật K_A+ của Alice và gửi tiếp cho Alice. Do cả hai vẫn nhận đầy đủ mọi thông điệp bình thường nên rất khó phát hiện.",
+      "keyTakeaway": "MITM khó phát hiện vì thông điệp vẫn tới đích đủ — chỉ khác là Trudy cũng đọc sạch ở giữa."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 27-28"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5008,
+    "originalQuestion": "Để tạo chữ ký số thực tế cho một thông điệp dài m nhằm giảm chi phí tính toán mà vẫn đảm bảo toàn vẹn và không thể bác bỏ, Bob thực hiện bước nào?",
+    "displayQuestion": "Để tạo chữ ký số thực tế cho một thông điệp dài m nhằm giảm chi phí tính toán mà vẫn đảm bảo toàn vẹn và không thể bác bỏ, Bob thực hiện bước nào?",
+    "originalAnswer": "Tính hàm băm H(m), ký K_B-(H(m)) rồi gửi kèm thông điệp m",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-integrity-signature",
+    "conceptName": "Chữ ký số & Hàm băm mật mã",
+    "tier": 2,
+    "sectionId": "b5-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã hóa thẳng toàn bộ m bằng K_B- và không cần gửi bản rõ m",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa khóa công cộng trực tiếp lên thông điệp dài m rất tốn chi phí tính toán theo tr. 33."
+      },
+      {
+        "id": "B",
+        "text": "Tính hàm băm H(m), ký K_B+(H(m)) rồi chỉ gửi duy nhất chữ ký",
+        "isCorrect": false,
+        "distractorRationale": "Ký số bắt buộc dùng khóa riêng K_B- (không phải K_B+), và phải gửi kèm m vì hàm băm một chiều."
+      },
+      {
+        "id": "C",
+        "text": "Tính hàm băm H(m), ký K_B-(H(m)) rồi gửi kèm thông điệp m",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tính tổng kiểm lỗi Checksum 16-bit rồi mã hóa bằng khóa đối xứng K_S",
+        "isCorrect": false,
+        "distractorRationale": "Checksum 16-bit không an toàn mật mã và khóa đối xứng không mang lại tính không thể bác bỏ."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 32–35, vì ký trực tiếp lên thông điệp dài m quá đắt, Bob áp dụng hàm băm H tạo dấu tay kích thước cố định H(m), rồi dùng khóa riêng K_B- ký lên H(m) thành K_B-(H(m)) và gửi kèm m. Alice tự băm m và dùng K_B+ mở chữ ký để so sánh bằng nhau.",
+      "keyTakeaway": "Chữ ký số thực tế = K_B-(H(m)) gửi kèm m | Ký bằng khóa riêng người gửi, kiểm tra bằng khóa công cộng."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 32-35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5009,
+    "originalQuestion": "Hai giải thuật hàm băm MD5 và SHA-1 được giới thiệu trong slide có độ dài giá trị băm và chuẩn tham chiếu lần lượt là gì?",
+    "displayQuestion": "Hai giải thuật hàm băm MD5 và SHA-1 được giới thiệu trong slide có độ dài giá trị băm và chuẩn tham chiếu lần lượt là gì?",
+    "originalAnswer": "MD5 dài 128-bit (RFC 1321); SHA-1 dài 160-bit (FIPS PUB 180-1)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-integrity-signature",
+    "conceptName": "Chữ ký số & Hàm băm mật mã",
+    "tier": 3,
+    "sectionId": "b5-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "MD5 dài 128-bit (RFC 1321); SHA-1 dài 160-bit (FIPS PUB 180-1)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "MD5 dài 160-bit (RFC 1321); SHA-1 dài 128-bit (FIPS PUB 180-1)",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược độ dài bit giữa hai hàm băm: MD5 ngắn hơn (128-bit) còn SHA-1 dài hơn (160-bit)."
+      },
+      {
+        "id": "C",
+        "text": "MD5 dài 64-bit (FIPS 180-1); SHA-1 dài 256-bit (RFC 1321)",
+        "isCorrect": false,
+        "distractorRationale": "Sai cả độ dài bit lẫn chuẩn tham chiếu của MD5 và SHA-1."
+      },
+      {
+        "id": "D",
+        "text": "MD5 dài 128-bit (FIPS 180-1); SHA-1 dài 192-bit (RFC 1321)",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo chuẩn tham chiếu và gán nhầm 192-bit (vốn là một mức khóa của AES) cho SHA-1."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 36, MD5 (RFC 1321) tạo giá trị băm ('phân loại thông điệp') 128-bit qua tiến trình 4 bước; SHA-1 (chuẩn Mỹ NIST, FIPS PUB 180-1) tạo giá trị băm 160-bit.",
+      "keyTakeaway": "MD5 = 128-bit (RFC 1321, 4 bước) | SHA-1 = 160-bit (FIPS PUB 180-1)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 36"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 36 gọi message digest là 'phân loại thông điệp' và mô tả MD5, SHA-1 được sử dụng phổ biến. Trong thực tế bảo mật hiện đại, cả MD5 và SHA-1 đều đã bị phá vỡ về tính chống đụng độ (collision) và đã được thay thế bằng SHA-256 / SHA-3.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 5010,
+    "originalQuestion": "Vì sao Internet Checksum 16-bit dù là hàm nhiều–một có độ dài cố định nhưng vẫn không đủ an toàn để làm hàm băm mật mã?",
+    "displayQuestion": "Vì sao Internet Checksum 16-bit dù là hàm nhiều–một có độ dài cố định nhưng vẫn không đủ an toàn để làm hàm băm mật mã?",
+    "originalAnswer": "Dễ tạo thông điệp khác nội dung nhưng cho cùng giá trị checksum",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-integrity-signature",
+    "conceptName": "Chữ ký số & Hàm băm mật mã",
+    "tier": 3,
+    "sectionId": "b5-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không thể tính được giá trị checksum trên các gói tin chứa mã ASCII",
+        "isCorrect": false,
+        "distractorRationale": "Internet Checksum vẫn tính toán bình thường trên dữ liệu mã hóa ASCII như minh họa ở tr. 34."
+      },
+      {
+        "id": "B",
+        "text": "Chi phí tính toán tổng 16-bit đắt hơn nhiều so với mã hóa khóa công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Internet Checksum tính toán cực nhanh và rẻ, không hề đắt hơn mã hóa khóa công cộng."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ sinh ra kết quả duy nhất một–một nên làm lộ toàn bộ thông điệp gốc",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 34 khẳng định Internet Checksum có tính chất nhiều–một giống hàm băm, không phải một–một."
+      },
+      {
+        "id": "D",
+        "text": "Dễ tạo thông điệp khác nội dung nhưng cho cùng giá trị checksum",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 34 minh họa rõ hai thông điệp khác hẳn số tiền nợ là 'IOU100.99BOB' và 'IOU900.19BOB' đều tạo ra cùng checksum 16-bit 'B2 C1 D2 AC' khi hoán vị hai chữ số cùng cột. Do đó kẻ tấn công dễ dàng sửa nội dung mà không bị phát hiện.",
+      "keyTakeaway": "Internet Checksum có tính nhiều–một & cố định 16-bit, nhưng vi phạm yêu cầu chống đụng độ/một chiều."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 34"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5011,
+    "originalQuestion": "Trong hệ thống CA, chính Bob tự tạo cặp khóa và chỉ nộp K_B+ để CA ký bằng khóa riêng K_CA-.",
+    "displayQuestion": "Trong hệ thống CA, chính Bob tự tạo cặp khóa và chỉ nộp K_B+ để CA ký bằng khóa riêng K_CA-.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-kdc-ca",
+    "conceptName": "Trung gian tin cậy: KDC & CA",
+    "tier": 1,
+    "sectionId": "b5-s5",
+    "sequenceOrder": 10,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Sai nếu nghĩ CA hoặc nhà mạng nắm giữ khóa riêng K_B-; Bob luôn giữ bí mật K_B- và chỉ gửi K_B+ kèm bằng chứng nhận dạng cho CA."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 40–42, thực thể E đăng ký khóa công cộng của họ kèm bằng chứng nhận dạng với CA. CA dùng khóa riêng K_CA- ký số lên chứng chỉ (ràng buộc E với K_B+), còn khóa riêng K_B- luôn do chính Bob giữ bí mật tại máy mình.",
+      "keyTakeaway": "Chủ thể tự tạo cặp khóa & giữ kín K_B- | Chữ ký trên chứng chỉ số là của CA (ký bằng K_CA-)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 40-42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5012,
+    "originalQuestion": "Phát biểu nào phân biệt chính xác vai trò giữa Trung tâm phân phối khóa (KDC) và Tổ chức cấp chứng chỉ (CA)?",
+    "displayQuestion": "Phát biểu nào phân biệt chính xác vai trò giữa Trung tâm phân phối khóa (KDC) và Tổ chức cấp chứng chỉ (CA)?",
+    "originalAnswer": "KDC cấp khóa phiên đối xứng chung; CA chứng nhận chủ sở hữu khóa công cộng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-kdc-ca",
+    "conceptName": "Trung gian tin cậy: KDC & CA",
+    "tier": 2,
+    "sectionId": "b5-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "KDC chứng nhận khóa công cộng bằng chữ ký; CA cấp khóa phiên đối xứng",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược vai trò giữa KDC (dùng cho khóa đối xứng) và CA (dùng cho khóa công cộng)."
+      },
+      {
+        "id": "B",
+        "text": "KDC cấp khóa phiên đối xứng chung; CA chứng nhận chủ sở hữu khóa công cộng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "KDC lọc các gói TCP đi vào mạng nội bộ; CA ghi log phát hiện xâm nhập",
+        "isCorrect": false,
+        "distractorRationale": "Lọc gói TCP là nhiệm vụ của Firewall, còn ghi log phát hiện xâm nhập là chức năng của IDS/IPS."
+      },
+      {
+        "id": "D",
+        "text": "KDC lưu giữ mọi khóa riêng K_B- của người dùng; CA thay thế hàm băm MD5",
+        "isCorrect": false,
+        "distractorRationale": "KDC không lưu khóa riêng bất đối xứng K_B-, và CA không phải là giải thuật thay thế hàm băm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 38–41, KDC giải bài toán khóa đối xứng bằng cách giữ khóa riêng từng người dùng (K_A-KDC, K_B-KDC) để tạo và phân phối khóa phiên K_A,B. Còn CA giải bài toán khóa công cộng bằng cách cấp chứng chỉ số ký bằng K_CA- để khẳng định khóa công cộng thuộc đúng thực thể nào, ngăn chặn MITM.",
+      "keyTakeaway": "KDC = khóa đối xứng (giảm N(N-1)/2 xuống N) | CA = khóa công cộng (chứng chỉ chống MITM)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 38-41"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5013,
+    "originalQuestion": "Trong tường lửa lọc gói tin, quy tắc chặn các đoạn TCP có cờ ACK = 0 từ bên ngoài đi vào mạng nội bộ mang lại tác dụng gì?",
+    "displayQuestion": "Trong tường lửa lọc gói tin, quy tắc chặn các đoạn TCP có cờ ACK = 0 từ bên ngoài đi vào mạng nội bộ mang lại tác dụng gì?",
+    "originalAnswer": "Ngăn máy ngoài mở kết nối TCP vào, nhưng máy trong vẫn mở ra được",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-firewall",
+    "conceptName": "Tường lửa (Firewall) & kiểm soát truy cập",
+    "tier": 3,
+    "sectionId": "b5-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ngăn máy trong mở kết nối ra ngoài, nhưng máy ngoài vẫn kết nối vào được",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược chiều bảo vệ: chặn ACK = 0 chiều vào chỉ chặn luồng khởi tạo từ bên ngoài."
+      },
+      {
+        "id": "B",
+        "text": "Chặn toàn bộ mọi dòng dữ liệu UDP và mọi phiên Telnet cổng 23 hai chiều",
+        "isCorrect": false,
+        "distractorRationale": "Đó là mục tiêu của ví dụ 1 (chặn protocol 17 UDP và port 23 Telnet), không phải ví dụ cờ TCP ACK = 0."
+      },
+      {
+        "id": "C",
+        "text": "Ngăn máy ngoài mở kết nối TCP vào, nhưng máy trong vẫn mở ra được",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Ngắt toàn bộ mọi gói tin TCP chiều đi và về kể cả phiên đã thiết lập",
+        "isCorrect": false,
+        "distractorRationale": "Các gói phản hồi SYN-ACK và dữ liệu của phiên đã thiết lập đều có ACK = 1 nên không bị chặn."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 48, gói TCP mở đầu bắt tay 3 bước có cờ SYN = 1, ACK = 0. Chặn gói TCP có ACK = 0 theo chiều đi vào ngăn client bên ngoài chủ động tạo kết nối tới máy nội bộ; còn khi máy nội bộ kết nối ra ngoài, gói phản hồi từ server ngoài có ACK = 1 nên vẫn qua bình thường.",
+      "keyTakeaway": "ACK = 0 là gói khởi tạo kết nối mới (SYN) | Chặn ACK = 0 chiều vào = cấm ngoài vào, cho trong ra."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 48"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 48 nêu hai ví dụ: (1) 'IP = 17 và port = 23' — về mặt logic bộ lọc chuẩn phải viết thành 2 luật riêng (HOẶC), vì UDP là protocol 17 còn Telnet cổng 23 chạy TCP (protocol 6); (2) 'Block TCP với ACK = 0' — phải hiểu ngầm là áp dụng theo chiều đi vào (incoming) mới cho phép máy trong mở kết nối ra ngoài.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 5014,
+    "originalQuestion": "Điểm khác biệt cốt lõi của tường lửa mức ứng dụng (Application Gateway) so với bộ lọc gói tin (Packet Filtering) là gì?",
+    "displayQuestion": "Điểm khác biệt cốt lõi của tường lửa mức ứng dụng (Application Gateway) so với bộ lọc gói tin (Packet Filtering) là gì?",
+    "originalAnswer": "Kiểm tra cả dữ liệu ứng dụng và tách thành hai phiên kết nối tiếp vận",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-firewall",
+    "conceptName": "Tường lửa (Firewall) & kiểm soát truy cập",
+    "tier": 2,
+    "sectionId": "b5-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm tra cả dữ liệu ứng dụng và tách thành hai phiên kết nối tiếp vận",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chỉ soi độc lập từng gói dựa trên địa chỉ IP và số hiệu cổng TCP/UDP",
+        "isCorrect": false,
+        "distractorRationale": "Đây là cơ chế hoạt động của router lọc gói tin (Packet Filtering), không phải Application Gateway."
+      },
+      {
+        "id": "C",
+        "text": "Tự động thay thế hoàn toàn máy chủ chứng thực AS trong mạng Wi-Fi 802.11i",
+        "isCorrect": false,
+        "distractorRationale": "Máy chủ chứng thực AS thuộc kiến trúc không dây IEEE 802.11i, không phải chức năng của Application Gateway."
+      },
+      {
+        "id": "D",
+        "text": "Tự động ngăn chặn mọi cuộc tấn công kỹ nghệ xã hội và mã độc mã hóa",
+        "isCorrect": false,
+        "distractorRationale": "Social Engineering và mã độc nén/mã hóa vẫn là các điểm yếu mà Firewall không tự chống được."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 49, Application Gateway lọc trên dữ liệu tầng ứng dụng lẫn các trường IP/TCP/UDP. Với ví dụ Telnet, mọi user đều phải kết nối tới gateway; nếu được cấp phép, gateway mở phiên Telnet thứ hai tới host đích và tiếp vận dữ liệu, đồng thời router chặn mọi Telnet không xuất phát từ gateway.",
+      "keyTakeaway": "Packet Filtering = soi header từng gói | App Gateway = soi dữ liệu ứng dụng + tiếp vận 2 phiên."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 47, 49"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5015,
+    "originalQuestion": "Một tường lửa được cấu hình chuẩn xác sẽ ngăn chặn được cả tấn công Social Engineering, hiểm họa từ người dùng nội bộ và các tệp nhiễm mã độc đã nén hoặc mã hóa.",
+    "displayQuestion": "Một tường lửa được cấu hình chuẩn xác sẽ ngăn chặn được cả tấn công Social Engineering, hiểm họa từ người dùng nội bộ và các tệp nhiễm mã độc đã nén hoặc mã hóa.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-firewall",
+    "conceptName": "Tường lửa (Firewall) & kiểm soát truy cập",
+    "tier": 3,
+    "sectionId": "b5-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì cả ba yếu tố nêu trên đều nằm chính xác trong danh sách điểm yếu của Firewall tại slide tr. 51."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 51 liệt kê 4 điểm yếu của Firewall: không chống được tấn công không đi qua tường lửa (như Social Engineering, xâm nhập trực tiếp), không chống tấn công hướng dữ liệu/lỗ hổng phần mềm, không chống hiểm họa từ bên trong nội bộ, và không ngăn được chương trình/file nhiễm virus hoặc mã độc (thường bị nén hoặc mã hóa).",
+      "keyTakeaway": "Nhớ 4 điểm mù của Firewall: ngoài luồng (SE) • lỗ hổng phần mềm • nội bộ • file mã độc nén/mã hóa."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 51"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5016,
+    "originalQuestion": "Cách ghép nào sau đây đúng với hai trục phân loại độc lập của hệ thống phát hiện và ngăn chặn xâm nhập (IDS/IPS)?",
+    "displayQuestion": "Cách ghép nào sau đây đúng với hai trục phân loại độc lập của hệ thống phát hiện và ngăn chặn xâm nhập (IDS/IPS)?",
+    "originalAnswer": "Nguồn dữ liệu: NIDS và HIDS; Phân tích: dựa trên chữ ký và bất thường",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-ids-ips",
+    "conceptName": "Hệ thống IDS & IPS",
+    "tier": 2,
+    "sectionId": "b5-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nguồn dữ liệu: chữ ký và bất thường; Phân tích: NIDS và HIDS",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược hai tiêu chí: chữ ký/bất thường là phương pháp phân tích, còn NIDS/HIDS là nguồn dữ liệu."
+      },
+      {
+        "id": "B",
+        "text": "Nguồn dữ liệu: NIDS và HIDS; Phân tích: dựa trên chữ ký và bất thường",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Nguồn dữ liệu: AH và ESP; Phân tích: lọc gói tin và mức ứng dụng",
+        "isCorrect": false,
+        "distractorRationale": "AH/ESP thuộc giao thức IPsec lớp mạng; lọc gói tin/mức ứng dụng là cách phân loại Firewall."
+      },
+      {
+        "id": "D",
+        "text": "Nguồn dữ liệu: KDC và CA; Phân tích: khóa đối xứng và khóa công cộng",
+        "isCorrect": false,
+        "distractorRationale": "KDC/CA thuộc nhóm trung gian tin cậy quản lý khóa, không phải tiêu chí phân loại IDS/IPS."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 54, IDS/IPS được phân theo 2 trục độc lập: (1) theo nguồn dữ liệu gồm NIDS (mạng) và HIDS (host); (2) theo phương pháp phân tích dữ liệu gồm dựa trên chữ ký/lạm dụng (Signature-based/Misuse) và dựa trên bất thường (Anomaly).",
+      "keyTakeaway": "Nguồn dữ liệu = NIDS/HIDS | Phương pháp phân tích = Signature (mẫu biết) / Anomaly (bất thường)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 52-54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5017,
+    "originalQuestion": "Khi gửi email m tới Bob yêu cầu đạt đồng thời cả bí mật, toàn vẹn và chứng thực người gửi, Alice sử dụng đúng bộ ba khóa nào?",
+    "displayQuestion": "Khi gửi email m tới Bob yêu cầu đạt đồng thời cả bí mật, toàn vẹn và chứng thực người gửi, Alice sử dụng đúng bộ ba khóa nào?",
+    "originalAnswer": "K_A- (ký số), K_S (mã hóa thông điệp và chữ ký), K_B+ (bọc K_S)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-app-transport-sec",
+    "conceptName": "Bảo mật E-mail (PGP) & SSL/TLS",
+    "tier": 2,
+    "sectionId": "b5-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "K_A+ (ký số), K_S (mã hóa thông điệp và chữ ký), K_B- (bọc K_S)",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược hoàn toàn: Alice không thể ký bằng K_A+ hay dùng khóa riêng K_B- của Bob."
+      },
+      {
+        "id": "B",
+        "text": "K_A- (ký số), K_CA- (chứng thực), K_B+ (mã hóa thông điệp m)",
+        "isCorrect": false,
+        "distractorRationale": "Khóa riêng K_CA- chỉ do CA nắm giữ; email không mã hóa trực tiếp m bằng K_B+ mà dùng khóa đối xứng K_S."
+      },
+      {
+        "id": "C",
+        "text": "K_A- (ký số), K_S (mã hóa thông điệp và chữ ký), K_B+ (bọc K_S)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "K_B- (ký số), K_S (mã hóa chữ ký), K_A+ (mã hóa khóa phiên K_S)",
+        "isCorrect": false,
+        "distractorRationale": "Alice phải ký bằng khóa riêng của chính mình K_A- và bọc K_S bằng khóa công cộng của người nhận K_B+."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 59 (và cơ chế của PGP ở tr. 60), để bảo đảm cả toàn vẹn, chứng thực người gửi và bí mật, Alice dùng đúng 3 khóa: khóa riêng của cô ấy K_A- để ký số H(m), khóa đối xứng vừa tạo K_S để mã hóa trọn m + chữ ký, và khóa công cộng của Bob K_B+ để mã hóa bảo vệ K_S.",
+      "keyTakeaway": "Email bảo mật toàn diện = 3 khóa của Alice: K_A- (ký), K_S (mã gói), K_B+ (bọc K_S)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 56-60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5018,
+    "originalQuestion": "Phát biểu nào mô tả chính xác phạm vi hoạt động và các dịch vụ bảo mật của giao thức SSL ở lớp Vận chuyển?",
+    "displayQuestion": "Phát biểu nào mô tả chính xác phạm vi hoạt động và các dịch vụ bảo mật của giao thức SSL ở lớp Vận chuyển?",
+    "originalAnswer": "Chạy trên TCP cho cả Web lẫn IMAP, chứng thực client là tùy chọn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-app-transport-sec",
+    "conceptName": "Bảo mật E-mail (PGP) & SSL/TLS",
+    "tier": 3,
+    "sectionId": "b5-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chạy trên UDP cho riêng trình duyệt Web, bắt buộc chứng thực client",
+        "isCorrect": false,
+        "distractorRationale": "SSL chỉ chạy trên nền TCP (không phải UDP), dùng được cho ứng dụng ngoài Web, và chứng thực client là tùy chọn."
+      },
+      {
+        "id": "B",
+        "text": "Chạy trên TCP chỉ riêng giao dịch Web, không hỗ trợ giao thức IMAP",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 62 khẳng định rõ SSL có thể dùng cho các ứng dụng không phải Web như IMAP."
+      },
+      {
+        "id": "C",
+        "text": "Chạy tại lớp Mạng cho cả ICMP và SNMP, thay thế hoàn toàn IPsec",
+        "isCorrect": false,
+        "distractorRationale": "Bảo mật lớp Mạng cho TCP, UDP, ICMP, SNMP là phạm vi của IPsec, không phải SSL."
+      },
+      {
+        "id": "D",
+        "text": "Chạy trên TCP cho cả Web lẫn IMAP, chứng thực client là tùy chọn",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 61–62, SSL cung cấp bảo mật lớp Vận chuyển cho bất kỳ ứng dụng nào dựa trên TCP (gồm cả Web thương mại điện tử và ứng dụng không phải Web như IMAP). Ba dịch vụ gồm chứng thực server qua CA, mã hóa dữ liệu TCP socket bằng khóa phiên đối xứng, và chứng thực client (tùy chọn, dùng chứng chỉ client).",
+      "keyTakeaway": "SSL = lớp Vận chuyển trên TCP | Dùng cả ngoài Web (IMAP) | Chứng thực client là tùy chọn."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 61-62"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 62 nêu SSL là cơ sở của IETF TLS và mô tả trình duyệt gửi khóa phiên mã hóa trực tiếp bằng khóa công cộng server. Hiện nay các phiên bản SSL (1.0–3.0) đã ngừng sử dụng vì lỗ hổng bảo mật; thực tế triển khai TLS 1.2/1.3 (riêng TLS 1.3 dùng ECDHE để đạt Forward Secrecy).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 5019,
+    "originalQuestion": "Trong IPsec, mỗi liên kết bảo mật SA chỉ hoạt động theo một chiều duy nhất.",
+    "displayQuestion": "Trong IPsec, mỗi liên kết bảo mật SA chỉ hoạt động theo một chiều duy nhất.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-ipsec",
+    "conceptName": "Bảo mật lớp Mạng: IPsec (SA, AH & ESP)",
+    "tier": 1,
+    "sectionId": "b5-s9",
+    "sequenceOrder": 16,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì SA trong IPsec là kênh logic đơn hướng; muốn bảo vệ giao tiếp hai chiều cần thiết lập hai SA riêng biệt."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 63 khẳng định trực tiếp: với cả AH và ESP, nguồn–đích bắt tay tạo kênh logic lớp mạng gọi là Security Association (SA), và 'mỗi SA theo 1 chiều duy nhất'.",
+      "keyTakeaway": "Mỗi SA trong IPsec chỉ 1 chiều (unidirectional) — giao tiếp 2 chiều cần 2 SA."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 63"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5020,
+    "originalQuestion": "Khẳng định nào đúng khi so sánh số hiệu giao thức và phạm vi bảo vệ giữa AH và ESP trong IPsec?",
+    "displayQuestion": "Khẳng định nào đúng khi so sánh số hiệu giao thức và phạm vi bảo vệ giữa AH và ESP trong IPsec?",
+    "originalAnswer": "AH là 51 (không mã hóa); ESP là 50 (mã hóa segment và ESP trailer)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-ipsec",
+    "conceptName": "Bảo mật lớp Mạng: IPsec (SA, AH & ESP)",
+    "tier": 3,
+    "sectionId": "b5-s9",
+    "options": [
+      {
+        "id": "A",
+        "text": "AH là 51 (không mã hóa); ESP là 50 (mã hóa segment và ESP trailer)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "AH là 50 (có mã hóa); ESP là 51 (mã hóa cả IP header và authent.)",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược số hiệu giao thức giữa AH (51) và ESP (50), đồng thời AH không hề mã hóa dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "AH là 51 (có mã hóa); ESP là 50 (chỉ chứng thực riêng TCP segment)",
+        "isCorrect": false,
+        "distractorRationale": "AH không hỗ trợ tính bí mật (mã hóa), và vùng chứng thực của ESP bao gồm cả ESP header và ESP trailer."
+      },
+      {
+        "id": "D",
+        "text": "AH là 50 (không mã hóa); ESP là 51 (mã hóa cả phần ESP header)",
+        "isCorrect": false,
+        "distractorRationale": "Sai cả số hiệu giao thức lẫn phạm vi mã hóa: ESP header được chứng thực nhưng không được mã hóa."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 64–65, AH (Protocol = 51) chỉ chứng thực nguồn và toàn vẹn dữ liệu, không mã hóa. ESP (Protocol = 50) bảo đảm cả bí mật, toàn vẹn và chứng thực host: phạm vi mã hóa gồm TCP/UDP segment + ESP trailer; phạm vi chứng thực gồm ESP header + TCP/UDP segment + ESP trailer.",
+      "keyTakeaway": "AH = 51 (không mã hóa) | ESP = 50 (mã hóa segment+trailer; chứng thực thêm ESP header)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 64-65"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 64 viết AH 'hỗ trợ chứng thực nguồn, toàn vẹn dữ liệu, không tin cậy'. Đây là lỗi dịch từ cụm tiếng Anh 'no confidentiality' — bản chất chuẩn là AH KHÔNG hỗ trợ tính bí mật (không mã hóa dữ liệu), chứ vẫn đảm bảo toàn vẹn và chứng thực nguồn rất đáng tin cậy.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 5021,
+    "originalQuestion": "Theo đúng nội dung slide, mỗi liên kết bảo mật SA trong IPsec được xác định duy nhất bởi bộ ba thông số nào?",
+    "displayQuestion": "Theo đúng nội dung slide, mỗi liên kết bảo mật SA trong IPsec được xác định duy nhất bởi bộ ba thông số nào?",
+    "originalAnswer": "Giao thức bảo mật (AH/ESP), địa chỉ IP nguồn, ID kết nối 32-bit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-ipsec",
+    "conceptName": "Bảo mật lớp Mạng: IPsec (SA, AH & ESP)",
+    "tier": 3,
+    "sectionId": "b5-s9",
+    "options": [
+      {
+        "id": "A",
+        "text": "Số hiệu cổng TCP đích, khóa công cộng server, ID kết nối 64-bit",
+        "isCorrect": false,
+        "distractorRationale": "IPsec hoạt động ở lớp Mạng nên không định danh SA theo cổng TCP hay khóa công cộng server."
+      },
+      {
+        "id": "B",
+        "text": "Giao thức bảo mật (AH/ESP), địa chỉ IP nguồn, ID kết nối 32-bit",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Giao thức bảo mật (SSL/TLS), địa chỉ MAC nguồn, vector IV 24-bit",
+        "isCorrect": false,
+        "distractorRationale": "SSL/TLS thuộc lớp Vận chuyển, còn địa chỉ MAC và IV 24-bit thuộc lớp Liên kết không dây WEP."
+      },
+      {
+        "id": "D",
+        "text": "Số thứ tự chứng chỉ số, hàm băm SHA-1, cổng UDP 1812 của RADIUS",
+        "isCorrect": false,
+        "distractorRationale": "Số thứ tự chứng chỉ thuộc CA, còn RADIUS thuộc kiến trúc chứng thực 802.11i/EAP."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 63 nêu đúng 3 yếu tố xác định duy nhất một SA là: giao thức bảo mật (AH hoặc ESP), địa chỉ IP nguồn và ID của kết nối 32-bit (SPI).",
+      "keyTakeaway": "Theo slide: SA = (AH/ESP, IP nguồn, ID 32-bit) | Theo chuẩn RFC 4301: dùng IP đích."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 63"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 63 (theo giáo trình Kurose & Ross bản cũ) ghi bộ ba định danh SA gồm 'địa chỉ IP nguồn'. Theo chuẩn quốc tế RFC 4301 của IPsec, ở phía nhận SA được định danh duy nhất bởi (SPI 32-bit, địa chỉ IP ĐÍCH, giao thức bảo mật AH/ESP).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 5022,
+    "originalQuestion": "Trong chuẩn WEP (IEEE 802.11), yếu tố nào trực tiếp khiến kẻ tấn công Trudy tính ngược ra dòng khóa k_i^IV và giải mã được các frame tiếp theo?",
+    "displayQuestion": "Trong chuẩn WEP (IEEE 802.11), yếu tố nào trực tiếp khiến kẻ tấn công Trudy tính ngược ra dòng khóa k_i^IV và giải mã được các frame tiếp theo?",
+    "originalAnswer": "IV 24-bit buộc phải lặp lại, gửi dạng rõ và mã hóa bằng phép XOR",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-wifi-security",
+    "conceptName": "Bảo mật Wi-Fi 802.11: WEP, 802.11i & EAP",
+    "tier": 3,
+    "sectionId": "b5-s10",
+    "options": [
+      {
+        "id": "A",
+        "text": "WEP tách riêng máy chủ chứng thực AS khiến lộ khóa Master Key",
+        "isCorrect": false,
+        "distractorRationale": "Tách riêng máy chủ AS và tạo Master Key là cải tiến của IEEE 802.11i, không có trong WEP."
+      },
+      {
+        "id": "B",
+        "text": "WEP gửi thẳng khóa bí mật đối xứng 40-bit K_S trong mỗi frame",
+        "isCorrect": false,
+        "distractorRationale": "WEP chỉ gửi công khai vector IV 24-bit, không gửi công khai khóa bí mật 40-bit K_S."
+      },
+      {
+        "id": "C",
+        "text": "IV 24-bit buộc phải lặp lại, gửi dạng rõ và mã hóa bằng phép XOR",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "WEP sử dụng hàm băm SHA-1 yếu nên dễ dàng bị đụng độ CRC",
+        "isCorrect": false,
+        "distractorRationale": "WEP không dùng SHA-1; mã kiểm lỗi ở cuối frame WEP là 4 byte CRC."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 68–70, WEP ghép khóa đối xứng 40-bit với IV 24-bit thành khóa 64-bit. Do IV chỉ 24-bit nên buộc phải dùng lại; IV truyền dạng rõ nên Trudy phát hiện được lúc lặp. Khi biết trước một bản rõ d_i và bắt bản mã c_i = d_i ⊕ k_i^IV, Trudy suy ngay dòng khóa k_i^IV = c_i ⊕ d_i để giải mã các frame sau lặp đúng IV đó.",
+      "keyTakeaway": "WEP gãy vì 3 mắt xích: IV 24-bit lặp + IV gửi rõ + XOR tự đảo ngược lộ dòng khóa."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 68-70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5023,
+    "originalQuestion": "Trong khung dữ liệu IEEE 802.11 dùng WEP, vector khởi tạo IV dài 24-bit luôn được mã hóa kín cùng với dữ liệu và CRC trước khi phát lên không khí.",
+    "displayQuestion": "Trong khung dữ liệu IEEE 802.11 dùng WEP, vector khởi tạo IV dài 24-bit luôn được mã hóa kín cùng với dữ liệu và CRC trước khi phát lên không khí.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-wifi-security",
+    "conceptName": "Bảo mật Wi-Fi 802.11: WEP, 802.11i & EAP",
+    "tier": 2,
+    "sectionId": "b5-s10",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì nếu mã hóa kín IV thì phía nhận AP sẽ không biết IV nào đã dùng để sinh lại đúng dòng khóa giải mã."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 69–70 cho thấy khung WEP truyền đi gồm [802.11 header | IV | Dữ liệu + CRC đã mã hóa], trong đó IV được truyền ở dạng văn bản thô để AP giải mã — chính điều này khiến Trudy dễ phát hiện khi IV bị dùng lại.",
+      "keyTakeaway": "Trong WEP, IV 24-bit luôn gửi dạng rõ (plaintext) ngoài phần dữ liệu đã mã hóa."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 69-70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5024,
+    "originalQuestion": "Thứ tự sinh chuỗi khóa trong 4 giai đoạn của IEEE 802.11i và cặp giao thức mang EAP trên hai chặng kết nối lần lượt là gì?",
+    "displayQuestion": "Thứ tự sinh chuỗi khóa trong 4 giai đoạn của IEEE 802.11i và cặp giao thức mang EAP trên hai chặng kết nối lần lượt là gì?",
+    "originalAnswer": "MK → PMK → TK; STA↔AP dùng EAPoL, AP↔AS dùng RADIUS/UDP",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-wifi-security",
+    "conceptName": "Bảo mật Wi-Fi 802.11: WEP, 802.11i & EAP",
+    "tier": 2,
+    "sectionId": "b5-s10",
+    "options": [
+      {
+        "id": "A",
+        "text": "TK → PMK → MK; STA↔AP dùng RADIUS/UDP, AP↔AS dùng EAPoL",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược hoàn toàn cả thứ tự sinh khóa lẫn hai chặng giao thức mang EAP."
+      },
+      {
+        "id": "B",
+        "text": "PMK → MK → TK; STA↔AP dùng EAPoL, AP↔AS dùng IPsec/AH",
+        "isCorrect": false,
+        "distractorRationale": "MK phải sinh ra trước ở giai đoạn 2 rồi mới suy ra PMK; chặng AP↔AS dùng RADIUS trên UDP/IP."
+      },
+      {
+        "id": "C",
+        "text": "MK → TK → PMK; STA↔AP dùng SSL/TLS, AP↔AS dùng RADIUS/TCP",
+        "isCorrect": false,
+        "distractorRationale": "TK là khóa cuối cùng ở giai đoạn 4 dùng mã hóa thực tế, và RADIUS trong slide chạy trên nền UDP/IP."
+      },
+      {
+        "id": "D",
+        "text": "MK → PMK → TK; STA↔AP dùng EAPoL, AP↔AS dùng RADIUS/UDP",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 72–73, 802.11i trải qua 4 giai đoạn: (1) Discovery; (2) STA và AS tạo Master Key (MK), AP làm pass through; (3) STA và AS suy ra PMK rồi AS gửi PMK cho AP; (4) STA và AP suy ra Temporal Key (TK) để mã hóa và bảo vệ toàn vẹn. Giao thức EAP chạy qua EAPoL trên 802.11 (STA↔AP) và RADIUS trên UDP/IP (AP↔AS).",
+      "keyTakeaway": "Khóa 802.11i: MK → PMK → TK | EAP: STA↔AP = EAPoL/802.11 • AP↔AS = RADIUS/UDP-IP."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 71-73"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5025,
+    "originalQuestion": "Thuộc tính bảo mật mạng nào đảm bảo dịch vụ luôn hoạt động ổn định cho người dùng hợp pháp?",
+    "displayQuestion": "Thuộc tính bảo mật mạng nào đảm bảo dịch vụ luôn hoạt động ổn định cho người dùng hợp pháp?",
+    "originalAnswer": "Truy cập và tính sẵn sàng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-network-fundamentals",
+    "conceptName": "Nền tảng bảo mật mạng & Alice–Bob–Trudy",
+    "tier": 1,
+    "sectionId": "b5-s1",
+    "sequenceOrder": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sự bảo mật thông tin",
+        "isCorrect": false,
+        "distractorRationale": "Sự bảo mật chỉ bảo đảm người gửi và người nhận mới hiểu được nội dung thông điệp."
+      },
+      {
+        "id": "B",
+        "text": "Truy cập và tính sẵn sàng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chứng thực danh tính nguồn",
+        "isCorrect": false,
+        "distractorRationale": "Chứng thực giúp hai bên xác nhận đúng danh tính của nhau trước khi trao đổi."
+      },
+      {
+        "id": "D",
+        "text": "Sự toàn vẹn của thông điệp",
+        "isCorrect": false,
+        "distractorRationale": "Toàn vẹn bảo đảm thông điệp không bị sửa đổi trái phép mà không bị phát hiện."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 4, bốn thuộc tính cốt lõi của bảo mật mạng gồm: Sự bảo mật, Chứng thực, Sự toàn vẹn thông điệp và Truy cập & tính sẵn sàng — trong đó thuộc tính thứ tư bảo đảm dịch vụ luôn sẵn sàng cho người dùng hợp pháp (bị đe dọa trực tiếp bởi tấn công DoS).",
+      "keyTakeaway": "4 thuộc tính mạng: Bảo mật • Chứng thực • Toàn vẹn • Truy cập & sẵn sàng."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 4"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5026,
+    "originalQuestion": "Trong mã hóa khóa đối xứng, Alice và Bob dùng khóa nào để mã hóa và giải mã?",
+    "displayQuestion": "Trong mã hóa khóa đối xứng, Alice và Bob dùng khóa nào để mã hóa và giải mã?",
+    "originalAnswer": "Khóa bí mật dùng chung K_A-B",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-crypto-principles",
+    "conceptName": "Nguyên lý mã hóa đối xứng & công cộng",
+    "tier": 1,
+    "sectionId": "b5-s2",
+    "sequenceOrder": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Khóa công cộng riêng biệt K_B+",
+        "isCorrect": false,
+        "distractorRationale": "K_B+ thuộc hệ mật mã khóa công cộng (bất đối xứng), chỉ dùng để mã hóa gửi cho Bob."
+      },
+      {
+        "id": "B",
+        "text": "Khóa riêng của tổ chức K_CA-",
+        "isCorrect": false,
+        "distractorRationale": "K_CA- chỉ thuộc về tổ chức cấp chứng chỉ CA dùng để ký chứng chỉ số."
+      },
+      {
+        "id": "C",
+        "text": "Khóa bí mật dùng chung K_A-B",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Dấu tay băm cố định H(m)",
+        "isCorrect": false,
+        "distractorRationale": "H(m) là giá trị băm một chiều để kiểm tra toàn vẹn, không dùng để mã hóa và giải mã."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 11, trong mã hóa khóa đối xứng, Alice và Bob chia sẻ chung một khóa bí mật duy nhất K_A-B và thỏa mãn m = K_A-B(K_A-B(m)).",
+      "keyTakeaway": "Khóa đối xứng = cùng chung 1 khóa bí mật K_A-B ở cả hai đầu."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 11"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5027,
+    "originalQuestion": "Chuẩn mã hóa khối AES xử lý kích thước khối dữ liệu đầu vào cố định bao nhiêu?",
+    "displayQuestion": "Chuẩn mã hóa khối AES xử lý kích thước khối dữ liệu đầu vào cố định bao nhiêu?",
+    "originalAnswer": "128-bit cố định",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-crypto-principles",
+    "conceptName": "Nguyên lý mã hóa đối xứng & công cộng",
+    "tier": 1,
+    "sectionId": "b5-s2",
+    "sequenceOrder": 4,
+    "options": [
+      {
+        "id": "A",
+        "text": "64-bit cố định",
+        "isCorrect": false,
+        "distractorRationale": "64-bit là kích thước khối đầu vào của chuẩn DES cũ, không phải AES."
+      },
+      {
+        "id": "B",
+        "text": "56-bit cố định",
+        "isCorrect": false,
+        "distractorRationale": "56-bit là độ dài khóa bí mật của DES."
+      },
+      {
+        "id": "C",
+        "text": "192-bit cố định",
+        "isCorrect": false,
+        "distractorRationale": "192-bit là một trong ba mức độ dài khóa của AES, không phải kích thước khối."
+      },
+      {
+        "id": "D",
+        "text": "128-bit cố định",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 13, AES (chuẩn NIST tháng 11/2001) luôn xử lý khối dữ liệu 128-bit cố định, còn độ dài khóa có thể chọn trong ba mức 128, 192 hoặc 256-bit.",
+      "keyTakeaway": "AES: khối luôn 128-bit; khóa linh hoạt 128 / 192 / 256-bit."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 13"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5028,
+    "originalQuestion": "Giao thức chứng thực ap1.0 xác minh danh tính người gửi dựa vào thông tin gì?",
+    "displayQuestion": "Giao thức chứng thực ap1.0 xác minh danh tính người gửi dựa vào thông tin gì?",
+    "originalAnswer": "Lời tự xưng danh trong gói tin",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-auth-protocols",
+    "conceptName": "Giao thức chứng thực ap1.0–ap5.0 & MITM",
+    "tier": 1,
+    "sectionId": "b5-s3",
+    "sequenceOrder": 5,
+    "options": [
+      {
+        "id": "A",
+        "text": "Lời tự xưng danh trong gói tin",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Địa chỉ IP nguồn trên tiêu đề",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm tra địa chỉ IP nguồn là cơ chế của phiên bản nâng cấp ap2.0."
+      },
+      {
+        "id": "C",
+        "text": "Mật khẩu bí mật gửi dạng rõ",
+        "isCorrect": false,
+        "distractorRationale": "Gửi mật khẩu dạng rõ là cơ chế của ap3.0."
+      },
+      {
+        "id": "D",
+        "text": "Số ngẫu nhiên R dùng một lần",
+        "isCorrect": false,
+        "distractorRationale": "Thử thách bằng số ngẫu nhiên R chỉ xuất hiện từ ap4.0 và ap5.0."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 17–18, ở ap1.0 Alice chỉ gửi thông điệp tự giới thiệu 'Tôi là Alice' và Bob tin ngay mà không có bất kỳ thông tin đối chiếu nào, nên Trudy rất dễ giả mạo.",
+      "keyTakeaway": "ap1.0 = chỉ tự xưng danh, không có cơ chế xác minh."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 17-18"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5029,
+    "originalQuestion": "Giao thức chứng thực ap2.0 dựa vào địa chỉ IP nguồn bị phá vỡ bởi kiểu tấn công nào?",
+    "displayQuestion": "Giao thức chứng thực ap2.0 dựa vào địa chỉ IP nguồn bị phá vỡ bởi kiểu tấn công nào?",
+    "originalAnswer": "Giả mạo địa chỉ IP nguồn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-auth-protocols",
+    "conceptName": "Giao thức chứng thực ap1.0–ap5.0 & MITM",
+    "tier": 1,
+    "sectionId": "b5-s3",
+    "sequenceOrder": 6,
+    "options": [
+      {
+        "id": "A",
+        "text": "Nghe lén thụ động gói tin",
+        "isCorrect": false,
+        "distractorRationale": "Nghe lén chỉ đọc nội dung gói tin, không trực tiếp qua mặt phép so khớp IP của ap2.0."
+      },
+      {
+        "id": "B",
+        "text": "Giả mạo địa chỉ IP nguồn",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Đánh tráo khóa công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Đánh tráo khóa công cộng (MITM) là lỗ hổng của ap5.0."
+      },
+      {
+        "id": "D",
+        "text": "Phân tích tần suất ký tự",
+        "isCorrect": false,
+        "distractorRationale": "Phân tích tần suất là kỹ thuật phá mật mã thay thế cổ điển."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 19–20, trường địa chỉ IP nguồn trên gói tin không được bảo vệ nên Trudy có thể tự tạo gói tin mang IP nguồn của Alice (IP Spoofing) để đánh lừa Bob.",
+      "keyTakeaway": "ap2.0 gãy vì IP Spoofing — header IP nguồn rất dễ làm giả."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 19-20"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5030,
+    "originalQuestion": "Đặc tính nào của hàm băm mật mã H(m) ngăn kẻ xấu suy ngược lại thông điệp gốc m?",
+    "displayQuestion": "Đặc tính nào của hàm băm mật mã H(m) ngăn kẻ xấu suy ngược lại thông điệp gốc m?",
+    "originalAnswer": "Một chiều, khó đảo ngược",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-integrity-signature",
+    "conceptName": "Chữ ký số & Hàm băm mật mã",
+    "tier": 1,
+    "sectionId": "b5-s4",
+    "sequenceOrder": 7,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đầu ra có độ dài thay đổi",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm mật mã luôn tạo đầu ra kích thước cố định, không phải thay đổi."
+      },
+      {
+        "id": "B",
+        "text": "Ánh xạ một–một tuyệt đối",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm là ánh xạ nhiều–một vì nhiều thông điệp khác nhau đều nén về không gian hữu hạn."
+      },
+      {
+        "id": "C",
+        "text": "Một chiều, khó đảo ngược",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Phụ thuộc khóa đối xứng",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm H(m) không yêu cầu khóa đối xứng để tính dấu tay thông điệp."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 33, hàm băm mật mã thỏa 3 đặc tính: nhiều–một, kích thước cố định và một chiều (cho trước giá trị băm x, không thể tính ngược lại m sao cho H(m) = x).",
+      "keyTakeaway": "Hàm băm H(m): nhiều–một • độ dài cố định • một chiều (khó đảo ngược)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 33"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5031,
+    "originalQuestion": "Giải thuật hàm băm MD5 tạo ra giá trị băm có độ dài bao nhiêu bit?",
+    "displayQuestion": "Giải thuật hàm băm MD5 tạo ra giá trị băm có độ dài bao nhiêu bit?",
+    "originalAnswer": "128-bit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-integrity-signature",
+    "conceptName": "Chữ ký số & Hàm băm mật mã",
+    "tier": 1,
+    "sectionId": "b5-s4",
+    "sequenceOrder": 8,
+    "options": [
+      {
+        "id": "A",
+        "text": "160-bit",
+        "isCorrect": false,
+        "distractorRationale": "160-bit là độ dài giá trị băm của SHA-1 (FIPS PUB 180-1), không phải MD5."
+      },
+      {
+        "id": "B",
+        "text": "256-bit",
+        "isCorrect": false,
+        "distractorRationale": "256-bit là một mức độ dài khóa của AES hoặc SHA-256 hiện đại, không phải MD5."
+      },
+      {
+        "id": "C",
+        "text": "64-bit",
+        "isCorrect": false,
+        "distractorRationale": "64-bit là kích thước khối của DES hoặc khóa WEP, quá ngắn so với MD5."
+      },
+      {
+        "id": "D",
+        "text": "128-bit",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 36, MD5 (RFC 1321) tạo dấu tay thông điệp dài 128-bit qua tiến trình 4 bước.",
+      "keyTakeaway": "MD5 = 128-bit | SHA-1 = 160-bit."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 36"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5032,
+    "originalQuestion": "Trong mạng có N người dùng sử dụng KDC, mỗi người cần đăng ký bao nhiêu khóa đối xứng với KDC?",
+    "displayQuestion": "Trong mạng có N người dùng sử dụng KDC, mỗi người cần đăng ký bao nhiêu khóa đối xứng với KDC?",
+    "originalAnswer": "Mỗi người chỉ giữ duy nhất 1 khóa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-kdc-ca",
+    "conceptName": "Trung gian tin cậy: KDC & CA",
+    "tier": 1,
+    "sectionId": "b5-s5",
+    "sequenceOrder": 9,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mỗi người chỉ giữ duy nhất 1 khóa",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Mỗi người phải giữ N−1 khóa riêng",
+        "isCorrect": false,
+        "distractorRationale": "Đó là số khóa nếu từng cặp tự gặp nhau trực tiếp không qua KDC (tổng N(N−1)/2 khóa)."
+      },
+      {
+        "id": "C",
+        "text": "Mỗi người phải giữ đủ N khóa khác",
+        "isCorrect": false,
+        "distractorRationale": "Toàn hệ thống KDC mới quản lý N khóa (mỗi người 1 khóa), không phải từng người giữ N khóa."
+      },
+      {
+        "id": "D",
+        "text": "Mỗi người không cần giữ khóa nào",
+        "isCorrect": false,
+        "distractorRationale": "Nếu không giữ khóa riêng K_A-KDC thì Alice không mở được phong bì khóa phiên từ KDC."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 39, thay vì phải chia sẻ N(N−1)/2 khóa theo từng cặp trực tiếp, khi có KDC mỗi người chỉ cần đăng ký duy nhất 1 khóa bí mật với KDC (ví dụ K_A-KDC, K_B-KDC); KDC sẽ cấp khóa phiên chung K_A,B khi cần giao tiếp.",
+      "keyTakeaway": "KDC giảm tổng số khóa cần thiết lập từ N(N−1)/2 xuống còn đúng N khóa."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5033,
+    "originalQuestion": "Trong kiến trúc tường lửa hai lớp, các máy chủ Web, FTP và DNS được đặt ở mạng nội bộ sau ISA Firewall.",
+    "displayQuestion": "Trong kiến trúc tường lửa hai lớp, các máy chủ Web, FTP và DNS được đặt ở mạng nội bộ sau ISA Firewall.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-firewall",
+    "conceptName": "Tường lửa (Firewall) & kiểm soát truy cập",
+    "tier": 1,
+    "sectionId": "b5-s6",
+    "sequenceOrder": 11,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì máy chủ công cộng không được đặt sâu trong mạng nội bộ mà phải tách riêng vào vùng DMZ."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ triển khai slide tr. 45, các máy chủ công cộng Web, FTP và DNS được đặt trong vùng trung gian DMZ nằm giữa Hardware Firewall (lớp ngoài) và ISA Firewall (lớp trong), tách biệt với mạng nội bộ (DC/GC, Exchange, máy trạm).",
+      "keyTakeaway": "Web / FTP / DNS công cộng đặt ở vùng DMZ (giữa hai lớp tường lửa), không đặt trong LAN."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 45"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5034,
+    "originalQuestion": "Kỹ thuật kiểm soát truy cập nào của tường lửa phân biệt lưu lượng đi vào và đi ra?",
+    "displayQuestion": "Kỹ thuật kiểm soát truy cập nào của tường lửa phân biệt lưu lượng đi vào và đi ra?",
+    "originalAnswer": "Kiểm soát hướng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-firewall",
+    "conceptName": "Tường lửa (Firewall) & kiểm soát truy cập",
+    "tier": 1,
+    "sectionId": "b5-s6",
+    "sequenceOrder": 12,
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm soát dịch vụ",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát dịch vụ đóng/mở cổng ứng dụng (như HTTP 80, HTTPS 443)."
+      },
+      {
+        "id": "B",
+        "text": "Kiểm soát hướng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Kiểm soát người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát người dùng quy định tài khoản user nào được phép truy cập."
+      },
+      {
+        "id": "D",
+        "text": "Kiểm soát hành vi",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát hành vi dùng để lọc thư rác hoặc giới hạn phần thông tin truy cập."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 50, tường lửa có 4 kỹ thuật kiểm soát truy cập: kiểm soát dịch vụ, kiểm soát hướng (phân biệt luồng incoming đi vào và outgoing đi ra), kiểm soát người dùng và kiểm soát hành vi.",
+      "keyTakeaway": "4 kỹ thuật Firewall: Dịch vụ • Hướng (in/out) • Người dùng • Hành vi."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 50"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5035,
+    "originalQuestion": "Trong bốn nhiệm vụ của IDS/IPS, nhiệm vụ nào thể hiện vai trò trọng tâm của IPS?",
+    "displayQuestion": "Trong bốn nhiệm vụ của IDS/IPS, nhiệm vụ nào thể hiện vai trò trọng tâm của IPS?",
+    "originalAnswer": "Ngăn chặn hoặc dừng cuộc tấn công",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-ids-ips",
+    "conceptName": "Hệ thống IDS & IPS",
+    "tier": 1,
+    "sectionId": "b5-s7",
+    "sequenceOrder": 13,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ghi lại tệp nhật ký lưu lượng",
+        "isCorrect": false,
+        "distractorRationale": "Ghi logs phục vụ phân tích sau sự cố là nhiệm vụ chung của cả IDS lẫn IPS."
+      },
+      {
+        "id": "B",
+        "text": "Gửi cảnh báo tới quản trị viên",
+        "isCorrect": false,
+        "distractorRationale": "Thông báo cho quản trị viên là nhiệm vụ phát hiện chung, không phải điểm khác biệt cốt lõi của IPS."
+      },
+      {
+        "id": "C",
+        "text": "Ngăn chặn hoặc dừng cuộc tấn công",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Giám sát gói tin theo thời gian thực",
+        "isCorrect": false,
+        "distractorRationale": "Giám sát để nhận dạng dấu hiệu xâm nhập là bước đầu của cả IDS lẫn IPS."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 52–53, IDS tập trung phát hiện xâm nhập, còn IPS (Intrusion Prevention System) đảm nhận nhiệm vụ trọng tâm là ngăn chặn hoặc dừng trực tiếp các hành vi tấn công, xâm nhập.",
+      "keyTakeaway": "IDS = phát hiện, ghi log, cảnh báo | IPS = bổ sung khả năng chủ động ngăn chặn/dừng tấn công."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 52-53"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5036,
+    "originalQuestion": "Lược đồ bảo mật email Internet tiêu chuẩn kết hợp mật mã lai và chữ ký số là gì?",
+    "displayQuestion": "Lược đồ bảo mật email Internet tiêu chuẩn kết hợp mật mã lai và chữ ký số là gì?",
+    "originalAnswer": "PGP",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-app-transport-sec",
+    "conceptName": "Bảo mật E-mail (PGP) & SSL/TLS",
+    "tier": 1,
+    "sectionId": "b5-s8",
+    "sequenceOrder": 14,
+    "options": [
+      {
+        "id": "A",
+        "text": "SSL",
+        "isCorrect": false,
+        "distractorRationale": "SSL bảo vệ kết nối ở lớp Vận chuyển trên nền TCP, không phải lược đồ mã hóa email đầu cuối."
+      },
+      {
+        "id": "B",
+        "text": "IPsec",
+        "isCorrect": false,
+        "distractorRationale": "IPsec là giao thức bảo mật ở lớp Mạng cho IP datagram."
+      },
+      {
+        "id": "C",
+        "text": "EAPoL",
+        "isCorrect": false,
+        "distractorRationale": "EAPoL dùng để truyền thông điệp chứng thực EAP trên chặng không dây IEEE 802.11."
+      },
+      {
+        "id": "D",
+        "text": "PGP",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 60, PGP (Pretty Good Privacy) là lược đồ mã hóa email Internet chuẩn trên thực tế, kết hợp mã hóa đối xứng, khóa công cộng, hàm băm và chữ ký số để đạt cả bí mật, toàn vẹn và chứng thực người gửi.",
+      "keyTakeaway": "PGP = lược đồ bảo mật E-mail tiêu chuẩn ở lớp Ứng dụng."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5037,
+    "originalQuestion": "Giao thức bảo mật lớp Vận chuyển SSL hoạt động trực tiếp trên nền giao thức nào?",
+    "displayQuestion": "Giao thức bảo mật lớp Vận chuyển SSL hoạt động trực tiếp trên nền giao thức nào?",
+    "originalAnswer": "TCP",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-app-transport-sec",
+    "conceptName": "Bảo mật E-mail (PGP) & SSL/TLS",
+    "tier": 1,
+    "sectionId": "b5-s8",
+    "sequenceOrder": 15,
+    "options": [
+      {
+        "id": "A",
+        "text": "TCP",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "UDP",
+        "isCorrect": false,
+        "distractorRationale": "SSL chỉ hoạt động trên nền kết nối tin cậy TCP, không chạy trực tiếp trên UDP."
+      },
+      {
+        "id": "C",
+        "text": "ICMP",
+        "isCorrect": false,
+        "distractorRationale": "ICMP là giao thức điều khiển lớp Mạng do IPsec bảo vệ."
+      },
+      {
+        "id": "D",
+        "text": "SNMP",
+        "isCorrect": false,
+        "distractorRationale": "SNMP là giao thức quản trị mạng thường chạy trên UDP và được slide nêu trong phạm vi bảo vệ của IPsec."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 61–62, SSL cung cấp dịch vụ bảo mật lớp Vận chuyển cho mọi ứng dụng dựa trên kết nối TCP như Web và IMAP.",
+      "keyTakeaway": "SSL/TLS chỉ bảo vệ các ứng dụng chạy trên nền TCP."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 61-62"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5038,
+    "originalQuestion": "Trong WEP, khóa bí mật 40-bit ghép với vector khởi tạo IV 24-bit tạo thành khóa tổng cộng bao nhiêu bit?",
+    "displayQuestion": "Trong WEP, khóa bí mật 40-bit ghép với vector khởi tạo IV 24-bit tạo thành khóa tổng cộng bao nhiêu bit?",
+    "originalAnswer": "64-bit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-wifi-security",
+    "conceptName": "Bảo mật Wi-Fi 802.11: WEP, 802.11i & EAP",
+    "tier": 1,
+    "sectionId": "b5-s10",
+    "sequenceOrder": 17,
+    "options": [
+      {
+        "id": "A",
+        "text": "56-bit",
+        "isCorrect": false,
+        "distractorRationale": "56-bit là độ dài khóa đối xứng của chuẩn DES."
+      },
+      {
+        "id": "B",
+        "text": "64-bit",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "128-bit",
+        "isCorrect": false,
+        "distractorRationale": "128-bit là độ dài thử thách chứng thực của WEP hoặc khối AES, không phải tổng 40 + 24."
+      },
+      {
+        "id": "D",
+        "text": "160-bit",
+        "isCorrect": false,
+        "distractorRationale": "160-bit là độ dài giá trị băm của SHA-1."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 68–69, WEP ghép khóa đối xứng bán cố định K_S (40-bit) với vector khởi tạo IV (24-bit) tạo khóa 64-bit đưa vào bộ sinh dòng khóa XOR.",
+      "keyTakeaway": "WEP: K_S 40-bit + IV 24-bit = 64-bit."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 68-69"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5039,
+    "originalQuestion": "Ở giai đoạn 2 của IEEE 802.11i, thiết bị AP đóng vai trò gì khi STA và AS chứng thực?",
+    "displayQuestion": "Ở giai đoạn 2 của IEEE 802.11i, thiết bị AP đóng vai trò gì khi STA và AS chứng thực?",
+    "originalAnswer": "Chỉ làm trung chuyển qua lại thông điệp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-wifi-security",
+    "conceptName": "Bảo mật Wi-Fi 802.11: WEP, 802.11i & EAP",
+    "tier": 1,
+    "sectionId": "b5-s10",
+    "sequenceOrder": 18,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tự sinh và giữ kín khóa Master Key",
+        "isCorrect": false,
+        "distractorRationale": "Master Key (MK) do STA và máy chủ chứng thực AS cùng tạo ra, không phải AP tự tạo."
+      },
+      {
+        "id": "B",
+        "text": "Thay thế AS xác minh danh tính STA",
+        "isCorrect": false,
+        "distractorRationale": "Tự xác minh tại AP là cơ chế cũ của WEP; 802.11i tách riêng vai trò chứng thực sang AS."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ làm trung chuyển qua lại thông điệp",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Mã hóa dữ liệu bằng khóa riêng Temporal",
+        "isCorrect": false,
+        "distractorRationale": "Khóa Temporal Key (TK) chỉ được STA và AP suy ra ở giai đoạn 4 sau khi đã nhận PMK."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 72, trong giai đoạn 2 của IEEE 802.11i, STA và máy chủ chứng thực AS chứng thực lẫn nhau và cùng tạo Master Key (MK); thiết bị AP lúc này chỉ làm trung chuyển ('pass through').",
+      "keyTakeaway": "802.11i giai đoạn 2: STA ↔ AS tạo MK, AP chỉ 'pass through'."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 72"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5040,
+    "originalQuestion": "Một kỹ sư cần phân bổ đúng giao thức bảo mật cho ba nhu cầu: mã hóa email đầu cuối, bảo vệ kết nối IMAP trên TCP và bảo vệ gói IP chứa cả UDP lẫn ICMP. Bộ ba lựa chọn nào đúng lớp mạng?",
+    "displayQuestion": "Một kỹ sư cần phân bổ đúng giao thức bảo mật cho ba nhu cầu: mã hóa email đầu cuối, bảo vệ kết nối IMAP trên TCP và bảo vệ gói IP chứa cả UDP lẫn ICMP. Bộ ba lựa chọn nào đúng lớp mạng?",
+    "originalAnswer": "PGP cho email, SSL cho IMAP, IPsec cho UDP/ICMP",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-app-transport-sec",
+    "conceptName": "Bảo mật E-mail (PGP) & SSL/TLS",
+    "tier": 2,
+    "sectionId": "b5-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "SSL cho email, PGP cho IMAP, IPsec cho UDP/ICMP",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo giữa lớp Ứng dụng (PGP dùng cho email) và lớp Vận chuyển (SSL dùng cho kết nối TCP như IMAP)."
+      },
+      {
+        "id": "B",
+        "text": "IPsec cho email, SSL cho IMAP, WEP cho UDP/ICMP",
+        "isCorrect": false,
+        "distractorRationale": "WEP chỉ bảo vệ chặng sóng Wi-Fi lớp Liên kết, không phải giải pháp lớp Mạng cho gói IP."
+      },
+      {
+        "id": "C",
+        "text": "PGP cho email, IPsec cho IMAP, SSL cho UDP/ICMP",
+        "isCorrect": false,
+        "distractorRationale": "SSL chỉ chạy trên TCP nên không bảo vệ được lưu lượng UDP và ICMP."
+      },
+      {
+        "id": "D",
+        "text": "PGP cho email, SSL cho IMAP, IPsec cho UDP/ICMP",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 55–65, PGP hoạt động ở lớp Ứng dụng để bảo mật thư điện tử; SSL hoạt động ở lớp Vận chuyển cho mọi ứng dụng dựa trên TCP (gồm Web và IMAP); còn IPsec bảo vệ trực tiếp gói IP ở lớp Mạng nên phủ tự động cả TCP, UDP, ICMP và SNMP.",
+      "keyTakeaway": "Ứng dụng: PGP (email) | Vận chuyển: SSL (TCP/Web/IMAP) | Mạng: IPsec (IP/TCP/UDP/ICMP/SNMP)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 55, 60-63"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5041,
+    "originalQuestion": "Đội an ninh muốn phát hiện sớm kiểu tấn công mới chưa từng có trong cơ sở dữ liệu mẫu, dù chấp nhận tỷ lệ cảnh báo giả cao hơn. Phương pháp phân tích IDS/IPS nào phù hợp nhất?",
+    "displayQuestion": "Đội an ninh muốn phát hiện sớm kiểu tấn công mới chưa từng có trong cơ sở dữ liệu mẫu, dù chấp nhận tỷ lệ cảnh báo giả cao hơn. Phương pháp phân tích IDS/IPS nào phù hợp nhất?",
+    "originalAnswer": "Phát hiện dựa trên hành vi bất thường",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-ids-ips",
+    "conceptName": "Hệ thống IDS & IPS",
+    "tier": 2,
+    "sectionId": "b5-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phát hiện dựa trên chữ ký đã biết",
+        "isCorrect": false,
+        "distractorRationale": "Phương pháp chữ ký/lạm dụng chỉ so khớp mẫu tấn công cũ nên khó phát hiện tấn công mới chưa từng gặp."
+      },
+      {
+        "id": "B",
+        "text": "Giám sát gói tin tại mạng biên NIDS",
+        "isCorrect": false,
+        "distractorRationale": "NIDS là cách phân loại theo nguồn dữ liệu (mạng), không phải phương pháp phân tích dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Kiểm soát dịch vụ qua tường lửa gói",
+        "isCorrect": false,
+        "distractorRationale": "Tường lửa lọc gói chỉ đóng/mở cổng và IP tĩnh ở biên, không phân tích hành vi tấn công mới."
+      },
+      {
+        "id": "D",
+        "text": "Phát hiện dựa trên hành vi bất thường",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 54, phương pháp dựa trên bất thường (Anomaly detection) so sánh hoạt động thực tế với ngưỡng hành vi bình thường (baseline), giúp phát hiện tấn công mới chưa có mẫu nhưng đánh đổi bằng nguy cơ cảnh báo giả cao hơn so với Signature-based.",
+      "keyTakeaway": "Signature = mẫu đã biết (ít báo giả) | Anomaly = lệch chuẩn (bắt tấn công mới, dễ báo giả)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5042,
+    "originalQuestion": "Khác với gửi thông điệp bí mật, khi Bob ký số đơn hàng m để Alice kiểm chứng tính toàn vẹn và không thể bác bỏ, cặp khóa nào được dùng đúng ở hai phía gửi và nhận?",
+    "displayQuestion": "Khác với gửi thông điệp bí mật, khi Bob ký số đơn hàng m để Alice kiểm chứng tính toàn vẹn và không thể bác bỏ, cặp khóa nào được dùng đúng ở hai phía gửi và nhận?",
+    "originalAnswer": "Bob ký bằng K_B-, Alice kiểm bằng K_B+",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-integrity-signature",
+    "conceptName": "Chữ ký số & Hàm băm mật mã",
+    "tier": 2,
+    "sectionId": "b5-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bob ký bằng K_B+, Alice kiểm bằng K_B-",
+        "isCorrect": false,
+        "distractorRationale": "Khóa công cộng K_B+ ai cũng biết nên không thể chứng minh chỉ riêng Bob tạo ra chữ ký."
+      },
+      {
+        "id": "B",
+        "text": "Bob ký bằng K_A+, Alice kiểm bằng K_A-",
+        "isCorrect": false,
+        "distractorRationale": "Dùng K_A+ rồi mở bằng K_A- là thao tác mã hóa giữ bí mật gửi tới Alice, không phải chữ ký của Bob."
+      },
+      {
+        "id": "C",
+        "text": "Bob ký bằng K_B-, Alice kiểm bằng K_B+",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Bob ký bằng K_A-, Alice kiểm bằng K_A+",
+        "isCorrect": false,
+        "distractorRationale": "Bob không sở hữu khóa riêng K_A- của Alice nên không thể ký bằng cặp khóa của Alice."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 30–32, chữ ký số đảo ngược chiều dùng khóa so với mã hóa bí mật: người gửi (Bob) dùng khóa riêng độc quyền K_B- để ký, còn người nhận (Alice) dùng khóa công cộng K_B+ của Bob để kiểm chứng và giữ làm bằng chứng không thể bác bỏ.",
+      "keyTakeaway": "Bí mật gửi cho Bob = mã K_B+, mở K_B- | Chữ ký của Bob = ký K_B-, kiểm K_B+."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 15, 30-32"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5043,
+    "originalQuestion": "Khi gửi email chỉ cần đảm bảo toàn vẹn và chứng thực người gửi (không yêu cầu giấu nội dung), Alice chỉ cần dùng khóa riêng K_A- để ký số chứ không cần sinh khóa phiên K_S.",
+    "displayQuestion": "Khi gửi email chỉ cần đảm bảo toàn vẹn và chứng thực người gửi (không yêu cầu giấu nội dung), Alice chỉ cần dùng khóa riêng K_A- để ký số chứ không cần sinh khóa phiên K_S.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-app-transport-sec",
+    "conceptName": "Bảo mật E-mail (PGP) & SSL/TLS",
+    "tier": 2,
+    "sectionId": "b5-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Sai nếu nhầm với kịch bản đủ cả 3 mục tiêu (cần thêm bí mật); khi không cần giấu nội dung thì không cần sinh khóa phiên đối xứng K_S."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "So sánh slide tr. 58 và tr. 59: ở kịch bản chỉ cần toàn vẹn và chứng thực người gửi (tr. 58), Alice chỉ dùng 1 khóa duy nhất là K_A- để ký K_A-(H(m)) gửi kèm bản rõ m. Chỉ khi thêm yêu cầu bí mật (tr. 59) Alice mới phải sinh khóa phiên K_S và bọc K_S bằng K_B+.",
+      "keyTakeaway": "Email chỉ toàn vẹn + chứng thực = 1 khóa (K_A-) | Đủ 3 mục tiêu = 3 khóa (K_A-, K_S, K_B+)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 58-59"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5044,
+    "originalQuestion": "Trong minh họa WEP, Alice dùng dòng khóa ứng với IV = 777 mã hóa bản rõ mồi d = 1010 thành bản mã c = 0110. Lát sau Trudy bắt được gói tin bí mật lặp lại đúng IV = 777 với bản mã c_mới = 0011. Bản rõ gốc của gói tin bí mật là gì?",
+    "displayQuestion": "Trong minh họa WEP, Alice dùng dòng khóa ứng với IV = 777 mã hóa bản rõ mồi d = 1010 thành bản mã c = 0110. Lát sau Trudy bắt được gói tin bí mật lặp lại đúng IV = 777 với bản mã c_mới = 0011. Bản rõ gốc của gói tin bí mật là gì?",
+    "originalAnswer": "1111",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-wifi-security",
+    "conceptName": "Bảo mật Wi-Fi 802.11: WEP, 802.11i & EAP",
+    "tier": 3,
+    "sectionId": "b5-s10",
+    "options": [
+      {
+        "id": "A",
+        "text": "1111",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "1100",
+        "isCorrect": false,
+        "distractorRationale": "1100 là dòng khóa k = c ⊕ d = 0110 ⊕ 1010, chưa XOR với bản mã mới 0011."
+      },
+      {
+        "id": "C",
+        "text": "0101",
+        "isCorrect": false,
+        "distractorRationale": "0101 là kết quả lấy nhầm c_mới ⊕ c (0011 ⊕ 0110) mà quên bản rõ mồi d."
+      },
+      {
+        "id": "D",
+        "text": "1001",
+        "isCorrect": false,
+        "distractorRationale": "1001 là kết quả lấy nhầm c_mới ⊕ d (0011 ⊕ 1010) thay vì tính dòng khóa k trước."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Do phép XOR tự đảo ngược, Trudy suy ra dòng khóa của IV = 777 bằng k = c ⊕ d = 0110 ⊕ 1010 = 1100. Khi gói bí mật lặp đúng IV = 777, Trudy tính ngược bản rõ gốc d_mới = c_mới ⊕ k = 0011 ⊕ 1100 = 1111.",
+      "keyTakeaway": "WEP XOR: k = c ⊕ d, rồi d_mới = c_mới ⊕ k (không cần biết khóa gốc K_S)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 69-70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 5045,
+    "originalQuestion": "Với mật mã thay thế ký tự đơn tổng quát trên 26 chữ cái, kẻ tấn công không thể vét cạn nổi không gian 26! khóa nhưng vẫn bẻ khóa dễ dàng bằng phân tích tần suất ký tự.",
+    "displayQuestion": "Với mật mã thay thế ký tự đơn tổng quát trên 26 chữ cái, kẻ tấn công không thể vét cạn nổi không gian 26! khóa nhưng vẫn bẻ khóa dễ dàng bằng phân tích tần suất ký tự.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-5",
+    "topicName": "Chương 3 Extra: MMT & Bảo mật mạng",
+    "conceptId": "b5-crypto-principles",
+    "conceptName": "Nguyên lý mã hóa đối xứng & công cộng",
+    "tier": 3,
+    "sectionId": "b5-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Sai nếu nhầm mật mã thay thế tổng quát (26! khóa) với mật mã dịch vòng Caesar (chỉ 25 khóa)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mật mã thay thế ký tự đơn tổng quát có tới 26! ≈ 4×10^26 hoán vị khóa nên vét cạn là bất khả thi. Tuy nhiên, mỗi chữ cái bản rõ luôn ánh xạ sang cùng một chữ cái bản mã nên giữ nguyên quy luật tần suất ngôn ngữ, dễ bị phá bằng phân tích tần suất ký tự.",
+      "keyTakeaway": "Caesar = 25 khóa (brute force ngay) | Thay thế tổng quát = 26! khóa (phá bằng phân tích tần suất)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 10"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 10 minh họa mật mã dịch vòng đơn giản rồi đặt câu hỏi mở 'Bẻ khóa kiểu mã hóa đơn giản này dễ không? brute force (khó như thế nào?) / khác?'. Bản chất chuẩn phân tách rõ: Caesar chỉ có 25 khóa (vét cạn tức thì), còn thay thế ký tự đơn tổng quát có 26! khóa nên không brute force được nhưng vẫn bị bẻ bằng phân tích tần suất ký tự.",
+    "reviewStatus": "academic_caution"
+  }
+]

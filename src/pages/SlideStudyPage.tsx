@@ -1,8 +1,9 @@
 import React, { useState, useMemo } from 'react';
-import { Question, UserProgressStore } from '../types/quiz';
+import { Question, QuestionTier, UserProgressStore } from '../types/quiz';
 import { SlideModule } from '../types/slides';
 import { SlideDiagram } from '../components/SlideDiagrams';
 import { MathText } from '../components/MathText';
+import { TIER_META } from '../utils/slide-quiz';
 import {
   ArrowLeft,
   BookOpen,
@@ -20,6 +21,9 @@ import {
   Sparkles,
   Brain,
   ChevronRight,
+  Layers,
+  Target,
+  Zap,
 } from 'lucide-react';
 
 interface SlideStudyPageProps {
@@ -30,7 +34,8 @@ interface SlideStudyPageProps {
   onSelectSlide: (slideId: string | null) => void;
   onStartSlideQuiz: (
     mode: 'sequential' | 'random' | 'incorrect' | 'bookmarked',
-    slideId?: string
+    slideId?: string,
+    tier?: QuestionTier
   ) => void;
 }
 
@@ -92,6 +97,34 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
 
     const pct = qs.length > 0 ? Math.round((answered / qs.length) * 100) : 0;
     return { total: qs.length, answered, mastered, incorrect, pct, idSet };
+  };
+
+  const getTierStats = (slideId: string | undefined, tier: QuestionTier) => {
+    const qs = slideQuestions.filter((q) => {
+      if (tier === 4 || slideId === 'cross-slide') {
+        return q.topicId === 'cross-slide' || q.tier === 4;
+      }
+      if (slideId && q.topicId !== slideId) return false;
+      return q.tier === tier;
+    });
+    let answered = 0;
+    let mastered = 0;
+    let totalAttempts = 0;
+    let totalCorrect = 0;
+
+    qs.forEach((q) => {
+      const st = progressStore.questionStats[q.id];
+      if (st && st.timesAnswered > 0) {
+        answered++;
+        totalAttempts += st.timesAnswered;
+        totalCorrect += st.timesCorrect;
+        if (st.lastAnsweredCorrectly) mastered++;
+      }
+    });
+
+    const pct = qs.length > 0 ? Math.round((answered / qs.length) * 100) : 0;
+    const accuracy = totalAttempts > 0 ? Math.round((totalCorrect / totalAttempts) * 100) : 0;
+    return { total: qs.length, answered, mastered, pct, accuracy };
   };
 
   const handleOpenSlide = (slide: SlideModule) => {
@@ -585,73 +618,185 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
         )}
 
         {/* Tab 2: Quiz Launch for this Slide */}
-        {activeTab === 'quiz' && (
-          <div className="spatial-glass rounded-3xl border border-slate-200/80 dark:border-white/15 p-6 sm:p-8 space-y-6">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-200/70 dark:border-white/10">
-              <div>
-                <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
-                  Thực hành Trắc nghiệm — {selectedSlide.shortTitle}
-                </h2>
-                <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-                  Tất cả câu hỏi đều kèm giải thích chi tiết, điểm cốt lõi & trích dẫn trang slide.
-                </p>
-              </div>
-              <div className="flex items-center gap-2 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 px-4 py-2 font-mono text-sm font-bold text-emerald-700 dark:text-emerald-300">
-                {stats.answered} / {stats.total} câu đã làm ({stats.pct}%)
-              </div>
-            </div>
+        {activeTab === 'quiz' && (() => {
+          const tierCards: {
+            tier: 1 | 2 | 3;
+            badgeClass: string;
+            borderClass: string;
+            barClass: string;
+            btnClass: string;
+            mode: 'sequential' | 'random';
+          }[] = [
+            {
+              tier: 1,
+              badgeClass: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30',
+              borderClass: 'border-emerald-500/35 hover:border-emerald-400',
+              barClass: 'bg-emerald-500',
+              btnClass: 'bg-emerald-500 hover:bg-emerald-400 text-slate-950 shadow-emerald-500/20',
+              mode: 'sequential',
+            },
+            {
+              tier: 2,
+              badgeClass: 'bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/30',
+              borderClass: 'border-sky-500/35 hover:border-sky-400',
+              barClass: 'bg-sky-500',
+              btnClass: 'bg-sky-500 hover:bg-sky-400 text-slate-950 shadow-sky-500/20',
+              mode: 'sequential',
+            },
+            {
+              tier: 3,
+              badgeClass: 'bg-amber-500/15 text-amber-800 dark:text-amber-300 border-amber-500/35',
+              borderClass: 'border-amber-500/35 hover:border-amber-400',
+              barClass: 'bg-amber-500',
+              btnClass: 'bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-amber-500/20',
+              mode: 'random',
+            },
+          ];
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <div className="crystal-pod rounded-2xl border border-slate-200/70 dark:border-white/10 p-4 text-center">
-                <div className="text-xs text-slate-500 dark:text-slate-400 font-semibold">Đã làm</div>
-                <div className="mt-1 text-2xl font-black font-mono text-slate-900 dark:text-white">
-                  {stats.answered}/{stats.total}
+          return (
+            <div className="spatial-glass rounded-3xl border border-slate-200/80 dark:border-white/15 p-6 sm:p-8 space-y-6">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-200/70 dark:border-white/10">
+                <div>
+                  <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                    Thực hành Trắc nghiệm — {selectedSlide.shortTitle}
+                  </h2>
+                  <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                    Gợi ý lộ trình <strong>Bậc 1 → Bậc 2 → Bậc 3</strong>, nhưng bạn có thể tự do chọn bất kỳ bậc nào.
+                  </p>
+                </div>
+                <div className="flex items-center gap-2 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 px-4 py-2 font-mono text-sm font-bold text-emerald-700 dark:text-emerald-300">
+                  {stats.answered} / {stats.total} câu đã làm ({stats.pct}%)
                 </div>
               </div>
-              <div className="crystal-pod rounded-2xl border border-emerald-500/20 p-4 text-center">
-                <div className="text-xs text-emerald-600 dark:text-emerald-400 font-semibold">Đúng lần gần nhất</div>
-                <div className="mt-1 text-2xl font-black font-mono text-emerald-600 dark:text-emerald-400">
-                  {stats.mastered}
-                </div>
-              </div>
-              <div className="crystal-pod rounded-2xl border border-rose-500/20 p-4 text-center">
-                <div className="text-xs text-rose-600 dark:text-rose-400 font-semibold">Từng làm sai</div>
-                <div className="mt-1 text-2xl font-black font-mono text-rose-600 dark:text-rose-400">
-                  {stats.incorrect}
-                </div>
-              </div>
-            </div>
 
-            <div className="flex flex-wrap items-center gap-3">
-              <button
-                onClick={() => onStartSlideQuiz('sequential', selectedSlide.id)}
-                className="flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-emerald-400 transition shadow-lg shadow-emerald-500/25"
-              >
-                <Play className="h-4 w-4 fill-current" />
-                Làm tuần tự ({stats.total} câu)
-              </button>
-              <button
-                onClick={() => onStartSlideQuiz('random', selectedSlide.id)}
-                className="flex items-center gap-2 rounded-2xl bg-sky-500 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-sky-400 transition shadow-lg shadow-sky-500/20"
-              >
-                <Shuffle className="h-4 w-4" />
-                Luyện ngẫu nhiên & trộn đáp án
-              </button>
-              <button
-                onClick={() => onStartSlideQuiz('incorrect', selectedSlide.id)}
-                disabled={stats.incorrect === 0}
-                className={`flex items-center gap-2 rounded-2xl border px-5 py-3 text-sm font-bold transition ${
-                  stats.incorrect > 0
-                    ? 'border-rose-400/60 bg-rose-500/15 text-rose-700 dark:text-rose-300 hover:bg-rose-500/25'
-                    : 'border-slate-200/70 dark:border-white/10 text-slate-400 opacity-50 cursor-not-allowed'
-                }`}
-              >
-                <AlertCircle className="h-4 w-4" />
-                Ôn câu sai bài này ({stats.incorrect})
-              </button>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                {tierCards.map((card) => {
+                  const meta = TIER_META[card.tier];
+                  const tStats = getTierStats(selectedSlide.id, card.tier);
+                  const hasQuestions = tStats.total > 0;
+
+                  return (
+                    <div
+                      key={card.tier}
+                      className={`crystal-pod rounded-2xl border p-4 flex flex-col justify-between gap-4 transition ${
+                        hasQuestions
+                          ? card.borderClass
+                          : 'border-slate-200/60 dark:border-white/10 opacity-75'
+                      }`}
+                    >
+                      <div className="space-y-2">
+                        <div className="flex items-center justify-between gap-2">
+                          <span
+                            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-0.5 text-[11px] font-mono font-bold ${card.badgeClass}`}
+                          >
+                            {meta.shortLabel}
+                          </span>
+                          <span className="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400">
+                            {tStats.total} câu
+                          </span>
+                        </div>
+                        <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                          {meta.title}
+                        </h3>
+                        <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                          {meta.subtitle}
+                        </p>
+                        <div className="text-[10.5px] font-mono text-slate-500 dark:text-slate-400">
+                          {meta.shuffleNote}
+                        </div>
+                      </div>
+
+                      <div className="space-y-2.5">
+                        <div className="space-y-1">
+                          <div className="flex items-center justify-between text-[11px] font-mono text-slate-500 dark:text-slate-400">
+                            <span>
+                              {tStats.answered}/{tStats.total} • Đúng {tStats.mastered}
+                            </span>
+                            <span className="font-bold">{tStats.pct}%</span>
+                          </div>
+                          <div className="h-1.5 w-full rounded-full bg-slate-200/70 dark:bg-white/10 overflow-hidden">
+                            <div
+                              className={`h-full rounded-full transition-all duration-500 ${card.barClass}`}
+                              style={{ width: `${tStats.pct}%` }}
+                            />
+                          </div>
+                        </div>
+                        <button
+                          onClick={() => onStartSlideQuiz(card.mode, selectedSlide.id, card.tier)}
+                          disabled={!hasQuestions}
+                          className={`w-full flex items-center justify-center gap-1.5 rounded-xl px-3.5 py-2.5 text-xs font-bold transition shadow-md ${
+                            hasQuestions
+                              ? card.btnClass
+                              : 'bg-slate-200/80 dark:bg-white/10 text-slate-400 cursor-not-allowed shadow-none'
+                          }`}
+                        >
+                          {hasQuestions ? (
+                            <>
+                              <Play className="h-3.5 w-3.5 fill-current" />
+                              Bắt đầu Bậc {card.tier}
+                            </>
+                          ) : (
+                            'Chưa phân bậc'
+                          )}
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-slate-200/60 dark:border-white/10">
+                <div className="crystal-pod rounded-2xl border border-slate-200/70 dark:border-white/10 p-4 text-center">
+                  <div className="text-xs text-slate-500 dark:text-slate-400 font-semibold">Đã làm</div>
+                  <div className="mt-1 text-2xl font-black font-mono text-slate-900 dark:text-white">
+                    {stats.answered}/{stats.total}
+                  </div>
+                </div>
+                <div className="crystal-pod rounded-2xl border border-emerald-500/20 p-4 text-center">
+                  <div className="text-xs text-emerald-600 dark:text-emerald-400 font-semibold">Đúng lần gần nhất</div>
+                  <div className="mt-1 text-2xl font-black font-mono text-emerald-600 dark:text-emerald-400">
+                    {stats.mastered}
+                  </div>
+                </div>
+                <div className="crystal-pod rounded-2xl border border-rose-500/20 p-4 text-center">
+                  <div className="text-xs text-rose-600 dark:text-rose-400 font-semibold">Từng làm sai</div>
+                  <div className="mt-1 text-2xl font-black font-mono text-rose-600 dark:text-rose-400">
+                    {stats.incorrect}
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  onClick={() => onStartSlideQuiz('sequential', selectedSlide.id)}
+                  className="flex items-center gap-2 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 px-5 py-3 text-sm font-bold hover:opacity-90 transition shadow-md"
+                >
+                  <Play className="h-4 w-4 fill-current" />
+                  Làm tuần tự cả 3 bậc ({stats.total} câu)
+                </button>
+                <button
+                  onClick={() => onStartSlideQuiz('random', selectedSlide.id)}
+                  className="flex items-center gap-2 rounded-2xl border border-sky-400/50 bg-sky-500/15 px-5 py-3 text-sm font-bold text-sky-700 dark:text-sky-300 hover:bg-sky-500/25 transition"
+                >
+                  <Shuffle className="h-4 w-4" />
+                  Luyện ngẫu nhiên cả bài
+                </button>
+                <button
+                  onClick={() => onStartSlideQuiz('incorrect', selectedSlide.id)}
+                  disabled={stats.incorrect === 0}
+                  className={`flex items-center gap-2 rounded-2xl border px-5 py-3 text-sm font-bold transition ${
+                    stats.incorrect > 0
+                      ? 'border-rose-400/60 bg-rose-500/15 text-rose-700 dark:text-rose-300 hover:bg-rose-500/25'
+                      : 'border-slate-200/70 dark:border-white/10 text-slate-400 opacity-50 cursor-not-allowed'
+                  }`}
+                >
+                  <AlertCircle className="h-4 w-4" />
+                  Ôn câu sai bài này ({stats.incorrect})
+                </button>
+              </div>
             </div>
-          </div>
-        )}
+          );
+        })()}
       </div>
     );
   }
@@ -691,6 +836,23 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
               <Shuffle className="h-4 w-4" />
               Luyện tổng hợp ({overallStats.total} câu đã mở)
             </button>
+            {(() => {
+              const b3Global = getTierStats(undefined, 3);
+              return (
+                <button
+                  onClick={() => onStartSlideQuiz('random', undefined, 3)}
+                  disabled={b3Global.total === 0}
+                  className={`flex items-center gap-2 rounded-2xl border px-4 py-3 text-sm font-bold transition ${
+                    b3Global.total > 0
+                      ? 'border-amber-400/60 bg-amber-500/15 text-amber-800 dark:text-amber-300 hover:bg-amber-500/25'
+                      : 'border-slate-300/70 dark:border-white/10 text-slate-400 opacity-60 cursor-not-allowed'
+                  }`}
+                >
+                  <Zap className="h-4 w-4" />
+                  Săn bẫy toàn môn (Bậc 3: {b3Global.total})
+                </button>
+              );
+            })()}
             <button
               onClick={() => onStartSlideQuiz('incorrect')}
               disabled={overallStats.incorrectCount === 0}
@@ -764,6 +926,47 @@ export const SlideStudyPage: React.FC<SlideStudyPageProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Cross-Slide Synthesis Banner (Tier 4) */}
+      {(() => {
+        const crossStats = getTierStats('cross-slide', 4);
+        const ready = crossStats.total > 0;
+        return (
+          <div className="spatial-glass rounded-3xl border border-violet-500/40 bg-gradient-to-r from-violet-500/10 via-fuchsia-500/5 to-sky-500/10 p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div className="space-y-1.5">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-1 rounded-lg bg-violet-500/20 border border-violet-500/40 px-2.5 py-0.5 text-[11px] font-mono font-bold text-violet-700 dark:text-violet-300">
+                  <Layers className="h-3.5 w-3.5" />
+                  Bậc 4 • Liên kết chéo
+                </span>
+                <span className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+                  {crossStats.answered}/{crossStats.total} câu đã làm • Chính xác {crossStats.accuracy}%
+                </span>
+              </div>
+              <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+                Thi tổng hợp — Liên kết chéo 7 Slide
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+                Kịch bản tổng hợp kết nối 2–3 slide khác nhau trong toàn môn (SE → Malware → Phòng vệ mạng, Mật mã → Giao thức, Rủi ro → ISO & Pháp luật...).
+              </p>
+            </div>
+            <button
+              onClick={() => onStartSlideQuiz('random', 'cross-slide', 4)}
+              disabled={!ready}
+              className={`flex-shrink-0 flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-bold transition ${
+                ready
+                  ? 'bg-violet-500 hover:bg-violet-400 text-white shadow-lg shadow-violet-500/25'
+                  : 'bg-slate-200/80 dark:bg-white/10 text-slate-400 cursor-not-allowed'
+              }`}
+            >
+              <Target className="h-4 w-4" />
+              {ready
+                ? `Bắt đầu Thi tổng hợp (${crossStats.total} câu)`
+                : 'Chờ biên soạn (Wave 3)'}
+            </button>
+          </div>
+        );
+      })()}
 
       {/* 7 Slide Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">

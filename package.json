@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "validate": "tsx scripts/validate-questions.ts",
-    "validate:slides": "tsx scripts/validate-slide-questions.ts"
+    "validate:slides": "tsx scripts/validate-slide-questions.ts",
+    "merge:slides": "tsx scripts/merge-slide-questions.ts"
   },
   "keywords": [
     "anm",

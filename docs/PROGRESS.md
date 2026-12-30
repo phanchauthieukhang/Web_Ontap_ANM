@@ -5,8 +5,8 @@
 **Cập nhật lần cuối:** 2026-12-30
 **Trạng thái kiểm thử gần nhất:**
 - `npm run validate` → ✅ PASS (`70/70` câu ngân hàng cũ, 0 lỗi, 0 cảnh báo)
-- `npm run validate:slides` → ✅ PASS (`142/142` câu Slide: `slide-1: 22`, `slide-2: 24`, `slide-3: 24`, `slide-4: 24`, `slide-5: 24`, `slide-6: 24`)
-- `npm test` → ✅ PASS (`3 test files, 32 tests passed`)
+- `npm run validate:slides -- --require-tier` → ✅ PASS (`323/323` câu Slide, `untiered=0`, 0 lỗi, 0 cảnh báo: `slide-1: 40`, `slide-2: 40`, `slide-3: 41`, `slide-4: 42`, `slide-5: 45`, `slide-6: 45`, `slide-7: 44`, `cross-slide: 26`; tổng toàn hệ thống `393` câu)
+- `npm test` → ✅ PASS (`3 test files, 42 tests passed`)
 - `npm run build` → ✅ PASS (`tsc && vite build`, 0 lỗi)
 
 ---
@@ -15,13 +15,14 @@
 
 | STT | `slideId` | Tên bài | Tệp nguồn PDF | Dải ID câu hỏi | Số mục | Sơ đồ SVG (`diagramId`) | Số câu | Trạng thái |
 |---:|---|---|---|---|---:|---|---:|---|
-| 1 | `slide-1` | Bài 1: Tổng quan về ATTT | `bai_1_tong_quan_ve_attt.pdf` (60 tr.) | `1001–1022` | 6 | 8 (`b1-is-model`, `b1-risk-chain`, `b1-availability-timeline`, `b1-components-pdca`, `b1-seven-domains`, `b1-security-triangle`, `b1-defense-models`, `b1-dcs-scada`) | 22 | ✅ Đã chốt & lên Web |
-| 2 | `slide-2` | Bài 2.1: Khái quát kỹ thuật tấn công HTTT | `bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf` (61 tr.) | `2001–2024` | 8 | 6 (`b2-hacker-matrix`, `b2-attack-tools`, `b2-ip-spoofing`, `b2-phishing-pharming`, `b2-anonymity-paths`, `b2-attack-lifecycle`) | 24 | ✅ Đã chốt & lên Web |
-| 3 | `slide-3` | Chương 2.3: Phần mềm mã độc (Malware) | `chuong_2_-_3._phan_mem_ma_doc.pdf` (68 tr.) | `3001–3024` | 8 | 5 (`b3-malware-taxonomy`, `b3-virus-lifecycle`, `b3-botnet-attacks`, `b3-defense-layers`, `b3-incident-lifecycle`) | 24 | ✅ Đã chốt & lên Web |
-| 4 | `slide-4` | Bài 3: Social Engineering | `bai_3._social_engineering.pdf` (74 tr.) | `4001–4024` | 9 | 6 (`b4-se-lifecycle`, `b4-se-techniques`, `b4-insider-defense`, `b4-identity-theft`, `b4-se-countermeasures`, `b4-se-pentest`) | 24 | ✅ Đã chốt & lên Web |
-| 5 | `slide-5` | Chương 3 Extra: MMT & Bảo mật mạng | `chuong_3_-_extra_-_mmt_bao_mat_mang.pdf` (74 tr.) | `5001–5024` | 10 | 10 (`b5-network-security-model`, `b5-sym-vs-asym`, `b5-auth-evolution-mitm`, `b5-digital-signature-hash`, `b5-kdc-vs-ca`, `b5-firewall-types-dmz`, `b5-ids-ips-taxonomy`, `b5-pgp-ssl-flow`, `b5-ipsec-ah-esp`, `b5-wifi-wep-80211i`) | 24 | ✅ Đã chốt & lên Web |
-| 6 | `slide-6` | Bài 4: Các hệ mật mã | `bai_4_cac_he_mat_ma.pdf` (122 tr.) | `6001–6024` | 11 | 7 (`b6-cryptosystem-model`, `b6-crypto-primitives`, `b6-classical-ciphers-map`, `b6-stream-otp-shannon`, `b6-des-feistel-overview`, `b6-des-f-and-keyschedule`, `b6-des-3des-properties`) | 24 | ✅ Đã chốt & lên Web |
-| 7 | `slide-7` | Bài 5: Quản lý và chính sách ATTT | `bai_5_quan_ly_va_chinh_sach.pdf` | `7001–7999` | — | — | 0 | ⏳ Chưa bắt đầu |
+| 1 | `slide-1` | Bài 1: Tổng quan về ATTT | `bai_1_tong_quan_ve_attt.pdf` (60 tr.) | `1001–1040` | 6 | 8 (`b1-is-model`, `b1-risk-chain`, `b1-availability-timeline`, `b1-components-pdca`, `b1-seven-domains`, `b1-security-triangle`, `b1-defense-models`, `b1-dcs-scada`) | 40 | ✅ Đã chốt & phân bậc (B1:16 / B2:12 / B3:12) |
+| 2 | `slide-2` | Bài 2.1: Khái quát kỹ thuật tấn công HTTT | `bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf` (61 tr.) | `2001–2040` | 8 | 6 (`b2-hacker-matrix`, `b2-attack-tools`, `b2-ip-spoofing`, `b2-phishing-pharming`, `b2-anonymity-paths`, `b2-attack-lifecycle`) | 40 | ✅ Đã chốt & phân bậc (B1:16 / B2:12 / B3:12) |
+| 3 | `slide-3` | Chương 2.3: Phần mềm mã độc (Malware) | `chuong_2_-_3._phan_mem_ma_doc.pdf` (68 tr.) | `3001–3041` | 8 | 5 (`b3-malware-taxonomy`, `b3-virus-lifecycle`, `b3-botnet-attacks`, `b3-defense-layers`, `b3-incident-lifecycle`) | 41 | ✅ Đã chốt & phân bậc (B1:16 / B2:13 / B3:12) |
+| 4 | `slide-4` | Bài 3: Social Engineering | `bai_3._social_engineering.pdf` (74 tr.) | `4001–4042` | 9 | 6 (`b4-se-lifecycle`, `b4-se-techniques`, `b4-insider-defense`, `b4-identity-theft`, `b4-se-countermeasures`, `b4-se-pentest`) | 42 | ✅ Đã chốt & phân bậc (B1:18 / B2:12 / B3:12) |
+| 5 | `slide-5` | Chương 3 Extra: MMT & Bảo mật mạng | `chuong_3_-_extra_-_mmt_bao_mat_mang.pdf` (74 tr.) | `5001–5045` | 10 | 10 (`b5-network-security-model`, `b5-sym-vs-asym`, `b5-auth-evolution-mitm`, `b5-digital-signature-hash`, `b5-kdc-vs-ca`, `b5-firewall-types-dmz`, `b5-ids-ips-taxonomy`, `b5-pgp-ssl-flow`, `b5-ipsec-ah-esp`, `b5-wifi-wep-80211i`) | 45 | ✅ Đã chốt & phân bậc (B1:18 / B2:13 / B3:14) |
+| 6 | `slide-6` | Bài 4: Các hệ mật mã | `bai_4_cac_he_mat_ma.pdf` (122 tr.) | `6001–6045` | 11 | 7 (`b6-cryptosystem-model`, `b6-crypto-primitives`, `b6-classical-ciphers-map`, `b6-stream-otp-shannon`, `b6-des-feistel-overview`, `b6-des-f-and-keyschedule`, `b6-des-3des-properties`) | 45 | ✅ Đã chốt & phân bậc (B1:18 / B2:13 / B3:14) |
+| 7 | `slide-7` | Bài 5: Quản lý, pháp luật và chính sách ATTT | `bai_5_quan_ly_va_chinh_sach.pdf` (19 tr. / 73 sl.) | `7001–7044` | 9 | 6 (`b7-risk-approaches`, `b7-9step-risk-analysis`, `b7-control-matrix`, `b7-impl-followup`, `b7-iso27000-pdca`, `b7-law-policy-ethics`) | 44 | ✅ Đã chốt & phân bậc (B1:18 / B2:13 / B3:13) |
+| — | `cross-slide` | Thi tổng hợp — Liên kết chéo 7 Slide (`tier: 4`) | Tổng hợp `slide-1..7` | `8001–8026` | 6 tuyến | — | 26 | ✅ Hoàn tất (B4: 26, mỗi slide ≥ 7 lần) |
 
 **Ngân hàng 70 câu cũ (`src/data/questions.json`):** ✅ Đóng băng, giữ nguyên vẹn (`70` câu, ID `1–70`).
 
@@ -29,9 +30,8 @@
 
 ## 2. Bước tiếp theo (Next Action)
 
-- Bắt đầu **Pha 1** (đọc & tóm tắt tư duy, **chưa sửa code Web**) cho **Bài 5: Quản lý và chính sách ATTT** (`slide-7`, dải ID `7001–7999`):
-  `Slide_ATBMTT/bai_5_quan_ly_va_chinh_sach.pdf`.
-- Kích hoạt skill `.agents/skills/anm-slide-authoring/SKILL.md` trước khi đọc PDF.
+- Đã hoàn tất trọn vẹn **7/7 Slide** cùng hệ thống **câu hỏi phân bậc 4 tầng** (Wave 0–4): **`323` câu Slide** (`B1: 120`, `B2: 88`, `B3: 89`, `B4 cross-slide: 26`, `untiered: 0`) + **`70` câu ngân hàng cũ đóng băng** = **`393` câu toàn hệ thống**.
+- Sẵn sàng ôn tập theo bậc trên Web, rà soát thị giác Dark/Light mode, hoặc bổ sung/tinh chỉnh câu hỏi & nội dung theo yêu cầu của người học.
 
 ---
 
@@ -53,3 +53,10 @@
 - **2026-12-30 — Hoàn tất `slide-6` (Bài 4: Các hệ mật mã):** Chuyển nguyên vẹn 11 mục lý thuyết trực quan (`blocks[]` + `twoLayerNotes[]`, lồng trọn toàn bộ giải đáp về `(P, C, K, E, D)`, `gcd`, Substitution/Vigenère/Hill/KPA, Mã dòng XOR, OTP `10 GB` vs `One-Time Password`, bảng `IP`, Tính chất bù & 3 cách CPA, khóa yếu/nửa yếu và Triple-DES `E–D–E`), 7 sơ đồ SVG (`b6-cryptosystem-model`, `b6-crypto-primitives`, `b6-classical-ciphers-map`, `b6-stream-otp-shannon`, `b6-des-feistel-overview`, `b6-des-f-and-keyschedule`, `b6-des-3des-properties`), 14 bẫy thi và 24 câu hỏi (`6001–6024`, trong đó 6 `academic_caution`, 5 `boolean`, 19 `single_choice`, đáp án đúng dài nhất `2/19` = `10.5%`, `0` câu vượt `1.25×`) lên Web + tài liệu Mermaid (`docs/slides/slide-6-cac-he-mat-ma.md`).
 - **2026-12-30 — Đồng bộ trọn vẹn giải đáp làm rõ & nâng cấp `slide-4` lên `blocks[]` + `twoLayerNotes[]`:** Bổ sung đầy đủ giải thích `2FA` cho `VPN` và `Modem Pool` (3 nhóm yếu tố, đối chiếu 2 kịch bản lộ mật khẩu tĩnh, giới hạn *Real-time Phishing / MFA Fatigue*), 4 điểm tinh chỉnh Cụm 2, đủ 5 kịch bản mạo danh và toàn bộ lưu ý 2 tầng vào cả `docs/slides/slide-4-social-engineering.md` và `src/data/slides.ts` (`b4-s1..b4-s9`).
 - **2026-12-30 — Đồng bộ & nâng cấp `slide-3` (Chương 2.3: Malware) lên `blocks[]` & `twoLayerNotes[]`:** Bổ sung trọn vẹn các phần làm rõ và ví dụ Pha 1 từng bị rút gọn (phép ẩn dụ Zombie "xác sống" + lệnh 20h / 5.000 thư rác + `Mirai` 2016; khẳng định rõ *Thường trú bộ nhớ*, *Lén lút*, *Đa hình* là 3 kiểu riêng biệt; bảng 3 họ không tự sao ở Mục 3.2; chi tiết 4 khuyến nghị VNCERT `phungngocminh2@gmail.com`, `Control Panel → AutoPlay`, `F12 Console Self-XSS`, app câu view Facebook; đầy đủ 5 đầu việc Pha 1, 9 dấu hiệu Pha 2 và 4 biện pháp Pha 3A) vào cả `docs/slides/slide-3-phan-mem-ma-doc.md` lẫn `src/data/slides.ts`.
+- **2026-12-30 — Hoàn tất `slide-7` (Bài 5: Quản lý, pháp luật và chính sách ATTT — đạt mốc 7/7 Slide):** Chuyển nguyên vẹn 9 mục lý thuyết (`blocks[]` + `twoLayerNotes[]`), 6 sơ đồ SVG (`b7-risk-approaches`, `b7-9step-risk-analysis`, `b7-control-matrix`, `b7-impl-followup`, `b7-iso27000-pdca`, `b7-law-policy-ethics`), 14 bẫy thi và 24 câu trắc nghiệm (`7001–7024`, trong đó 8 `academic_caution`, 5 `boolean` [2 Đúng / 3 Sai], 19 `single_choice` [5A/5B/5C/4D], đáp án đúng dài nhất `3/19` = `15.8%`, `0` câu vượt `1.25×`) lên Web + tài liệu Mermaid (`docs/slides/slide-7-quan-ly-va-chinh-sach.md`).
+- **2026-12-30 — Hoàn tất Wave 0 (Hạ tầng câu hỏi phân bậc 4 tầng & split/merge chống xung đột):** Mở rộng `QuestionTier` + 4 trường optional (`tier`, `sectionId`, `sequenceOrder`, `relatedSlideIds`) trong `src/types/quiz.ts` và `tier?` trên `QuizSessionState`; tách `src/data/slide-questions.json` thành 8 tệp nguồn trong `src/data/slide-questions/` (`slide-1..7.json`, `cross-slide.json`) kèm `scripts/merge-slide-questions.ts` (`npm run merge:slides`); nâng cấp `scripts/validate-slide-questions.ts` (`--file=...`, `--require-tier`, kiểm tra dải ID `1001–7999` / `8001–8999`, thống kê độ dài); thêm `src/utils/slide-quiz.ts`, UI 3 thẻ Bậc tự do chọn + khối *Thi tổng hợp liên kết chéo (Bậc 4)* + nút *Săn bẫy toàn môn (Bậc 3)* trên `SlideStudyPage.tsx`, badge bậc trong `QuestionCard.tsx`, và 5 unit test mới (`39/39` tests pass).
+- **2026-12-30 — Hoàn tất Wave 1–4 (Phân bậc & mở rộng trọn bộ 323 câu hỏi Slide + nghiệm thu):**
+  - **Wave 1 (`slide-1..4`):** `slide-1: 40` (`16/12/12`), `slide-2: 40` (`16/12/12`), `slide-3: 41` (`16/13/12`), `slide-4: 42` (`18/12/12`) — tổng `163` câu, giữ nguyên toàn bộ ID cũ `1001–4024`, phủ đủ 100% `sectionId` ở B1.
+  - **Wave 2 (`slide-5..7`):** `slide-5: 45` (`18/13/14`), `slide-6: 45` (`18/13/14`), `slide-7: 44` (`18/13/13`) — tổng `134` câu, giữ nguyên toàn bộ ID cũ `5001–7024`, phủ đủ 100% `sectionId` ở B1 (cộng dồn 7 slide: `297` câu, `61/61` mục).
+  - **Wave 3 (`cross-slide`, `tier: 4`):** `26` câu (`8001–8026`, `26/26 single_choice`, `A=7/B=7/C=6/D=6`, `4 academic_caution`), phủ đủ 6 tuyến liên kết (`4–5` câu/tuyến), tần suất xuất hiện trong `relatedSlideIds`: `slide-1: 8`, `slide-2: 7`, `slide-3: 12`, `slide-4: 10`, `slide-5: 17`, `slide-6: 9`, `slide-7: 7`.
+  - **Wave 4 (Nghiệm thu cuối):** Bổ sung kiểm thử toàn ngân hàng thực tế vào `tests/slides.test.ts` (`untiered === 0`, khung câu `[36, 46]` & định mức B1/B2/B3, `cross-slide` `20..28` câu và phủ mỗi slide `>= 5` lần); đồng bộ `PROGRESS.md`, `DATA_ACCESS.md`, `FEATURE_MAP.md`, `docs/intent/on-tap-theo-slide.md`; 4 cổng kiểm định (`validate`, `validate:slides -- --require-tier`, `test`, `build`) đều exit `0` với tổng **`393` câu** (`323` Slide + `70` cũ).

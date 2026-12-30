@@ -1,0 +1,1847 @@
+[
+  {
+    "id": 2001,
+    "originalQuestion": "Thiệt hại của nhóm tài sản Dịch vụ sẵn sàng gồm hai khoản chi phí nào?",
+    "displayQuestion": "Thiệt hại của nhóm tài sản Dịch vụ sẵn sàng gồm hai khoản chi phí nào?",
+    "originalAnswer": "Chi phí cơ hội và chi phí thời gian dịch vụ ngừng hoạt động",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "tier": 1,
+    "sectionId": "b2-s1",
+    "sequenceOrder": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Chi phí mua thiết bị dự phòng và chi phí đào tạo nhân sự",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chi phí đầu tư phòng ngừa, không phải hai khoản thiệt hại của nhóm Dịch vụ sẵn sàng nêu tại tr. 10."
+      },
+      {
+        "id": "B",
+        "text": "Chi phí cơ hội và chi phí thời gian dịch vụ ngừng hoạt động",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chi phí bồi thường bản quyền và chi phí khôi phục danh tiếng",
+        "isCorrect": false,
+        "distractorRationale": "Bản quyền gắn với Tài sản trí tuệ, còn danh tiếng là một nhóm tài sản riêng biệt trong 5 nhóm trên tr. 10."
+      },
+      {
+        "id": "D",
+        "text": "Chi phí kiểm toán tuân thủ pháp luật và chi phí sửa phần mềm",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 10 ghi rõ dưới mục Dịch vụ sẵn sàng đúng hai ý: chi phí cơ hội và chi phí cho thời gian dịch vụ không hoạt động."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 10, 5 nhóm tài sản cần bảo vệ gồm: Hạ tầng mạng/IT, Tài sản trí tuệ, Dữ liệu tài chính, Dịch vụ sẵn sàng (chi phí cơ hội, chi phí cho thời gian dịch vụ không hoạt động) và Danh tiếng.",
+      "keyTakeaway": "Gặp thiệt hại của 'Dịch vụ sẵn sàng' nhớ cặp đôi: chi phí cơ hội + chi phí thời gian dịch vụ ngừng hoạt động."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 10"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2002,
+    "originalQuestion": "Một người không làm việc cho công ty và không được ủy quyền nhưng vẫn tự ý xâm nhập hệ thống, tìm thấy lỗ hổng rồi cảnh báo cho công ty mà không định gây hại (động cơ bốc đồng). Đây là hồ sơ nào?",
+    "displayQuestion": "Một người không làm việc cho công ty và không được ủy quyền nhưng vẫn tự ý xâm nhập hệ thống, tìm thấy lỗ hổng rồi cảnh báo cho công ty mà không định gây hại (động cơ bốc đồng). Đây là hồ sơ nào?",
+    "originalAnswer": "Hacker mũ xám (Grey Hat)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "tier": 2,
+    "sectionId": "b2-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hacker mũ trắng (White Hat)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ trắng phải làm việc cho công ty hoặc khách hàng (có ủy quyền hợp pháp) theo tr. 20."
+      },
+      {
+        "id": "B",
+        "text": "Hacker mũ đen (Cracker)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ đen xâm nhập trái phép với mục đích gây hại, không muốn giúp đỡ và gắn với cộng đồng tội phạm (tr. 19)."
+      },
+      {
+        "id": "C",
+        "text": "Hacker mũ xám (Grey Hat)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Lừa đảo trên Internet (Internet Scammer)",
+        "isCorrect": false,
+        "distractorRationale": "Internet Scammer không dựa vào hành vi xâm nhập kỹ thuật mà gửi email xin quyên tiền vì lợi ích kinh tế (tr. 16)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Hồ sơ tội phạm số 3 (tr. 18) mô tả Hacker mũ xám: xâm nhập trái phép, không làm việc cho công ty/khách hàng, cảnh báo tính an toàn của hệ thống, tỏ ra 'có ích' và có động cơ chỉ là bốc đồng.",
+      "keyTakeaway": "Xét ủy quyền trước, ý định sau: xâm nhập có ích nhưng KHÔNG có phép vẫn là Mũ xám."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 18-20"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2003,
+    "originalQuestion": "Theo bảng hồ sơ tội phạm mạng, đối tượng tham gia giao dịch chợ đen trực tuyến (thuốc phiện, vũ khí, hàng cấm) vì lợi ích kinh tế thuộc nhóm nào?",
+    "displayQuestion": "Theo bảng hồ sơ tội phạm mạng, đối tượng tham gia giao dịch chợ đen trực tuyến (thuốc phiện, vũ khí, hàng cấm) vì lợi ích kinh tế thuộc nhóm nào?",
+    "originalAnswer": "Khủng bố (Terrorist)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "tier": 3,
+    "sectionId": "b2-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khủng bố (Terrorist)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Kẻ lừa đảo trực tuyến (Scammer)",
+        "isCorrect": false,
+        "distractorRationale": "Scammer chủ yếu gửi email khẩn cầu quyên tiền để trục lợi chứ không giao dịch chợ đen hàng cấm (tr. 16)."
+      },
+      {
+        "id": "C",
+        "text": "Hacker mũ đen (Cracker)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ đen xâm nhập trái phép hệ thống để phá hoại hoặc đánh cắp dữ liệu (tr. 19)."
+      },
+      {
+        "id": "D",
+        "text": "Hacker mũ xám (Grey Hat)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ xám tự ý xâm nhập không xin phép nhưng thường cảnh báo lỗi chứ không định gây hại (tr. 18)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 17 ghi rõ câu trả lời cho Hồ sơ tội phạm số 2 (giao dịch chợ đen thuốc phiện, vũ khí, hàng cấm vì lợi ích kinh tế) là 'Khủng bố'.",
+      "keyTakeaway": "Đi thi gặp nguyên văn Hồ sơ số 2 thì chọn 'Khủng bố' theo slide; nhưng nhớ phân biệt với chuẩn quốc tế."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 17"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Giáo trình (tr. 17) ghi đáp án là 'Khủng bố'. Tuy nhiên theo tội phạm học và chuẩn ATTT quốc tế, buôn bán hàng cấm/ma túy/vũ khí trên chợ đen vì động cơ tiền bạc là Tội phạm mạng có tổ chức (Organized Cybercrime / Darknet Market), còn Khủng bố mạng (Cyberterrorism) có động cơ cốt lõi là chính trị hoặc ý thức hệ.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2004,
+    "originalQuestion": "Kẻ lừa đảo Internet Scammer bắt buộc phải xâm nhập kỹ thuật vào hệ thống nạn nhân.",
+    "displayQuestion": "Kẻ lừa đảo Internet Scammer bắt buộc phải xâm nhập kỹ thuật vào hệ thống nạn nhân.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "tier": 1,
+    "sectionId": "b2-s2",
+    "sequenceOrder": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Hồ sơ số 1 (tr. 16) nêu rõ đối tượng này 'không dựa vào xâm nhập để thực hiện hành vi phạm tội'."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 16, Internet Scammer gửi email khẩn cầu giúp đỡ bằng cách quyên tiền nhằm trục lợi kinh tế mà không dựa vào xâm nhập hệ thống.",
+      "keyTakeaway": "Tội phạm mạng không phải lúc nào cũng là hacker; lừa đảo qua email không cần xâm nhập kỹ thuật."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 16"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2005,
+    "originalQuestion": "Công cụ nào gửi gói tin tới cổng TCP và UDP để tìm dịch vụ đang mở?",
+    "displayQuestion": "Công cụ nào gửi gói tin tới cổng TCP và UDP để tìm dịch vụ đang mở?",
+    "originalAnswer": "Port Scanner (Nmap, Netcat, Umit)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "tier": 1,
+    "sectionId": "b2-s3",
+    "sequenceOrder": 5,
+    "options": [
+      {
+        "id": "A",
+        "text": "Vulnerability Scanner (Nessus, Acunetix)",
+        "isCorrect": false,
+        "distractorRationale": "Vulnerability Scanner dùng để dò tìm điểm yếu/lỗ hổng bảo mật chứ không chỉ xác định cổng TCP/UDP đang mở (tr. 21–22)."
+      },
+      {
+        "id": "B",
+        "text": "Sniffer (Wireshark, Ettercap)",
+        "isCorrect": false,
+        "distractorRationale": "Sniffer bắt và đọc các gói tin đang lưu thông trên mạng (tr. 25)."
+      },
+      {
+        "id": "C",
+        "text": "Wardialer (quét số điện thoại)",
+        "isCorrect": false,
+        "distractorRationale": "Wardialer dùng để quay dải số điện thoại tìm kết nối modem dial-up (tr. 21)."
+      },
+      {
+        "id": "D",
+        "text": "Port Scanner (Nmap, Netcat, Umit)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 23–24, Port scanning gửi gói tin tới cổng TCP và UDP để tìm dịch vụ đang chạy/lắng nghe bằng các công cụ như Netcat, Nmap, Autoscan, Umit, NmapFE.",
+      "keyTakeaway": "Cổng TCP/UDP đang mở + Nmap/Netcat/Umit → Port Scanner ('xem cửa nào đang mở')."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 23-24"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2006,
+    "originalQuestion": "Trong slide giới thiệu các công cụ quét lỗ hổng website, nhóm nào sau đây được liệt kê đúng?",
+    "displayQuestion": "Trong slide giới thiệu các công cụ quét lỗ hổng website, nhóm nào sau đây được liệt kê đúng?",
+    "originalAnswer": "Acunetix, Paros, Havij, AppScan, WebScarab",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "tier": 3,
+    "sectionId": "b2-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wireshark, Ettercap, Nmap, Netcat",
+        "isCorrect": false,
+        "distractorRationale": "Wireshark/Ettercap là Sniffer (tr. 25), còn Nmap/Netcat là Port Scanner (tr. 23)."
+      },
+      {
+        "id": "B",
+        "text": "Acunetix, Paros, Havij, AppScan, WebScarab",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Hydra, Medusa, Umit, NmapFE",
+        "isCorrect": false,
+        "distractorRationale": "Hydra/Medusa là công cụ phá mật khẩu (tr. 34), còn Umit/NmapFE là giao diện quét cổng (tr. 23–24)."
+      },
+      {
+        "id": "D",
+        "text": "Tor, VPN Tunnel, Proxy chaining, Keylogger",
+        "isCorrect": false,
+        "distractorRationale": "Tor/VPN/Proxy chaining là giải pháp ẩn danh (tr. 49–54), còn Keylogger ghi phím gõ (tr. 26)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 22 liệt kê Nessus cho quét lỗ hổng chung và 5 công cụ cho website gồm: Acunetix, Paros, Havij, APP SCAN và WebScarab.",
+      "keyTakeaway": "Tách rõ 3 bộ công cụ trên slide: Nmap/Umit (quét cổng) / Wireshark/Ettercap (nghe trộm) / Hydra/Medusa (phá mật khẩu)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 22"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 22 gộp cả 5 công cụ vào mục 'quét lỗ hổng website'. Thực tế kỹ thuật: Acunetix và AppScan là trình quét lỗ hổng web tự động; Paros và WebScarab bản chất là Intercepting Proxy (chặn/sửa gói tin HTTP); còn Havij là công cụ khai thác tự động lỗ hổng SQL Injection.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2007,
+    "originalQuestion": "Tệp Cookies chứa thông tin nhạy cảm nên có thể tự phát tán virus sang tệp khác.",
+    "displayQuestion": "Tệp Cookies chứa thông tin nhạy cảm nên có thể tự phát tán virus sang tệp khác.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "tier": 1,
+    "sectionId": "b2-s3",
+    "sequenceOrder": 6,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 27 khẳng định rõ Cookies chỉ là tệp văn bản (text files) và 'không thể phát tán virus hay nhiễm vào các file khác'."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 27, Cookies chỉ là các tệp văn bản (text files) lưu thông tin/tham số phiên nên không có khả năng tự thực thi để phát tán virus hay lây nhiễm sang tệp khác.",
+      "keyTakeaway": "Cookies có rủi ro lộ thông tin nhạy cảm/phiên đăng nhập, nhưng KHÔNG thể tự phát tán virus."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 27"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2008,
+    "originalQuestion": "Điểm khác biệt đặc trưng của Keylogger phần cứng so với Keylogger phần mềm được nêu trong slide là gì?",
+    "displayQuestion": "Điểm khác biệt đặc trưng của Keylogger phần cứng so với Keylogger phần mềm được nêu trong slide là gì?",
+    "originalAnswer": "Bắt buộc yêu cầu truy cập vật lý vào máy nạn nhân",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "tier": 2,
+    "sectionId": "b2-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bắt buộc yêu cầu truy cập vật lý vào máy nạn nhân",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chỉ có thể lưu trữ cục bộ chứ không thể truyền dữ liệu đi",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 26 nêu cả Keylogger phần cứng lẫn phần mềm đều có thể lưu trữ hoặc truyền dữ liệu đi."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ hoạt động khi nạn nhân sử dụng Wi-Fi công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Cảnh báo Wi-Fi/máy tính công cộng ở tr. 26 nhấn mạnh nguy cơ lộ lọt nói chung, không phải điều kiện hoạt động riêng của keylogger phần cứng."
+      },
+      {
+        "id": "D",
+        "text": "Dùng để nghe trộm các gói tin di chuyển trên switch và router",
+        "isCorrect": false,
+        "distractorRationale": "Bắt gói tin trên thiết bị mạng là chức năng của Sniffer (tr. 25, tr. 40), không phải Keylogger."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 ghi rõ Keylogger có hai dạng phần mềm hoặc phần cứng, trong đó dạng phần cứng 'yêu cầu truy cập' (vật lý để gắn thiết bị vào máy tính nạn nhân).",
+      "keyTakeaway": "Cả 2 dạng Keylogger đều có thể lưu/truyền dữ liệu; riêng dạng phần cứng đòi hỏi tiếp cận vật lý."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 26"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2009,
+    "originalQuestion": "Khi dò mật khẩu, kẻ tấn công lấy danh sách từ thông dụng rồi tự động thêm số hoặc đảo ký tự (ví dụ: vietnam → Vietnam@2026). Đây là kỹ thuật nào?",
+    "displayQuestion": "Khi dò mật khẩu, kẻ tấn công lấy danh sách từ thông dụng rồi tự động thêm số hoặc đảo ký tự (ví dụ: vietnam → Vietnam@2026). Đây là kỹ thuật nào?",
+    "originalAnswer": "Tấn công kết hợp (Hybrid Attack)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "tier": 2,
+    "sectionId": "b2-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tấn công vét cạn (Brute-force)",
+        "isCorrect": false,
+        "distractorRationale": "Brute-force thử lần lượt mọi tổ hợp ký tự có thể mà không xuất phát từ từ điển (tr. 30)."
+      },
+      {
+        "id": "B",
+        "text": "Tấn công kết hợp (Hybrid Attack)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Truy cập vật lý (Boot disk)",
+        "isCorrect": false,
+        "distractorRationale": "Truy cập vật lý dùng đĩa khởi động (boot disk) để can thiệp trực tiếp tệp mật khẩu trên máy (tr. 33)."
+      },
+      {
+        "id": "D",
+        "text": "Nghe trộm đường truyền (Sniffing)",
+        "isCorrect": false,
+        "distractorRationale": "Sniffing là chặn bắt gói tin trên mạng để đọc thông tin đăng nhập truyền qua đường dẫn (tr. 40)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 31, ngoài việc so khớp trực tiếp file từ điển có sẵn, kẻ tấn công có thể thêm hoặc đảo các từ trong từ điển — gọi là Hybrid Attacks (slide gõ nhầm là 'Hybird Attacks').",
+      "keyTakeaway": "Từ điển + thêm số/ký tự/đảo chữ = Hybrid Attack (tr. 31)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2010,
+    "originalQuestion": "Kỹ thuật phá mật khẩu bằng cách tạo sẵn bảng hash của tất cả tổ hợp ký tự trước đó, khi tấn công chỉ việc tra cứu so sánh trong vài phút được slide gọi tên là gì?",
+    "displayQuestion": "Kỹ thuật phá mật khẩu bằng cách tạo sẵn bảng hash của tất cả tổ hợp ký tự trước đó, khi tấn công chỉ việc tra cứu so sánh trong vài phút được slide gọi tên là gì?",
+    "originalAnswer": "Các kiểu tấn công – Kết hợp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "tier": 3,
+    "sectionId": "b2-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vét cạn trực tiếp (Brute-force)",
+        "isCorrect": false,
+        "distractorRationale": "Vét cạn tính hash tại chỗ cho mọi tổ hợp khi bắt đầu phá nên rất lâu với mật khẩu dài (tr. 30)."
+      },
+      {
+        "id": "B",
+        "text": "Từ điển (Dictionary Attack)",
+        "isCorrect": false,
+        "distractorRationale": "Từ điển chỉ chứa danh sách các từ/mật khẩu thông thường chứ không tạo sẵn bảng hash mọi tổ hợp ký tự (tr. 31)."
+      },
+      {
+        "id": "C",
+        "text": "Phá mật khẩu HTTP Basic Auth",
+        "isCorrect": false,
+        "distractorRationale": "Đây là phá mật khẩu qua giao thức xác thực đơn giản trên web/router (tr. 35), không phải kỹ thuật tra cứu bảng hash tính sẵn."
+      },
+      {
+        "id": "D",
+        "text": "Các kiểu tấn công – Kết hợp",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 32 đặt tên cách tạo sẵn bảng hash cho tất cả tổ hợp ký tự rồi chỉ tra cứu so sánh (mất vài phút) là 'Các kiểu tấn công – Kết hợp'.",
+      "keyTakeaway": "Tính trước bảng hash mọi tổ hợp → theo slide là 'Kết hợp' (chuẩn ATTT: Rainbow Table / Precomputed Hash Table)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 32"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 32 gọi kỹ thuật tính sẵn bảng hash mọi tổ hợp ký tự là 'Các kiểu tấn công – Kết hợp'. Trong chuẩn ATTT quốc tế, kỹ thuật đánh đổi dung lượng lấy tốc độ này được gọi là Precomputed Hash Table / Rainbow Table Attack (và được khắc chế bằng Salt). Không nhầm với Hybrid Attack (lai từ điển + biến thể ký tự) ở tr. 31.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2011,
+    "originalQuestion": "Cặp công cụ nào được nêu trong bài để phá mật khẩu qua giao thức mạng?",
+    "displayQuestion": "Cặp công cụ nào được nêu trong bài để phá mật khẩu qua giao thức mạng?",
+    "originalAnswer": "Hydra và Medusa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "tier": 1,
+    "sectionId": "b2-s4",
+    "sequenceOrder": 8,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydra và Medusa",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Wireshark và Ettercap",
+        "isCorrect": false,
+        "distractorRationale": "Wireshark và Ettercap là cặp công cụ nghe trộm (Sniffer) nêu tại tr. 25."
+      },
+      {
+        "id": "C",
+        "text": "Nmap và Netcat",
+        "isCorrect": false,
+        "distractorRationale": "Nmap và Netcat là công cụ quét cổng (Port Scanner) nêu tại tr. 23."
+      },
+      {
+        "id": "D",
+        "text": "Acunetix và AppScan",
+        "isCorrect": false,
+        "distractorRationale": "Acunetix và AppScan được slide xếp vào nhóm quét lỗ hổng website tại tr. 22."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 34 liệt kê đúng 2 công cụ phá mật khẩu là Hydra và Medusa, ngay trước minh họa phá xác thực HTTP Basic Auth ở tr. 35.",
+      "keyTakeaway": "Hydra & Medusa = cặp công cụ phá mật khẩu trực tuyến qua giao thức mạng."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 34-35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2012,
+    "originalQuestion": "Theo slide phòng chống tấn công mật khẩu, việc lưu trữ mật khẩu bằng hàm băm và hạn chế trao đổi thông tin trên kênh không được mã hóa là các biện pháp đúng.",
+    "displayQuestion": "Theo slide phòng chống tấn công mật khẩu, việc lưu trữ mật khẩu bằng hàm băm và hạn chế trao đổi thông tin trên kênh không được mã hóa là các biện pháp đúng.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "tier": 3,
+    "sectionId": "b2-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 36 liệt kê đủ 4 ý: đặt mật khẩu mạnh, đổi định kỳ, lưu bằng hàm băm và hạn chế truyền trên kênh không mã hóa."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 36 nêu trực tiếp 4 biện pháp phòng chống tấn công mật khẩu gồm: đặt mật khẩu mạnh, định kỳ đổi, lưu dưới dạng băm và hạn chế trao đổi trên kênh không mã hóa.",
+      "keyTakeaway": "Lưu mật khẩu phải dùng hàm băm một chiều (thực tế kèm Salt), không lưu văn bản rõ hay truyền qua kênh không mã hóa."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 36"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 36 diễn đạt nôm na là 'mã hóa sử dụng hàm băm'. Về bản chất mật mã, Hàm băm (Hashing) là biến đổi MỘT CHIỀU (không giải mã ngược lại được), khác với Mã hóa (Encryption) hai chiều; thực tế hệ thống cần lưu Hash + Salt riêng cho từng tài khoản.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2013,
+    "originalQuestion": "Để phòng chống giả mạo địa chỉ IP (IP Spoofing), tường lửa hoặc router biên cần áp dụng quy tắc lọc nào?",
+    "displayQuestion": "Để phòng chống giả mạo địa chỉ IP (IP Spoofing), tường lửa hoặc router biên cần áp dụng quy tắc lọc nào?",
+    "originalAnswer": "Chặn gói tin từ ngoài vào LAN có Source IP thuộc dải địa chỉ nội bộ của LAN đó",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "tier": 3,
+    "sectionId": "b2-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chặn gói tin từ ngoài vào LAN có Destination IP thuộc dải địa chỉ nội bộ của LAN",
+        "isCorrect": false,
+        "distractorRationale": "Gói tin hợp lệ gửi vào máy chủ nội bộ (qua NAT/dịch vụ công khai) có thể mang Destination IP nội bộ sau biên."
+      },
+      {
+        "id": "B",
+        "text": "Chặn gói tin từ ngoài vào LAN có Source IP thuộc dải địa chỉ nội bộ của LAN đó",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chặn gói tin từ trong LAN ra ngoài có Source IP thuộc dải địa chỉ nội bộ của LAN",
+        "isCorrect": false,
+        "distractorRationale": "Gói tin hợp lệ đi từ trong LAN ra Internet luôn mang Source IP thuộc chính dải nội bộ."
+      },
+      {
+        "id": "D",
+        "text": "Chặn gói tin từ trong LAN ra ngoài có Destination IP thuộc dải địa chỉ công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Chặn Destination IP công cộng sẽ cắt toàn bộ kết nối Internet hợp lệ của người dùng trong LAN."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 39, các gói tin từ mạng ngoài đi vào mạng LAN mà có địa chỉ nguồn (Source IP) là địa chỉ nội bộ của chính mạng LAN đó chắc chắn là gói tin giả mạo và phải bị chặn (Ingress Filtering).",
+      "keyTakeaway": "Chống IP Spoofing: soi SOURCE IP (không phải Destination IP) trên gói tin đi TỪ NGOÀI VÀO LAN."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 38-39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2014,
+    "originalQuestion": "Nhóm biện pháp nào sau đây phòng chống hiệu quả tấn công nghe lén đường truyền (Sniffing / Eavesdropping)?",
+    "displayQuestion": "Nhóm biện pháp nào sau đây phòng chống hiệu quả tấn công nghe lén đường truyền (Sniffing / Eavesdropping)?",
+    "originalAnswer": "Bảo vệ vật lý đường truyền, xác thực mạnh và mã hóa dữ liệu truyền",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "tier": 2,
+    "sectionId": "b2-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đặt mật khẩu mạnh, đổi mật khẩu định kỳ và lưu mật khẩu dạng hàm băm",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nhóm biện pháp chống tấn công mật khẩu, không ngăn kẻ xấu nghe lén dữ liệu trên đường truyền (tr. 36)."
+      },
+      {
+        "id": "B",
+        "text": "Lọc gói tin có Source IP nội bộ giả mạo trên tường lửa và router biên",
+        "isCorrect": false,
+        "distractorRationale": "Đây là quy tắc chống giả mạo địa chỉ IP (IP Spoofing) nêu tại tr. 39."
+      },
+      {
+        "id": "C",
+        "text": "Bảo vệ vật lý đường truyền, xác thực mạnh và mã hóa dữ liệu truyền",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Hai bên tự xác thực nhận dạng và kiểm tra tính toàn vẹn của thông điệp",
+        "isCorrect": false,
+        "distractorRationale": "Đây là biện pháp trọng tâm để phòng chống tấn công chiếm quyền phiên (Hijacking) nêu tại tr. 43."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 41 liệt kê đúng 3 biện pháp ngăn chặn Sniffing/Eavesdropping: bảo vệ vật lý thiết bị mạng & đường truyền, cơ chế xác thực người dùng đủ mạnh, và mã hóa thông tin trên đường truyền.",
+      "keyTakeaway": "Chống nghe lén mạng nhớ bộ 3: Vật lý đường truyền + Xác thực mạnh + Mã hóa thông tin truyền."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 40-41"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2015,
+    "originalQuestion": "Kẻ tấn công đánh cắp phiên đang hoạt động để tiếp quản cuộc liên lạc, đồng thời ngắt kết nối ban đầu của nạn nhân. Đây là kiểu tấn công nào?",
+    "displayQuestion": "Kẻ tấn công đánh cắp phiên đang hoạt động để tiếp quản cuộc liên lạc, đồng thời ngắt kết nối ban đầu của nạn nhân. Đây là kiểu tấn công nào?",
+    "originalAnswer": "Session Hijacking (Chiếm quyền điều khiển phiên)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "tier": 2,
+    "sectionId": "b2-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Man-in-the-Middle (Tấn công xen giữa)",
+        "isCorrect": false,
+        "distractorRationale": "Trong MITM, kẻ tấn công đứng giữa chuyển tiếp dữ liệu mà thường không ngắt kết nối ban đầu của nạn nhân (tr. 42)."
+      },
+      {
+        "id": "B",
+        "text": "Browser Hijacking (Chiếm quyền trình duyệt)",
+        "isCorrect": false,
+        "distractorRationale": "Browser Hijacking thay đổi thiết lập trang chủ, công cụ tìm kiếm hoặc chuyển hướng trình duyệt (tr. 42)."
+      },
+      {
+        "id": "C",
+        "text": "Replay Attack (Tấn công phát lại gói tin)",
+        "isCorrect": false,
+        "distractorRationale": "Replay Attack ghi lại gói tin hợp lệ trước đó rồi gửi lại để giả mạo yêu cầu (tr. 42)."
+      },
+      {
+        "id": "D",
+        "text": "Session Hijacking (Chiếm quyền điều khiển phiên)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 42 định nghĩa Session hijacking là hình thức kẻ tấn công tiếp quản cuộc liên lạc, trong khi đó ngắt kết nối ban đầu của nạn nhân.",
+      "keyTakeaway": "Phân biệt 4 kiểu Hijacking: chuyển tiếp ở giữa = MITM / tiếp quản & ngắt kết nối = Session / bẻ hướng web = Browser / gửi lại gói cũ = Replaying."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2016,
+    "originalQuestion": "Biện pháp nào sau đây được nhấn mạnh để phòng chống tấn công chiếm quyền phiên (Hijacking)?",
+    "displayQuestion": "Biện pháp nào sau đây được nhấn mạnh để phòng chống tấn công chiếm quyền phiên (Hijacking)?",
+    "originalAnswer": "Hai bên xác thực lẫn nhau và kiểm tra tính toàn vẹn của thông điệp trao đổi",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "tier": 2,
+    "sectionId": "b2-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hai bên xác thực lẫn nhau và kiểm tra tính toàn vẹn của thông điệp trao đổi",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chặn mọi gói tin từ ngoài vào mạng nội bộ có Source IP giả mạo dải LAN",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nguyên tắc chống giả mạo địa chỉ IP (IP Spoofing), không giải quyết trọn vẹn việc chiếm phiên (tr. 39)."
+      },
+      {
+        "id": "C",
+        "text": "Bảo vệ vật lý thiết bị mạng và định kỳ thay đổi mật khẩu tài khoản người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Biện pháp này chủ yếu chống nghe lén vật lý (tr. 41) và dò mật khẩu (tr. 36), không kiểm chứng toàn vẹn phiên truyền."
+      },
+      {
+        "id": "D",
+        "text": "Phát hiện sớm các gói tin ICMP/TCP bất thường bằng phần mềm quét cổng",
+        "isCorrect": false,
+        "distractorRationale": "Quét cổng là kỹ thuật dò tìm dịch vụ mở (tr. 23), không phải cơ chế bảo vệ xác thực phiên liên lạc."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 43 nêu rõ: hai bên tham gia truyền thông phải có cơ chế xác thực thông tin nhận dạng của nhau và xác thực tính toàn vẹn của các thông điệp trao đổi.",
+      "keyTakeaway": "Chống Hijacking luôn gồm 2 vế: xác thực danh tính hai bên + xác thực tính toàn vẹn thông điệp."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 43"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2017,
+    "originalQuestion": "Social Engineering là tấn công phi kỹ thuật nhắm vào bốn điểm yếu tâm lý con người.",
+    "displayQuestion": "Social Engineering là tấn công phi kỹ thuật nhắm vào bốn điểm yếu tâm lý con người.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-social-phishing",
+    "conceptName": "Social Engineering, Phishing & Pharming",
+    "tier": 1,
+    "sectionId": "b2-s6",
+    "sequenceOrder": 11,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 44 định nghĩa Social Engineering là tấn công phi kỹ thuật lợi dụng tính cả tin, ngây thơ, tò mò và lòng tham."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 44 xác định rõ Social Engineering là tấn công phi kỹ thuật khai thác 4 điểm yếu tâm lý cố hữu: tính cả tin, ngây thơ, tò mò và lòng tham.",
+      "keyTakeaway": "Social Engineering không khai thác lỗi phần mềm mà khai thác tâm lý con người."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 44-45"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2018,
+    "originalQuestion": "Một người dùng tự tay gõ chính xác tên miền ngân hàng thật vào trình duyệt nhưng vẫn bị đưa tới trang giả mạo do DNS xấu / giả mạo tên miền. Đây là hình thức tấn công nào?",
+    "displayQuestion": "Một người dùng tự tay gõ chính xác tên miền ngân hàng thật vào trình duyệt nhưng vẫn bị đưa tới trang giả mạo do DNS xấu / giả mạo tên miền. Đây là hình thức tấn công nào?",
+    "originalAnswer": "Pharming",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-social-phishing",
+    "conceptName": "Social Engineering, Phishing & Pharming",
+    "tier": 2,
+    "sectionId": "b2-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phishing",
+        "isCorrect": false,
+        "distractorRationale": "Phishing giả mạo website (ví dụ đổi .com thành .org) và dụ người dùng bấm vào link giả do thiếu hiểu biết hoặc tò mò (tr. 46)."
+      },
+      {
+        "id": "B",
+        "text": "Pharming",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "IP Spoofing",
+        "isCorrect": false,
+        "distractorRationale": "IP Spoofing sửa Source IP trên gói tin để vượt tường lửa (tr. 37–38), không phải đầu độc DNS."
+      },
+      {
+        "id": "D",
+        "text": "Sniffing",
+        "isCorrect": false,
+        "distractorRationale": "Sniffing chỉ lắng nghe gói tin đi qua mạng (tr. 40), không bẻ hướng phân giải tên miền."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 46, Pharming là hình thức tấn công dùng DNS xấu hay giả mạo tên miền để chuyển hướng người dùng tới máy chủ giả dù họ gõ đúng địa chỉ.",
+      "keyTakeaway": "Gõ đúng URL nhưng vẫn vào trang giả do DNS bị đầu độc → Pharming."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 46"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2019,
+    "originalQuestion": "Kẻ xấu dựng một website giả giống trang thật nhưng chỉ đổi đuôi tên miền từ .com sang .org, rồi gửi thông báo trúng thưởng để dụ người dùng tò mò truy cập nhập tài khoản. Đây là kỹ thuật gì?",
+    "displayQuestion": "Kẻ xấu dựng một website giả giống trang thật nhưng chỉ đổi đuôi tên miền từ .com sang .org, rồi gửi thông báo trúng thưởng để dụ người dùng tò mò truy cập nhập tài khoản. Đây là kỹ thuật gì?",
+    "originalAnswer": "Phishing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-social-phishing",
+    "conceptName": "Social Engineering, Phishing & Pharming",
+    "tier": 2,
+    "sectionId": "b2-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pharming",
+        "isCorrect": false,
+        "distractorRationale": "Pharming khai thác DNS xấu/giả mạo tên miền để bẻ hướng tự động dù người dùng gõ đúng địa chỉ thật (tr. 46)."
+      },
+      {
+        "id": "B",
+        "text": "Browser Hijacking",
+        "isCorrect": false,
+        "distractorRationale": "Browser Hijacking sửa thiết lập của trình duyệt để tự động chuyển hướng người dùng chứ không gửi mồi nhử bấm link giả (tr. 42)."
+      },
+      {
+        "id": "C",
+        "text": "Phishing",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Session Hijacking",
+        "isCorrect": false,
+        "distractorRationale": "Session Hijacking đánh cắp phiên đăng nhập đang hoạt động và ngắt kết nối ban đầu của nạn nhân (tr. 42)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 46 lấy đúng ví dụ của Phishing: giả mạo website bằng cách thay .org thay vì .com và dùng chiêu trò xổ số/giúp bạn bè/bảo mật đánh vào sự thiếu hiểu biết và tò mò.",
+      "keyTakeaway": "Link sai đuôi (.org thay .com) + mồi nhử tâm lý = Phishing."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 46"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2020,
+    "originalQuestion": "Để ẩn danh theo cách khiến nhà mạng (ISP) tại nhà chỉ thấy kết nối VPN thông thường (giấu việc đang truy cập mạng Tor), kẻ tấn công dùng mô hình kết hợp nào?",
+    "displayQuestion": "Để ẩn danh theo cách khiến nhà mạng (ISP) tại nhà chỉ thấy kết nối VPN thông thường (giấu việc đang truy cập mạng Tor), kẻ tấn công dùng mô hình kết hợp nào?",
+    "originalAnswer": "VPN to Tor",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 2,
+    "sectionId": "b2-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tor to VPN",
+        "isCorrect": false,
+        "distractorRationale": "Với Tor to VPN, máy đi vào Tor trước nên ISP tại nhà vẫn thấy bạn đang kết nối vào mạng Tor (tr. 53)."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ dùng mạng Tor đơn lẻ",
+        "isCorrect": false,
+        "distractorRationale": "Dùng Tor trực tiếp khiến ISP nhận ra lưu lượng đi vào nút đầu tiên của Tor (tr. 50)."
+      },
+      {
+        "id": "C",
+        "text": "Proxy chaining",
+        "isCorrect": false,
+        "distractorRationale": "Proxy chaining đi qua chuỗi các proxy nối tiếp nhau, không phải cơ chế đi qua đường hầm VPN trước khi vào Tor (tr. 52)."
+      },
+      {
+        "id": "D",
+        "text": "VPN to Tor",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Trong mô hình VPN to Tor (tr. 54), gói tin từ máy nguồn đi qua đường hầm VPN trước rồi từ máy chủ VPN mới vào mạng Tor tới đích, nhờ đó ISP chỉ thấy kết nối VPN.",
+      "keyTakeaway": "Muốn giấu ISP thứ gì thì đặt VPN ở sát máy nguồn nhất: Máy → VPN → Tor (VPN to Tor)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 53-54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2021,
+    "originalQuestion": "Nếu mục tiêu là giấu IP thật của mình khỏi chính nhà cung cấp VPN đồng thời tránh bị các website đích chặn IP của nút ra Tor, nên chọn mô hình nào?",
+    "displayQuestion": "Nếu mục tiêu là giấu IP thật của mình khỏi chính nhà cung cấp VPN đồng thời tránh bị các website đích chặn IP của nút ra Tor, nên chọn mô hình nào?",
+    "originalAnswer": "Tor to VPN",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 2,
+    "sectionId": "b2-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tor to VPN",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "VPN to Tor",
+        "isCorrect": false,
+        "distractorRationale": "Ở VPN to Tor, VPN nằm ngay sau máy bạn nên biết IP thật và website đích vẫn thấy IP của nút ra Tor (tr. 54)."
+      },
+      {
+        "id": "C",
+        "text": "VPN Tunnel đơn lẻ",
+        "isCorrect": false,
+        "distractorRationale": "Khi chỉ dùng 1 đường hầm VPN, nhà cung cấp VPN biết trực tiếp IP thật của máy nguồn (tr. 51)."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ dùng mạng Tor đơn lẻ",
+        "isCorrect": false,
+        "distractorRationale": "Website đích vẫn nhìn thấy IP của nút ra Tor nên có thể chặn truy cập (tr. 50)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Với Tor to VPN (tr. 53), gói tin đi qua mạng Tor trước rồi mới ra máy chủ VPN: nhà cung cấp VPN chỉ thấy IP của nút ra Tor (không biết IP thật), còn website đích chỉ thấy IP của VPN.",
+      "keyTakeaway": "Đọc 'A to B' từ trái sang phải: Tor ở trước che IP thật với VPN; VPN ở sau che dấu hiệu Tor với web đích."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 52-53"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2022,
+    "originalQuestion": "Hành vi gọi điện thoại cho nhân viên công ty mục tiêu để dò hỏi thông tin hệ thống được xếp vào loại Trinh sát thụ động.",
+    "displayQuestion": "Hành vi gọi điện thoại cho nhân viên công ty mục tiêu để dò hỏi thông tin hệ thống được xếp vào loại Trinh sát thụ động.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 2,
+    "sectionId": "b2-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 57 lấy đúng ví dụ 'gọi điện thoại' cho Trinh sát chủ động vì có tương tác trực tiếp với mục tiêu."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 57, Trinh sát thụ động thu thập thông tin mà KHÔNG tiếp xúc mục tiêu; còn gọi điện thoại là tương tác trực tiếp nên thuộc Trinh sát chủ động.",
+      "keyTakeaway": "Hễ có tương tác/tiếp xúc trực tiếp với mục tiêu (dù chỉ là cuộc gọi) thì là Trinh sát chủ động."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 57"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2023,
+    "originalQuestion": "Trong quy trình tấn công mạng gồm 8 bước chia làm 3 giai đoạn lớn, Giai đoạn 1 gồm đúng 3 bước nào theo thứ tự?",
+    "displayQuestion": "Trong quy trình tấn công mạng gồm 8 bước chia làm 3 giai đoạn lớn, Giai đoạn 1 gồm đúng 3 bước nào theo thứ tự?",
+    "originalAnswer": "Footprinting → Scanning → Enumeration",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 3,
+    "sectionId": "b2-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gaining Access → Privilege Escalation → Pilfering",
+        "isCorrect": false,
+        "distractorRationale": "Các bước này thuộc Giai đoạn 2 (xâm nhập và leo thang đặc quyền trên hệ thống đích)."
+      },
+      {
+        "id": "B",
+        "text": "Footprinting → Gaining Access → Creating Backdoors",
+        "isCorrect": false,
+        "distractorRationale": "Gaining Access và Creating Backdoors nằm ở Giai đoạn 2 và 3, không thuộc Giai đoạn 1."
+      },
+      {
+        "id": "C",
+        "text": "Footprinting → Scanning → Enumeration",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Scanning → Enumeration → Gaining Access",
+        "isCorrect": false,
+        "distractorRationale": "Giai đoạn 1 bắt đầu bằng Footprinting; Gaining Access đã chuyển sang Giai đoạn 2."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Sơ đồ 8 bước ở tr. 56 gom thành 3 chặng: GĐ 1 (Footprinting → Scanning → Enumeration), GĐ 2 (Gaining Access → Privilege Escalation → Pilfering), GĐ 3 (Creating Backdoors → Covering Tracks).",
+      "keyTakeaway": "Coi chừng vị trí của Enumeration (Điểm danh mạng): nó nằm cuối Giai đoạn 1, ngay trước Gaining Access."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 56"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2024,
+    "originalQuestion": "Sau khi đã có quyền vào hệ thống, kẻ tấn công cài backdoor, rootkit hoặc Trojan để giữ quyền kiểm soát lâu dài và biến máy đó thành bàn đạp đánh sang hệ thống khác. Hành vi này thuộc giai đoạn nào?",
+    "displayQuestion": "Sau khi đã có quyền vào hệ thống, kẻ tấn công cài backdoor, rootkit hoặc Trojan để giữ quyền kiểm soát lâu dài và biến máy đó thành bàn đạp đánh sang hệ thống khác. Hành vi này thuộc giai đoạn nào?",
+    "originalAnswer": "Giai đoạn 4: Duy trì truy cập",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 3,
+    "sectionId": "b2-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giai đoạn 3: Truy cập hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Giai đoạn 3 chỉ là đột nhập ban đầu (có thể nhờ Trojan đánh cắp tài khoản) và nâng quyền kiểm soát máy đó (tr. 59)."
+      },
+      {
+        "id": "B",
+        "text": "Giai đoạn 4: Duy trì truy cập",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Giai đoạn 5: Xóa dấu vết",
+        "isCorrect": false,
+        "distractorRationale": "Giai đoạn 5 tập trung vào xóa các bản ghi log và ẩn giấu mã độc để tránh bị phát hiện (tr. 61)."
+      },
+      {
+        "id": "D",
+        "text": "Giai đoạn 2: Dò quét hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Giai đoạn 2 diễn ra trước khi đột nhập, gồm quét cổng, lập bản đồ mạng và quét lỗ hổng (tr. 58)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 60 mô tả Giai đoạn 4 (Duy trì truy cập): dùng backdoor, rootkit hoặc Trojan để duy trì quyền kiểm soát, khai thác dữ liệu và làm bàn đạp tấn công các hệ thống khác.",
+      "keyTakeaway": "Phân biệt Trojan ở GĐ 3 vs GĐ 4: dùng để đánh cắp tài khoản đột nhập lần đầu = GĐ 3; cài backdoor/rootkit giữ quyền & làm bàn đạp = GĐ 4."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 59-60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2025,
+    "originalQuestion": "Năm nhóm nguy cơ an toàn thông tin trong bài học được chia từ ba nguồn nào?",
+    "displayQuestion": "Năm nhóm nguy cơ an toàn thông tin trong bài học được chia từ ba nguồn nào?",
+    "originalAnswer": "Tấn công cố ý, lỗi kỹ thuật và tự nhiên",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "tier": 1,
+    "sectionId": "b2-s1",
+    "sequenceOrder": 1,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hạ tầng mạng, tài sản trí tuệ và danh tiếng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các nhóm tài sản cần bảo vệ nêu tại tr. 10, không phải ba nguồn nguy cơ."
+      },
+      {
+        "id": "B",
+        "text": "Phần mềm độc hại, lỗi thiết bị và mã hóa",
+        "isCorrect": false,
+        "distractorRationale": "Phần mềm độc hại và lỗi thiết bị chỉ là nguy cơ con; mã hóa là biện pháp bảo vệ."
+      },
+      {
+        "id": "C",
+        "text": "Tấn công cố ý, lỗi kỹ thuật và tự nhiên",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Trinh sát, dò quét và xóa dấu vết hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các giai đoạn trong quy trình tấn công mạng (tr. 55–61), không phải ba nguồn nguy cơ."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 7 phân 5 nhóm nguy cơ theo 3 nguồn: tấn công cố ý (mã độc, hacker xâm nhập), lỗi kỹ thuật (lỗi thiết bị phần cứng, lỗi ứng dụng phần mềm) và tự nhiên (thảm họa tự nhiên).",
+      "keyTakeaway": "5 nhóm nguy cơ quy về 3 nguồn: Tấn công cố ý / Lỗi kỹ thuật / Tự nhiên."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 7"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2026,
+    "originalQuestion": "Loại hacker nào xâm nhập có ủy quyền hợp pháp để kiểm tra bảo mật hệ thống?",
+    "displayQuestion": "Loại hacker nào xâm nhập có ủy quyền hợp pháp để kiểm tra bảo mật hệ thống?",
+    "originalAnswer": "Hacker mũ trắng (White Hat)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "tier": 1,
+    "sectionId": "b2-s2",
+    "sequenceOrder": 4,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hacker mũ xám (Grey Hat)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ xám xâm nhập trái phép dù có cảnh báo lỗ hổng thiện chí (tr. 18)."
+      },
+      {
+        "id": "B",
+        "text": "Hacker mũ đen (Cracker)",
+        "isCorrect": false,
+        "distractorRationale": "Hacker mũ đen xâm nhập trái phép với ý định gây hại (tr. 19)."
+      },
+      {
+        "id": "C",
+        "text": "Lừa đảo mạng (Internet Scammer)",
+        "isCorrect": false,
+        "distractorRationale": "Internet Scammer gửi email xin quyên tiền vì lợi ích kinh tế, không xâm nhập kiểm tra hệ thống (tr. 16)."
+      },
+      {
+        "id": "D",
+        "text": "Hacker mũ trắng (White Hat)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo hồ sơ tội phạm số 5 (tr. 20), Hacker mũ trắng làm việc cho công ty hoặc khách hàng (có phép) để kiểm tra và xác nhận ATTT mà không định gây hại.",
+      "keyTakeaway": "Xâm nhập kỹ thuật + có ủy quyền + thiện chí → Hacker mũ trắng."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 20"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2027,
+    "originalQuestion": "Chuỗi ngẫu nhiên trộn riêng vào từng mật khẩu trước khi băm được gọi là gì?",
+    "displayQuestion": "Chuỗi ngẫu nhiên trộn riêng vào từng mật khẩu trước khi băm được gọi là gì?",
+    "originalAnswer": "Salt (Muối)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "tier": 1,
+    "sectionId": "b2-s4",
+    "sequenceOrder": 7,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hash (Giá trị băm)",
+        "isCorrect": false,
+        "distractorRationale": "Hash là chuỗi đầu ra sau khi đưa mật khẩu (và Salt nếu có) qua hàm băm một chiều."
+      },
+      {
+        "id": "B",
+        "text": "Salt (Muối)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Base64 (Mã hóa chữ)",
+        "isCorrect": false,
+        "distractorRationale": "Base64 là phép biểu diễn chuỗi dùng trong HTTP Basic Auth, không phải chuỗi ngẫu nhiên chống bảng hash."
+      },
+      {
+        "id": "D",
+        "text": "Cookie (Tệp phiên)",
+        "isCorrect": false,
+        "distractorRationale": "Cookie là tệp văn bản lưu tham số phiên hoặc thông tin người dùng trên trình duyệt (tr. 27)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Salt là chuỗi ngẫu nhiên riêng biệt cho từng tài khoản, được trộn vào mật khẩu trước khi băm để hai mật khẩu giống hệt nhau vẫn sinh ra hai chuỗi hash khác nhau, vô hiệu hóa Rainbow Table.",
+      "keyTakeaway": "Salt giúp mỗi tài khoản có một hash duy nhất dù đặt cùng mật khẩu."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 32, 36"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2028,
+    "originalQuestion": "Trong tấn công giả mạo IP (IP Spoofing), kẻ xấu sửa trường nào của gói tin?",
+    "displayQuestion": "Trong tấn công giả mạo IP (IP Spoofing), kẻ xấu sửa trường nào của gói tin?",
+    "originalAnswer": "Địa chỉ IP nguồn (Source IP)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "tier": 1,
+    "sectionId": "b2-s5",
+    "sequenceOrder": 9,
+    "options": [
+      {
+        "id": "A",
+        "text": "Địa chỉ IP đích (Destination IP)",
+        "isCorrect": false,
+        "distractorRationale": "Destination IP vẫn giữ là địa chỉ máy chủ nạn nhân để gói tin được định tuyến tới đúng đích (tr. 38)."
+      },
+      {
+        "id": "B",
+        "text": "Cổng dịch vụ TCP/UDP",
+        "isCorrect": false,
+        "distractorRationale": "Số cổng TCP/UDP xác định dịch vụ đang chạy trên máy đích, không phải định danh giả mạo nguồn gửi."
+      },
+      {
+        "id": "C",
+        "text": "Địa chỉ IP nguồn (Source IP)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tham số phiên Cookie",
+        "isCorrect": false,
+        "distractorRationale": "Đánh cắp Cookie gắn với chiếm quyền phiên (Session Hijacking), không phải IP Spoofing."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 37–39, kẻ tấn công ở ngoài Internet sửa trường Source IP thành địa chỉ thuộc dải nội bộ LAN để đánh lừa tường lửa cho gói tin đi vào.",
+      "keyTakeaway": "IP Spoofing = giả mạo trường Source IP để giả danh máy nội bộ tin cậy."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 37-39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2029,
+    "originalQuestion": "Kiểu Hijacking nào sửa thiết lập trình duyệt để tự chuyển hướng sang website khác?",
+    "displayQuestion": "Kiểu Hijacking nào sửa thiết lập trình duyệt để tự chuyển hướng sang website khác?",
+    "originalAnswer": "Browser Hijacking",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "tier": 1,
+    "sectionId": "b2-s5",
+    "sequenceOrder": 10,
+    "options": [
+      {
+        "id": "A",
+        "text": "Browser Hijacking",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Session Hijacking",
+        "isCorrect": false,
+        "distractorRationale": "Session Hijacking tiếp quản phiên liên lạc đang mở và ngắt kết nối ban đầu của nạn nhân (tr. 42)."
+      },
+      {
+        "id": "C",
+        "text": "Man-in-the-Middle",
+        "isCorrect": false,
+        "distractorRationale": "MITM đứng giữa hai đầu liên lạc để đọc, sửa và chuyển tiếp gói tin (tr. 42)."
+      },
+      {
+        "id": "D",
+        "text": "Replaying (Phát lại)",
+        "isCorrect": false,
+        "distractorRationale": "Replaying gửi tái sử dụng gói tin hợp lệ đã ghi nhận trước đó (tr. 42)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 42 định nghĩa Browser Hijacking là kiểu tấn công thay đổi thiết lập trình duyệt khiến nạn nhân bị chuyển hướng sang website khác ngoài ý muốn.",
+      "keyTakeaway": "Tự sửa thiết lập trình duyệt / bẻ hướng web lạ → Browser Hijacking."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2030,
+    "originalQuestion": "Loại nào thuộc sáu dạng mã độc cơ bản được điểm danh ở cuối phần tổng quan?",
+    "displayQuestion": "Loại nào thuộc sáu dạng mã độc cơ bản được điểm danh ở cuối phần tổng quan?",
+    "originalAnswer": "Rootkits",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-social-phishing",
+    "conceptName": "Social Engineering, Phishing & Pharming",
+    "tier": 1,
+    "sectionId": "b2-s6",
+    "sequenceOrder": 12,
+    "options": [
+      {
+        "id": "A",
+        "text": "Wardialer",
+        "isCorrect": false,
+        "distractorRationale": "Wardialer là công cụ quét số điện thoại tìm modem (tr. 21), không thuộc 6 dạng mã độc."
+      },
+      {
+        "id": "B",
+        "text": "Sniffer",
+        "isCorrect": false,
+        "distractorRationale": "Sniffer là công cụ nghe trộm gói tin trên mạng (tr. 25), không thuộc 6 dạng mã độc."
+      },
+      {
+        "id": "C",
+        "text": "Pharming",
+        "isCorrect": false,
+        "distractorRationale": "Pharming là kỹ thuật đầu độc DNS bẻ hướng tên miền (tr. 46), không thuộc danh sách mã độc."
+      },
+      {
+        "id": "D",
+        "text": "Rootkits",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 47 điểm danh đúng 6 dạng phần mềm độc hại: Viruses, Worms, Trojan Horses/Backdoor, Rootkits, Adware & Spyware, và Zombies.",
+      "keyTakeaway": "6 dạng mã độc ở tr. 47: Viruses, Worms, Trojan/Backdoor, Rootkits, Adware & Spyware, Zombies."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 47"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2031,
+    "originalQuestion": "Mô hình ẩn danh nào cho lưu lượng đi nối đuôi qua nhiều máy chủ proxy liên tiếp?",
+    "displayQuestion": "Mô hình ẩn danh nào cho lưu lượng đi nối đuôi qua nhiều máy chủ proxy liên tiếp?",
+    "originalAnswer": "Proxy Chaining",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 1,
+    "sectionId": "b2-s7",
+    "sequenceOrder": 13,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đường hầm VPN",
+        "isCorrect": false,
+        "distractorRationale": "VPN Tunnel dựng một đường hầm mã hóa giữa máy nguồn và máy chủ VPN (tr. 51)."
+      },
+      {
+        "id": "B",
+        "text": "Proxy Chaining",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Định tuyến Tor",
+        "isCorrect": false,
+        "distractorRationale": "Mạng Tor định tuyến củ hành qua các nút ngẫu nhiên và bọc nhiều lớp mã hóa (tr. 50)."
+      },
+      {
+        "id": "D",
+        "text": "Kết hợp VPN to Tor",
+        "isCorrect": false,
+        "distractorRationale": "VPN to Tor kết hợp đường hầm VPN trước rồi mới đi vào mạng Tor (tr. 54)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 52, Proxy Chaining dẫn lưu lượng qua chuỗi Proxy 1 → Proxy 2 → Proxy 3 → Web Server khiến đích chỉ thấy IP Proxy cuối và nhật ký truy vết bị phân tán.",
+      "keyTakeaway": "Đi nối đuôi qua nhiều Proxy liên tiếp → Proxy Chaining."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 52"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2032,
+    "originalQuestion": "Mô hình ẩn danh nào bọc gói tin bằng nhiều lớp mã hóa giống vỏ củ hành?",
+    "displayQuestion": "Mô hình ẩn danh nào bọc gói tin bằng nhiều lớp mã hóa giống vỏ củ hành?",
+    "originalAnswer": "Mạng Tor",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 1,
+    "sectionId": "b2-s7",
+    "sequenceOrder": 14,
+    "options": [
+      {
+        "id": "A",
+        "text": "Proxy Chaining",
+        "isCorrect": false,
+        "distractorRationale": "Proxy Chaining chuyển tiếp qua chuỗi proxy nối đuôi chứ không dùng định tuyến vỏ củ hành (tr. 52)."
+      },
+      {
+        "id": "B",
+        "text": "VPN Tunnel",
+        "isCorrect": false,
+        "distractorRationale": "VPN Tunnel chỉ tạo một đường hầm mã hóa tới một máy chủ VPN (tr. 51)."
+      },
+      {
+        "id": "C",
+        "text": "Tor to VPN",
+        "isCorrect": false,
+        "distractorRationale": "Tor to VPN là mô hình kết hợp thêm một chặng VPN ra ngoài sau mạng Tor (tr. 53)."
+      },
+      {
+        "id": "D",
+        "text": "Mạng Tor",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mạng Tor (The Onion Router, tr. 50) bọc gói tin nhiều lớp mã hóa giống vỏ củ hành; mỗi nút trung gian chỉ bóc đúng một lớp nên không nút nào biết cả nguồn lẫn đích.",
+      "keyTakeaway": "Tor = The Onion Router (nhiều lớp mã hóa như vỏ củ hành)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 50"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2033,
+    "originalQuestion": "Bước nào rút ra tên máy tính, địa chỉ IP và tài khoản người dùng sẽ tấn công?",
+    "displayQuestion": "Bước nào rút ra tên máy tính, địa chỉ IP và tài khoản người dùng sẽ tấn công?",
+    "originalAnswer": "Enumeration (Điểm danh mạng)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 1,
+    "sectionId": "b2-s8",
+    "sequenceOrder": 15,
+    "options": [
+      {
+        "id": "A",
+        "text": "Enumeration (Điểm danh mạng)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Footprinting (In dấu ấn)",
+        "isCorrect": false,
+        "distractorRationale": "Footprinting thu thập thông tin nền về công ty, nhân viên và HTTT ở bước đầu tiên (tr. 56–57)."
+      },
+      {
+        "id": "C",
+        "text": "Gaining Access (Đột nhập)",
+        "isCorrect": false,
+        "distractorRationale": "Gaining Access là bước khai thác lỗ hổng để truy cập vào hệ thống sau khi đã điểm danh (tr. 56, 59)."
+      },
+      {
+        "id": "D",
+        "text": "Scanning (Quét mạng)",
+        "isCorrect": false,
+        "distractorRationale": "Scanning chủ yếu quét cổng, quét lỗ hổng và lập bản đồ mạng trước khi điểm danh tài khoản (tr. 56, 58)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 56 và 58, Enumeration (Điểm danh mạng) nằm cuối Giai đoạn 1 và kết nối tới dịch vụ mở để rút ra tên máy tính, địa chỉ IP và tài khoản người dùng cụ thể.",
+      "keyTakeaway": "Tên máy tính + IP + tài khoản người dùng → Enumeration (Điểm danh mạng)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 56, 58"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2034,
+    "originalQuestion": "Giai đoạn cuối cùng trong quy trình tấn công năm giai đoạn là gì?",
+    "displayQuestion": "Giai đoạn cuối cùng trong quy trình tấn công năm giai đoạn là gì?",
+    "originalAnswer": "Xóa dấu vết (Covering Tracks)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 1,
+    "sectionId": "b2-s8",
+    "sequenceOrder": 16,
+    "options": [
+      {
+        "id": "A",
+        "text": "Dò quét hệ thống (Scanning)",
+        "isCorrect": false,
+        "distractorRationale": "Dò quét hệ thống là Giai đoạn 2, diễn ra trước khi đột nhập (tr. 58)."
+      },
+      {
+        "id": "B",
+        "text": "Duy trì truy cập (Maintaining Access)",
+        "isCorrect": false,
+        "distractorRationale": "Duy trì truy cập là Giai đoạn 4, diễn ra ngay trước khi xóa dấu vết (tr. 60)."
+      },
+      {
+        "id": "C",
+        "text": "Xóa dấu vết (Covering Tracks)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Truy cập hệ thống (Gaining Access)",
+        "isCorrect": false,
+        "distractorRationale": "Truy cập hệ thống là Giai đoạn 3 (tr. 59), không phải giai đoạn cuối cùng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Trong mô hình 5 giai đoạn (tr. 55, 61), thứ tự lần lượt là: Trinh sát → Dò quét → Truy cập → Duy trì truy cập → Xóa dấu vết (Covering Tracks).",
+      "keyTakeaway": "Giai đoạn 5 (cuối cùng): Xóa dấu vết — xóa log và ẩn giấu mã độc."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 55, 61"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2035,
+    "originalQuestion": "Khác với MITM đứng giữa đọc và sửa nội dung liên lạc, tấn công phát lại (Replaying) chỉ cần gửi lại gói tin hợp lệ đã bắt trước đó mà không cần giải mã.",
+    "displayQuestion": "Khác với MITM đứng giữa đọc và sửa nội dung liên lạc, tấn công phát lại (Replaying) chỉ cần gửi lại gói tin hợp lệ đã bắt trước đó mà không cần giải mã.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-spoof-sniff-hijack",
+    "conceptName": "Giả mạo IP, Nghe lén & Hijacking",
+    "tier": 2,
+    "sectionId": "b2-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 42 nêu rõ Replaying ghi lại cuộc liên lạc/gói tin hợp lệ trước đó rồi gửi tái sử dụng mà không cần giải mã."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo bảng so sánh 4 kiểu Hijacking (tr. 42), MITM đứng giữa đọc/sửa và chuyển tiếp gói tin, còn Replaying chỉ cần chụp nguyên gói tin hợp lệ rồi phát lại để máy chủ thực thi lặp lại.",
+      "keyTakeaway": "Không cần giải mã, chỉ gửi lại gói cũ hợp lệ → Replaying (Phát lại)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2036,
+    "originalQuestion": "Dựa trên số liệu thống kê lỗ hổng ở đầu bài (Windows 10 có 1.111 lỗ hổng, ít hơn Linux kernel 2.357 và Android 2.563), có thể kết luận Windows 10 an toàn tuyệt đối hơn các hệ điều hành còn lại.",
+    "displayQuestion": "Dựa trên số liệu thống kê lỗ hổng ở đầu bài (Windows 10 có 1.111 lỗ hổng, ít hơn Linux kernel 2.357 và Android 2.563), có thể kết luận Windows 10 an toàn tuyệt đối hơn các hệ điều hành còn lại.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-risks-profiles",
+    "conceptName": "Nguy cơ & 5 Hồ sơ tội phạm",
+    "tier": 3,
+    "sectionId": "b2-s1",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Số liệu tr. 8 chỉ mang tính thống kê tại một mốc lịch sử nhằm chứng minh mọi hệ điều hành lớn đều có lỗ hổng, không thể suy diễn an toàn tuyệt đối."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Số liệu lỗ hổng Android, Linux kernel, Mac OSX và Windows 10 ở tr. 8 chỉ là ảnh chụp tại một thời điểm lịch sử để nhấn mạnh rằng không hệ điều hành lớn nào miễn nhiễm hoàn toàn với lỗ hổng.",
+      "keyTakeaway": "Không suy diễn từ số lượng lỗ hổng theo mốc thống kê thành kết luận 'an toàn tuyệt đối'."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 8"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2037,
+    "originalQuestion": "Trong sơ đồ quy trình tấn công 8 bước chia làm 3 giai đoạn lớn, bước Pilfering (khai thác dữ liệu trên hệ thống đã kiểm soát) nằm chính xác ở vị trí nào?",
+    "displayQuestion": "Trong sơ đồ quy trình tấn công 8 bước chia làm 3 giai đoạn lớn, bước Pilfering (khai thác dữ liệu trên hệ thống đã kiểm soát) nằm chính xác ở vị trí nào?",
+    "originalAnswer": "Cuối Giai đoạn 2, ngay trước Creating Backdoors",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 3,
+    "sectionId": "b2-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cuối Giai đoạn 2, ngay trước Creating Backdoors",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Cuối Giai đoạn 1, ngay sau Enumeration",
+        "isCorrect": false,
+        "distractorRationale": "Cuối Giai đoạn 1 là Enumeration; bước kế tiếp là Gaining Access ở đầu Giai đoạn 2 (tr. 56)."
+      },
+      {
+        "id": "C",
+        "text": "Đầu Giai đoạn 2, ngay trước Gaining Access",
+        "isCorrect": false,
+        "distractorRationale": "Kẻ tấn công phải đột nhập (Gaining Access) và nâng quyền trước rồi mới khai thác dữ liệu (Pilfering)."
+      },
+      {
+        "id": "D",
+        "text": "Cuối Giai đoạn 3, ngay sau Covering Tracks",
+        "isCorrect": false,
+        "distractorRationale": "Covering Tracks (Xóa dấu vết) là bước cuối cùng khép lại sơ đồ 8 bước (tr. 56)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Trên sơ đồ 8 bước ở tr. 56, Giai đoạn 2 gồm Gaining Access → Privilege Escalation → Pilfering, và ngay sau Pilfering mới sang Giai đoạn 3 (Creating Backdoors → Covering Tracks).",
+      "keyTakeaway": "Hỏi theo sơ đồ 8 bước thì Pilfering ở cuối GĐ 2; hỏi theo 5 giai đoạn CEH thì khai thác dữ liệu gộp trong GĐ 4."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 56, 60"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide ghép 2 khung từ 2 tài liệu không khớp 1–1 tại bước Pilfering. Trên sơ đồ 8 bước/3 chặng (chuẩn Hacking Exposed, tr. 56), Pilfering nằm ở CUỐI GĐ 2 (ngay trước Creating Backdoors). Còn ở mô hình 5 giai đoạn (chuẩn CEH, tr. 60), ý 'khai thác dữ liệu trên hệ thống đã kiểm soát' lại được gộp chung vào GĐ 4 (Duy trì truy cập).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 2038,
+    "originalQuestion": "Hai tài khoản cùng đặt mật khẩu '123456' nhưng chuỗi băm lưu trong cơ sở dữ liệu hoàn toàn khác nhau, khiến bảng hash tính sẵn (Rainbow Table) bị vô hiệu hóa. Cơ chế nào tạo ra kết quả này?",
+    "displayQuestion": "Hai tài khoản cùng đặt mật khẩu '123456' nhưng chuỗi băm lưu trong cơ sở dữ liệu hoàn toàn khác nhau, khiến bảng hash tính sẵn (Rainbow Table) bị vô hiệu hóa. Cơ chế nào tạo ra kết quả này?",
+    "originalAnswer": "Trộn thêm chuỗi Salt ngẫu nhiên riêng cho từng tài khoản trước khi băm",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-password-attacks",
+    "conceptName": "Tấn công mật khẩu & Hash",
+    "tier": 3,
+    "sectionId": "b2-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dùng chung hàm băm một chiều nhưng chạy trên đường truyền HTTPS",
+        "isCorrect": false,
+        "distractorRationale": "HTTPS chỉ bảo vệ mật khẩu khi đang truyền trên mạng; nếu không có Salt thì hai mật khẩu giống nhau vẫn ra cùng hash."
+      },
+      {
+        "id": "B",
+        "text": "Mã hóa hai chiều toàn bộ bảng mật khẩu bằng cùng một khóa chung",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa hai chiều cùng khóa vừa có thể giải ngược khi lộ khóa vừa không ngăn hai bản rõ giống nhau trùng kết quả."
+      },
+      {
+        "id": "C",
+        "text": "Trộn thêm chuỗi Salt ngẫu nhiên riêng cho từng tài khoản trước khi băm",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chuyển mật khẩu sang dạng chuỗi Base64 như trong HTTP Basic Auth",
+        "isCorrect": false,
+        "distractorRationale": "Base64 chỉ là mã hóa biểu diễn dễ đảo ngược ngay lập tức, không phải hàm băm bảo mật chống Rainbow Table."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Khi mỗi tài khoản được trộn thêm một Salt ngẫu nhiên riêng trước khi băm, Hash('123456' + saltA) khác hẳn Hash('123456' + saltB), làm bảng hash tính sẵn không còn tra ngược được.",
+      "keyTakeaway": "Muốn vô hiệu hóa Rainbow Table phải băm kèm Salt riêng cho từng tài khoản."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 32, 35-36"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2039,
+    "originalQuestion": "Trong các công cụ sau đây, công cụ nào KHÔNG dùng để dò tìm lỗ hổng hoặc quét cổng dịch vụ từ xa qua mạng?",
+    "displayQuestion": "Trong các công cụ sau đây, công cụ nào KHÔNG dùng để dò tìm lỗ hổng hoặc quét cổng dịch vụ từ xa qua mạng?",
+    "originalAnswer": "Keylogger phần cứng gắn trên thiết bị đầu cuối",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-tools-cookies",
+    "conceptName": "Công cụ tấn công & Cookies",
+    "tier": 3,
+    "sectionId": "b2-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nmap gửi gói tin dò các cổng TCP và UDP đang mở",
+        "isCorrect": false,
+        "distractorRationale": "Nmap là Port Scanner dùng để quét cổng dịch vụ mở từ xa qua mạng (tr. 23)."
+      },
+      {
+        "id": "B",
+        "text": "Nessus rà soát các lỗ hổng bảo mật của hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Nessus là Vulnerability Scanner dùng để phát hiện điểm yếu bảo mật từ xa (tr. 22)."
+      },
+      {
+        "id": "C",
+        "text": "Acunetix kiểm tra điểm yếu của ứng dụng website",
+        "isCorrect": false,
+        "distractorRationale": "Acunetix là công cụ quét lỗ hổng website nêu tại tr. 22."
+      },
+      {
+        "id": "D",
+        "text": "Keylogger phần cứng gắn trên thiết bị đầu cuối",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Nmap là Port Scanner còn Nessus và Acunetix là Vulnerability Scanner hoạt động qua mạng. Ngược lại, Keylogger phần cứng bắt buộc tiếp cận vật lý để ghi phím gõ trực tiếp tại máy nạn nhân (tr. 26).",
+      "keyTakeaway": "Keylogger phần cứng thu thập phím gõ vật lý ở đầu cuối, không phải công cụ quét cổng/lỗ hổng từ xa."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 22-26"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 2040,
+    "originalQuestion": "Giai đoạn Xóa dấu vết (Covering Tracks) vừa nhằm tránh bị phát hiện, vừa giúp kẻ tấn công tiếp tục truy cập hệ thống thông qua xóa log và ẩn giấu mã độc.",
+    "displayQuestion": "Giai đoạn Xóa dấu vết (Covering Tracks) vừa nhằm tránh bị phát hiện, vừa giúp kẻ tấn công tiếp tục truy cập hệ thống thông qua xóa log và ẩn giấu mã độc.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-2",
+    "topicName": "Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "b2-anonymity-lifecycle",
+    "conceptName": "Môi trường ẩn danh & Quy trình tấn công",
+    "tier": 3,
+    "sectionId": "b2-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 61 nêu đúng mục đích kép và cả hai cách làm (xóa log trên hệ thống/ứng dụng + ẩn giấu mã độc duy trì truy cập)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 61, Xóa dấu vết (Covering Tracks) có mục đích kép: không bị phát hiện/chú ý và từ đó tiếp tục truy cập được hệ thống đã kiểm soát, thực hiện bằng xóa log và ẩn giấu mã độc.",
+      "keyTakeaway": "Xóa dấu vết (GĐ 5) = mục đích kép (che giấu + giữ cửa quay lại) / 2 cách (xóa log + ẩn mã độc)."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 61"
+    ],
+    "reviewStatus": "verified"
+  }
+]

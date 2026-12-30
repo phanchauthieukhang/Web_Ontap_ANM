@@ -4356,12 +4356,976 @@ export const SLIDES: SlideModule[] = [
     id: 'slide-7',
     order: 7,
     shortTitle: 'Bài 5',
-    title: 'Quản lý và chính sách ATTT',
+    title: 'Quản lý, pháp luật và chính sách ATTT',
     pdfFile: 'bai_5_quan_ly_va_chinh_sach.pdf',
-    status: 'locked',
+    pageCount: 19,
+    status: 'ready',
     topology: 'governance',
-    summary: 'Quản trị rủi ro, xây dựng chính sách ATTT và các tiêu chuẩn quản lý (chờ cùng ôn và chốt nội dung).',
-    sections: [],
-    examTraps: [],
+    summary:
+      'Tiến trình quản lý ATTT, 4 phương pháp đánh giá & 9 bước phân tích chi tiết rủi ro, phân loại kiểm soát & 7 bước thực thi, bộ chuẩn ISO/IEC 27000, pháp luật quốc tế–Việt Nam và đạo đức ATTT.',
+    sections: [
+      {
+        id: 'b7-s1',
+        title: '7.1. Khái quát về quản lý ATTT & Chu trình liên tục',
+        slidePages: 'tr. 1–2 (sl. 4–8)',
+        summary:
+          'Tài sản ATTT, bản chất tiến trình quản lý rủi ro ở mức chi phí phù hợp, 3 câu hỏi cốt lõi, 3 khâu triển khai và vòng lặp PDCA trong ISO/IEC 27001:2005.',
+        blocks: [
+          {
+            title: '1. Tài sản (Asset) & Bản chất của Quản lý ATTT',
+            badge: 'tr. 1 (sl. 4)',
+            items: [
+              {
+                tone: 'sky',
+                label: 'Tài sản (Asset) trong ATTT',
+                text: 'Không chỉ là dữ liệu mà gồm mọi thông tin, thiết bị hoặc thành phần hỗ trợ hoạt động liên quan đến thông tin:',
+                subItems: [
+                  'Phần cứng: máy chủ, các thiết bị mạng…',
+                  'Phần mềm: hệ điều hành, các phần mềm máy chủ dịch vụ…',
+                  'Thông tin: dữ liệu khách hàng, nhà cung cấp, hoạt động kinh doanh…',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Quản lý ATTT (Information Security Management)',
+                text: 'Là một tiến trình (process) nhằm đảm bảo các tài sản quan trọng của cơ quan, tổ chức, doanh nghiệp được bảo vệ đầy đủ với chi phí phù hợp.',
+                subItems: [
+                  'Điểm mấu chốt là 2 chữ "tiến trình" (lặp lại liên tục, không làm một lần rồi bỏ) và "chi phí phù hợp" (kéo rủi ro về mức chấp nhận được tương xứng giá trị tài sản, không nhằm triệt tiêu rủi ro về 0 bằng mọi giá).',
+                ],
+              },
+            ],
+          },
+          {
+            title: '2. Ba câu hỏi cốt lõi & Ba khâu triển khai',
+            badge: 'tr. 2 (sl. 5)',
+            items: [
+              {
+                tone: 'sky',
+                label: '3 câu hỏi phải trả lời được',
+                text: 'Mọi hệ thống quản lý ATTT đều xoay quanh:',
+                subItems: [
+                  '1. Những tài sản nào cần được bảo vệ?',
+                  '2. Những đe dọa nào có thể có đối với các tài sản này?',
+                  '3. Những biện pháp nào có thể thực hiện để ứng phó với các đe dọa đó?',
+                ],
+              },
+              {
+                label: '3 khâu triển khai chính',
+                text: 'Quá trình cần thực hiện liên tục theo chu trình do công nghệ và môi trường xuất hiện rủi ro thay đổi nhanh:',
+                subItems: [
+                  'Xác định rõ mục đích đảm bảo ATTT và hồ sơ tổng hợp về các rủi ro.',
+                  'Đánh giá rủi ro đối với từng tài sản ATTT cần bảo vệ.',
+                  'Xác định và triển khai các biện pháp quản lý, kỹ thuật kiểm soát để giảm rủi ro về mức chấp nhận được.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '3. Giới thiệu sớm ISO/IEC 27000 & Chu trình PDCA',
+            badge: 'tr. 2 (sl. 6–8)',
+            intro: 'Slide giới thiệu bộ chuẩn quản lý ATTT ISO/IEC 27000 (gồm các chuẩn con 27000 đến 27006) và chu trình Plan–Do–Check–Act (PDCA) của ISO/IEC 27001:2005:',
+            ordered: true,
+            items: [
+              {
+                tone: 'sky',
+                label: 'Plan (Lập kế hoạch)',
+                text: 'Thiết lập các chính sách, mục đích, tiến trình và thủ tục ATTT; thực hiện đánh giá rủi ro; xây dựng kế hoạch xử lý rủi ro (chọn biện pháp kiểm soát hoặc chấp nhận rủi ro).',
+              },
+              {
+                tone: 'emerald',
+                label: 'Do (Thực thi)',
+                text: 'Thực thi kế hoạch xử lý rủi ro vào thực tế.',
+              },
+              {
+                tone: 'amber',
+                label: 'Check (Kiểm tra)',
+                text: 'Giám sát và duy trì (rà soát) hiệu quả của kế hoạch xử lý rủi ro.',
+              },
+              {
+                tone: 'sky',
+                label: 'Act (Hành động)',
+                text: 'Duy trì và cải thiện quá trình quản lý ATTT, đáp ứng các thay đổi đã được nhận dạng và các sự cố.',
+              },
+            ],
+            example: {
+              title: 'Ví dụ thực tế — Chuỗi nhà thuốc lưu hồ sơ đơn thuốc trên đám mây',
+              content:
+                'Thay vì mua tường lửa doanh nghiệp quá đắt để bảo vệ cả máy in hóa đơn (chi phí bất hợp lý), chuỗi nhà thuốc xác định máy chủ dữ liệu khách hàng là tài sản trọng yếu, đánh giá nguy cơ bị đánh cắp/mã hóa dữ liệu rồi áp dụng phân quyền + sao lưu định kỳ + mã hóa ở mức chi phí phù hợp. Mỗi lần mở chi nhánh hoặc nâng cấp phần mềm bán hàng, vòng PDCA lại quay lại từ bước đánh giá rủi ro.',
+            },
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Phạm vi Tài sản (tr. 1, sl. 4 vs thực tế)',
+            slideSays: 'Slide 4 (tr. 1) liệt kê 3 nhóm ví dụ chính: Phần cứng, Phần mềm, Thông tin.',
+            standardTruth:
+              'Trong chuẩn ISO/IEC 27005 — và ngay chính Bước 1 của slide 20 (tr. 5) — tài sản cần xem xét còn mở rộng sang con người, giao diện, dịch vụ và sứ mệnh/uy tín tổ chức.',
+          },
+          {
+            title: 'Phiên bản ISO/IEC 27000 & vị trí "Xây dựng kế hoạch xử lý rủi ro" trong PDCA',
+            slideSays:
+              'Slide gắn chặt ISO/IEC 27001:2005 với chu trình PDCA và liệt kê năm ban hành 2005–2010 (27000:2009, 27001:2005, 27002:2005, 27003:2010, 27004:2009, 27005:2008, 27006:2007). Đồng thời slide 8 (tr. 2) đặt "Xây dựng kế hoạch xử lý rủi ro" vào pha Plan.',
+            standardTruth:
+              'Phiên bản hiện hành là ISO/IEC 27001:2022 (từ bản 2013 ISO không còn bắt buộc duy nhất mô hình PDCA). Riêng ngay trong nội bộ bài này ở Phần 5.2 (sl. 50–51, tr. 13), tác giả trích sát nguyên văn ISO/IEC 27001:2005 mục 4.2.2a nên lại đặt "Xây dựng kế hoạch xử lý rủi ro" ở đầu pha Do (Plan chỉ chọn phương án xử lý và lập Tuyên bố áp dụng). Khi thi cần đọc rõ ngữ cảnh câu hỏi theo 5.1.1 hay 5.2.',
+          },
+        ],
+        mentalModel: [
+          'Quản lý ATTT ≠ loại bỏ rủi ro về 0: mục tiêu là kéo rủi ro về mức chấp nhận được với chi phí phù hợp.',
+          'Luôn nhớ 3 câu hỏi gốc: Bảo vệ tài sản gì? → Đối mặt đe dọa nào? → Dùng biện pháp nào?',
+          'Chú ý ngữ cảnh câu hỏi PDCA: định nghĩa khái quát (sl. 8) vs nguyên văn ISO 27001:2005 (sl. 50–51).',
+        ],
+      },
+      {
+        id: 'b7-s2',
+        title: '7.2. Đánh giá rủi ro ATTT & 4 phương pháp tiếp cận',
+        slidePages: 'tr. 3–5 (sl. 9–18)',
+        summary:
+          'Vai trò của đánh giá rủi ro trong quản lý rủi ro và bảng so sánh chi tiết 4 phương pháp: Đường cơ sở, Không chính thức, Phân tích chi tiết và Kết hợp.',
+        blocks: [
+          {
+            title: '1. Vai trò của Đánh giá rủi ro ATTT (Security Risk Assessment)',
+            badge: 'tr. 3 (sl. 9)',
+            items: [
+              {
+                tone: 'sky',
+                text: 'Là một bộ phận quan trọng nằm bên trong vấn đề quản lý rủi ro (không phải toàn bộ quản lý rủi ro).',
+              },
+              {
+                text: 'Rà soát từng tài sản để nhận dạng rủi ro và đánh giá mức rủi ro, làm căn cứ trả lời 2 việc: (1) xác định mức rủi ro chấp nhận được với từng loại tài sản, và (2) đề xuất biện pháp kiểm soát giữ rủi ro trong ngưỡng đó với chi phí phù hợp.',
+              },
+            ],
+          },
+          {
+            title: '2. So sánh 4 phương pháp tiếp cận đánh giá rủi ro',
+            badge: 'tr. 3–5 (sl. 10–18)',
+            table: {
+              title: 'Bảng so sánh 4 phương pháp tiếp cận đánh giá rủi ro (tr. 3–5, sl. 10–18)',
+              headers: ['Phương pháp', 'Bản chất triển khai', 'Ưu điểm nổi bật', 'Nhược điểm / Rủi ro', 'Quy mô phù hợp'],
+              rows: [
+                [
+                  'Đường cơ sở (Baseline) — sl. 11–12',
+                  'Áp ngay bộ kiểm soát cơ bản từ tài liệu chuẩn, quy tắc thực hành, best practices của ngành mà không phân tích sâu rủi ro riêng.',
+                  'Không tốn chi phí/tài nguyên cho đánh giá chính thức; 1 bộ biện pháp nhân bản nhanh cho nhiều hệ thống.',
+                  'Không xét kỹ đặc thù rủi ro từng nơi; chuẩn chung dễ lệch (quá cao → tốn kém, quá thấp → mất an toàn).',
+                  'Nhỏ, nguồn lực hạn chế.',
+                ],
+                [
+                  'Không chính thức (Informal) — sl. 13–14',
+                  'Phân tích không chính thức nhờ kinh nghiệm chuyên gia nội bộ hoặc tư vấn ngoài; KHÔNG đánh giá toàn diện mọi tài sản.',
+                  'Nhanh, chi phí thấp, không đòi hỏi kỹ năng phân tích rủi ro chuyên sâu; chính xác và sát hệ thống hơn Baseline.',
+                  'Không toàn diện nên dễ bỏ sót rủi ro nghiêm trọng; kết quả dễ phụ thuộc quan điểm cá nhân.',
+                  'Nhỏ và vừa, nguồn lực tương đối hạn chế.',
+                ],
+                [
+                  'Phân tích chi tiết (Detailed) — sl. 15–16',
+                  'Đánh giá toàn diện, chính thức theo nhiều giai đoạn (tài sản → đe dọa & lỗ hổng → xác suất & hậu quả → chọn biện pháp).',
+                  'Hiểu sâu từng rủi ro, lý giải thuyết phục chi phí đầu tư kiểm soát; hồ sơ nền tốt nhất khi nâng cấp, sửa đổi hệ thống.',
+                  'Tốn nhiều thời gian, nguồn lực, chuyên gia trình độ cao; dễ gây chậm trễ việc triển khai bảo vệ.',
+                  'Chính phủ (dịch vụ thiết yếu), tổ chức lớn, hạ tầng truyền thông quốc gia.',
+                ],
+                [
+                  'Kết hợp (Combined) — sl. 17–18',
+                  '3 tầng nối tiếp: (1) Baseline cho toàn hệ thống → (2) Informal cho thành phần rủi ro cao/trọng yếu → (3) Detailed toàn hệ thống.',
+                  'Sớm tạo lớp bảo vệ hợp lý; dễ được cấp quản lý ủng hộ; giảm chi phí cho đa số tổ chức.',
+                  'Nếu đánh giá khái quát ban đầu sai lệch sẽ áp kiểm soát không phù hợp, gây rủi ro trong lúc chờ đánh giá chi tiết.',
+                  'Vừa và lớn.',
+                ],
+              ],
+            },
+            example: {
+              title: 'Ví dụ 4 bối cảnh tương ứng 4 phương pháp',
+              content: [
+                'Tiệm kế toán 10 nhân viên: áp bộ chuẩn bật tường lửa, cập nhật Windows, cài antivirus (Baseline).',
+                'Công ty phần mềm 40 người: nhờ trưởng nhóm kỹ thuật rà nhanh server mã nguồn, bỏ qua máy chấm công (Informal).',
+                'Ngân hàng nhà nước / viễn thông quốc gia: chạy quy trình chính thức toàn diện để bảo vệ hạ tầng thanh toán và giải trình ngân sách lớn (Detailed).',
+                'Sàn thương mại điện tử cỡ vừa–lớn: phủ cấu hình chuẩn toàn bộ máy chủ → chuyên gia rà gấp cổng thanh toán → phân tích chi tiết toàn hệ thống (Combined).',
+              ],
+            },
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b7-risk-approaches',
+            caption: 'Hình 7.1: Bậc thang chi phí/quy mô của 3 phương pháp độc lập và luồng 3 tầng của Phương pháp kết hợp (tr. 3–5, sl. 10–18)',
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Dịch thuật dễ gây hiểu ngược cụm "đánh giá ở mức cao" (tr. 5, sl. 18)',
+            slideSays:
+              'Slide 18 ghi nhược điểm của phương pháp kết hợp là "đánh giá ở mức cao trong giai đoạn đầu không chính xác" và ưu điểm là "bắt đầu bằng việc đánh giá rủi ro ở mức cao dễ nhận được sự ủng hộ của cấp quản lý".',
+            standardTruth:
+              'Cụm "ở mức cao" dịch sát chữ từ tiếng Anh "high-level risk assessment" — mang nghĩa đánh giá ở tầm tổng quan / khái quát (nhanh, chưa đi vào chi tiết), KHÔNG phải "đánh giá chuyên sâu trình độ cao". Hiểu đúng nghĩa tổng quan/khái quát thì logic ở slide 18 hoàn toàn khớp.',
+          },
+        ],
+        mentalModel: [
+          'Nhỏ + áp chuẩn chung sẵn có → Đường cơ sở (Baseline).',
+          'Nhỏ/vừa + chuyên gia xem nhanh, không toàn diện → Không chính thức (Informal).',
+          'Lớn / chính phủ / hạ tầng quốc gia + chính thức, giải trình chi phí → Phân tích chi tiết (Detailed).',
+          'Vừa/lớn + làm nhanh 3 tầng nối tiếp → Kết hợp (Combined): Baseline → Informal → Detailed.',
+        ],
+      },
+      {
+        id: 'b7-s3',
+        title: '7.3. Quy trình 9 bước Phân tích chi tiết rủi ro ATTT',
+        slidePages: 'tr. 5–7 (sl. 19–27)',
+        summary:
+          'Cấu trúc 3 chặng dữ liệu và bảng Đầu vào – Đầu ra của 9 bước phân tích chi tiết rủi ro theo mô hình NIST SP 800-30 (2002).',
+        blocks: [
+          {
+            title: 'Chặng 1 — Thu thập dữ liệu nền tảng (Bước 1 → Bước 4)',
+            badge: 'tr. 5–6 (sl. 20–23)',
+            ordered: true,
+            items: [
+              {
+                tone: 'sky',
+                label: 'Bước 1: Mô tả đặc điểm hệ thống (sl. 20)',
+                text: 'Khảo sát phần cứng, phần mềm, giao diện, dữ liệu/thông tin, con người và sứ mệnh để xác định ranh giới & chức năng, tính trọng yếu và tính nhạy cảm.',
+              },
+              {
+                tone: 'sky',
+                label: 'Bước 2: Nhận dạng các mối đe dọa (sl. 21)',
+                text: 'Tổng hợp từ lịch sử tấn công, dữ liệu tổ chức chuyên ATTT và truyền thông đại chúng để lập báo cáo các mối đe dọa.',
+              },
+              {
+                tone: 'sky',
+                label: 'Bước 3: Nhận dạng các lỗ hổng bảo mật (sl. 22)',
+                text: 'Đối chiếu báo cáo đánh giá rủi ro đã có, nhận xét kiểm toán, yêu cầu an ninh và kết quả kiểm tra an ninh để lập danh sách lỗ hổng tiềm tàng.',
+              },
+              {
+                tone: 'amber',
+                label: 'Bước 4: Phân tích các kiểm soát (sl. 23)',
+                text: 'Rà soát các kiểm soát hiện có VÀ các kiểm soát được lập kế hoạch để lập danh sách "lá chắn" hiện tại.',
+              },
+            ],
+          },
+          {
+            title: 'Chặng 2 — Định lượng & Xác định mức rủi ro (Bước 5 → Bước 7)',
+            badge: 'tr. 6–7 (sl. 24–26)',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Bước 5: Xác định xác suất rủi ro (sl. 24)',
+                text: 'Ghép động cơ & khả năng nguồn đe dọa (B2), bản chất lỗ hổng (B3) và kiểm soát HIỆN CÓ (B4) để đánh giá xác suất rủi ro.',
+              },
+              {
+                tone: 'rose',
+                label: 'Bước 6: Phân tích các ảnh hưởng (sl. 25)',
+                text: 'Đo thiệt hại khi vi phạm toàn vẹn (I), sẵn dùng (A) và bí mật (C) dựa trên ảnh hưởng sứ mệnh, tầm quan trọng tài sản/dữ liệu và tính nhạy cảm dữ liệu (B1).',
+              },
+              {
+                tone: 'rose',
+                label: 'Bước 7: Xác định các rủi ro (sl. 26)',
+                text: 'Ghép khả năng bị khai thác (B5), tầm quan trọng ảnh hưởng (B6) và sự phù hợp của kiểm soát hiện có HOẶC theo kế hoạch (B4) để chốt danh sách rủi ro và mức rủi ro liên quan.',
+              },
+            ],
+          },
+          {
+            title: 'Chặng 3 — Khuyến nghị & Lập hồ sơ (Bước 8 → Bước 9)',
+            badge: 'tr. 7 (sl. 27)',
+            items: [
+              {
+                tone: 'emerald',
+                label: 'Bước 8: Đề xuất các kiểm soát (sl. 27)',
+                text: 'Đề xuất các biện pháp xử lý, kiểm soát rủi ro để đưa rủi ro xuống mức chấp nhận được (Đầu vào bổ sung bên ngoài: Không).',
+              },
+              {
+                tone: 'emerald',
+                label: 'Bước 9: Viết tài liệu kết quả phân tích (sl. 27)',
+                text: 'Xuất Báo cáo đánh giá rủi ro chính thức phục vụ lãnh đạo ra quyết định (Đầu vào bổ sung bên ngoài: Không).',
+              },
+            ],
+            table: {
+              title: 'Bảng Đầu vào – Đầu ra của 9 bước (tr. 5–7, sl. 20–27)',
+              headers: ['Bước', 'Tên bước', 'Đầu vào (theo slide)', 'Đầu ra (theo slide)'],
+              rows: [
+                ['1', 'Mô tả đặc điểm hệ thống', 'Phần cứng, phần mềm, giao diện; Dữ liệu/thông tin; Con người; Sứ mệnh hệ thống', 'Ranh giới & chức năng; Tính trọng yếu; Tính nhạy cảm'],
+                ['2', 'Nhận dạng mối đe dọa', 'Lịch sử tấn công; Dữ liệu tổ chức chuyên ATTT; Truyền thông đại chúng', 'Báo cáo các mối đe dọa đối với hệ thống'],
+                ['3', 'Nhận dạng lỗ hổng bảo mật', 'Báo cáo ĐGRR đã có; Nhận xét kiểm toán; Yêu cầu an ninh; Kết quả kiểm tra an ninh', 'Danh sách lỗ hổng bảo mật tiềm tàng'],
+                ['4', 'Phân tích các kiểm soát', 'Các kiểm soát hiện có; Các kiểm soát được lập kế hoạch', 'Danh sách kiểm soát hiện có và được lập kế hoạch'],
+                ['5', 'Xác định xác suất rủi ro', 'Động cơ nguồn đe dọa; Khả năng đe dọa; Bản chất lỗ hổng; Kiểm soát hiện có', 'Đánh giá xác suất rủi ro'],
+                ['6', 'Phân tích các ảnh hưởng', 'Ảnh hưởng sứ mệnh; Tầm quan trọng tài sản; Tầm quan trọng dữ liệu; Tính nhạy cảm dữ liệu', 'Đánh giá các ảnh hưởng (vi phạm CIA)'],
+                ['7', 'Xác định các rủi ro', 'Khả năng bị khai thác; Tầm quan trọng ảnh hưởng; Sự phù hợp của kiểm soát hiện có/kế hoạch', 'Các rủi ro và các mức rủi ro liên quan'],
+                ['8', 'Đề xuất các kiểm soát', 'Không (không cần nguồn ngoài mới)', 'Đề xuất các biện pháp xử lý, kiểm soát rủi ro'],
+                ['9', 'Viết tài liệu kết quả phân tích', 'Không (không cần nguồn ngoài mới)', 'Báo cáo đánh giá rủi ro'],
+              ],
+            },
+            example: {
+              title: 'Ví dụ 9 bước cho cổng đăng ký học phần đại học',
+              content:
+                'B1 khoanh vùng web + CSDL điểm (I và A cực trọng yếu) → B2 nhận diện DDoS & SQLi → B3 rà báo cáo pentest cũ thấy lỗi lọc đầu vào → B4 mới có tường lửa cơ bản, chưa có WAF → B5 xác suất Cao → B6 mất toàn vẹn điểm là Nghiêm trọng → B7 chốt rủi ro Cao → B8 đề xuất vá mã + WAF → B9 xuất Báo cáo ĐGRR trình Ban giám hiệu.',
+            },
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b7-9step-risk-analysis',
+            caption: 'Hình 7.2: Đường ống dữ liệu 3 chặng của quy trình 9 bước phân tích chi tiết rủi ro (tr. 5–7, sl. 19–27)',
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Nguồn chuẩn NIST SP 800-30 & ý nghĩa "Vào: Không" ở Bước 8–9',
+            slideSays: 'Slide không nêu tên chuẩn ngay tại 5.1.3 và ghi đúng một chữ "Vào: Không" cho cả Bước 8 lẫn Bước 9 (tr. 7, sl. 27).',
+            standardTruth:
+              'Đây chính là mô hình NIST SP 800-30 (2002) (bản Rev.1 năm 2012 gộp còn 4 bước lớn: Prepare → Conduct → Communicate → Maintain). Ở bảng gốc, cột Input chỉ liệt kê các nguồn dữ liệu BỔ SUNG từ bên ngoài; B8 và B9 vẫn tiêu thụ trực tiếp kết quả nội tại của B7 (và B1–B8) nhưng không cần nạp thêm nguồn ngoài mới.',
+          },
+        ],
+        mentalModel: [
+          'Tính Xác suất (B5) = Đe dọa (B2) + Lỗ hổng (B3) + Kiểm soát HIỆN CÓ (B4).',
+          'Tính Ảnh hưởng (B6) = Quay về độ trọng yếu/nhạy cảm tài sản (B1) xét theo CIA.',
+          'Chốt Rủi ro (B7) = B5 + B6 + B4 (cả hiện có lẫn kế hoạch).',
+          'Đừng lẫn B4 (kiểm kê hiện trạng) với B8 (đề xuất mới — vẫn chưa phải Thực thi).',
+        ],
+      },
+      {
+        id: 'b7-s4',
+        title: '7.4. Phân loại Kiểm soát ATTT',
+        slidePages: 'tr. 8–9 (sl. 29–35)',
+        summary:
+          'Ba thuật ngữ tương đương (Control / Safeguard / Countermeasure) và cách tách 6 loại kiểm soát theo 2 trục trực giao: bản chất thực thi và chức năng tác động.',
+        blocks: [
+          {
+            title: '1. Ba thuật ngữ tương đương & Khái niệm chung',
+            badge: 'tr. 8 (sl. 29)',
+            items: [
+              {
+                tone: 'sky',
+                text: 'Ba thuật ngữ Kiểm soát (Control), Đảm bảo an toàn (Safeguard) và Biện pháp đối phó (Countermeasure) có thể dùng tương đương, tráo đổi cho nhau trong quản lý ATTT.',
+              },
+              {
+                text: 'Là phương tiện để quản lý rủi ro (chính sách, thủ tục, hướng dẫn, thực tế vận hành hoặc cấu trúc tổ chức); có thể mang bản chất quản lý hành chính, kỹ thuật hoặc luật pháp.',
+              },
+            ],
+          },
+          {
+            title: '2. Tách 6 loại kiểm soát theo 2 trục phân loại trực giao',
+            badge: 'tr. 8–9 (sl. 30–35)',
+            tables: [
+              {
+                title: 'Bảng A — Phân loại theo bản chất / chủ thể thực thi',
+                headers: ['Loại kiểm soát', 'Bản chất & Trọng tâm', 'Chủ thể / Phương tiện chính', 'Ví dụ tiêu biểu'],
+                rows: [
+                  [
+                    'Quản lý (Management) — sl. 31',
+                    'Tập trung vào chính sách, lập kế hoạch, hướng dẫn và chuẩn ATTT; định hướng việc lựa chọn kiểm soát vận hành & kỹ thuật.',
+                    'Lĩnh vực quản lý (lãnh đạo, phòng ATTT)',
+                    'Chính sách mật khẩu, kế hoạch ứng phó sự cố, đánh giá rủi ro định kỳ.',
+                  ],
+                  [
+                    'Vận hành (Operational) — sl. 32',
+                    'Thực thi chính xác chính sách/chuẩn, đảm bảo nhất quán vận hành ATTT và khắc phục khiếm khuyết vận hành.',
+                    'CHỦ YẾU BỞI CON NGƯỜI (hơn là bởi hệ thống)',
+                    'Đào tạo nhận thức, quy trình bàn giao thiết bị, kiểm tra log thủ công, bảo vệ vật lý.',
+                  ],
+                  [
+                    'Kỹ thuật (Technical) — sl. 33',
+                    'Dùng biện pháp an ninh bảo vệ thông tin nhạy cảm & chức năng trọng yếu (từ đơn giản đến phức tạp).',
+                    'PHẦN CỨNG VÀ PHẦN MỀM trong hệ thống',
+                    'Xác thực, trao quyền, kiểm soát truy nhập, mã hóa, tường lửa.',
+                  ],
+                ],
+              },
+              {
+                title: 'Bảng B — Phân loại theo chức năng / thời điểm tác động',
+                headers: ['Loại kiểm soát', 'Vai trò & Cách thức tác động', 'Ví dụ tiêu biểu'],
+                rows: [
+                  [
+                    'Hỗ trợ (Supportive) — sl. 34',
+                    'Các kiểm soát chung nằm ở lớp dưới, có quan hệ với và được sử dụng bởi nhiều kiểm soát khác.',
+                    'Hạ tầng định danh/xác thực nền, PKI, quản lý khóa, đồng bộ thời gian NTP.',
+                  ],
+                  [
+                    'Ngăn ngừa (Preventive) — sl. 34',
+                    'Ngăn chặn vi phạm an ninh xảy ra bằng cách khắc chế nỗ lực vi phạm chính sách hoặc khai thác lỗ hổng.',
+                    'Tường lửa chặn gói tin xấu, RBAC, khóa tài khoản sai mật khẩu.',
+                  ],
+                  [
+                    'Phát hiện và phục hồi (Detection & Recovery) — sl. 35',
+                    'Gồm 2 nhiệm vụ: (1) cảnh báo vi phạm / nỗ lực vi phạm / khai thác lỗ hổng, và (2) phục hồi tài nguyên tính toán bị ảnh hưởng.',
+                    'IDS cảnh báo xâm nhập, rà soát log (phát hiện); sao lưu backup, khôi phục thảm họa (phục hồi).',
+                  ],
+                ],
+              },
+            ],
+            example: {
+              title: 'Ví dụ giao điểm 2 trục thực tế',
+              content: [
+                'Tường lửa = Kỹ thuật (phần cứng/phần mềm) + Ngăn ngừa (chặn truy cập trái phép trước khi lọt vào).',
+                'Kiểm toán viên rà log thủ công hàng tuần = Vận hành (con người làm) + Phát hiện (tìm dấu hiệu vi phạm).',
+                'Hạ tầng khóa công khai PKI / định danh nền = Kỹ thuật + Hỗ trợ (nền tảng cho mã hóa, chữ ký số, xác thực).',
+              ],
+            },
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b7-control-matrix',
+            caption: 'Hình 7.3: Ma trận 2 trục trực giao kết hợp 6 nhóm kiểm soát ATTT kèm ví dụ giao điểm (tr. 8–9, sl. 29–35)',
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Liệt kê phẳng trên slide vs 2 trục chuẩn hiện đại (tr. 8–9, sl. 30–35)',
+            slideSays:
+              'Slide 30 (tr. 8) liệt kê phẳng 6 loại kiểm soát nối tiếp nhau và gộp chung Phát hiện & Phục hồi (Detection and recovery) thành một nhóm duy nhất (theo khung NIST SP 800-30 bản 2002).',
+            standardTruth:
+              'Thực chất 6 loại này thuộc 2 trục phân loại trực giao — một biện pháp thường mang đồng thời 1 nhãn ở Bảng A và 1 nhãn ở Bảng B. Chuẩn hiện đại (NIST SP 800-53 / CIS) còn tách riêng Detective khỏi Corrective/Recovery và bổ sung Deterrent (răn đe), Compensating (bù đắp).',
+          },
+        ],
+        mentalModel: [
+          'Hỏi "ai/cái gì thực thi?" → Chính sách = Quản lý; Con người làm theo thủ tục = Vận hành; HW/SW = Kỹ thuật.',
+          'Hỏi "tác động lúc nào?" → Lớp nền dùng chung = Hỗ trợ; Chặn trước = Ngăn ngừa; Cảnh báo & khôi phục = Phát hiện & phục hồi.',
+        ],
+      },
+      {
+        id: 'b7-s5',
+        title: '7.5. Thực thi quản lý ATTT, Security Plan & Thực thi tiếp tục',
+        slidePages: 'tr. 7, 9–11 (sl. 28, 36–44)',
+        summary:
+          '2 pha của thực thi quản lý ATTT, 7 bước tuần tự (nhấn mạnh CBA đứng trước lựa chọn), 8 mục của Kế hoạch đảm bảo an toàn (NIST 2002) và 4 trụ cột Follow-up.',
+        blocks: [
+          {
+            title: '1. Bức tranh 2 pha & 7 bước thực thi tuần tự',
+            badge: 'tr. 7, 9–10 (sl. 28, 36, 39)',
+            intro: 'Sau đánh giá rủi ro, Thực thi quản lý ATTT gồm 2 pha: Thực thi (Implementation) và Thực thi tiếp tục (Follow-up). Quá trình thực thi đi qua 7 bước:',
+            ordered: true,
+            items: [
+              { text: 'Sắp xếp các hành động theo trật tự ưu tiên (rủi ro nghiêm trọng nhất trước).' },
+              { text: 'Đánh giá các lựa chọn kiểm soát được khuyến nghị (từ báo cáo đánh giá rủi ro).' },
+              { tone: 'amber', label: 'Phân tích lợi ích – chi phí (Cost–Benefit Analysis)', text: 'Cân đối giữa chi phí triển khai và thiệt hại giảm được (bắt buộc đứng TRƯỚC bước lựa chọn).' },
+              { tone: 'emerald', text: 'Lựa chọn các kiểm soát tối ưu sau khi cân nhắc lợi ích – chi phí.' },
+              { text: 'Giao trách nhiệm cho các thành viên tham gia.' },
+              { tone: 'sky', text: 'Xây dựng kế hoạch đảm bảo an toàn (Security Plan).' },
+              { tone: 'emerald', label: 'Thực thi các kiểm soát đã chọn', text: 'Gắn chặt với 2 tầng đào tạo: nâng cao ý thức ATTT cho nhân viên nói chung và đào tạo chuyên sâu cho nhân viên ATTT (sl. 39).' },
+            ],
+          },
+          {
+            title: '2. Kế hoạch đảm bảo an toàn (Security Plan — NIST 2002)',
+            badge: 'tr. 10 (sl. 37–38)',
+            intro: 'Tài liệu chỉ rõ 3 yếu tố nền tảng (phần việc, tài nguyên, nhân sự chịu trách nhiệm) để cải thiện nhanh các vấn đề từ hồ sơ đánh giá rủi ro. Nên gồm 8 thông tin chi tiết:',
+            items: [
+              {
+                tone: 'sky',
+                label: '8 thành phần theo NIST (2002)',
+                text: 'Danh mục đầy đủ trong Security Plan:',
+                subItems: [
+                  '1. Các rủi ro (kết hợp tài sản / mối đe dọa / lỗ hổng).',
+                  '2. Các kiểm soát được khuyến nghị (từ đánh giá rủi ro).',
+                  '3. Các hành động ưu tiên cho mỗi rủi ro.',
+                  '4. Các kiểm soát được chọn (dựa trên phân tích lợi ích – chi phí).',
+                  '5. Các tài nguyên cần có cho thực thi các kiểm soát đã chọn.',
+                  '6. Nhân sự chịu trách nhiệm.',
+                  '7. Ngày bắt đầu và kết thúc việc thực thi.',
+                  '8. Các yêu cầu bảo trì và các nhận xét khác.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '3. Bốn trụ cột của Thực thi tiếp tục (Implementation Follow-up)',
+            badge: 'tr. 10–11 (sl. 40–44)',
+            intro: 'Lặp lại liên tục để đáp ứng thay đổi môi trường CNTT và rủi ro; bất kỳ thay đổi hệ thống nào cũng cần xem xét lại an ninh và hồ sơ rủi ro:',
+            table: {
+              title: 'Bảng 4 trụ cột Thực thi tiếp tục (tr. 10–11, sl. 40–44)',
+              headers: ['Hoạt động', 'Mục tiêu & Nội dung cốt lõi', 'Điểm nhấn hay ra thi'],
+              rows: [
+                [
+                  'Bảo trì các kiểm soát an ninh (sl. 41)',
+                  'Xem xét định kỳ; nâng cấp khi có yêu cầu mới; đảm bảo thay đổi hệ thống không tác động tiêu cực tới kiểm soát; rà soát không bỏ sót đe dọa/lỗ hổng mới.',
+                  'Kiểm tra định kỳ & cập nhật theo yêu cầu/đe dọa mới.',
+                ],
+                [
+                  'Kiểm tra hợp chuẩn an ninh (sl. 42)',
+                  'Kiểm toán việc quản lý ATTT (do nhân sự bên trong hoặc bên ngoài thực hiện) để đảm bảo phù hợp kế hoạch an ninh.',
+                  'Checklist 3 điểm: (1) đã tạo chính sách/kế hoạch; (2) đã chọn kiểm soát phù hợp; (3) đã sử dụng & bảo trì phù hợp.',
+                ],
+                [
+                  'Quản lý thay đổi và cấu hình (sl. 43)',
+                  'Quản lý thay đổi: xét đề xuất thay đổi trên 3 mặt (vận hành, tính năng, an toàn). Quản lý cấu hình: lưu vết phiên bản phần cứng/phần mềm qua mỗi lần nâng cấp.',
+                  'Thông tin quản lý cấu hình dùng để KHÔI PHỤC (rollback) khi thay đổi/nâng cấp thất bại.',
+                ],
+                [
+                  'Xử lý các sự cố (sl. 44)',
+                  'Thủ tục phản ứng sự cố an ninh; gắn với đào tạo ý thức cho người dùng chung và đào tạo chuyên sâu cho chuyên viên ATTT.',
+                  'Cả Thực thi (sl. 39) lẫn Xử lý sự cố (sl. 44) đều nhấn mạnh 2 tầng đào tạo.',
+                ],
+              ],
+            },
+            example: {
+              title: 'Ví dụ xuyên suốt — Vá/nâng cấp phần mềm kế toán',
+              content:
+                'Ưu tiên lỗi lộ mật khẩu → so sánh nâng cấp MFA vs viết mới → CBA thấy nâng cấp rẻ hơn → chốt chọn & giao trưởng nhóm IT → lập Security Plan hạn 15 ngày → cài đặt & tập huấn (Implementation). Sau đó rà định kỳ hàng quý (Bảo trì), thuê kiểm toán (Hợp chuẩn), lưu số phiên bản HĐH/CSDL trước khi vá để quay lui nếu lỗi (Quản lý thay đổi & cấu hình), và sẵn sàng kịch bản khóa phiên khẩn cấp (Xử lý sự cố).',
+            },
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b7-impl-followup',
+            caption: 'Hình 7.4: 7 bước Thực thi quản lý ATTT nối tiếp vòng lặp 4 trụ cột Follow-up (tr. 7, 9–11)',
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Câu dịch ngược nghĩa ở mục Bảo trì kiểm soát (tr. 11, sl. 41)',
+            slideSays: 'Gạch đầu dòng cuối của sl. 41 ghi: "Các mối đe dọa mới hoặc các lỗ hổng đã không trở thành được biết đến."',
+            standardTruth:
+              'Đây là câu dịch sát chữ từ nguyên bản tiếng Anh trong NIST SP 800-30 (2002): "new threats or vulnerabilities have not become known" — ý chuẩn là xác minh rằng chưa phát sinh/công bố mối đe dọa hay lỗ hổng mới nào làm suy yếu các kiểm soát hiện có.',
+          },
+        ],
+        mentalModel: [
+          'Nhớ chốt thứ tự: Phân tích lợi ích – chi phí (Bước 3) luôn đứng TRƯỚC Lựa chọn kiểm soát (Bước 4).',
+          'Trước khi sửa: xét duyệt vận hành/tính năng/an toàn (Quản lý thay đổi). Trong/sau khi sửa: lưu phiên bản để rollback (Quản lý cấu hình).',
+        ],
+      },
+      {
+        id: 'b7-s6',
+        title: '7.6. Bộ chuẩn quản lý ATTT ISO/IEC 27000',
+        slidePages: 'tr. 12–14 (sl. 45–55)',
+        summary:
+          'Nguồn gốc BS 7799 → ISO 17799 → 27002/27001, so sánh 27001 vs 27002, chi tiết 4 pha PDCA trong ISO/IEC 27001:2005 và toàn bộ các chuẩn con 27000–27015.',
+        blocks: [
+          {
+            title: '1. Nguồn gốc & So sánh ISO/IEC 27001 vs ISO/IEC 27002',
+            badge: 'tr. 12 (sl. 46–48)',
+            intro: 'Nhánh BS 7799:1 → ISO/IEC 17799 (2000) → 17799:2005 → đổi tên năm 2007 thành ISO/IEC 27002; còn nhánh BS 7799:2 → ISO/IEC 27001:2005.',
+            table: {
+              title: 'Bảng so sánh ISO/IEC 27001 vs ISO/IEC 27002',
+              headers: ['Tiêu chí', 'ISO/IEC 27001 (2005) — sl. 48', 'ISO/IEC 27002 — sl. 46–47'],
+              rows: [
+                ['Nguồn gốc', 'Từ BS 7799:2.', 'Từ BS 7799:1 → ISO/IEC 17799 (2000/2005), đổi tên 2007.'],
+                ['Bản chất vai trò', 'Đặc tả yêu cầu để cài đặt Hệ thống quản lý ATTT (ISMS) và thực thi 27002 theo PDCA.', 'Quy phạm thực hành (Code of Practice), cung cấp 127 điều khuyến nghị nền tảng.'],
+                ['Phạm vi chỉ dẫn', 'Chỉ tập trung vào những việc PHẢI làm (What), KHÔNG chỉ cách thức thực hiện (How).', 'Đề ra khuyến nghị / thực tế quản lý rộng để tổ chức tự xây chuẩn riêng.'],
+                ['Chứng nhận ISMS', 'Là chuẩn dùng để cấp chứng nhận ISMS.', 'Không dùng độc lập để chứng nhận (tài liệu hướng dẫn/tham khảo).'],
+              ],
+            },
+          },
+          {
+            title: '2. Chi tiết chu trình PDCA trong ISO/IEC 27001:2005',
+            badge: 'tr. 13–14 (sl. 49–53)',
+            table: {
+              title: 'Chi tiết công việc 4 pha PDCA (ISO/IEC 27001:2005 — sl. 50–53)',
+              headers: ['Pha', 'Các công việc cụ thể theo slide', 'Điểm neo dễ ra thi'],
+              rows: [
+                [
+                  '1. Plan (sl. 50)',
+                  'Đề ra phạm vi ISMS; chính sách ISMS; hướng tiếp cận ĐGRR; nhận dạng & đánh giá rủi ro; nhận dạng & đánh giá lựa chọn xử lý rủi ro; lựa chọn mục tiêu & biện pháp kiểm soát; chuẩn bị tuyên bố/báo cáo áp dụng.',
+                  'Kết thúc pha Plan bằng Tuyên bố/báo cáo áp dụng (SoA); chưa thực thi.',
+                ],
+                [
+                  '2. Do (sl. 51)',
+                  'Xây dựng kế hoạch xử lý rủi ro; thực thi kế hoạch xử lý rủi ro; thực thi kiểm soát; đào tạo chuyên môn & giáo dục ý thức; quản lý hoạt động & tài nguyên; thực thi thủ tục phát hiện và phản ứng sự cố.',
+                  'Cả lập KH xử lý rủi ro lẫn phát hiện & phản ứng sự cố đều nằm ở Do.',
+                ],
+                [
+                  '3. Check (sl. 52)',
+                  'Thủ tục giám sát; đánh giá thường xuyên hiệu quả ISMS; kiểm toán (audits) nội bộ ISMS; đánh giá thường xuyên ISMS bởi bộ phận quản lý; ghi lại hành động & sự kiện ảnh hưởng ISMS.',
+                  'Giám sát, kiểm toán nội bộ, rà soát lãnh đạo & ghi nhật ký sự kiện.',
+                ],
+                [
+                  '4. Act (sl. 53)',
+                  'Thực hiện cải tiến đã nhận dạng; hành động sửa chữa và ngăn chặn; áp dụng bài học kinh nghiệm; thảo luận kết quả với bên quan tâm; đảm bảo cải tiến đạt mục tiêu.',
+                  'Cải tiến liên tục, hành động khắc phục–phòng ngừa & truyền đạt kết quả.',
+                ],
+              ],
+            },
+          },
+          {
+            title: '3. Danh sách đầy đủ các chuẩn con họ ISO/IEC 27000',
+            badge: 'tr. 2, 14 (sl. 6, 54–55)',
+            table: {
+              title: 'Các chuẩn con đã ban hành & dự kiến (bảng sl. 54–55 đối chiếu sl. 6)',
+              headers: ['Chuẩn con', 'Bảng sl. 54–55', 'Năm ở sl. 6', 'Vai trò / Nội dung cốt lõi'],
+              rows: [
+                ['27000', '2009', '2009', 'Khái quát và định nghĩa thuật ngữ cho toàn họ chuẩn.'],
+                ['27001', '2005', '2005', 'Đặc tả yêu cầu ISMS (từ BS 7799:2).'],
+                ['27002', '2007', '2005', 'Quy phạm thực hành quản lý ATTT (từ ISO/IEC 17799 / BS 7799:1).'],
+                ['27003', 'Planned (2010)', '2010', 'Hướng dẫn thực thi ISMS.'],
+                ['27004', '2009', '2009', 'Đo kiểm và chỉ số ATTT (Measurements and Metrics).'],
+                ['27005', '2008', '2008', 'Quản lý rủi ro ISMS — hỗ trợ 27001, KHÔNG khuyến nghị 1 phương pháp rủi ro cụ thể.'],
+                ['27006', '2007', '2007', 'Yêu cầu cho các tổ chức kiểm toán và chứng nhận ISMS.'],
+                ['27007', 'Planned', '—', 'Hướng dẫn kiểm toán hệ thống quản lý ISMS.'],
+                ['27008', 'Planned', '—', 'Hướng dẫn kiểm toán các kiểm soát an ninh.'],
+                ['27013', 'Planned', '—', 'Tích hợp triển khai ISO/IEC 20000-1 (ITSM) và ISO/IEC 27001.'],
+                ['27014', 'Planned', '—', 'Khung quản trị ATTT (Governance Framework).'],
+                ['27015', 'Planned', '—', 'Hướng dẫn quản lý ATTT cho ngành tài chính và bảo hiểm.'],
+              ],
+            },
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b7-iso27000-pdca',
+            caption: 'Hình 7.5: Phả hệ bộ chuẩn ISO/IEC 27000 và vòng lặp PDCA trong ISO/IEC 27001:2005 (tr. 12–14)',
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Nhan đề tiếng Anh ở slide 46 & Lệch năm nội bộ (sl. 6 vs sl. 54–55)',
+            slideSays:
+              'Slide 46 gọi cả họ ISO 27000 là "Code of Practice for Information Security Management"; sl. 6 ghi 27002:2005 & 27003:2010, còn bảng sl. 54–55 ghi 27002 năm 2007 và 27003 đang Planned (Expected 2010).',
+            standardTruth:
+              '"Code of Practice..." thực chất là nhan đề của riêng ISO/IEC 17799 / 27002 (còn họ 27000 là ISMS family of standards). Năm 2007 là năm 17799:2005 được đổi số hiệu thành 27002; slide bài giảng soạn từ tài liệu giai đoạn 2009–2010.',
+          },
+          {
+            title: 'Lệch vị trí KH xử lý rủi ro & Cập nhật bản 2022',
+            slideSays:
+              'Slide 8 (5.1.1) đặt "Xây dựng kế hoạch xử lý rủi ro" ở Plan, còn slide 51 (5.2, trích nguyên văn ISO 27001:2005) đặt nó (cùng phát hiện & phản ứng sự cố) ở Do. Slide dùng số liệu 127 điều (27002 cũ) và có 27015.',
+            standardTruth:
+              'Hiện hành là ISO/IEC 27001:2022 & ISO/IEC 27002:2022 (rút gọn còn 93 biện pháp kiểm soát theo 4 nhóm: Tổ chức, Con người, Vật lý, Công nghệ), và chuẩn 27015 đã bị rút bỏ. Khi thi vẫn bám sát số liệu slide.',
+          },
+        ],
+        mentalModel: [
+          '27001 = khung yêu cầu ISMS (chỉ nói PHẢI làm gì — What, dùng chứng nhận); 27002 = 127 điều khuyến nghị.',
+          '27005 hỗ trợ rủi ro nhưng KHÔNG ép dùng 1 phương pháp duy nhất.',
+          'Bộ ba kiểm toán: 27006 = tổ chức chứng nhận; 27007 = hệ thống quản lý; 27008 = kiểm soát an ninh.',
+        ],
+      },
+      {
+        id: 'b7-s7',
+        title: '7.7. Pháp luật, Đạo đức, Chính sách, Trách nhiệm tổ chức & 4 kiểu luật',
+        slidePages: 'tr. 14–16 (sl. 56–62)',
+        summary:
+          'So sánh Luật – Đạo đức – Chính sách, 5 yêu cầu bắt buộc của chính sách để chặn lời bào chữa "không biết", Trách nhiệm của tổ chức và 4 kiểu luật.',
+        blocks: [
+          {
+            title: '1. Vai trò nhân viên ATTT & Bảng so sánh Luật – Đạo đức – Chính sách',
+            badge: 'tr. 15 (sl. 57–58, 60)',
+            intro: 'Nhân viên ATTT phải nắm vững pháp luật hiện hành, làm việc trong khuôn khổ luật định và giáo dục ý thức pháp luật/đạo đức cho quản lý lẫn nhân viên để dùng đúng mục đích công nghệ ATTT.',
+            table: {
+              title: 'Bảng so sánh Luật (Law) – Đạo đức (Ethics) – Chính sách (Policy)',
+              headers: ['Tiêu chí', 'Luật (Law) — sl. 58, 60', 'Đạo đức (Ethics) — sl. 58', 'Chính sách (Policy) — sl. 60'],
+              rows: [
+                ['Bản chất', 'Điều khoản bắt buộc hoặc cấm hành vi cụ thể (thường xây dựng từ đạo đức).', 'Định nghĩa hành vi xã hội chấp nhận được.', '"Luật" nội bộ về hành vi chấp nhận được tại nơi làm việc, kèm chế tài xử phạt.'],
+                ['Nguồn gốc / Phạm vi', 'Cấp quốc gia; một số hành vi phi đạo đức được luật hóa toàn cầu (trộm, cướp, bạo hành…).', 'Dựa trên đặc điểm văn hóa ⇒ khác nhau giữa các dân tộc, nhóm người.', 'Riêng từng tổ chức; cần soạn kỹ, đầy đủ, đúng đắn và công bằng.'],
+                ['Cơ quan thực thi', 'Cơ quan chính quyền.', 'KHÔNG do cơ quan chính quyền thực thi.', 'Thực thi trong nội bộ tổ chức.'],
+                ['Lời bào chữa "không biết"', 'Luật luôn bắt buộc (không chấp nhận bào chữa).', 'Không có chế tài cưỡng chế nhà nước.', 'Thiếu hiểu biết chính sách LÀ một cách bào chữa chấp nhận được.'],
+              ],
+            },
+          },
+          {
+            title: '2. Năm yêu cầu bắt buộc của Chính sách',
+            badge: 'tr. 16 (sl. 61)',
+            intro: 'Để nhân viên không thể bào chữa "tôi không biết chính sách", mọi chính sách ATTT phải đáp ứng 5 yêu cầu:',
+            ordered: true,
+            items: [
+              { tone: 'sky', label: 'Phổ biến (Dissemination)', text: 'Có khả năng phổ biến rộng rãi bằng tài liệu giấy hoặc điện tử.' },
+              { tone: 'sky', label: 'Xem xét (Review)', text: 'Nhân viên xem, hiểu được — cần cung cấp trên nhiều ngôn ngữ (VD: tiếng Anh và tiếng địa phương).' },
+              { tone: 'sky', label: 'Có thể hiểu (Comprehension)', text: 'Rõ ràng, dễ hiểu; tổ chức cần điều tra/khảo sát mức độ nắm bắt chính sách của nhân viên.' },
+              { tone: 'amber', label: 'Tuân thủ (Obligation / Compliance)', text: 'Có cơ chế để nhân viên cam kết thực hiện — ký văn bản cam kết hoặc tick vào ô xác nhận.' },
+              { tone: 'emerald', label: 'Áp dụng đồng đều, bình đẳng (Uniform enforcement)', text: 'Nhất quán với MỌI nhân viên, không ưu tiên ngoại lệ nào, kể cả người quản lý.' },
+            ],
+          },
+          {
+            title: '3. Trách nhiệm của tổ chức (Organizational Liability) & 4 kiểu luật',
+            badge: 'tr. 15–16 (sl. 59, 62)',
+            items: [
+              {
+                tone: 'rose',
+                label: 'Trách nhiệm của tổ chức (slide gõ Organization Liaibility — sl. 59)',
+                text: 'Mở rộng ngoài phạm vi luật hình sự và luật hợp đồng, gồm trách nhiệm hoàn trả và đền bù cho hành vi sai trái. Nếu nhân viên làm việc phi pháp/phi đạo đức gây thiệt hại cho bên khác, công ty/tổ chức vẫn phải chịu trách nhiệm pháp lý và tài chính.',
+              },
+            ],
+            example: {
+              title: 'Ví dụ từ slide 59 — Bảo vệ siêu thị',
+              content:
+                'Nhân viên bảo vệ siêu thị giam giữ hoặc hành hung khách hàng gây thương tích: nhân viên bảo vệ có thể bị bắt tạm giam để điều tra, đồng thời SIÊU THỊ vẫn phải chịu trách nhiệm đền bù cho khách hàng.',
+            },
+            table: {
+              title: 'Bảng 4 kiểu luật (tr. 16, sl. 62)',
+              headers: ['Kiểu luật', 'Phạm vi & Đặc điểm cốt lõi (theo slide)'],
+              rows: [
+                ['Luật dân sự (Civil Law)', 'Điều chỉnh các quan hệ dân sự giữa các tổ chức và cá nhân trong một quốc gia.'],
+                ['Luật hình sự (Criminal Law)', 'Điều chỉnh các hành vi gây hại cho xã hội và nhà nước chủ động thực thi.'],
+                ['Luật công cộng (Public Law)', 'Quy định cấu trúc đơn vị hành chính (quốc hội, chính phủ…), quan hệ giữa tổ chức và với chính phủ nước khác. VD: Hiến pháp, luật hành chính.'],
+                ['Luật riêng (Private Law)', 'Điều chỉnh quan hệ phạm vi hẹp: gia đình, thương mại, lao động, cá nhân với tổ chức.'],
+              ],
+            },
+          },
+        ],
+        diagrams: [
+          {
+            id: 'b7-law-policy-ethics',
+            caption: 'Hình 7.6: So sánh 3 trụ cột Đạo đức – Chính sách – Pháp luật cùng Trách nhiệm tổ chức và Quy tắc ứng xử (tr. 15–16, 18)',
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Giao thoa 4 kiểu luật & lỗi gõ định nghĩa Public Law (tr. 16, sl. 62)',
+            slideSays: 'Slide 62 định nghĩa Public Law gồm cả "quan hệ giữa công dân với công dân" và đặt tiêu chí 4 của chính sách là Obligation (sl. 61).',
+            standardTruth:
+              '4 kiểu luật thực chất đến từ 2 trục có giao thoa (Civil vs Criminal và Public vs Private). Trong luật học chuẩn, Luật công (Public Law) điều chỉnh quan hệ giữa nhà nước/cơ quan công quyền với công dân; quan hệ công dân với công dân thuộc Private/Civil Law. Ở tiêu chí 4 chính sách, giáo trình gốc tiếng Anh hay dùng từ Compliance.',
+          },
+        ],
+        mentalModel: [
+          'Ai thực thi? Không do chính quyền → Đạo đức; Nội bộ → Chính sách; Chính quyền → Pháp luật.',
+          'Không biết có được bào chữa? Luật = KHÔNG; Chính sách = CÓ (vì thế bắt buộc đủ 5 yêu cầu sl. 61).',
+        ],
+      },
+      {
+        id: 'b7-s8',
+        title: '7.8. Hệ thống Pháp luật quốc tế (Mỹ, EU/WTO) & Pháp luật Việt Nam',
+        slidePages: 'tr. 16–18 (sl. 63–69)',
+        summary:
+          '5 nhóm luật ATTT của Hoa Kỳ, các hiệp ước quốc tế (CoE Cybercrime, TRIPS, DMCA) và danh mục luật/nghị định/quyết định ATTT của Việt Nam.',
+        blocks: [
+          {
+            title: '1. Năm nhóm Luật ATTT của Hoa Kỳ & Hiệp ước quốc tế',
+            badge: 'tr. 16–17 (sl. 63–67)',
+            tables: [
+              {
+                title: 'Bảng 1: 5 nhóm Luật ATTT của Hoa Kỳ (sl. 63–66)',
+                headers: ['Nhóm luật', 'Tên đạo luật & Năm', 'Nội dung trọng tâm (mốc nhớ nhanh)'],
+                rows: [
+                  ['Tội phạm máy tính', 'CFAA (1986)', 'Quy định tội phạm lừa đảo và lạm dụng máy tính.'],
+                  ['Tội phạm máy tính', 'Computer Security Act (1987)', 'Đề ra nguyên tắc đảm bảo an toàn cho hệ thống máy tính.'],
+                  ['Tội phạm máy tính', 'National Information Infrastructure Protection Act (1996)', 'Sửa đổi CFAA, tăng khung hình phạt một số tội phạm máy tính đến 20 năm tù.'],
+                  ['Tội phạm máy tính', 'USA PATRIOT Act (2001) & bản mở rộng', 'Cấp thêm quyền hạn cho cơ quan chính quyền để phòng chống khủng bố hiệu quả hơn.'],
+                  ['Quyền riêng tư', 'Federal Privacy Act (1974)', 'Luật Liên bang Mỹ bảo vệ quyền riêng tư người dùng.'],
+                  ['Quyền riêng tư', 'ECPA (1986)', 'Bảo vệ quyền riêng tư trong các giao tiếp điện tử.'],
+                  ['Quyền riêng tư', 'HIPAA (1996)', 'Bảo vệ dữ liệu y tế người bệnh; vi phạm phạt đến 250.000 USD hoặc 10 năm tù.'],
+                  ['Quyền riêng tư', 'Financial Services Modernization Act / GLBA (1999)', 'Điều chỉnh ATTT của ngân hàng, bảo hiểm và các công ty chứng khoán (slide dịch "hãng an ninh").'],
+                  ['Xuất khẩu & gián điệp', 'Economic Espionage Act (1996)', 'Phòng chống giao dịch liên quan bí mật kinh tế và công nghệ.'],
+                  ['Xuất khẩu & gián điệp', 'Security and Freedom through Encryption Act (1999)', 'Quy định sử dụng mã hóa trong đảm bảo an toàn và tự do thông tin.'],
+                  ['Bản quyền', 'U.S. Copyright Law', 'Điều chỉnh xuất bản, quyền tác giả tài liệu, phần mềm, tài liệu số.'],
+                  ['Tự do thông tin', 'FOIA (1966)', 'Cá nhân được truy nhập thông tin không gây tổn hại an ninh quốc gia.'],
+                ],
+              },
+              {
+                title: 'Bảng 2: Hiệp ước & Luật quốc tế (sl. 67)',
+                headers: ['Văn bản / Hiệp ước', 'Cơ quan / Mốc năm', 'Nội dung chính'],
+                rows: [
+                  ['Council of Europe Convention on Cybercrime', 'Phê chuẩn 2001', 'Hiệp ước quốc tế về chống tội phạm mạng (Hội đồng châu Âu).'],
+                  ['TRIPS', 'WTO đàm phán 1986–1994', 'Hiệp ước bảo vệ quyền sở hữu trí tuệ liên quan thương mại.'],
+                  ['DMCA (Digital Millennium Copyright Act)', 'Xếp ở mục quốc tế (xem lưu ý 2 tầng)', 'Luật bản quyền số Thiên niên kỷ.'],
+                ],
+              },
+            ],
+          },
+          {
+            title: '2. Hệ thống Pháp luật Việt Nam về ATTT',
+            badge: 'tr. 17–18 (sl. 68–69)',
+            table: {
+              title: 'Bảng 3: Văn bản pháp luật Việt Nam trên slide (sl. 68–69)',
+              headers: ['Loại văn bản', 'Số hiệu & Ngày ban hành', 'Nội dung trọng tâm (theo slide)'],
+              rows: [
+                ['Luật trụ cột', 'Luật ATTT mạng 86/2015/QH13 (19/11/2015)', 'Khung pháp lý về an toàn thông tin mạng (hệ thống thông tin, mật mã dân sự, ứng cứu sự cố…).'],
+                ['Luật trụ cột', 'Luật An ninh mạng 24/2018/QH14 (12/06/2018)', 'Khung pháp lý về an ninh mạng (an ninh quốc gia, trật tự xã hội trên không gian mạng).'],
+                ['Luật liên quan', 'Luật CNTT 67/2006/QH11 (12/07/2006)', 'Luật Công nghệ thông tin.'],
+                ['Nghị định', 'NĐ 90/2008/NĐ-CP & NĐ 77/2012/NĐ-CP', 'Chống thư rác (NĐ 77/2012 sửa đổi, bổ sung NĐ 90/2008).'],
+                ['Quyết định', 'QĐ 59/2008/QĐ-BTTTT (31/12/2008)', 'Danh mục tiêu chuẩn bắt buộc về chữ ký số và dịch vụ chứng thực chữ ký số.'],
+                ['Quyết định', 'QĐ 63/QĐ-TTg (13/01/2010)', 'Quy hoạch phát triển ATTT số quốc gia đến năm 2020.'],
+                ['Chỉ thị', 'Chỉ thị 897/CT-TTg (10/06/2011)', 'Tăng cường triển khai đảm bảo ATTT số.'],
+                ['Thông tư', 'TT 23/2011/TT-BTTTT (11/08/2011)', 'Mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước.'],
+                ['Nghị định', 'NĐ 72/2013/NĐ-CP', 'Quản lý dịch vụ Internet, thông tin trên mạng và chia sẻ trên mạng xã hội.'],
+              ],
+            },
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Lỗi dịch "hãng an ninh" trong GLBA 1999 (tr. 17, sl. 65)',
+            slideSays: 'Slide ghi GLBA 1999 điều chỉnh "ngân hàng, bảo hiểm và các hãng an ninh".',
+            standardTruth:
+              'Nguyên gốc tiếng Anh là "securities firms" — nghĩa là công ty chứng khoán (lĩnh vực tài chính), hoàn toàn không phải hãng bảo vệ hay hãng an ninh mạng.',
+          },
+          {
+            title: 'Vị trí của DMCA trong mục "luật quốc tế" (tr. 17, sl. 67)',
+            slideSays: 'Slide xếp DMCA chung vào mục "Các tổ chức luật quốc tế".',
+            standardTruth:
+              'DMCA (1998) thực chất là đạo luật liên bang của Hoa Kỳ (nội luật hóa hiệp ước bản quyền WIPO), không phải tổ chức hay điều ước quốc tế — dù có sức ảnh hưởng toàn cầu.',
+          },
+          {
+            title: 'Cập nhật pháp luật Việt Nam & phân biệt 2 luật trụ cột (tr. 17–18)',
+            slideSays: 'Slide giữ danh mục văn bản giai đoạn 2006–2018.',
+            standardTruth:
+              'Nhiều nghị định cũ đã được thay thế: chống thư rác → NĐ 91/2020/NĐ-CP; Internet & MXH → NĐ 147/2024/NĐ-CP; thêm NĐ 13/2023/NĐ-CP về dữ liệu cá nhân. Luật ATTT mạng 86/2015 thiên về bảo vệ kỹ thuật hệ thống thông tin & mật mã dân sự; Luật An ninh mạng 24/2018 thiên về an ninh quốc gia & trật tự xã hội trên không gian mạng. Khi thi vẫn bám số hiệu trên slide.',
+          },
+        ],
+        mentalModel: [
+          'Nhớ mốc phạt Mỹ: NIIPA 1996 = 20 năm tù (tội phạm máy tính); HIPAA 1996 = 250.000 USD / 10 năm tù (y tế).',
+          'Nhớ cặp luật VN: 86/2015/QH13 = An toàn thông tin mạng; 24/2018/QH14 = An ninh mạng.',
+          'Nhớ văn bản phụ VN: 90/2008 & 77/2012 = thư rác; 59/2008 = chữ ký số; 23/2011 = mạng chuyên dùng; 72/2013 = Internet/MXH.',
+        ],
+      },
+      {
+        id: 'b7-s9',
+        title: '7.9. Vấn đề đạo đức ATTT',
+        slidePages: 'tr. 18–19 (sl. 70–73)',
+        summary:
+          'Tính khuyến nghị của Code of Conduct trong ngành ATTT (ACM/ISSA/VNISA), 10 điều răn đạo đức máy tính, khác biệt văn hóa – bản quyền (~90% tại VN) và 6 hành vi lạm dụng tài nguyên.',
+        blocks: [
+          {
+            title: '1. Quy tắc ứng xử (Code of Conduct) trong ngành ATTT',
+            badge: 'tr. 18 (sl. 70)',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Khác biệt với luật sư, bác sĩ',
+                text: 'Luật sư, bác sĩ có quy tắc ứng xử BẮT BUỘC (vi phạm nghiêm trọng bị cấm hành nghề). Ngược lại, CNTT và ATTT KHÔNG có bộ quy tắc ứng xử bắt buộc.',
+              },
+              {
+                tone: 'sky',
+                label: 'Các tổ chức chỉ mang tính khuyến nghị',
+                text: 'Không có thẩm quyền cưỡng chế thực hiện:',
+                subItems: [
+                  'Quốc tế: ACM (Association for Computing Machinery) và ISSA (Information Systems Security Association) hợp tác đề ra quy tắc ứng xử.',
+                  'Việt Nam: Hiệp hội ATTT Việt Nam (VNISA) công bố Bộ Quy tắc ứng xử ATTT vào đầu năm 2015.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '2. Bộ Quy tắc ứng xử 10 điểm (Viện Đạo đức Máy tính Mỹ)',
+            badge: 'tr. 18 (sl. 71)',
+            items: [
+              {
+                tone: 'rose',
+                label: 'Nhóm không gây hại / can thiệp (Điều 1–2)',
+                text: 'Nguyên tắc nền tảng tránh tác động xấu trực tiếp:',
+                subItems: [
+                  '1. Không được sử dụng máy tính để gây hại cho người khác.',
+                  '2. Không được can thiệp vào công việc của người khác trên máy tính.',
+                ],
+              },
+              {
+                tone: 'amber',
+                label: 'Nhóm tôn trọng dữ liệu, bản quyền & tài nguyên (Điều 3–8)',
+                text: 'Tránh hành vi trộm cắp, giả mạo và chiếm đoạt:',
+                subItems: [
+                  '3. Không trộm cắp các files trên máy tính của người khác.',
+                  '4. Không được sử dụng máy tính để trộm cắp.',
+                  '5. Không được sử dụng máy tính để tạo bằng chứng giả.',
+                  '6. Không sao chép hoặc sử dụng phần mềm không có bản quyền.',
+                  '7. Không sử dụng các tài nguyên máy tính của người khác khi không được phép hoặc không có bồi thường thỏa đáng.',
+                  '8. Không chiếm đoạt tài sản trí tuệ của người khác.',
+                ],
+              },
+              {
+                tone: 'emerald',
+                label: 'Nhóm trách nhiệm xã hội & tôn trọng con người (Điều 9–10)',
+                text: 'Góc nhìn tích cực của người làm nghề:',
+                subItems: [
+                  '9. Nên suy nghĩ về các hậu quả xã hội của chương trình mình đang xây dựng hoặc hệ thống đang thiết kế.',
+                  '10. Nên sử dụng máy tính một cách có trách nhiệm, đảm bảo sự quan tâm và tôn trọng đến đồng bào của mình.',
+                ],
+              },
+            ],
+          },
+          {
+            title: '3. Khác biệt văn hóa, Vi phạm bản quyền & Lạm dụng tài nguyên công ty',
+            badge: 'tr. 18–19 (sl. 72–73)',
+            items: [
+              {
+                tone: 'amber',
+                label: 'Khác biệt văn hóa & vi phạm bản quyền phần mềm (sl. 72 — slide gõ nhầm mục 8.4)',
+                text: 'Tỷ lệ vi phạm thấp ở Mỹ/châu Âu nhưng rất cao ở châu Á/châu Phi (slide nêu Việt Nam khoảng ~90%). Điểm mấu chốt: đa số người dùng CÓ HIỂU BIẾT về bản quyền, nhưng coi là bình thường vì thiếu quy định hoặc chưa xử lý nghiêm.',
+              },
+              {
+                label: '6 hành vi lạm dụng tài nguyên công ty thường gặp (sl. 73)',
+                text: 'Phổ biến khi tổ chức chưa có quy định cấm hoặc chưa thực thi chặt/thiếu chế tài:',
+                subItems: [
+                  '1. In ấn tài liệu riêng.',
+                  '2. Sử dụng email cá nhân cho việc riêng (trên thiết bị/giờ làm công ty).',
+                  '3. Tải các tài liệu/files không được phép.',
+                  '4. Cài đặt và chạy các chương trình/phần mềm không được phép.',
+                  '5. Sử dụng máy tính công ty làm việc riêng.',
+                  '6. Sử dụng phương tiện làm việc khác (như điện thoại công ty) quá mức vào việc riêng.',
+                ],
+              },
+            ],
+            example: {
+              title: 'Ví dụ gắn kết cả Chính sách và Đạo đức',
+              content:
+                'Lập trình viên dùng máy công ty cài phần mềm crack để làm dự án ngoài giờ: vi phạm Điều 6 & 7 của 10 điều răn và hành vi lạm dụng tài nguyên (sl. 73). Tuy nhiên, nếu công ty chưa phổ biến quy định và cho ký cam kết (thiếu 5 yêu cầu sl. 61), nhân viên vẫn có thể viện cớ "không biết chính sách" để bào chữa.',
+            },
+          },
+        ],
+        twoLayerNotes: [
+          {
+            title: 'Số liệu ~90% vi phạm bản quyền tại Việt Nam & số mục sl. 72',
+            slideSays: 'Slide 72 in nhầm số mục "8.4" (đúng là 5.4) và nêu tỷ lệ vi phạm bản quyền phần mềm tại Việt Nam khoảng 90%.',
+            standardTruth:
+              'Đây là số liệu khảo sát giai đoạn cũ khi soạn bài giảng; tỷ lệ thực tế hiện nay đã thay đổi qua các báo cáo BSA mới hơn. Khi đi thi theo giáo trình vẫn nhớ mốc ~90% và nguyên nhân chính (có hiểu biết nhưng thiếu quy định/chế tài nghiêm).',
+          },
+        ],
+        mentalModel: [
+          'ACM / ISSA / VNISA (2015) chỉ mang tính KHUYẾN NGHỊ — không thể cấm hành nghề như luật sư/bác sĩ.',
+          'Đa số người vi phạm bản quyền KHÔNG phải do không biết, mà do thiếu quy định hoặc không xử lý nghiêm.',
+        ],
+      },
+    ],
+    examTraps: [
+      {
+        trap: 'Đánh đồng Quản lý ATTT với "loại bỏ hoàn toàn rủi ro"',
+        howToThink: 'Mục tiêu là giảm rủi ro về mức chấp nhận được với chi phí phù hợp.',
+        slidePage: 'tr. 1–2 (sl. 4–5)',
+      },
+      {
+        trap: 'Nhầm quan hệ bao hàm giữa Quản lý rủi ro và Đánh giá rủi ro',
+        howToThink: 'Đánh giá rủi ro chỉ là một bộ phận của quản lý rủi ro, không phải toàn bộ.',
+        slidePage: 'tr. 3 (sl. 9)',
+      },
+      {
+        trap: 'Trộn thứ tự 3 tầng Phương pháp kết hợp & hiểu sai "đánh giá ở mức cao"',
+        howToThink: 'Đúng thứ tự: Baseline (toàn hệ thống) → Informal (trọng yếu) → Detailed (toàn diện). "Mức cao" dịch từ high-level (tổng quan/khái quát).',
+        slidePage: 'tr. 5 (sl. 17–18)',
+      },
+      {
+        trap: 'Nhầm đầu vào Bước 4, 5, 7, 8, 9 trong phân tích chi tiết rủi ro',
+        howToThink: 'B4 liệt kê KS hiện có & kế hoạch; B5 chỉ xét hiện có; B7 xét cả hai; B8 là đề xuất mới (chưa thực thi); cả B8 và B9 đều ghi Vào: Không (không cần nguồn ngoài mới).',
+        slidePage: 'tr. 6–7 (sl. 23–27)',
+      },
+      {
+        trap: 'Coi 6 loại kiểm soát là loại trừ nhau & nhầm Operational do máy chạy',
+        howToThink: '6 loại nằm trên 2 trục trực giao (bản chất vs chức năng). Vận hành do con người thực thi; Kỹ thuật do phần cứng/phần mềm.',
+        slidePage: 'tr. 8–9 (sl. 30–35)',
+      },
+      {
+        trap: 'Đảo vị trí Phân tích lợi ích – chi phí ra sau bước Lựa chọn kiểm soát',
+        howToThink: 'Trong 7 bước thực thi, bước 3 (CBA) bắt buộc đứng TRƯỚC bước 4 (Lựa chọn kiểm soát).',
+        slidePage: 'tr. 9 (sl. 36)',
+      },
+      {
+        trap: 'Lẫn Quản lý thay đổi và Quản lý cấu hình',
+        howToThink: 'Quản lý thay đổi xét duyệt đề xuất (vận hành, tính năng, an toàn); Quản lý cấu hình lưu vết phiên bản để khôi phục (rollback) khi thất bại.',
+        slidePage: 'tr. 11 (sl. 43)',
+      },
+      {
+        trap: 'Nhầm ISO/IEC 27001 hướng dẫn chi tiết cách làm (How)',
+        howToThink: '27001 chỉ nói những việc PHẢI làm (What), không chỉ cách thực hiện; 27002 là 127 điều khuyến nghị.',
+        slidePage: 'tr. 12 (sl. 47–48)',
+      },
+      {
+        trap: 'Nhầm ISO/IEC 27005 ép dùng 1 phương pháp đánh giá rủi ro duy nhất',
+        howToThink: 'Bảng sl. 54 ghi rõ 27005 hỗ trợ 27001 nhưng KHÔNG khuyến nghị một phương pháp rủi ro cụ thể.',
+        slidePage: 'tr. 14 (sl. 54)',
+      },
+      {
+        trap: 'Nhầm pha của Xây dựng KH xử lý rủi ro & Xử lý sự cố trong ISO 27001:2005',
+        howToThink: 'Theo sl. 51 (tr. 13), cả hai nằm ở pha Do (chú ý ngoại lệ câu chữ ở sl. 8 mục 5.1.1 đặt KHRR ở Plan).',
+        slidePage: 'tr. 2, 13 (sl. 8, 51)',
+      },
+      {
+        trap: 'Lẫn bộ ba kiểm toán 27006 – 27007 – 27008',
+        howToThink: '27006 = tổ chức kiểm toán/chứng nhận ISMS; 27007 = kiểm toán hệ thống quản lý; 27008 = kiểm toán kiểm soát an ninh.',
+        slidePage: 'tr. 14 (sl. 54–55)',
+      },
+      {
+        trap: 'Nghĩ "không biết chính sách" không được bào chữa & quản lý được miễn trừ',
+        howToThink: 'Với Chính sách, thiếu hiểu biết là bào chữa chấp nhận được (sl. 60); Uniform enforcement áp dụng đồng đều kể cả người quản lý (sl. 61).',
+        slidePage: 'tr. 15–16 (sl. 60–61)',
+      },
+      {
+        trap: 'Nhầm ACM/ISSA/VNISA cấm hành nghề & đảo số hiệu luật VN / mức phạt Mỹ',
+        howToThink: 'Hội ATTT chỉ khuyến nghị (sl. 70); 86/2015 = ATTT mạng, 24/2018 = An ninh mạng; HIPAA = 250k USD / 10 năm tù, NIIPA 1996 = 20 năm tù.',
+        slidePage: 'tr. 16–18 (sl. 64–65, 68, 70)',
+      },
+      {
+        trap: 'Nghĩ người vi phạm bản quyền phần mềm chủ yếu do "không hiểu biết"',
+        howToThink: 'Slide 72 khẳng định đa số người dùng có hiểu biết, nhưng coi là bình thường vì thiếu quy định hoặc không xử lý nghiêm.',
+        slidePage: 'tr. 18 (sl. 72)',
+      },
+    ],
   },
 ];

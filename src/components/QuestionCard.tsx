@@ -146,6 +146,34 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               <Sparkles className="h-3 w-3" />
               {question.conceptName}
             </span>
+            {question.tier && (
+              <span
+                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-0.5 text-[11px] font-mono font-bold border ${
+                  question.tier === 1
+                    ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/35'
+                    : question.tier === 2
+                    ? 'bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/35'
+                    : question.tier === 3
+                    ? 'bg-amber-500/15 text-amber-800 dark:text-amber-300 border-amber-500/40'
+                    : 'bg-violet-500/15 text-violet-700 dark:text-violet-300 border-violet-500/40'
+                }`}
+              >
+                {question.tier === 1
+                  ? 'Bậc 1 • Khái niệm'
+                  : question.tier === 2
+                  ? 'Bậc 2 • Phân biệt'
+                  : question.tier === 3
+                  ? 'Bậc 3 • Săn bẫy'
+                  : 'Bậc 4 • Liên kết chéo'}
+              </span>
+            )}
+            {question.tier === 4 && question.relatedSlideIds && question.relatedSlideIds.length > 0 && (
+              <span className="inline-flex items-center rounded-lg bg-violet-500/10 px-2 py-0.5 text-[10.5px] font-mono font-semibold text-violet-700 dark:text-violet-300 border border-violet-500/25">
+                {question.relatedSlideIds
+                  .map((sid) => sid.replace('slide-', 'S'))
+                  .join(' · ')}
+              </span>
+            )}
             {question.questionPolarity === 'negative' && (
               <span className="inline-flex items-center gap-1 rounded-lg bg-amber-500/20 px-2.5 py-0.5 text-xs font-bold text-amber-800 dark:text-amber-300 border border-amber-400/50 animate-pulse">
                 <AlertCircle className="h-3.5 w-3.5" />

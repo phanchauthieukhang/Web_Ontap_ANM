@@ -1,0 +1,2058 @@
+[
+  {
+    "id": 7001,
+    "originalQuestion": "Theo định nghĩa tổng quan về quản lý ATTT, mục tiêu cốt lõi của tiến trình này là gì?",
+    "displayQuestion": "Theo định nghĩa tổng quan về quản lý ATTT, mục tiêu cốt lõi của tiến trình này là gì?",
+    "originalAnswer": "Bảo vệ đầy đủ tài sản quan trọng với chi phí phù hợp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-mgmt-overview",
+    "conceptName": "Khái quát quản lý ATTT",
+    "tier": 1,
+    "sectionId": "b7-s1",
+    "sequenceOrder": 1,
+    "options": [
+      {
+        "id": "A",
+        "text": "Bảo vệ đầy đủ tài sản quan trọng với chi phí phù hợp",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Triệt tiêu hoàn toàn mọi rủi ro an ninh về mức bằng không",
+        "isCorrect": false,
+        "distractorRationale": "Không thể loại bỏ rủi ro về 0 bằng mọi giá; quản lý ATTT chỉ kéo rủi ro về mức chấp nhận được."
+      },
+      {
+        "id": "C",
+        "text": "Tự động hóa toàn bộ quy trình kiểm toán nội bộ một lần duy nhất",
+        "isCorrect": false,
+        "distractorRationale": "Quản lý ATTT là tiến trình lặp lại liên tục, không phải dự án tự động hóa làm một lần."
+      },
+      {
+        "id": "D",
+        "text": "Đầu tư tối đa thiết bị phần cứng mới nhất cho mọi phòng ban",
+        "isCorrect": false,
+        "distractorRationale": "Bảo vệ phải cân đối chi phí tương xứng với giá trị tài sản, không mua sắm dàn trải."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide định nghĩa quản lý ATTT là một tiến trình nhằm đảm bảo các tài sản quan trọng của cơ quan, tổ chức được bảo vệ đầy đủ với chi phí phù hợp, đưa rủi ro về mức chấp nhận được.",
+      "keyTakeaway": "Quản lý ATTT = tiến trình liên tục + bảo vệ tài sản quan trọng + chi phí phù hợp."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 1–2 (sl. 4–5)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7002,
+    "originalQuestion": "Một doanh nghiệp nhỏ 10 nhân viên có nguồn lực hạn chế và muốn triển khai nhanh các biện pháp bảo vệ cơ bản dựa trên best practices của ngành. Phương pháp đánh giá rủi ro nào phù hợp nhất?",
+    "displayQuestion": "Một doanh nghiệp nhỏ 10 nhân viên có nguồn lực hạn chế và muốn triển khai nhanh các biện pháp bảo vệ cơ bản dựa trên best practices của ngành. Phương pháp đánh giá rủi ro nào phù hợp nhất?",
+    "originalAnswer": "Phương pháp đường cơ sở (Baseline)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-risk-approaches",
+    "conceptName": "Phương pháp đánh giá rủi ro",
+    "tier": 2,
+    "sectionId": "b7-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phương pháp phân tích chi tiết rủi ro",
+        "isCorrect": false,
+        "distractorRationale": "Phương pháp này tốn nhiều thời gian, chi phí và chuyên gia cao, phù hợp chính phủ hoặc tổ chức lớn."
+      },
+      {
+        "id": "B",
+        "text": "Phương pháp đường cơ sở (Baseline)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Phương pháp không chính thức (Informal)",
+        "isCorrect": false,
+        "distractorRationale": "Phương pháp không chính thức dựa vào kinh nghiệm chuyên gia phân tích hệ thống riêng chứ không áp bộ chuẩn chung."
+      },
+      {
+        "id": "D",
+        "text": "Phương pháp kết hợp (Combined)",
+        "isCorrect": false,
+        "distractorRationale": "Phương pháp kết hợp phù hợp tổ chức quy mô vừa và lớn, có triển khai cả phân tích chi tiết ở cuối."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Phương pháp đường cơ sở áp ngay các kiểm soát cơ bản từ tài liệu chuẩn và thực tế tốt nhất của ngành, không tốn chi phí đánh giá chính thức, rất hợp với tổ chức quy mô nhỏ và nguồn lực hạn chế.",
+      "keyTakeaway": "Nhỏ + best practices có sẵn ⇒ Baseline; vừa/lớn + 3 tầng nối tiếp ⇒ Combined."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 3 (sl. 11–12)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7003,
+    "originalQuestion": "Trong phương pháp kết hợp (Combined approach), thứ tự triển khai 3 tầng đánh giá rủi ro nào đúng theo bài giảng?",
+    "displayQuestion": "Trong phương pháp kết hợp (Combined approach), thứ tự triển khai 3 tầng đánh giá rủi ro nào đúng theo bài giảng?",
+    "originalAnswer": "Đường cơ sở → Không chính thức → Phân tích chi tiết",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-risk-approaches",
+    "conceptName": "Phương pháp đánh giá rủi ro",
+    "tier": 3,
+    "sectionId": "b7-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không chính thức → Đường cơ sở → Phân tích chi tiết",
+        "isCorrect": false,
+        "distractorRationale": "Không bắt đầu bằng đánh giá chuyên gia chọn lọc mà phải phủ lớp kiểm soát cơ bản toàn hệ thống trước."
+      },
+      {
+        "id": "B",
+        "text": "Phân tích chi tiết → Không chính thức → Đường cơ sở",
+        "isCorrect": false,
+        "distractorRationale": "Đảo ngược hoàn toàn mục tiêu tạo lớp bảo vệ nhanh với chi phí thấp ở giai đoạn đầu."
+      },
+      {
+        "id": "C",
+        "text": "Đường cơ sở → Không chính thức → Phân tích chi tiết",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Đường cơ sở → Phân tích chi tiết → Không chính thức",
+        "isCorrect": false,
+        "distractorRationale": "Bước trung gian trước khi đánh giá chi tiết toàn diện là xem xét không chính thức các thành phần rủi ro cao."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide quy định rõ 3 bước: áp Đường cơ sở cho toàn bộ hệ thống, tiếp theo dùng Không chính thức cho các thành phần rủi ro cao hoặc trọng yếu, cuối cùng mới Phân tích chi tiết toàn diện.",
+      "keyTakeaway": "Combined đi từ nhanh đến sâu: Baseline (toàn bộ) → Informal (trọng yếu) → Detailed (toàn diện)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 5 (sl. 17–18)"
+    ],
+    "academicNote": "Ở tr. 5 (sl. 18), cụm từ 'đánh giá ở mức cao' dịch sát từ 'high-level risk assessment', nghĩa là đánh giá ở tầm tổng quan/khái quát (chưa chi tiết), không phải đánh giá chuyên sâu trình độ cao.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7004,
+    "originalQuestion": "Đánh giá rủi ro ATTT là một bộ phận của quản lý rủi ro, không phải toàn bộ quản lý rủi ro.",
+    "displayQuestion": "Đánh giá rủi ro ATTT là một bộ phận của quản lý rủi ro, không phải toàn bộ quản lý rủi ro.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-risk-approaches",
+    "conceptName": "Phương pháp đánh giá rủi ro",
+    "tier": 1,
+    "sectionId": "b7-s2",
+    "sequenceOrder": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide khẳng định rõ đánh giá rủi ro là một bộ phận quan trọng của vấn đề quản lý rủi ro; quản lý còn bao gồm thực thi kiểm soát và theo dõi tiếp tục."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo sl. 9 (tr. 3), đánh giá rủi ro ATTT là một bộ phận của quản lý rủi ro, giúp nhận dạng và định mức rủi ro làm cơ sở lựa chọn biện pháp xử lý ở mức chi phí phù hợp.",
+      "keyTakeaway": "Quản lý rủi ro bao hàm cả Đánh giá rủi ro lẫn Xử lý / Thực thi / Giám sát."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 3 (sl. 9)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7005,
+    "originalQuestion": "Trong quy trình 9 bước phân tích chi tiết rủi ro, yếu tố nào KHÔNG nằm trong nhóm đầu vào của Bước 5 (Xác định xác suất rủi ro)?",
+    "displayQuestion": "Trong quy trình 9 bước phân tích chi tiết rủi ro, yếu tố nào KHÔNG nằm trong nhóm đầu vào của Bước 5 (Xác định xác suất rủi ro)?",
+    "originalAnswer": "Tính nhạy cảm của dữ liệu",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-9step-analysis",
+    "conceptName": "Quy trình 9 bước phân tích rủi ro",
+    "tier": 3,
+    "sectionId": "b7-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Động cơ của các nguồn đe dọa",
+        "isCorrect": false,
+        "distractorRationale": "Động cơ nguồn đe dọa là đầu vào trực tiếp giúp đánh giá khả năng xảy ra rủi ro ở Bước 5."
+      },
+      {
+        "id": "B",
+        "text": "Khả năng của các nguồn đe dọa",
+        "isCorrect": false,
+        "distractorRationale": "Khả năng đe dọa nằm trực tiếp trong danh sách đầu vào của Bước 5."
+      },
+      {
+        "id": "C",
+        "text": "Bản chất lỗ hổng và kiểm soát hiện có",
+        "isCorrect": false,
+        "distractorRationale": "Cả bản chất lỗ hổng bảo mật lẫn các kiểm soát hiện có đều là đầu vào của Bước 5."
+      },
+      {
+        "id": "D",
+        "text": "Tính nhạy cảm của dữ liệu",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Tầm quan trọng và tính nhạy cảm của dữ liệu là đầu vào của Bước 6 (Phân tích các ảnh hưởng vi phạm CIA), không phải Bước 5 (Xác định xác suất rủi ro).",
+      "keyTakeaway": "Xác suất (B5) = Đe dọa + Lỗ hổng + KS hiện có; Ảnh hưởng (B6) = Sứ mệnh + Trọng yếu/nhạy cảm."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 6–7 (sl. 24–25)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7006,
+    "originalQuestion": "Trong quy trình 9 bước phân tích chi tiết rủi ro, điểm khác nhau cốt lõi giữa Bước 4 (Phân tích các kiểm soát) và Bước 8 (Đề xuất các kiểm soát) là gì?",
+    "displayQuestion": "Trong quy trình 9 bước phân tích chi tiết rủi ro, điểm khác nhau cốt lõi giữa Bước 4 (Phân tích các kiểm soát) và Bước 8 (Đề xuất các kiểm soát) là gì?",
+    "originalAnswer": "Bước 4 rà soát kiểm soát hiện có và kế hoạch; Bước 8 khuyến nghị biện pháp mới",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-9step-analysis",
+    "conceptName": "Quy trình 9 bước phân tích rủi ro",
+    "tier": 2,
+    "sectionId": "b7-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bước 4 rà soát kiểm soát hiện có và kế hoạch; Bước 8 khuyến nghị biện pháp mới",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bước 4 lựa chọn giải pháp theo chi phí; Bước 8 triển khai trực tiếp lên hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Phân tích lợi ích – chi phí, chọn lựa và triển khai thực tế thuộc mục 5.1.4 Thực thi quản lý ATTT."
+      },
+      {
+        "id": "C",
+        "text": "Bước 4 viết báo cáo đánh giá rủi ro; Bước 8 kiểm toán tính hợp chuẩn an ninh",
+        "isCorrect": false,
+        "distractorRationale": "Viết báo cáo đánh giá rủi ro là Bước 9; kiểm toán hợp chuẩn thuộc giai đoạn Follow-up."
+      },
+      {
+        "id": "D",
+        "text": "Bước 4 nhận dạng lỗ hổng kỹ thuật; Bước 8 phân tích độ nhạy cảm của dữ liệu",
+        "isCorrect": false,
+        "distractorRationale": "Nhận dạng lỗ hổng là Bước 3; phân tích độ nhạy cảm dữ liệu thuộc Bước 1 và Bước 6."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Bước 4 kiểm kê các kiểm soát hiện có và đã lập kế hoạch để biết 'lá chắn' hiện tại; còn Bước 8 dựa vào mức rủi ro đã chốt ở Bước 7 để đề xuất các kiểm soát xử lý rủi ro.",
+      "keyTakeaway": "B4 = kiểm kê hiện trạng; B8 = đề xuất khuyến nghị (vẫn chưa phải bước thực thi)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 6–7 (sl. 23, 27)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7007,
+    "originalQuestion": "Trong bảng mô tả Đầu vào – Đầu ra của 9 bước phân tích chi tiết rủi ro, cặp bước nào được bài giảng ghi phần đầu vào là 'Không'?",
+    "displayQuestion": "Trong bảng mô tả Đầu vào – Đầu ra của 9 bước phân tích chi tiết rủi ro, cặp bước nào được bài giảng ghi phần đầu vào là 'Không'?",
+    "originalAnswer": "Bước 8 và Bước 9",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-9step-analysis",
+    "conceptName": "Quy trình 9 bước phân tích rủi ro",
+    "tier": 3,
+    "sectionId": "b7-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bước 1 và Bước 2",
+        "isCorrect": false,
+        "distractorRationale": "Bước 1 nhận thành phần hệ thống; Bước 2 nhận lịch sử tấn công, dữ liệu ATTT và truyền thông."
+      },
+      {
+        "id": "B",
+        "text": "Bước 8 và Bước 9",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Bước 4 và Bước 5",
+        "isCorrect": false,
+        "distractorRationale": "Bước 4 nhận kiểm soát hiện có/kế hoạch; Bước 5 nhận động cơ, khả năng, lỗ hổng và kiểm soát hiện có."
+      },
+      {
+        "id": "D",
+        "text": "Bước 7 và Bước 8",
+        "isCorrect": false,
+        "distractorRationale": "Bước 7 ghi rõ 3 đầu vào (khả năng khai thác, ảnh hưởng, sự phù hợp của kiểm soát)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide sl. 27 ghi trực tiếp 'Vào: Không' cho cả Bước 8 (Đề xuất các kiểm soát) và Bước 9 (Viết tài liệu kết quả phân tích).",
+      "keyTakeaway": "Trong 9 bước phân tích rủi ro trên slide, B8 và B9 đều ghi 'Vào: Không'."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 7 (sl. 27)"
+    ],
+    "academicNote": "Trong chuẩn gốc NIST SP 800-30 (2002), cột Input chỉ ghi nguồn dữ liệu BỔ SUNG từ bên ngoài; B8 và B9 thực tế vẫn tiêu thụ kết quả nội tại của B7 (và B1–B8). Bản NIST SP 800-30 Rev.1 (2012) đã gộp còn 4 bước lớn.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7008,
+    "originalQuestion": "Một quy trình đào tạo nhận thức an toàn thông tin và kiểm tra nhật ký thủ công hàng tuần do nhân viên thực hiện thuộc loại kiểm soát nào theo định nghĩa trên slide?",
+    "displayQuestion": "Một quy trình đào tạo nhận thức an toàn thông tin và kiểm tra nhật ký thủ công hàng tuần do nhân viên thực hiện thuộc loại kiểm soát nào theo định nghĩa trên slide?",
+    "originalAnswer": "Kiểm soát vận hành (Operational controls)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-controls",
+    "conceptName": "Phân loại kiểm soát ATTT",
+    "tier": 2,
+    "sectionId": "b7-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm soát kỹ thuật (Technical controls)",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát kỹ thuật được thực thi bởi phần cứng và phần mềm trong hệ thống."
+      },
+      {
+        "id": "B",
+        "text": "Kiểm soát hỗ trợ (Supportive controls)",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát hỗ trợ là các kiểm soát chung lớp dưới dùng chung cho nhiều kiểm soát khác như PKI."
+      },
+      {
+        "id": "C",
+        "text": "Kiểm soát vận hành (Operational controls)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Kiểm soát quản lý (Management controls)",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát quản lý tập trung vào chính sách, lập kế hoạch, hướng dẫn và chuẩn ATTT."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide định nghĩa kiểm soát vận hành liên quan đến các cơ chế và thủ tục được thực thi chủ yếu bởi con người hơn là bởi hệ thống nhằm đảm bảo tính nhất quán trong vận hành ATTT.",
+      "keyTakeaway": "Chính sách/chuẩn = Quản lý; Con người làm theo thủ tục = Vận hành; HW/SW = Kỹ thuật."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 8–9 (sl. 31–34)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7009,
+    "originalQuestion": "Sáu loại kiểm soát liệt kê trong bài giảng là sáu nhóm loại trừ lẫn nhau hoàn toàn, nên một biện pháp bảo vệ như tường lửa chỉ có thể thuộc đúng một loại duy nhất.",
+    "displayQuestion": "Sáu loại kiểm soát liệt kê trong bài giảng là sáu nhóm loại trừ lẫn nhau hoàn toàn, nên một biện pháp bảo vệ như tường lửa chỉ có thể thuộc đúng một loại duy nhất.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-controls",
+    "conceptName": "Phân loại kiểm soát ATTT",
+    "tier": 3,
+    "sectionId": "b7-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Một biện pháp thường mang đồng thời hai nhãn: một theo bản chất thực thi và một theo chức năng tác động."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Tường lửa vừa là Kiểm soát kỹ thuật (vì là phần cứng/phần mềm) vừa là Kiểm soát ngăn ngừa (vì chặn nỗ lực truy cập trái phép trước khi xảy ra vi phạm).",
+      "keyTakeaway": "6 kiểm soát nằm trên 2 trục trực giao: Bản chất (Quản lý/Vận hành/Kỹ thuật) × Chức năng (Hỗ trợ/Ngăn ngừa/Phát hiện & Phục hồi)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 8–9 (sl. 30–35)"
+    ],
+    "academicNote": "Slide 30 (tr. 8) liệt kê phẳng 6 loại và gộp chung Phát hiện & Phục hồi (bám NIST SP 800-30 cũ). Thực chất chúng thuộc 2 trục trực giao; chuẩn hiện đại (NIST SP 800-53) còn tách riêng Detective khỏi Corrective/Recovery.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7010,
+    "originalQuestion": "Trong 7 bước thực thi quản lý ATTT, bước 'Phân tích lợi ích–chi phí' đứng ngay trước bước nào?",
+    "displayQuestion": "Trong 7 bước thực thi quản lý ATTT, bước 'Phân tích lợi ích–chi phí' đứng ngay trước bước nào?",
+    "originalAnswer": "Lựa chọn các kiểm soát",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-implementation",
+    "conceptName": "Thực thi & Kế hoạch an toàn",
+    "tier": 1,
+    "sectionId": "b7-s5",
+    "sequenceOrder": 9,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sắp xếp các hành động theo trật tự ưu tiên",
+        "isCorrect": false,
+        "distractorRationale": "Đây là bước 1, đứng đầu quy trình trước cả bước đánh giá khuyến nghị."
+      },
+      {
+        "id": "B",
+        "text": "Giao trách nhiệm cho các thành viên tham gia",
+        "isCorrect": false,
+        "distractorRationale": "Giao trách nhiệm là bước 5, diễn ra sau khi đã lựa chọn xong các kiểm soát."
+      },
+      {
+        "id": "C",
+        "text": "Xây dựng kế hoạch đảm bảo an toàn",
+        "isCorrect": false,
+        "distractorRationale": "Xây dựng kế hoạch đảm bảo an toàn là bước 6, sau bước giao trách nhiệm."
+      },
+      {
+        "id": "D",
+        "text": "Lựa chọn các kiểm soát",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Thứ tự chuẩn ở sl. 36 là: (1) Ưu tiên → (2) Đánh giá khuyến nghị → (3) Phân tích lợi ích–chi phí → (4) Lựa chọn các kiểm soát → (5) Giao trách nhiệm → (6) Xây dựng kế hoạch đảm bảo an toàn → (7) Thực thi.",
+      "keyTakeaway": "Phân tích lợi ích–chi phí (bước 3) bắt buộc đứng TRƯỚC Lựa chọn kiểm soát (bước 4)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 9 (sl. 36)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7011,
+    "originalQuestion": "Trong giai đoạn thực thi tiếp tục (Follow-up), hoạt động nào chịu trách nhiệm lưu vết danh sách phiên bản phần cứng và phần mềm để khôi phục hệ thống khi việc nâng cấp thất bại?",
+    "displayQuestion": "Trong giai đoạn thực thi tiếp tục (Follow-up), hoạt động nào chịu trách nhiệm lưu vết danh sách phiên bản phần cứng và phần mềm để khôi phục hệ thống khi việc nâng cấp thất bại?",
+    "originalAnswer": "Quản lý cấu hình",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-implementation",
+    "conceptName": "Thực thi tiếp tục (Follow-up)",
+    "tier": 2,
+    "sectionId": "b7-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quản lý cấu hình",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Kiểm tra hợp chuẩn an ninh",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm tra hợp chuẩn là hoạt động kiểm toán sự phù hợp giữa thực tế với kế hoạch đảm bảo an ninh."
+      },
+      {
+        "id": "C",
+        "text": "Bảo trì các kiểm soát an ninh",
+        "isCorrect": false,
+        "distractorRationale": "Bảo trì kiểm soát tập trung vào xem xét định kỳ và nâng cấp khi xuất hiện yêu cầu hay đe dọa mới."
+      },
+      {
+        "id": "D",
+        "text": "Xử lý các sự cố",
+        "isCorrect": false,
+        "distractorRationale": "Xử lý sự cố bao gồm các thủ tục phản ứng lại khi sự cố an ninh xảy ra."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo sl. 43 (tr. 11), quản lý cấu hình lưu vết các phiên bản phần cứng và phần mềm khi hệ thống nâng cấp hoặc thay đổi, giúp khôi phục hệ thống (rollback) nếu thay đổi thất bại.",
+      "keyTakeaway": "Quản lý thay đổi = xét duyệt đề xuất; Quản lý cấu hình = lưu vết phiên bản để rollback."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 11 (sl. 43)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7012,
+    "originalQuestion": "Khi thực hiện Kiểm tra hợp chuẩn an ninh (kiểm toán nội bộ hoặc bên ngoài), danh sách kiểm tra của bài giảng gồm 3 nội dung nào?",
+    "displayQuestion": "Khi thực hiện Kiểm tra hợp chuẩn an ninh (kiểm toán nội bộ hoặc bên ngoài), danh sách kiểm tra của bài giảng gồm 3 nội dung nào?",
+    "originalAnswer": "Chính sách/kế hoạch đã tạo; kiểm soát phù hợp đã chọn; kiểm soát được dùng & bảo trì đúng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-implementation",
+    "conceptName": "Thực thi tiếp tục (Follow-up)",
+    "tier": 2,
+    "sectionId": "b7-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Số lượng bản vá đã cài; ngân sách còn lại; danh sách nhà cung cấp phần cứng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là thông số vận hành/mua sắm, không phải checklist kiểm tra hợp chuẩn an ninh ở sl. 42."
+      },
+      {
+        "id": "B",
+        "text": "Chính sách/kế hoạch đã tạo; kiểm soát phù hợp đã chọn; kiểm soát được dùng & bảo trì đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tốc độ mạng nội bộ; phiên bản hệ điều hành; nhật ký lỗi ứng dụng hàng ngày",
+        "isCorrect": false,
+        "distractorRationale": "Thông tin phiên bản thuộc quản lý cấu hình, còn tốc độ mạng là chỉ số hiệu năng CNTT."
+      },
+      {
+        "id": "D",
+        "text": "Động cơ kẻ tấn công; bản chất lỗ hổng mới; quy mô tài sản của đối thủ cạnh tranh",
+        "isCorrect": false,
+        "distractorRationale": "Động cơ đe dọa và lỗ hổng thuộc bước đánh giá xác suất rủi ro, không phải kiểm tra hợp chuẩn."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide sl. 42 nêu rõ checklist kiểm tra hợp chuẩn gồm 3 vấn đề: chính sách và kế hoạch an ninh đã tạo; kiểm soát phù hợp được lựa chọn; kiểm soát được sử dụng và bảo trì phù hợp.",
+      "keyTakeaway": "Checklist hợp chuẩn 3 bước: Có kế hoạch → Chọn đúng kiểm soát → Dùng & bảo trì đúng."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 11 (sl. 42)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7013,
+    "originalQuestion": "Phát biểu nào phân biệt chính xác vai trò của ISO/IEC 27001 và ISO/IEC 27002 theo bài giảng?",
+    "displayQuestion": "Phát biểu nào phân biệt chính xác vai trò của ISO/IEC 27001 và ISO/IEC 27002 theo bài giảng?",
+    "originalAnswer": "27001 đặc tả việc phải làm cho ISMS; 27002 gồm 127 điều khuyến nghị",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-iso27000",
+    "conceptName": "Bộ chuẩn ISO/IEC 27000",
+    "tier": 3,
+    "sectionId": "b7-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "27001 hướng dẫn cách làm chi tiết; 27002 dùng để cấp chứng nhận ISMS",
+        "isCorrect": false,
+        "distractorRationale": "Ngược hoàn toàn: 27001 không chỉ cách thực hiện và chính 27001 mới dùng cấp chứng nhận ISMS."
+      },
+      {
+        "id": "B",
+        "text": "27001 là quy phạm thực hành 127 điều; 27002 định nghĩa thuật ngữ chung",
+        "isCorrect": false,
+        "distractorRationale": "127 điều là của 27002, còn định nghĩa thuật ngữ cho toàn họ chuẩn là ISO/IEC 27000."
+      },
+      {
+        "id": "C",
+        "text": "27001 đặc tả việc phải làm cho ISMS; 27002 gồm 127 điều khuyến nghị",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "27001 chỉ áp dụng cho tổ chức tài chính; 27002 chỉ áp dụng cho chính phủ",
+        "isCorrect": false,
+        "distractorRationale": "Cả 27001 và 27002 đều áp dụng rộng rãi cho nhiều loại tổ chức; tài chính & bảo hiểm là 27015."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "ISO/IEC 27001 chỉ tập trung vào những việc PHẢI làm (What) để cài đặt ISMS, không chỉ cách thực hiện (How). ISO/IEC 27002 là quy phạm thực hành gồm 127 điều khuyến nghị nền tảng.",
+      "keyTakeaway": "27001 = khung ISMS (What, để chứng nhận); 27002 = 127 điều khuyến nghị (từ ISO 17799)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 12 (sl. 46–48)"
+    ],
+    "academicNote": "Slide dùng số liệu bản cũ (127 điều, đổi tên năm 2007 từ ISO/IEC 17799:2005). Hiện hành là ISO/IEC 27001:2022 và ISO/IEC 27002:2022 (93 biện pháp kiểm soát chia theo 4 nhóm: Tổ chức, Con người, Vật lý, Công nghệ).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7014,
+    "originalQuestion": "Trong phần trình bày chi tiết từng pha PDCA của ISO/IEC 27001:2005 ở mục 5.2, hai hoạt động 'Xây dựng kế hoạch xử lý rủi ro' và 'Thực thi thủ tục phát hiện và phản ứng sự cố' nằm ở pha nào?",
+    "displayQuestion": "Trong phần trình bày chi tiết từng pha PDCA của ISO/IEC 27001:2005 ở mục 5.2, hai hoạt động 'Xây dựng kế hoạch xử lý rủi ro' và 'Thực thi thủ tục phát hiện và phản ứng sự cố' nằm ở pha nào?",
+    "originalAnswer": "Pha Do (Thực thi)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-iso27000",
+    "conceptName": "Chu trình PDCA trong ISO 27001",
+    "tier": 3,
+    "sectionId": "b7-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pha Plan (Lập kế hoạch)",
+        "isCorrect": false,
+        "distractorRationale": "Ở mục 5.2 (sl. 50), Plan dừng lại ở lựa chọn mục tiêu/biện pháp kiểm soát và lập tuyên bố áp dụng."
+      },
+      {
+        "id": "B",
+        "text": "Pha Check (Kiểm tra)",
+        "isCorrect": false,
+        "distractorRationale": "Check gồm giám sát, đánh giá hiệu quả, kiểm toán nội bộ và rà soát của lãnh đạo."
+      },
+      {
+        "id": "C",
+        "text": "Pha Act (Hành động)",
+        "isCorrect": false,
+        "distractorRationale": "Act gồm triển khai cải tiến, hành động sửa chữa và ngăn chặn, bài học kinh nghiệm."
+      },
+      {
+        "id": "D",
+        "text": "Pha Do (Thực thi)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide sl. 51 (mục 5.2) liệt kê cả 'Xây dựng kế hoạch xử lý rủi ro' lẫn 'Thực thi các thủ tục phát hiện và phản ứng lại các sự cố an ninh' trong pha Do.",
+      "keyTakeaway": "Trong ISO 27001:2005 mục 5.2, lập KH xử lý rủi ro & phản ứng sự cố đều nằm ở Do."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 13 (sl. 50–51)"
+    ],
+    "academicNote": "Trong nội bộ bài giảng có điểm lệch nhẹ: ở mục tổng quan 5.1.1 (sl. 8, tr. 2), 'Xây dựng kế hoạch xử lý rủi ro' được đặt ở pha Plan; sang mục 5.2 (sl. 51, tr. 13) trích sát ISO/IEC 27001:2005 mục 4.2.2a thì lại đặt ở pha Do. Cần đọc kỹ ngữ cảnh câu hỏi.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7015,
+    "originalQuestion": "Chuẩn ISO/IEC 27005 hỗ trợ 27001 về quản lý rủi ro nhưng không khuyến nghị phương pháp đánh giá cụ thể nào.",
+    "displayQuestion": "Chuẩn ISO/IEC 27005 hỗ trợ 27001 về quản lý rủi ro nhưng không khuyến nghị phương pháp đánh giá cụ thể nào.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-iso27000",
+    "conceptName": "Bộ chuẩn ISO/IEC 27000",
+    "tier": 1,
+    "sectionId": "b7-s6",
+    "sequenceOrder": 11,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Bảng sl. 54 ghi rõ ISO/IEC 27005 hỗ trợ 27001 nhưng không khuyến nghị một phương pháp rủi ro cụ thể nào."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo bảng tổng hợp các chuẩn con họ ISO/IEC 27000 (tr. 14, sl. 54), chuẩn 27005 về quản lý rủi ro ISMS hỗ trợ 27001 nhưng KHÔNG khuyến nghị một phương pháp đánh giá rủi ro cụ thể.",
+      "keyTakeaway": "27005 = Quản lý rủi ro ISMS, nhưng không ép dùng 1 phương pháp cụ thể."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 14 (sl. 54)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7016,
+    "originalQuestion": "Trong bộ chuẩn ISO/IEC 27000, cách ghép đúng vai trò của bộ ba 27006, 27007 và 27008 là gì?",
+    "displayQuestion": "Trong bộ chuẩn ISO/IEC 27000, cách ghép đúng vai trò của bộ ba 27006, 27007 và 27008 là gì?",
+    "originalAnswer": "27006: tổ chức chứng nhận; 27007: hệ thống quản lý; 27008: kiểm soát an ninh",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-iso27000",
+    "conceptName": "Bộ ba kiểm toán 27006–27008",
+    "tier": 2,
+    "sectionId": "b7-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "27006: tổ chức chứng nhận; 27007: hệ thống quản lý; 27008: kiểm soát an ninh",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "27006: kiểm soát an ninh; 27007: tổ chức chứng nhận; 27008: hệ thống quản lý",
+        "isCorrect": false,
+        "distractorRationale": "Ghép lệch cả ba mã; 27006 quy định yêu cầu cho đơn vị kiểm toán và cấp chứng nhận ISMS."
+      },
+      {
+        "id": "C",
+        "text": "27006: đo kiểm chỉ số; 27007: hướng dẫn thực thi; 27008: quản lý rủi ro",
+        "isCorrect": false,
+        "distractorRationale": "Thực thi là 27003, đo kiểm là 27004 và quản lý rủi ro là 27005."
+      },
+      {
+        "id": "D",
+        "text": "27006: hệ thống quản lý; 27007: kiểm soát an ninh; 27008: tổ chức chứng nhận",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo vòng cả ba đối tượng của bộ ba chuẩn kiểm toán và chứng nhận."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo sl. 54–55 (tr. 14): 27006 quy định yêu cầu cho các tổ chức kiểm toán và chứng nhận ISMS; 27007 hướng dẫn kiểm toán hệ thống quản lý; 27008 hướng dẫn kiểm toán các kiểm soát an ninh.",
+      "keyTakeaway": "Nhớ tăng dần: 27006 (tổ chức chứng nhận) → 27007 (hệ thống quản lý) → 27008 (kiểm soát an ninh)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 14 (sl. 54–55)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7017,
+    "originalQuestion": "Một nhân viên vi phạm nội quy ATTT mới ban hành nhưng chứng minh được công ty chưa hề phổ biến văn bản này hay yêu cầu nhân viên ký cam kết. Nhận định nào đúng khi so sánh Chính sách với Pháp luật?",
+    "displayQuestion": "Một nhân viên vi phạm nội quy ATTT mới ban hành nhưng chứng minh được công ty chưa hề phổ biến văn bản này hay yêu cầu nhân viên ký cam kết. Nhận định nào đúng khi so sánh Chính sách với Pháp luật?",
+    "originalAnswer": "Nhân viên có thể bào chữa vì không biết chính sách",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-policy-law",
+    "conceptName": "Chính sách và Pháp luật",
+    "tier": 2,
+    "sectionId": "b7-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không được bào chữa giống hệt như vi phạm luật",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ pháp luật mới luôn bắt buộc không chấp nhận lý do không biết; chính sách nội bộ thì ngược lại."
+      },
+      {
+        "id": "B",
+        "text": "Nhân viên có thể bào chữa vì không biết chính sách",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Cơ quan chính quyền sẽ trực tiếp phạt hình sự nhân viên",
+        "isCorrect": false,
+        "distractorRationale": "Chính sách chỉ có hiệu lực nội bộ tổ chức, không do cơ quan chính quyền cưỡng chế thực thi."
+      },
+      {
+        "id": "D",
+        "text": "Hội nghề nghiệp ATTT sẽ tước giấy phép hành nghề ngay",
+        "isCorrect": false,
+        "distractorRationale": "Các hội nghề nghiệp ATTT không có thẩm quyền tước giấy phép hành nghề."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide sl. 60 nêu rõ khác biệt giữa chính sách và luật: luật luôn bắt buộc, còn với chính sách thì thiếu hiểu biết là một cách bào chữa chấp nhận được — vì vậy chính sách phải đáp ứng đủ 5 yêu cầu (Phổ biến, Xem xét, Có thể hiểu, Tuân thủ, Áp dụng đồng đều).",
+      "keyTakeaway": "Muốn chặn cớ 'không biết chính sách', tổ chức bắt buộc hoàn thiện đủ 5 yêu cầu ở sl. 61."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 15–16 (sl. 60–61)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7018,
+    "originalQuestion": "Nhân viên bảo vệ của một siêu thị hành hung khách hàng gây thương tích. Theo khái niệm Trách nhiệm của tổ chức (Organizational Liability), hậu quả pháp lý nào xảy ra?",
+    "displayQuestion": "Nhân viên bảo vệ của một siêu thị hành hung khách hàng gây thương tích. Theo khái niệm Trách nhiệm của tổ chức (Organizational Liability), hậu quả pháp lý nào xảy ra?",
+    "originalAnswer": "Bảo vệ bị tạm giam điều tra, siêu thị vẫn phải đền bù",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-policy-law",
+    "conceptName": "Trách nhiệm của tổ chức & 4 kiểu luật",
+    "tier": 3,
+    "sectionId": "b7-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Siêu thị hoàn toàn vô can nếu đã có nội quy nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Trách nhiệm tổ chức vẫn buộc doanh nghiệp chịu trách nhiệm pháp lý và tài chính khi nhân viên gây thiệt hại."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ mình nhân viên bảo vệ chịu mọi khoản bồi thường",
+        "isCorrect": false,
+        "distractorRationale": "Bên cạnh trách nhiệm hình sự cá nhân, công ty vẫn phải đền bù tài chính cho người bị hại."
+      },
+      {
+        "id": "C",
+        "text": "Bảo vệ bị tạm giam điều tra, siêu thị vẫn phải đền bù",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Siêu thị chỉ chịu trách nhiệm khi vụ án thuộc luật công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Trách nhiệm tổ chức mở rộng ngoài phạm vi luật hình sự và hợp đồng, bao gồm cả hoàn trả và đền bù."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo đúng ví dụ trên slide sl. 59: nhân viên bảo vệ có thể bị bắt tạm giam để điều tra, đồng thời siêu thị vẫn phải có trách nhiệm pháp lý, tài chính đền bù cho khách hàng.",
+      "keyTakeaway": "Organizational Liability: nhân viên sai phạm gây hại ⇒ tổ chức vẫn phải hoàn trả & đền bù."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 15–16 (sl. 59, 62)"
+    ],
+    "academicNote": "Ở sl. 62 (4 kiểu luật), bài giảng xếp chung Dân sự/Hình sự/Công cộng/Riêng (thực chất là 2 trục giao thoa) và gõ nhầm cụm 'quan hệ giữa công dân với công dân' trong Public Law — chuẩn luật học là quan hệ giữa nhà nước với công dân.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7019,
+    "originalQuestion": "Theo yêu cầu Áp dụng đồng đều, bình đẳng (Uniform enforcement), chính sách ATTT áp dụng cho mọi nhân viên nhưng có thể miễn trừ riêng cho cấp quản lý để linh hoạt điều hành.",
+    "displayQuestion": "Theo yêu cầu Áp dụng đồng đều, bình đẳng (Uniform enforcement), chính sách ATTT áp dụng cho mọi nhân viên nhưng có thể miễn trừ riêng cho cấp quản lý để linh hoạt điều hành.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-policy-law",
+    "conceptName": "5 yêu cầu của chính sách",
+    "tier": 3,
+    "sectionId": "b7-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide khẳng định rõ không có ưu tiên cho bất kỳ nhân viên nào, kể cả người quản lý."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Yêu cầu Uniform enforcement (tr. 16, sl. 61) quy định chính sách cần được thực hiện đồng đều, bình đẳng, nhất quán, không ưu tiên bất kỳ ai, kể cả người quản lý.",
+      "keyTakeaway": "Uniform enforcement = KHÔNG ngoại lệ cho bất kỳ ai, kể cả sếp/người quản lý."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16 (sl. 61)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7020,
+    "originalQuestion": "Đạo luật nào của Hoa Kỳ bảo vệ tính bí mật và an toàn dữ liệu y tế của người bệnh với mức phạt có thể lên tới 250.000 USD hoặc 10 năm tù?",
+    "displayQuestion": "Đạo luật nào của Hoa Kỳ bảo vệ tính bí mật và an toàn dữ liệu y tế của người bệnh với mức phạt có thể lên tới 250.000 USD hoặc 10 năm tù?",
+    "originalAnswer": "HIPAA (1996)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-intl-law",
+    "conceptName": "Luật ATTT Hoa Kỳ",
+    "tier": 3,
+    "sectionId": "b7-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gramm-Leach-Bliley Act / GLBA (1999)",
+        "isCorrect": false,
+        "distractorRationale": "GLBA điều chỉnh hoạt động ATTT của ngân hàng, bảo hiểm và các công ty chứng khoán."
+      },
+      {
+        "id": "B",
+        "text": "National Information Infrastructure Protection Act (1996)",
+        "isCorrect": false,
+        "distractorRationale": "Đạo luật này sửa đổi CFAA và tăng khung hình phạt một số tội phạm máy tính đến 20 năm tù."
+      },
+      {
+        "id": "C",
+        "text": "Electronic Communications Privacy Act / ECPA (1986)",
+        "isCorrect": false,
+        "distractorRationale": "ECPA bảo vệ quyền riêng tư trong các giao tiếp điện tử nói chung."
+      },
+      {
+        "id": "D",
+        "text": "HIPAA (1996)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Health Insurance Portability and Accountability Act (HIPAA, 1996) bảo vệ tính bí mật và an toàn của dữ liệu y tế người bệnh, với chế tài đến 250.000 USD hoặc 10 năm tù.",
+      "keyTakeaway": "HIPAA = Y tế (250.000 USD / 10 năm tù); NIIPA 1996 = tội phạm máy tính (20 năm tù)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16–17 (sl. 64–65)"
+    ],
+    "academicNote": "Cũng tại sl. 65 (tr. 17), bài giảng dịch 'securities firms' trong GLBA (1999) thành 'các hãng an ninh'; nghĩa chuẩn là 'công ty chứng khoán' (lĩnh vực tài chính).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7021,
+    "originalQuestion": "Văn bản nào là hiệp ước quốc tế về chống tội phạm mạng được Hội đồng châu Âu phê chuẩn năm 2001?",
+    "displayQuestion": "Văn bản nào là hiệp ước quốc tế về chống tội phạm mạng được Hội đồng châu Âu phê chuẩn năm 2001?",
+    "originalAnswer": "Council of Europe Convention on Cybercrime",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-intl-law",
+    "conceptName": "Hiệp ước & luật quốc tế",
+    "tier": 3,
+    "sectionId": "b7-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Council of Europe Convention on Cybercrime",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Hiệp ước TRIPS do WTO chủ trì đàm phán",
+        "isCorrect": false,
+        "distractorRationale": "TRIPS (đàm phán 1986–1994) bảo vệ quyền sở hữu trí tuệ liên quan thương mại."
+      },
+      {
+        "id": "C",
+        "text": "Digital Millennium Copyright Act (DMCA)",
+        "isCorrect": false,
+        "distractorRationale": "DMCA là luật bản quyền số Thiên niên kỷ, không phải hiệp ước chống tội phạm mạng của Hội đồng châu Âu."
+      },
+      {
+        "id": "D",
+        "text": "Freedom of Information Act (FOIA)",
+        "isCorrect": false,
+        "distractorRationale": "FOIA (1966) là luật tự do thông tin của Hoa Kỳ."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide sl. 67 nêu rõ Council of Europe Convention on Cybercrime là hiệp ước chống tội phạm mạng được Hội đồng châu Âu phê chuẩn vào năm 2001.",
+      "keyTakeaway": "CoE Convention (2001) = chống tội phạm mạng; TRIPS (1986–1994) = sở hữu trí tuệ."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 67)"
+    ],
+    "academicNote": "Slide sl. 67 xếp DMCA chung vào mục 'Các tổ chức luật quốc tế'. Thực chất DMCA (1998) là đạo luật liên bang của Hoa Kỳ (nội luật hóa hiệp ước WIPO), không phải tổ chức hay điều ước quốc tế.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7022,
+    "originalQuestion": "Trong hệ thống pháp luật Việt Nam về ATTT được liệt kê trên slide, cặp số hiệu nào ghép đúng với tên hai luật trụ cột?",
+    "displayQuestion": "Trong hệ thống pháp luật Việt Nam về ATTT được liệt kê trên slide, cặp số hiệu nào ghép đúng với tên hai luật trụ cột?",
+    "originalAnswer": "86/2015/QH13: ATTT mạng; 24/2018/QH14: An ninh mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-vn-law",
+    "conceptName": "Pháp luật Việt Nam về ATTT",
+    "tier": 2,
+    "sectionId": "b7-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "86/2015/QH13: An ninh mạng; 24/2018/QH14: ATTT mạng",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo tên giữa hai luật ban hành năm 2015 và năm 2018."
+      },
+      {
+        "id": "B",
+        "text": "86/2015/QH13: ATTT mạng; 24/2018/QH14: An ninh mạng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "67/2006/QH11: ATTT mạng; 90/2008/NĐ-CP: An ninh mạng",
+        "isCorrect": false,
+        "distractorRationale": "67/2006/QH11 là Luật CNTT; còn 90/2008/NĐ-CP là Nghị định về chống thư rác."
+      },
+      {
+        "id": "D",
+        "text": "77/2012/NĐ-CP: ATTT mạng; 72/2013/NĐ-CP: An ninh mạng",
+        "isCorrect": false,
+        "distractorRationale": "77/2012 sửa đổi quy định chống thư rác; 72/2013 về dịch vụ Internet và thông tin trên mạng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo sl. 68 (tr. 17): Luật An toàn thông tin mạng là số 86/2015/QH13 (19/11/2015) và Luật An ninh mạng là số 24/2018/QH14 (12/06/2018).",
+      "keyTakeaway": "86/2015 = An toàn thông tin mạng; 24/2018 = An ninh mạng."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17–18 (sl. 68–69)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7023,
+    "originalQuestion": "Điểm khác biệt chính giữa bộ quy tắc ứng xử (Code of Conduct) của các tổ chức ATTT như ACM, ISSA, VNISA so với ngành bác sĩ hay luật sư là gì?",
+    "displayQuestion": "Điểm khác biệt chính giữa bộ quy tắc ứng xử (Code of Conduct) của các tổ chức ATTT như ACM, ISSA, VNISA so với ngành bác sĩ hay luật sư là gì?",
+    "originalAnswer": "Chỉ mang tính khuyến nghị, không có quyền cưỡng chế",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-ethics",
+    "conceptName": "Đạo đức nghề nghiệp ATTT",
+    "tier": 2,
+    "sectionId": "b7-s9",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có quyền phạt tù trực tiếp đối với mọi hội viên vi phạm",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ cơ quan nhà nước theo pháp luật mới có thẩm quyền hình sự, không phải hội nghề nghiệp."
+      },
+      {
+        "id": "B",
+        "text": "Được ban hành bắt buộc bởi Hiến pháp ở mọi quốc gia",
+        "isCorrect": false,
+        "distractorRationale": "CNTT và ATTT không có bộ quy tắc ứng xử bắt buộc toàn ngành."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ mang tính khuyến nghị, không có quyền cưỡng chế",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Cho phép thu hồi ngay giấy phép hành nghề toàn cầu",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ bác sĩ hay luật sư mới có quy tắc bắt buộc dẫn tới cấm hành nghề khi vi phạm nghiêm trọng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide sl. 70 khẳng định CNTT và ATTT không có quy tắc ứng xử bắt buộc; quy tắc của ACM, ISSA và VNISA (đầu năm 2015) chỉ có tính khuyến nghị vì các tổ chức này không có thẩm quyền cưỡng chế.",
+      "keyTakeaway": "Bác sĩ/luật sư: bắt buộc; ACM/ISSA/VNISA: chỉ khuyến nghị."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 18 (sl. 70)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7024,
+    "originalQuestion": "Nguyên nhân chính dẫn đến tỷ lệ vi phạm bản quyền phần mềm cao ở nhiều nước đang phát triển (như mốc khoảng 90% tại Việt Nam nêu trên slide) là do đa số người dùng chưa hiểu biết về bản quyền phần mềm.",
+    "displayQuestion": "Nguyên nhân chính dẫn đến tỷ lệ vi phạm bản quyền phần mềm cao ở nhiều nước đang phát triển (như mốc khoảng 90% tại Việt Nam nêu trên slide) là do đa số người dùng chưa hiểu biết về bản quyền phần mềm.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-ethics",
+    "conceptName": "Bản quyền & Đạo đức ATTT",
+    "tier": 3,
+    "sectionId": "b7-s9",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide ghi rõ đa số người dùng CÓ hiểu biết về bản quyền phần mềm."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo sl. 72 (tr. 18), đa số người dùng có hiểu biết về vấn đề bản quyền phần mềm, nhưng vẫn coi việc dùng phần mềm bất hợp pháp là bình thường vì nhiều nước chưa có quy định hoặc chưa xử lý nghiêm vi phạm.",
+      "keyTakeaway": "Vi phạm bản quyền cao không phải vì thiếu hiểu biết, mà vì thiếu quy định / chế tài nghiêm."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 18 (sl. 72)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7025,
+    "originalQuestion": "Trong chu trình PDCA khái quát, pha nào đảm nhận giám sát và rà soát hiệu quả kế hoạch xử lý rủi ro?",
+    "displayQuestion": "Trong chu trình PDCA khái quát, pha nào đảm nhận giám sát và rà soát hiệu quả kế hoạch xử lý rủi ro?",
+    "originalAnswer": "Check (Kiểm tra)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-mgmt-overview",
+    "conceptName": "Chu trình PDCA khái quát",
+    "tier": 1,
+    "sectionId": "b7-s1",
+    "sequenceOrder": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Plan (Lập kế hoạch)",
+        "isCorrect": false,
+        "distractorRationale": "Plan là pha thiết lập chính sách, đánh giá rủi ro và xây dựng phương án xử lý."
+      },
+      {
+        "id": "B",
+        "text": "Check (Kiểm tra)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Do (Thực thi)",
+        "isCorrect": false,
+        "distractorRationale": "Do là pha triển khai kế hoạch xử lý rủi ro vào thực tế, không phải pha giám sát."
+      },
+      {
+        "id": "D",
+        "text": "Act (Hành động)",
+        "isCorrect": false,
+        "distractorRationale": "Act là pha duy trì và cải tiến quá trình quản lý ATTT trước thay đổi hoặc sự cố."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo chu trình PDCA khái quát ở tr. 2 (sl. 8), pha Check (Kiểm tra) thực hiện giám sát và rà soát hiệu quả của kế hoạch xử lý rủi ro.",
+      "keyTakeaway": "PDCA khái quát: Plan (lập) → Do (triển khai) → Check (giám sát) → Act (cải tiến)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 2 (sl. 8)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7026,
+    "originalQuestion": "Phương pháp đánh giá rủi ro nào phù hợp nhất với cơ quan chính phủ hoặc tổ chức quy mô lớn?",
+    "displayQuestion": "Phương pháp đánh giá rủi ro nào phù hợp nhất với cơ quan chính phủ hoặc tổ chức quy mô lớn?",
+    "originalAnswer": "Phân tích chi tiết (Detailed)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-risk-approaches",
+    "conceptName": "Phương pháp đánh giá rủi ro",
+    "tier": 1,
+    "sectionId": "b7-s2",
+    "sequenceOrder": 4,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đường cơ sở (Baseline)",
+        "isCorrect": false,
+        "distractorRationale": "Đường cơ sở áp bộ chuẩn chung đơn giản, chỉ phù hợp tổ chức quy mô nhỏ hạn chế nguồn lực."
+      },
+      {
+        "id": "B",
+        "text": "Không chính thức (Informal)",
+        "isCorrect": false,
+        "distractorRationale": "Không chính thức dựa vào kinh nghiệm chuyên gia xem nhanh, hợp với tổ chức nhỏ và vừa."
+      },
+      {
+        "id": "C",
+        "text": "Phân tích chi tiết (Detailed)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Kết hợp nhiều tầng (Combined)",
+        "isCorrect": false,
+        "distractorRationale": "Phương pháp kết hợp được khuyến nghị cho tổ chức quy mô vừa và lớn muốn bảo vệ sớm."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo tr. 4 (sl. 15–16), phân tích chi tiết đánh giá toàn diện và chính thức theo nhiều giai đoạn, phù hợp với chính phủ, tổ chức quy mô lớn hoặc hạ tầng truyền thông quốc gia.",
+      "keyTakeaway": "Detailed = chính phủ / quy mô lớn / hạ tầng quốc gia cần hồ sơ giải trình sâu."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 4 (sl. 15–16)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7027,
+    "originalQuestion": "Trong quy trình 9 bước phân tích rủi ro, bước đầu tiên là hoạt động nào?",
+    "displayQuestion": "Trong quy trình 9 bước phân tích rủi ro, bước đầu tiên là hoạt động nào?",
+    "originalAnswer": "Mô tả đặc điểm của hệ thống",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-9step-analysis",
+    "conceptName": "Quy trình 9 bước phân tích rủi ro",
+    "tier": 1,
+    "sectionId": "b7-s3",
+    "sequenceOrder": 5,
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhận dạng các mối đe dọa hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Nhận dạng các mối đe dọa là Bước 2, thực hiện sau khi đã mô tả hệ thống."
+      },
+      {
+        "id": "B",
+        "text": "Nhận dạng các lỗ hổng bảo mật",
+        "isCorrect": false,
+        "distractorRationale": "Nhận dạng lỗ hổng bảo mật là Bước 3 trong quy trình 9 bước."
+      },
+      {
+        "id": "C",
+        "text": "Phân tích các kiểm soát hiện có",
+        "isCorrect": false,
+        "distractorRationale": "Phân tích các kiểm soát hiện có và kế hoạch là Bước 4."
+      },
+      {
+        "id": "D",
+        "text": "Mô tả đặc điểm của hệ thống",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 5 (sl. 20), Bước 1 là mô tả đặc điểm hệ thống (phần cứng, phần mềm, giao diện, dữ liệu, con người, sứ mệnh) để xác định ranh giới, tính trọng yếu và nhạy cảm.",
+      "keyTakeaway": "B1 = Mô tả đặc điểm hệ thống để khoanh vùng tài sản và ranh giới bảo vệ."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 5 (sl. 20)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7028,
+    "originalQuestion": "Đầu ra cuối cùng của Bước 9 trong quy trình phân tích chi tiết rủi ro là gì?",
+    "displayQuestion": "Đầu ra cuối cùng của Bước 9 trong quy trình phân tích chi tiết rủi ro là gì?",
+    "originalAnswer": "Báo cáo đánh giá rủi ro",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-9step-analysis",
+    "conceptName": "Quy trình 9 bước phân tích rủi ro",
+    "tier": 1,
+    "sectionId": "b7-s3",
+    "sequenceOrder": 6,
+    "options": [
+      {
+        "id": "A",
+        "text": "Báo cáo đánh giá rủi ro",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Danh sách lỗ hổng tiềm tàng",
+        "isCorrect": false,
+        "distractorRationale": "Danh sách lỗ hổng tiềm tàng là đầu ra của Bước 3 (Nhận dạng lỗ hổng)."
+      },
+      {
+        "id": "C",
+        "text": "Đánh giá xác suất rủi ro",
+        "isCorrect": false,
+        "distractorRationale": "Đánh giá xác suất rủi ro là đầu ra của Bước 5 (Xác định xác suất rủi ro)."
+      },
+      {
+        "id": "D",
+        "text": "Danh sách kiểm soát hiện có",
+        "isCorrect": false,
+        "distractorRationale": "Danh sách kiểm soát hiện có và kế hoạch là đầu ra của Bước 4."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 7 (sl. 27), Bước 9 (Viết tài liệu kết quả phân tích) tổng hợp toàn bộ kết quả thành Báo cáo đánh giá rủi ro chính thức trình lãnh đạo.",
+      "keyTakeaway": "B9 khép lại phân tích chi tiết rủi ro bằng tài liệu Báo cáo đánh giá rủi ro."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 7 (sl. 27)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7029,
+    "originalQuestion": "Nhóm kiểm soát nào được thực thi trực tiếp bằng phần cứng và phần mềm trong hệ thống?",
+    "displayQuestion": "Nhóm kiểm soát nào được thực thi trực tiếp bằng phần cứng và phần mềm trong hệ thống?",
+    "originalAnswer": "Kiểm soát kỹ thuật (Technical)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-controls",
+    "conceptName": "Phân loại kiểm soát ATTT",
+    "tier": 1,
+    "sectionId": "b7-s4",
+    "sequenceOrder": 7,
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm soát quản lý (Management)",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát quản lý tập trung vào chính sách, lập kế hoạch, hướng dẫn và chuẩn ATTT."
+      },
+      {
+        "id": "B",
+        "text": "Kiểm soát kỹ thuật (Technical)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Kiểm soát vận hành (Operational)",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát vận hành được thực thi chủ yếu bởi con người theo thủ tục."
+      },
+      {
+        "id": "D",
+        "text": "Kiểm soát ngăn ngừa (Preventive)",
+        "isCorrect": false,
+        "distractorRationale": "Ngăn ngừa là phân loại theo chức năng chặn vi phạm, có thể mang bản chất quản lý hoặc kỹ thuật."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 9 (sl. 33), kiểm soát kỹ thuật sử dụng phần cứng và phần mềm trong hệ thống để thực thi xác thực, phân quyền, mã hóa và kiểm soát truy nhập.",
+      "keyTakeaway": "Kỹ thuật = phần cứng & phần mềm; Vận hành = con người; Quản lý = chính sách/kế hoạch."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 9 (sl. 33)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7030,
+    "originalQuestion": "Hai thuật ngữ nào được bài giảng khẳng định có thể dùng tương đương với thuật ngữ Kiểm soát?",
+    "displayQuestion": "Hai thuật ngữ nào được bài giảng khẳng định có thể dùng tương đương với thuật ngữ Kiểm soát?",
+    "originalAnswer": "Đảm bảo an toàn và biện pháp đối phó",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-controls",
+    "conceptName": "Khái niệm kiểm soát ATTT",
+    "tier": 1,
+    "sectionId": "b7-s4",
+    "sequenceOrder": 8,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mối đe dọa và lỗ hổng an ninh",
+        "isCorrect": false,
+        "distractorRationale": "Mối đe dọa và lỗ hổng là yếu tố gây ra rủi ro, không phải phương tiện quản lý rủi ro."
+      },
+      {
+        "id": "B",
+        "text": "Quy định pháp luật và đạo đức",
+        "isCorrect": false,
+        "distractorRationale": "Pháp luật và đạo đức là khung điều chỉnh hành vi xã hội, không đồng nghĩa với kiểm soát."
+      },
+      {
+        "id": "C",
+        "text": "Đảm bảo an toàn và biện pháp đối phó",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Phân tích rủi ro và kiểm toán nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tên các quy trình đánh giá và kiểm tra, không phải tên gọi khác của kiểm soát."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo tr. 8 (sl. 29), ba thuật ngữ Kiểm soát (Control), Đảm bảo an toàn (Safeguard) và Biện pháp đối phó (Countermeasure) có thể dùng tương đương và tráo đổi cho nhau.",
+      "keyTakeaway": "Control = Safeguard (Đảm bảo an toàn) = Countermeasure (Biện pháp đối phó)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 8 (sl. 29)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7031,
+    "originalQuestion": "Kế hoạch đảm bảo an toàn (Security Plan) theo hướng dẫn NIST năm 2002 nên gồm bao nhiêu thông tin?",
+    "displayQuestion": "Kế hoạch đảm bảo an toàn (Security Plan) theo hướng dẫn NIST năm 2002 nên gồm bao nhiêu thông tin?",
+    "originalAnswer": "8 thông tin",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-implementation",
+    "conceptName": "Kế hoạch đảm bảo an toàn",
+    "tier": 1,
+    "sectionId": "b7-s5",
+    "sequenceOrder": 10,
+    "options": [
+      {
+        "id": "A",
+        "text": "8 thông tin",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "6 thông tin",
+        "isCorrect": false,
+        "distractorRationale": "6 là số loại kiểm soát được liệt kê trong bài giảng, không phải số mục của Security Plan."
+      },
+      {
+        "id": "C",
+        "text": "7 thông tin",
+        "isCorrect": false,
+        "distractorRationale": "7 là số bước của quy trình thực thi quản lý ATTT, không phải số mục trong Security Plan."
+      },
+      {
+        "id": "D",
+        "text": "9 thông tin",
+        "isCorrect": false,
+        "distractorRationale": "9 là số bước của quy trình phân tích chi tiết rủi ro, không phải số mục trong Security Plan."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo hướng dẫn quản lý rủi ro năm 2002 của NIST trích dẫn ở tr. 10 (sl. 38), Security Plan nên chứa 8 thông tin (rủi ro, khuyến nghị, ưu tiên, kiểm soát đã chọn, tài nguyên, nhân sự, lịch trình, bảo trì).",
+      "keyTakeaway": "Phân biệt bộ số: 9 bước ĐGRR | 6 loại kiểm soát | 7 bước thực thi | 8 mục Security Plan."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 10 (sl. 38)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7032,
+    "originalQuestion": "Chuẩn con nào định nghĩa khái quát và thuật ngữ cho toàn bộ họ chuẩn ISO/IEC 27000?",
+    "displayQuestion": "Chuẩn con nào định nghĩa khái quát và thuật ngữ cho toàn bộ họ chuẩn ISO/IEC 27000?",
+    "originalAnswer": "ISO/IEC 27000",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-iso27000",
+    "conceptName": "Bộ chuẩn ISO/IEC 27000",
+    "tier": 1,
+    "sectionId": "b7-s6",
+    "sequenceOrder": 12,
+    "options": [
+      {
+        "id": "A",
+        "text": "ISO/IEC 27001",
+        "isCorrect": false,
+        "distractorRationale": "27001 đặc tả các yêu cầu bắt buộc để thiết lập và chứng nhận ISMS."
+      },
+      {
+        "id": "B",
+        "text": "ISO/IEC 27000",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "ISO/IEC 27002",
+        "isCorrect": false,
+        "distractorRationale": "27002 là quy phạm thực hành gồm các điều khuyến nghị quản lý ATTT."
+      },
+      {
+        "id": "D",
+        "text": "ISO/IEC 27004",
+        "isCorrect": false,
+        "distractorRationale": "27004 quy định về đo kiểm và các chỉ số ATTT (Measurements and Metrics)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo bảng họ chuẩn ISO/IEC 27000 ở tr. 14 (sl. 54), ISO/IEC 27000 (2009) cung cấp phần khái quát và định nghĩa thuật ngữ chung cho toàn bộ họ chuẩn.",
+      "keyTakeaway": "ISO/IEC 27000 = từ điển thuật ngữ & tổng quan cho cả họ chuẩn."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 14 (sl. 54)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7033,
+    "originalQuestion": "Yêu cầu nào đòi hỏi tổ chức khảo sát mức độ nắm bắt chính sách của nhân viên?",
+    "displayQuestion": "Yêu cầu nào đòi hỏi tổ chức khảo sát mức độ nắm bắt chính sách của nhân viên?",
+    "originalAnswer": "Có thể hiểu (Comprehension)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-policy-law",
+    "conceptName": "5 yêu cầu của chính sách",
+    "tier": 1,
+    "sectionId": "b7-s7",
+    "sequenceOrder": 13,
+    "options": [
+      {
+        "id": "A",
+        "text": "Phổ biến (Dissemination)",
+        "isCorrect": false,
+        "distractorRationale": "Phổ biến đảm bảo tài liệu chính sách được truyền đạt rộng rãi dưới dạng giấy hoặc điện tử."
+      },
+      {
+        "id": "B",
+        "text": "Tuân thủ (Obligation)",
+        "isCorrect": false,
+        "distractorRationale": "Tuân thủ đòi hỏi cơ chế ký cam kết hoặc xác nhận thực hiện của nhân viên."
+      },
+      {
+        "id": "C",
+        "text": "Có thể hiểu (Comprehension)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Áp dụng đồng đều (Uniform enforcement)",
+        "isCorrect": false,
+        "distractorRationale": "Áp dụng đồng đều yêu cầu thực thi nhất quán cho mọi người kể cả cấp quản lý."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo tr. 16 (sl. 61), yêu cầu Có thể hiểu (Comprehension) đòi hỏi chính sách rõ ràng, dễ hiểu và tổ chức cần điều tra, khảo sát mức độ hiểu của nhân viên.",
+      "keyTakeaway": "5 yêu cầu CS: Phổ biến → Xem xét (đa ngôn ngữ) → Hiểu (khảo sát) → Tuân thủ (ký) → Đồng đều."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16 (sl. 61)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7034,
+    "originalQuestion": "Kiểu luật nào điều chỉnh các hành vi gây hại cho xã hội và do nhà nước chủ động thực thi?",
+    "displayQuestion": "Kiểu luật nào điều chỉnh các hành vi gây hại cho xã hội và do nhà nước chủ động thực thi?",
+    "originalAnswer": "Luật hình sự (Criminal Law)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-policy-law",
+    "conceptName": "4 kiểu luật",
+    "tier": 1,
+    "sectionId": "b7-s7",
+    "sequenceOrder": 14,
+    "options": [
+      {
+        "id": "A",
+        "text": "Luật dân sự (Civil Law)",
+        "isCorrect": false,
+        "distractorRationale": "Luật dân sự điều chỉnh các quan hệ dân sự giữa các tổ chức và cá nhân."
+      },
+      {
+        "id": "B",
+        "text": "Luật riêng (Private Law)",
+        "isCorrect": false,
+        "distractorRationale": "Luật riêng điều chỉnh các quan hệ phạm vi hẹp như gia đình, thương mại và lao động."
+      },
+      {
+        "id": "C",
+        "text": "Luật công cộng (Public Law)",
+        "isCorrect": false,
+        "distractorRationale": "Luật công cộng quy định cấu trúc đơn vị hành chính như Hiến pháp và luật hành chính."
+      },
+      {
+        "id": "D",
+        "text": "Luật hình sự (Criminal Law)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 16 (sl. 62), Luật hình sự (Criminal Law) điều chỉnh các hành vi gây hại cho xã hội và được nhà nước chủ động thực thi.",
+      "keyTakeaway": "Hành vi gây hại cho xã hội + nhà nước chủ động thực thi = Luật hình sự."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16 (sl. 62)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7035,
+    "originalQuestion": "Đạo luật nào của Hoa Kỳ bảo vệ quyền riêng tư trong các giao tiếp điện tử?",
+    "displayQuestion": "Đạo luật nào của Hoa Kỳ bảo vệ quyền riêng tư trong các giao tiếp điện tử?",
+    "originalAnswer": "ECPA (1986)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-intl-law",
+    "conceptName": "Luật ATTT Hoa Kỳ",
+    "tier": 1,
+    "sectionId": "b7-s8",
+    "sequenceOrder": 15,
+    "options": [
+      {
+        "id": "A",
+        "text": "ECPA (1986)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "CFAA (1986)",
+        "isCorrect": false,
+        "distractorRationale": "CFAA quy định về tội phạm lừa đảo và lạm dụng máy tính, thuộc nhóm tội phạm máy tính."
+      },
+      {
+        "id": "C",
+        "text": "FOIA (1966)",
+        "isCorrect": false,
+        "distractorRationale": "FOIA là luật tự do thông tin, cho phép cá nhân truy nhập thông tin không hại an ninh quốc gia."
+      },
+      {
+        "id": "D",
+        "text": "HIPAA (1996)",
+        "isCorrect": false,
+        "distractorRationale": "HIPAA bảo vệ tính bí mật và an toàn của riêng dữ liệu y tế người bệnh."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 17 (sl. 65), Electronic Communications Privacy Act (ECPA, 1986) thuộc nhóm luật quyền riêng tư, bảo vệ thông tin trong các giao tiếp điện tử.",
+      "keyTakeaway": "Giao tiếp điện tử = ECPA (1986); Y tế = HIPAA (1996); Tự do thông tin = FOIA (1966)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 65)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7036,
+    "originalQuestion": "Nghị định 72/2013/NĐ-CP của Việt Nam quy định chính về lĩnh vực nào?",
+    "displayQuestion": "Nghị định 72/2013/NĐ-CP của Việt Nam quy định chính về lĩnh vực nào?",
+    "originalAnswer": "Dịch vụ Internet và thông tin trên mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-vn-law",
+    "conceptName": "Pháp luật Việt Nam về ATTT",
+    "tier": 1,
+    "sectionId": "b7-s8",
+    "sequenceOrder": 16,
+    "options": [
+      {
+        "id": "A",
+        "text": "Phòng chống thư rác và tin nhắn quảng cáo",
+        "isCorrect": false,
+        "distractorRationale": "Quy định chống thư rác trên slide thuộc Nghị định 90/2008 và Nghị định sửa đổi 77/2012."
+      },
+      {
+        "id": "B",
+        "text": "Dịch vụ Internet và thông tin trên mạng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Danh mục tiêu chuẩn về chữ ký số",
+        "isCorrect": false,
+        "distractorRationale": "Tiêu chuẩn bắt buộc về chữ ký số thuộc Quyết định 59/2008/QĐ-BTTTT."
+      },
+      {
+        "id": "D",
+        "text": "Vận hành mạng truyền số liệu chuyên dùng",
+        "isCorrect": false,
+        "distractorRationale": "Mạng truyền số liệu chuyên dùng của cơ quan Đảng, Nhà nước thuộc Thông tư 23/2011/TT-BTTTT."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 18 (sl. 69), Nghị định 72/2013/NĐ-CP điều chỉnh quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng, bao gồm chia sẻ thông tin trên mạng xã hội.",
+      "keyTakeaway": "NĐ 72/2013 = Internet & thông tin trên mạng (mạng xã hội); 90/2008 & 77/2012 = thư rác."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 18 (sl. 69)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7037,
+    "originalQuestion": "Hiệp hội ATTT Việt Nam (VNISA) công bố Bộ Quy tắc ứng xử ATTT vào thời điểm nào?",
+    "displayQuestion": "Hiệp hội ATTT Việt Nam (VNISA) công bố Bộ Quy tắc ứng xử ATTT vào thời điểm nào?",
+    "originalAnswer": "Đầu năm 2015",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-ethics",
+    "conceptName": "Đạo đức nghề nghiệp ATTT",
+    "tier": 1,
+    "sectionId": "b7-s9",
+    "sequenceOrder": 17,
+    "options": [
+      {
+        "id": "A",
+        "text": "Cuối năm 2012",
+        "isCorrect": false,
+        "distractorRationale": "Năm 2012 là mốc ban hành Nghị định 77/2012 về chống thư rác, không phải bộ quy tắc VNISA."
+      },
+      {
+        "id": "B",
+        "text": "Giữa năm 2014",
+        "isCorrect": false,
+        "distractorRationale": "Không khớp mốc công bố đầu năm 2015 được nêu trực tiếp trên slide 70."
+      },
+      {
+        "id": "C",
+        "text": "Đầu năm 2015",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Đầu năm 2018",
+        "isCorrect": false,
+        "distractorRationale": "Năm 2018 gắn với Luật An ninh mạng 24/2018/QH14, không phải Bộ Quy tắc ứng xử VNISA."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo tr. 18 (sl. 70), VNISA công bố Bộ Quy tắc ứng xử ATTT vào đầu năm 2015, khuyến nghị những việc không được làm cho thành viên và nhân sự ngành ATTT.",
+      "keyTakeaway": "VNISA công bố Bộ Quy tắc ứng xử ATTT vào đầu năm 2015 (chỉ mang tính khuyến nghị)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 18 (sl. 70)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7038,
+    "originalQuestion": "Bộ Quy tắc ứng xử 10 điểm về đạo đức máy tính do tổ chức nào đề xuất?",
+    "displayQuestion": "Bộ Quy tắc ứng xử 10 điểm về đạo đức máy tính do tổ chức nào đề xuất?",
+    "originalAnswer": "Viện Đạo đức Máy tính (Mỹ)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-ethics",
+    "conceptName": "10 điều răn đạo đức máy tính",
+    "tier": 1,
+    "sectionId": "b7-s9",
+    "sequenceOrder": 18,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hiệp hội máy tính ACM",
+        "isCorrect": false,
+        "distractorRationale": "ACM hợp tác cùng ISSA đề ra quy tắc ứng xử ngành ATTT, không phải 10 điều răn này."
+      },
+      {
+        "id": "B",
+        "text": "Hiệp hội bảo mật ISSA",
+        "isCorrect": false,
+        "distractorRationale": "ISSA phối hợp với ACM xây dựng chuẩn ứng xử nghề nghiệp, không phải tác giả 10 điều răn."
+      },
+      {
+        "id": "C",
+        "text": "Hiệp hội ATTT Việt Nam VNISA",
+        "isCorrect": false,
+        "distractorRationale": "VNISA công bố Bộ Quy tắc ứng xử ATTT tại Việt Nam vào đầu năm 2015."
+      },
+      {
+        "id": "D",
+        "text": "Viện Đạo đức Máy tính (Mỹ)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 18 (sl. 71), Bộ Quy tắc ứng xử 10 điểm (Ten Commandments of Computer Ethics) do Viện Đạo đức Máy tính (Mỹ) đề xuất.",
+      "keyTakeaway": "10 điều răn đạo đức máy tính = Viện Đạo đức Máy tính (Mỹ)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 18 (sl. 71)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7039,
+    "originalQuestion": "Một công ty phần mềm 40 nhân sự nhờ trưởng nhóm kỹ thuật nội bộ rà soát nhanh riêng máy chủ mã nguồn mà không đánh giá toàn bộ thiết bị. Phương pháp nào được áp dụng?",
+    "displayQuestion": "Một công ty phần mềm 40 nhân sự nhờ trưởng nhóm kỹ thuật nội bộ rà soát nhanh riêng máy chủ mã nguồn mà không đánh giá toàn bộ thiết bị. Phương pháp nào được áp dụng?",
+    "originalAnswer": "Không chính thức (Informal)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-risk-approaches",
+    "conceptName": "Phương pháp đánh giá rủi ro",
+    "tier": 2,
+    "sectionId": "b7-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đường cơ sở (Baseline)",
+        "isCorrect": false,
+        "distractorRationale": "Baseline áp ngay bộ chuẩn chung của ngành cho hệ thống thay vì nhờ chuyên gia rà soát riêng lẻ."
+      },
+      {
+        "id": "B",
+        "text": "Phân tích chi tiết (Detailed)",
+        "isCorrect": false,
+        "distractorRationale": "Detailed đánh giá chính thức và toàn diện mọi tài sản, tốn nhiều nguồn lực hơn hẳn tình huống này."
+      },
+      {
+        "id": "C",
+        "text": "Kết hợp nhiều tầng (Combined)",
+        "isCorrect": false,
+        "distractorRationale": "Combined triển khai tuần tự đủ 3 tầng Baseline → Informal → Detailed trên toàn hệ thống."
+      },
+      {
+        "id": "D",
+        "text": "Không chính thức (Informal)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 4 (sl. 13–14), phương pháp không chính thức tận dụng kinh nghiệm chuyên gia nội bộ hoặc tư vấn ngoài để rà soát nhanh mà không đánh giá toàn diện mọi tài sản — rất điển hình ở doanh nghiệp nhỏ và vừa.",
+      "keyTakeaway": "Baseline = áp chuẩn sẵn; Informal = chuyên gia rà nhanh không toàn diện."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 4 (sl. 13–14)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7040,
+    "originalQuestion": "Hạ tầng khóa công khai (PKI) và dịch vụ đồng bộ thời gian NTP nằm ở lớp nền dùng chung cho nhiều cơ chế bảo vệ khác như mã hóa hay xác thực. Chúng thuộc nhóm kiểm soát nào?",
+    "displayQuestion": "Hạ tầng khóa công khai (PKI) và dịch vụ đồng bộ thời gian NTP nằm ở lớp nền dùng chung cho nhiều cơ chế bảo vệ khác như mã hóa hay xác thực. Chúng thuộc nhóm kiểm soát nào?",
+    "originalAnswer": "Kiểm soát hỗ trợ (Supportive)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-controls",
+    "conceptName": "Phân loại kiểm soát theo chức năng",
+    "tier": 2,
+    "sectionId": "b7-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm soát ngăn ngừa (Preventive)",
+        "isCorrect": false,
+        "distractorRationale": "Ngăn ngừa trực tiếp chặn nỗ lực vi phạm hoặc khai thác lỗ hổng, như tường lửa hay khóa tài khoản."
+      },
+      {
+        "id": "B",
+        "text": "Kiểm soát phát hiện và phục hồi",
+        "isCorrect": false,
+        "distractorRationale": "Nhóm này cảnh báo khi có vi phạm (IDS, log) và khôi phục tài nguyên (backup)."
+      },
+      {
+        "id": "C",
+        "text": "Kiểm soát quản lý (Management)",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát quản lý thuộc trục bản chất, gồm chính sách, kế hoạch, hướng dẫn và chuẩn ATTT."
+      },
+      {
+        "id": "D",
+        "text": "Kiểm soát hỗ trợ (Supportive)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 9 (sl. 34), kiểm soát hỗ trợ là các kiểm soát chung nằm ở lớp dưới, có quan hệ với và được sử dụng bởi nhiều kiểm soát khác như định danh nền, PKI hay quản lý khóa.",
+      "keyTakeaway": "Lớp nền dùng chung = Hỗ trợ; Chặn trước = Ngăn ngừa; Cảnh báo & khôi phục = Phát hiện & Phục hồi."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 9 (sl. 34)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7041,
+    "originalQuestion": "Trong giai đoạn Thực thi tiếp tục, quản lý thay đổi tập trung xem xét đề xuất sửa đổi hệ thống trên 3 mặt (vận hành, tính năng, an toàn), còn quản lý cấu hình lưu vết phiên bản để khôi phục khi thất bại.",
+    "displayQuestion": "Trong giai đoạn Thực thi tiếp tục, quản lý thay đổi tập trung xem xét đề xuất sửa đổi hệ thống trên 3 mặt (vận hành, tính năng, an toàn), còn quản lý cấu hình lưu vết phiên bản để khôi phục khi thất bại.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-implementation",
+    "conceptName": "Quản lý thay đổi vs Quản lý cấu hình",
+    "tier": 2,
+    "sectionId": "b7-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Mô tả khớp hoàn toàn định nghĩa của quản lý thay đổi và quản lý cấu hình tại tr. 11 (sl. 43)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 11 (sl. 43), quản lý thay đổi xét duyệt mọi đề xuất sửa đổi trên 3 mặt (vận hành, tính năng, an toàn); còn quản lý cấu hình lưu vết phiên bản phần cứng/phần mềm để rollback khi nâng cấp thất bại.",
+      "keyTakeaway": "Quản lý thay đổi = xét duyệt trước khi sửa; Quản lý cấu hình = lưu vết phiên bản để rollback."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 11 (sl. 43)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7042,
+    "originalQuestion": "Đạo đức (Ethics) có tính thống nhất tuyệt đối giữa mọi dân tộc và được cơ quan chính quyền trực tiếp cưỡng chế thực thi giống như pháp luật.",
+    "displayQuestion": "Đạo đức (Ethics) có tính thống nhất tuyệt đối giữa mọi dân tộc và được cơ quan chính quyền trực tiếp cưỡng chế thực thi giống như pháp luật.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-policy-law",
+    "conceptName": "Đạo đức vs Pháp luật",
+    "tier": 2,
+    "sectionId": "b7-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Đạo đức phụ thuộc đặc điểm văn hóa nên khác nhau giữa các dân tộc và không do chính quyền cưỡng chế."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 15 (sl. 58), đạo đức dựa trên đặc điểm văn hóa nên khác nhau giữa các dân tộc hoặc nhóm người, và không được cơ quan chính quyền thực thi — trái ngược với pháp luật.",
+      "keyTakeaway": "Đạo đức: theo văn hóa, không cưỡng chế nhà nước. Pháp luật: chính quyền thực thi, luôn bắt buộc."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 15 (sl. 58)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7043,
+    "originalQuestion": "Trong hoạt động Bảo trì các kiểm soát an ninh (mục Thực thi tiếp tục), cách hiểu ĐÚNG về ý nghĩa câu dịch thô trên slide 'Các mối đe dọa mới hoặc các lỗ hổng đã không trở thành được biết đến' là gì?",
+    "displayQuestion": "Trong hoạt động Bảo trì các kiểm soát an ninh (mục Thực thi tiếp tục), cách hiểu ĐÚNG về ý nghĩa câu dịch thô trên slide 'Các mối đe dọa mới hoặc các lỗ hổng đã không trở thành được biết đến' là gì?",
+    "originalAnswer": "Xác minh chưa phát sinh đe dọa hay lỗ hổng mới làm suy yếu kiểm soát",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-implementation",
+    "conceptName": "Bảo trì kiểm soát an ninh",
+    "tier": 3,
+    "sectionId": "b7-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xác minh chưa phát sinh đe dọa hay lỗ hổng mới làm suy yếu kiểm soát",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Khẳng định mọi mối đe dọa tương lai đều không thể bị kẻ xấu phát hiện",
+        "isCorrect": false,
+        "distractorRationale": "Hiểu sai nghĩa câu gốc; bảo trì không thể đảm bảo kẻ xấu không phát hiện đe dọa mới."
+      },
+      {
+        "id": "C",
+        "text": "Loại bỏ hoàn toàn bước rà soát kiểm soát định kỳ khi hệ thống ổn định",
+        "isCorrect": false,
+        "distractorRationale": "Ngược với mục tiêu bảo trì vốn đòi hỏi phải rà soát và cập nhật kiểm soát định kỳ."
+      },
+      {
+        "id": "D",
+        "text": "Từ chối công bố các lỗ hổng mới tìm thấy cho nhóm kiểm toán nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Giấu lỗ hổng trái với nguyên tắc minh bạch và quy trình kiểm tra hợp chuẩn an ninh."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Câu trên slide dịch sát từng chữ từ tiếng Anh gốc trong NIST SP 800-30 (2002), nghĩa chuẩn là tổ chức cần rà soát định kỳ để xác minh chưa có mối đe dọa hoặc lỗ hổng mới nào xuất hiện/được công bố làm suy yếu kiểm soát hiện tại.",
+      "keyTakeaway": "Cảnh giác lỗi dịch máy 'have not become known' = chưa phát sinh/được công bố."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 11 (sl. 41)"
+    ],
+    "academicNote": "Slide 41 (tr. 11) dịch sát chữ câu gốc tiếng Anh trong NIST SP 800-30 (2002): 'new threats or vulnerabilities have not become known'. Bản chất chuẩn là kiểm tra định kỳ để xác nhận chưa xuất hiện mối đe dọa hoặc lỗ hổng mới có thể làm suy yếu các kiểm soát hiện có.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 7044,
+    "originalQuestion": "Một ngân hàng đầu tư, công ty bảo hiểm và công ty chứng khoán tại Hoa Kỳ chịu sự điều chỉnh về hoạt động ATTT bởi đạo luật liên bang nào ban hành năm 1999?",
+    "displayQuestion": "Một ngân hàng đầu tư, công ty bảo hiểm và công ty chứng khoán tại Hoa Kỳ chịu sự điều chỉnh về hoạt động ATTT bởi đạo luật liên bang nào ban hành năm 1999?",
+    "originalAnswer": "Gramm-Leach-Bliley Act (GLBA)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-intl-law",
+    "conceptName": "Luật tài chính Hoa Kỳ (GLBA)",
+    "tier": 3,
+    "sectionId": "b7-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Security and Freedom through Encryption Act",
+        "isCorrect": false,
+        "distractorRationale": "Tuy cũng ban hành năm 1999 nhưng đạo luật này điều chỉnh vấn đề sử dụng mã hóa thông tin."
+      },
+      {
+        "id": "B",
+        "text": "Gramm-Leach-Bliley Act (GLBA)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "National Information Infrastructure Protection Act",
+        "isCorrect": false,
+        "distractorRationale": "Đạo luật năm 1996 này sửa đổi CFAA và tăng khung hình phạt tội phạm máy tính lên 20 năm tù."
+      },
+      {
+        "id": "D",
+        "text": "Health Insurance Portability and Accountability Act",
+        "isCorrect": false,
+        "distractorRationale": "Đây là HIPAA (1996), chuyên bảo vệ tính bí mật và an toàn dữ liệu y tế người bệnh."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Gramm-Leach-Bliley Act (GLBA, còn gọi Financial Services Modernization Act, 1999) thuộc nhóm luật quyền riêng tư Hoa Kỳ, điều chỉnh hoạt động ATTT của ngân hàng, công ty bảo hiểm và công ty chứng khoán.",
+      "keyTakeaway": "GLBA (1999) = Tài chính (ngân hàng, bảo hiểm, công ty chứng khoán — không phải 'hãng an ninh')."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 65)"
+    ],
+    "academicNote": "Slide 65 (tr. 17) dịch cụm 'securities firms' trong GLBA (1999) thành 'các hãng an ninh'. Bản chất chuẩn theo pháp luật tài chính Hoa Kỳ là 'các công ty chứng khoán'.",
+    "reviewStatus": "academic_caution"
+  }
+]

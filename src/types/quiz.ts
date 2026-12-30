@@ -1,5 +1,6 @@
 export type QuestionPolarity = 'positive' | 'negative';
 export type AnswerType = 'single_choice' | 'boolean';
+export type QuestionTier = 1 | 2 | 3 | 4;
 
 export interface Option {
   id: string; // e.g. "A", "B", "C", "D" or "true", "false"
@@ -28,6 +29,11 @@ export interface Question {
   sourceReferences: string[];
   academicNote?: string;
   reviewStatus: 'verified' | 'academic_caution';
+  // Optional fields for tiered slide questions (backward compatible with legacy 70-question bank)
+  tier?: QuestionTier;
+  sectionId?: string;
+  sequenceOrder?: number;
+  relatedSlideIds?: string[];
 }
 
 export interface Topic {
@@ -57,6 +63,7 @@ export interface UserAnswerRecord {
 export interface QuizSessionState {
   mode: QuizMode;
   topicId?: string;
+  tier?: QuestionTier;
   questionIds: number[];
   currentIndex: number;
   userAnswers: Record<number, UserAnswerRecord>;

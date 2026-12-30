@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { Question, QuizMode, QuizSessionState, UserProgressStore } from './types/quiz';
+import { Question, QuestionTier, QuizMode, QuizSessionState, UserProgressStore } from './types/quiz';
 import questionsRaw from './data/questions.json';
 import slideQuestionsRaw from './data/slide-questions.json';
 import { SLIDES } from './data/slides';
@@ -25,6 +25,7 @@ import {
   resetSlideProgress,
 } from './utils/slide-storage';
 import { shuffleArray, shuffleQuestionOptions, evaluateAnswer } from './utils/quiz-engine';
+import { prepareSlideQuizSession, TIER_META } from './utils/slide-quiz';
 
 const buildQuestionsMapFromList = (
   list: Question[],
@@ -156,46 +157,37 @@ export const App: React.FC = () => {
     [progressStore]
   );
 
-  // Start a Slide Quiz Mode
+  // Start a Slide Quiz Mode (supports optional tier: 1 | 2 | 3 | 4)
   const handleStartSlideQuiz = useCallback(
     (
       mode: 'sequential' | 'random' | 'incorrect' | 'bookmarked',
-      slideId?: string
+      slideId?: string,
+      tier?: QuestionTier
     ) => {
-      const pool = slideId
-        ? slideQuestions.filter((q) => q.topicId === slideId)
-        : slideQuestions;
-      const poolIds = pool.map((q) => q.id);
-      const poolSet = new Set(poolIds);
+      const prepared = prepareSlideQuizSession(
+        slideQuestions,
+        mode,
+        slideId,
+        tier,
+        slideProgressStore
+      );
 
-      let questionIds: number[] = [];
-      if (mode === 'sequential') {
-        questionIds = poolIds;
-      } else if (mode === 'random') {
-        questionIds = shuffleArray(poolIds);
-      } else if (mode === 'incorrect') {
-        questionIds = slideProgressStore.incorrectQuestionIds.filter((id) => poolSet.has(id));
-        if (questionIds.length === 0) {
+      if (prepared.questionIds.length === 0) {
+        if (mode === 'incorrect') {
           alert('Hiện bạn chưa có câu hỏi nào bị trả lời sai trong phần này!');
-          return;
-        }
-      } else if (mode === 'bookmarked') {
-        questionIds = slideProgressStore.bookmarkedQuestionIds.filter((id) => poolSet.has(id));
-        if (questionIds.length === 0) {
+        } else if (mode === 'bookmarked') {
           alert('Hiện bạn chưa đánh dấu câu hỏi nào trong phần Slide!');
-          return;
+        } else {
+          alert('Chưa có câu hỏi nào được mở cho phần/bậc này!');
         }
-      }
-
-      if (questionIds.length === 0) {
-        alert('Chưa có câu hỏi nào được mở cho phần này!');
         return;
       }
 
       const session: QuizSessionState = {
-        mode: slideId && mode === 'sequential' ? 'topic' : mode,
-        topicId: slideId,
-        questionIds,
+        mode: prepared.resolvedTopicId && mode === 'sequential' ? 'topic' : mode,
+        topicId: prepared.resolvedTopicId,
+        tier,
+        questionIds: prepared.questionIds,
         currentIndex: 0,
         userAnswers: {},
         bookmarkedIds: [...slideProgressStore.bookmarkedQuestionIds],
@@ -205,7 +197,7 @@ export const App: React.FC = () => {
 
       setActiveSessionSource('slides');
       setActiveSpace('slides');
-      setQuestionsMap(buildQuestionsMapFromList(slideQuestions, mode === 'random'));
+      setQuestionsMap(buildQuestionsMapFromList(slideQuestions, prepared.shouldShuffleOptions));
       setActiveSession(session);
       setCurrentPage('quiz');
     },
@@ -395,6 +387,11 @@ export const App: React.FC = () => {
       : homeTopology;
 
   // Dynamic Result breakdown groups for Slide sessions
+  const hasCrossSlideInSession = Boolean(
+    activeSessionSource === 'slides' &&
+      activeSession?.questionIds.some((id) => questionsMap[id]?.topicId === 'cross-slide')
+  );
+
   const slideResultBreakdown =
     activeSessionSource === 'slides' && activeSession
       ? activeSession.topicId
@@ -406,16 +403,27 @@ export const App: React.FC = () => {
                 .map((q) => [q.conceptId, { id: q.conceptId, title: q.conceptName }])
             ).values()
           )
-        : SLIDES.filter((s) => s.status === 'ready').map((s) => ({
-            id: s.id,
-            title: `${s.shortTitle}: ${s.title}`,
-          }))
+        : [
+            ...SLIDES.filter((s) => s.status === 'ready').map((s) => ({
+              id: s.id,
+              title: `${s.shortTitle}: ${s.title}`,
+            })),
+            ...(hasCrossSlideInSession
+              ? [{ id: 'cross-slide', title: 'Liên kết chéo 7 Slide' }]
+              : []),
+          ]
       : undefined;
 
   const slideSessionTitle =
     activeSessionSource === 'slides' && activeSession
-      ? currentSlideObj
-        ? `${currentSlideObj.shortTitle}: ${currentSlideObj.title}`
+      ? activeSession.topicId === 'cross-slide' || activeSession.tier === 4
+        ? TIER_META[4].title
+        : currentSlideObj
+        ? activeSession.tier
+          ? `${currentSlideObj.shortTitle} — ${TIER_META[activeSession.tier].title}`
+          : `${currentSlideObj.shortTitle}: ${currentSlideObj.title}`
+        : activeSession.tier === 3
+        ? 'Săn bẫy toàn môn — 7 Slide (Bậc 3)'
         : activeSession.mode === 'incorrect'
         ? 'Ôn câu sai — Slide'
         : activeSession.mode === 'bookmarked'
@@ -511,7 +519,7 @@ export const App: React.FC = () => {
               if (activeSessionSource === 'slides') {
                 const retryMode =
                   activeSession.mode === 'random' ? 'random' : 'sequential';
-                handleStartSlideQuiz(retryMode, activeSession.topicId);
+                handleStartSlideQuiz(retryMode, activeSession.topicId, activeSession.tier);
               } else {
                 handleStartMode(activeSession.mode, activeSession.topicId);
               }
@@ -520,7 +528,9 @@ export const App: React.FC = () => {
             breakdownGroups={slideResultBreakdown}
             breakdownTitle={
               activeSessionSource === 'slides'
-                ? activeSession.topicId
+                ? activeSession.topicId === 'cross-slide'
+                  ? 'Phân tích Năng lực theo Tuyến liên kết chéo'
+                  : activeSession.topicId
                   ? 'Phân tích Năng lực theo từng Mảng kiến thức'
                   : 'Phân tích Năng lực theo từng Slide'
                 : undefined

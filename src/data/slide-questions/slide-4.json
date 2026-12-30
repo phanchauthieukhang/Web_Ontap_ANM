@@ -1,0 +1,1924 @@
+[
+  {
+    "id": 4001,
+    "originalQuestion": "Cuối giờ chiều thứ Sáu, một người xưng trợ lý Giám đốc gọi cho kế toán, khen làm việc nhanh nhẹn rồi ép gửi số tài khoản trong 5 phút kẻo mất hợp đồng, nhưng tỏ ra bực bội và từ chối cho số gọi lại. Đây là biểu hiện rõ nhất của điều gì?",
+    "displayQuestion": "Cuối giờ chiều thứ Sáu, một người xưng trợ lý Giám đốc gọi cho kế toán, khen làm việc nhanh nhẹn rồi ép gửi số tài khoản trong 5 phút kẻo mất hợp đồng, nhưng tỏ ra bực bội và từ chối cho số gọi lại. Đây là biểu hiện rõ nhất của điều gì?",
+    "originalAnswer": "Tập hợp dấu hiệu cảnh báo của tấn công Social Engineering",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-fundamentals",
+    "conceptName": "Bản chất & dấu hiệu Social Engineering",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quy trình phê duyệt nội bộ khẩn cấp hợp lệ của chi nhánh ở xa",
+        "isCorrect": false,
+        "distractorRationale": "Quy trình hợp lệ luôn cho phép xác minh ngược qua số điện thoại nội bộ chính thức thay vì né tránh."
+      },
+      {
+        "id": "B",
+        "text": "Tập hợp dấu hiệu cảnh báo của tấn công Social Engineering",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tấn công Computer-based thông qua Pop-up và mã độc Scareware",
+        "isCorrect": false,
+        "distractorRationale": "Tình huống này là tương tác trực tiếp qua điện thoại (Human-based), không có cửa sổ Pop-up trình duyệt."
+      },
+      {
+        "id": "D",
+        "text": "Cuộc gọi kiểm thử xâm nhập đột xuất do nội bộ tự triển khai",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm thử xâm nhập hợp pháp bắt buộc phải có ủy quyền quản lý rõ ràng và phạm vi xác định trước."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Tình huống hội tụ 5/6 dấu hiệu cảnh báo trên slide tr. 9: bất ngờ khen tặng, tạo tình huống khẩn cấp, viện dẫn thẩm quyền/đe dọa mất khách, không cung cấp số gọi lại và khó chịu khi bị đặt câu hỏi.",
+      "keyTakeaway": "Khen bất ngờ + gấp + dọa + né gọi lại + cáu khi bị hỏi = dấu hiệu kinh điển của Social Engineering."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 6, 9"
+    ],
+    "reviewStatus": "verified",
+    "tier": 3
+  },
+  {
+    "id": 4002,
+    "originalQuestion": "Trong các yếu tố khiến doanh nghiệp dễ bị tấn công Social Engineering, vì sao cơ cấu có \"nhiều đơn vị tổ chức\" lại là một điểm yếu?",
+    "displayQuestion": "Trong các yếu tố khiến doanh nghiệp dễ bị tấn công Social Engineering, vì sao cơ cấu có \"nhiều đơn vị tổ chức\" lại là một điểm yếu?",
+    "originalAnswer": "Nhân viên không quen biết hết nhau nên khó xác minh người mạo danh nội bộ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-fundamentals",
+    "conceptName": "Bản chất & dấu hiệu Social Engineering",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thiếu chính sách phân loại dữ liệu thành bốn mức độ bảo mật khác nhau",
+        "isCorrect": false,
+        "distractorRationale": "Phân loại 4 mức dữ liệu là biện pháp quản trị vận hành phòng chống SE, không giải thích trực tiếp rủi ro nhiều đơn vị tổ chức."
+      },
+      {
+        "id": "B",
+        "text": "Tạo điều kiện cho email lừa đảo dễ vượt qua bộ lọc trên Mail Gateway",
+        "isCorrect": false,
+        "distractorRationale": "Lọc email rác/lừa đảo trên Mail Gateway thuộc tầng kỹ thuật chống Phishing, không phải hệ quả của cơ cấu phân tán."
+      },
+      {
+        "id": "C",
+        "text": "Nhân viên không quen biết hết nhau nên khó xác minh người mạo danh nội bộ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Làm lộ thông tin cá nhân của nhân viên trên các nền tảng mạng xã hội",
+        "isCorrect": false,
+        "distractorRationale": "Rò rỉ hồ sơ trên mạng xã hội bắt nguồn từ thói quen chia sẻ công khai, không do doanh nghiệp có nhiều đơn vị tổ chức."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 7 liệt kê 4 yếu tố khiến doanh nghiệp dễ bị SE: thiếu đào tạo an ninh, thiếu chính sách an ninh, dễ dàng truy cập thông tin, và nhiều đơn vị tổ chức (nhân viên khó nhận diện và xác minh đồng nghiệp ở chi nhánh/bộ phận khác).",
+      "keyTakeaway": "Tổ chức càng lớn, càng nhiều phòng ban/chi nhánh càng dễ bị kẻ gian mạo danh nội bộ."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 7"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4003,
+    "originalQuestion": "Thứ tự đúng của 4 bước trong một cuộc tấn công Social Engineering bài bản là gì?",
+    "displayQuestion": "Thứ tự đúng của 4 bước trong một cuộc tấn công Social Engineering bài bản là gì?",
+    "originalAnswer": "Nghiên cứu công ty mục tiêu → Lựa chọn nạn nhân → Phát triển mối quan hệ → Khai thác mối quan hệ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-lifecycle",
+    "conceptName": "Tiến trình tấn công & hậu quả",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nghiên cứu công ty mục tiêu → Lựa chọn nạn nhân → Phát triển mối quan hệ → Khai thác mối quan hệ",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Lựa chọn nạn nhân → Nghiên cứu công ty mục tiêu → Phát triển mối quan hệ → Khai thác mối quan hệ",
+        "isCorrect": false,
+        "distractorRationale": "Kẻ tấn công phải nghiên cứu công ty trước thì mới xác định được cá nhân dễ thao túng (như nhân viên bất mãn) để chọn làm nạn nhân."
+      },
+      {
+        "id": "C",
+        "text": "Nghiên cứu công ty mục tiêu → Phát triển mối quan hệ → Lựa chọn nạn nhân → Khai thác mối quan hệ",
+        "isCorrect": false,
+        "distractorRationale": "Không thể phát triển mối quan hệ trước khi đã khoanh vùng và lựa chọn nạn nhân cụ thể."
+      },
+      {
+        "id": "D",
+        "text": "Phá hoại hệ thống → Lựa chọn nạn nhân → Tiếp thị dịch vụ → Khai thác mối quan hệ",
+        "isCorrect": false,
+        "distractorRationale": "Chuỗi phá hoại → tiếp thị → hỗ trợ là quy trình riêng của kỹ thuật Reverse Social Engineering (tr. 26), không phải 4 bước tổng quát tr. 10."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 10, cuộc tấn công SE đi qua 3 pha lớn (Nghiên cứu → Phát triển → Khai thác) gồm đúng 4 bước: Nghiên cứu công ty mục tiêu → Lựa chọn nạn nhân (ưu tiên nhân viên bất mãn) → Phát triển mối quan hệ → Khai thác mối quan hệ.",
+      "keyTakeaway": "Nghiên cứu công ty trước, chọn nạn nhân bất mãn sau, rồi mới xây lòng tin và khai thác."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 10"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b4-s2",
+    "sequenceOrder": 4
+  },
+  {
+    "id": 4004,
+    "originalQuestion": "Khi doanh nghiệp đã triển khai tường lửa, IDS và phần mềm diệt virus hiện đại nhất, các cuộc tấn công Social Engineering sẽ bị ngăn chặn triệt để.",
+    "displayQuestion": "Khi doanh nghiệp đã triển khai tường lửa, IDS và phần mềm diệt virus hiện đại nhất, các cuộc tấn công Social Engineering sẽ bị ngăn chặn triệt để.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-fundamentals",
+    "conceptName": "Bản chất & dấu hiệu Social Engineering",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 8 và tr. 15 khẳng định không có phần mềm hay phần cứng nào một mình chống được SE vì nó đi qua mắt xích con người."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 8 và tr. 15, dù có tường lửa, IDS và antivirus tốt nhất, không có phần mềm hay phần cứng nào có thể chống lại hoàn toàn một cuộc tấn công SE vì kẻ xấu khai thác chính nhân viên hợp pháp.",
+      "keyTakeaway": "Thiết bị kỹ thuật không vá được lỗ hổng tâm lý con người."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 8, 15"
+    ],
+    "reviewStatus": "verified",
+    "tier": 3
+  },
+  {
+    "id": 4005,
+    "originalQuestion": "Nhóm ba phương thức \"Online\", \"Telephone\" và \"Personal Approaches\" mô tả nội dung cốt lõi nào trong bài học Social Engineering?",
+    "displayQuestion": "Nhóm ba phương thức \"Online\", \"Telephone\" và \"Personal Approaches\" mô tả nội dung cốt lõi nào trong bài học Social Engineering?",
+    "originalAnswer": "Ba kênh tiếp cận để thuyết phục nạn nhân và thu thập thông tin của SE",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-approaches",
+    "conceptName": "3 kênh tiếp cận & nhóm mục tiêu",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ba kỹ thuật chèn mã lệnh SQL và Command Injection trên hệ thống web",
+        "isCorrect": false,
+        "distractorRationale": "Không liên quan đến chèn mã lệnh SQL/Command Injection; đây chỉ là nhầm lẫn từ tiêu đề gõ lỗi trên slide."
+      },
+      {
+        "id": "B",
+        "text": "Ba cơ chế tự nhân bản của mã độc trên mạng máy tính và thiết bị di động",
+        "isCorrect": false,
+        "distractorRationale": "Mã độc tự nhân bản thuộc bài học Malware (Virus, Worm, Zombie), không phải 3 kênh tiếp cận của SE."
+      },
+      {
+        "id": "C",
+        "text": "Ba kênh tiếp cận để thuyết phục nạn nhân và thu thập thông tin của SE",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Ba cấp độ phân loại bảo mật áp dụng cho tài liệu nội bộ trong tổ chức",
+        "isCorrect": false,
+        "distractorRationale": "Phân loại thông tin trong bài gồm 4 mức (tối mật, độc quyền, sử dụng nội bộ, sử dụng công cộng)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Nội dung tr. 12 trình bày 3 kênh tiếp cận SE để thu thập thông tin: Online (ẩn danh qua Internet), Telephone (giả mạo qua điện thoại) và Personal Approaches (hỏi trực tiếp mặt đối mặt).",
+      "keyTakeaway": "Cứ thấy Online / Telephone / Personal Approaches → 3 kênh tiếp cận Social Engineering."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 12"
+    ],
+    "academicNote": "Tầng 1 (Slide ghi gì): Trang tr. 12 đặt tiêu đề \"Tấn công bằng các câu lênh Injection\". Tầng 2 (Bản chất chuẩn): Đây là lỗi ghép nhầm/đánh máy tiêu đề của người biên soạn slide (bản gốc CEH là Information Gathering / How Social Engineers Approach Targets); nội dung hoàn toàn không liên quan tới SQL Injection hay Command Injection.",
+    "reviewStatus": "academic_caution",
+    "tier": 3
+  },
+  {
+    "id": 4006,
+    "originalQuestion": "Trong tình huống kẻ tấn công hỏi lễ tân Jessica rằng \"Công ty cô có chị Rebecca không?\", chiến thuật nào được dùng và vì sao lễ tân dễ trở thành mục tiêu?",
+    "displayQuestion": "Trong tình huống kẻ tấn công hỏi lễ tân Jessica rằng \"Công ty cô có chị Rebecca không?\", chiến thuật nào được dùng và vì sao lễ tân dễ trở thành mục tiêu?",
+    "originalAnswer": "Mượn tên nội bộ tạo lòng tin chéo; lễ tân có nghề nghiệp luôn sẵn lòng giúp đỡ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-approaches",
+    "conceptName": "3 kênh tiếp cận & nhóm mục tiêu",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thu thập qua Shoulder Surfing; vì quầy lễ tân thường đặt sát khu vực máy chủ",
+        "isCorrect": false,
+        "distractorRationale": "Tình huống này là đối thoại hỏi xác nhận tên thật để tạo thiện cảm, không phải nhìn trộm màn hình."
+      },
+      {
+        "id": "B",
+        "text": "Giả mạo qua Phishing; vì lễ tân thường xử lý nhiều email thanh toán mỗi ngày",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tiếp cận trực tiếp/đối thoại (Personal Approach), không phải gửi email lừa đảo Phishing."
+      },
+      {
+        "id": "C",
+        "text": "Khai thác Reverse SE; vì lễ tân nắm toàn quyền đặt lại mật khẩu mạng quản trị",
+        "isCorrect": false,
+        "distractorRationale": "Lễ tân không nắm quyền quản trị mạng; Reverse SE phải đi qua 3 bước phá hoại → tiếp thị → hỗ trợ."
+      },
+      {
+        "id": "D",
+        "text": "Mượn tên nội bộ tạo lòng tin chéo; lễ tân có nghề nghiệp luôn sẵn lòng giúp đỡ",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 13–14, chỉ cần biết một cái tên thật trong công ty (Rebecca) để hỏi xác nhận với mục tiêu dễ tiếp cận (Jessica) là đủ tạo ảo giác người quen nội bộ; tiếp tân và Help Desk dễ bị lợi dụng vì công việc yêu cầu luôn sẵn lòng giúp đỡ.",
+      "keyTakeaway": "Một cái tên thật nội bộ + thiện chí nghề nghiệp của lễ tân/Help Desk = cửa ngõ dễ khai thác nhất."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 13-14"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4007,
+    "originalQuestion": "Kẻ lạ mặc đồng phục Aircon báo phòng máy quá nóng rồi nhắc tới việc kiểm tra hệ thống HVAC để lẻn vào phòng máy chủ. Đây là kịch bản nào?",
+    "displayQuestion": "Kẻ lạ mặc đồng phục Aircon báo phòng máy quá nóng rồi nhắc tới việc kiểm tra hệ thống HVAC để lẻn vào phòng máy chủ. Đây là kịch bản nào?",
+    "originalAnswer": "Mạo danh đối tác/kỹ thuật viên dịch vụ (Impersonation)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-human-based",
+    "conceptName": "Kỹ thuật Human-based SE",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mạo danh đối tác/kỹ thuật viên dịch vụ (Impersonation)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Xâm nhập vật lý bằng cách giữ cửa giúp (Piggybacking)",
+        "isCorrect": false,
+        "distractorRationale": "Piggybacking là nhờ nhân viên quẹt thẻ/giữ cửa mở hộ (như cớ quên thẻ ID), không phải giả thợ sửa điều hòa."
+      },
+      {
+        "id": "C",
+        "text": "Tấn công đảo ngược thế chủ động (Reverse SE)",
+        "isCorrect": false,
+        "distractorRationale": "Reverse SE cần tạo sự cố trước và quảng bá dịch vụ để nạn nhân tự tìm đến gọi hỗ trợ."
+      },
+      {
+        "id": "D",
+        "text": "Khảo sát trực tiếp không giả danh (In Person)",
+        "isCorrect": false,
+        "distractorRationale": "Kẻ này chủ động khoác vỏ bọc kỹ thuật viên Aircon và dùng thuật ngữ HVAC nên là mạo danh (Impersonation)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 22 minh họa kẻ tấn công giả dịch vụ kỹ thuật Aircon và cố tình dùng thuật ngữ chuyên ngành HVAC nhằm tăng độ tin cậy để tiếp cận phòng máy chủ — thuộc nhóm mạo danh trong Human-based SE.",
+      "keyTakeaway": "Mạo danh thường đánh vào 1 trong 3 đòn: lòng thương cảm, nỗi sợ quyền lực, hoặc vỏ bọc chuyên môn (như HVAC)."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 18-22"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4008,
+    "originalQuestion": "Kẻ tấn công lục tìm trong thùng rác, hộp thư, thùng giấy máy in và các mảnh ghi chú bỏ đi của doanh nghiệp để gom hóa đơn điện thoại, thông tin liên lạc, hoạt động và tài chính. Kỹ thuật này gọi là gì?",
+    "displayQuestion": "Kẻ tấn công lục tìm trong thùng rác, hộp thư, thùng giấy máy in và các mảnh ghi chú bỏ đi của doanh nghiệp để gom hóa đơn điện thoại, thông tin liên lạc, hoạt động và tài chính. Kỹ thuật này gọi là gì?",
+    "originalAnswer": "Dumpster Diving",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-human-based",
+    "conceptName": "Kỹ thuật Human-based SE",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shoulder Surfing",
+        "isCorrect": false,
+        "distractorRationale": "Shoulder Surfing là nhìn trộm qua vai hoặc dùng ống nhòm từ xa để lấy mật khẩu, số CMND, số tài khoản (tr. 23)."
+      },
+      {
+        "id": "B",
+        "text": "Eavesdropping",
+        "isCorrect": false,
+        "distractorRationale": "Eavesdropping là nghe lén/đọc trộm trái phép hội thoại hoặc tin nhắn (tr. 23), không phải bới rác thu thập giấy tờ."
+      },
+      {
+        "id": "C",
+        "text": "Tailgating",
+        "isCorrect": false,
+        "distractorRationale": "Tailgating là bám đuôi lẻn qua cánh cửa kiểm soát an ninh vào khu vực bảo vệ chặt chẽ (tr. 25)."
+      },
+      {
+        "id": "D",
+        "text": "Dumpster Diving",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 24 định nghĩa Dumpster Diving là \"tìm kiếm kho báu của người khác trong thùng rác\" — khai thác 4 nguồn (thùng rác, hộp thư, thùng máy in, ghi chú) để thu hóa đơn điện thoại, thông tin liên lạc, hoạt động và tài chính.",
+      "keyTakeaway": "Bới rác/thùng giấy máy in gom hóa đơn = Dumpster Diving → phòng chống bằng máy xé/hủy giấy."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 24"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4009,
+    "originalQuestion": "Một người lạ ôm hai thùng tài liệu đi tới cửa kiểm soát thẻ từ và nói với nhân viên bên trong: \"Tôi quên thẻ ID ở nhà, vui lòng giúp tôi giữ cửa với!\". Người nhân viên cả nể liền quẹt thẻ và giữ cửa mở cho người lạ đi vào. Đây là kỹ thuật nào?",
+    "displayQuestion": "Một người lạ ôm hai thùng tài liệu đi tới cửa kiểm soát thẻ từ và nói với nhân viên bên trong: \"Tôi quên thẻ ID ở nhà, vui lòng giúp tôi giữ cửa với!\". Người nhân viên cả nể liền quẹt thẻ và giữ cửa mở cho người lạ đi vào. Đây là kỹ thuật nào?",
+    "originalAnswer": "Piggybacking",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-human-based",
+    "conceptName": "Kỹ thuật Human-based SE",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tailgating",
+        "isCorrect": false,
+        "distractorRationale": "Tailgating là lẻn bám theo mà người có thẩm quyền không hay biết/không đồng thuận (slide tr. 25 mô tả kèm đeo thẻ ID giả)."
+      },
+      {
+        "id": "B",
+        "text": "In Person",
+        "isCorrect": false,
+        "distractorRationale": "In Person (tr. 25) chỉ chung việc trực tiếp khảo sát công ty thu thập thông tin công nghệ và liên lạc."
+      },
+      {
+        "id": "C",
+        "text": "Reverse Social Engineering",
+        "isCorrect": false,
+        "distractorRationale": "Reverse SE (tr. 26) theo mô hình phá hoại → tiếp thị → hỗ trợ kỹ thuật để nạn nhân tự tìm đến."
+      },
+      {
+        "id": "D",
+        "text": "Piggybacking",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Đúng ví dụ slide tr. 26 về Piggybacking: kẻ tấn công viện cớ \"Tôi quên thẻ ID ở nhà\" để thuyết phục người có thẩm quyền chủ động giữ cửa mở cho đi vào khu vực hạn chế.",
+      "keyTakeaway": "Có sự đồng thuận / chủ động giữ cửa giúp = Piggybacking • Bám đuôi không hay biết = Tailgating."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 25-26"
+    ],
+    "academicNote": "Tầng 1 (Slide ghi gì): tr. 25 mô tả Tailgating là người giả mạo đeo thẻ ID giả đi qua cửa an ninh; tr. 26 mô tả Piggybacking là người có thẩm quyền chủ động cho phép người không hợp lệ vào bằng cách giữ cửa mở. Tầng 2 (Bản chất chuẩn CEH/quốc tế): Ranh giới phân biệt cốt lõi là sự đồng thuận (consent) — Tailgating là không đồng thuận/không hay biết, Piggybacking là người có thẩm quyền biết và chủ động giúp.",
+    "reviewStatus": "academic_caution",
+    "tier": 3
+  },
+  {
+    "id": 4010,
+    "originalQuestion": "Reverse Social Engineering là kỹ thuật phòng thủ chủ động, trong đó nhân viên công ty điều tra ngược và gài bẫy lại kẻ tấn công.",
+    "displayQuestion": "Reverse Social Engineering là kỹ thuật phòng thủ chủ động, trong đó nhân viên công ty điều tra ngược và gài bẫy lại kẻ tấn công.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-human-based",
+    "conceptName": "Kỹ thuật Human-based SE",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Reverse SE không phải biện pháp phòng thủ của nạn nhân; kẻ tấn công vẫn là bên chủ mưu gài bẫy đảo ngược thế tiếp cận."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 26, Reverse SE là kỹ thuật TẤN CÔNG gồm 3 bước: phá hoại (sabotage) → tiếp thị (advertising) → hỗ trợ công nghệ (assisting), khiến chính nhân viên tự tìm đến kẻ giả mạo chuyên gia/quyền lực và nộp thông tin.",
+      "keyTakeaway": "Reverse SE đảo ngược 'ai liên hệ trước' — nạn nhân tự tìm đến kẻ tấn công."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 26"
+    ],
+    "reviewStatus": "verified",
+    "tier": 3
+  },
+  {
+    "id": 4011,
+    "originalQuestion": "Trong nhánh Computer-based Social Engineering, loại email cảnh báo giả về virus, Trojan hoặc sâu máy tính gây hoang mang hoặc lừa người dùng tự xóa tệp gọi là gì?",
+    "displayQuestion": "Trong nhánh Computer-based Social Engineering, loại email cảnh báo giả về virus, Trojan hoặc sâu máy tính gây hoang mang hoặc lừa người dùng tự xóa tệp gọi là gì?",
+    "originalAnswer": "Hoax Letters",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-computer-based",
+    "conceptName": "Kỹ thuật Computer-based SE & SMS",
+    "options": [
+      {
+        "id": "A",
+        "text": "Instant Chat Messenger",
+        "isCorrect": false,
+        "distractorRationale": "Instant Chat Messenger là trò chuyện trực tuyến với mục tiêu cụ thể để moi thông tin cá nhân như ngày sinh, tên tuổi."
+      },
+      {
+        "id": "B",
+        "text": "Chain Letters",
+        "isCorrect": false,
+        "distractorRationale": "Chain Letters hứa tặng quà miễn phí (tiền, phần mềm) kèm điều kiện người nhận phải chuyển tiếp thư cho nhiều người khác (tr. 29)."
+      },
+      {
+        "id": "C",
+        "text": "Spam Email",
+        "isCorrect": false,
+        "distractorRationale": "Spam Email là thư rác không mong muốn gửi hàng loạt nhằm thu thập thông tin tài chính, số an sinh xã hội và thông tin mạng."
+      },
+      {
+        "id": "D",
+        "text": "Hoax Letters",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 29 định nghĩa rõ: những lá thư Hoax là các email cảnh báo giả về virus, Trojan, sâu máy tính có thể làm tổn hại hệ thống người dùng.",
+      "keyTakeaway": "Cảnh báo virus giả = Hoax • Hứa quà ép chuyển tiếp = Chain Letters."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 29"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4012,
+    "originalQuestion": "Một khách hàng nhận SMS khẩn cấp giả danh bảo mật ngân hàng yêu cầu gọi vào một số điện thoại, sau đó bị hệ thống ghi âm giả đòi đọc số thẻ tín dụng. Đây là hình thức nào?",
+    "displayQuestion": "Một khách hàng nhận SMS khẩn cấp giả danh bảo mật ngân hàng yêu cầu gọi vào một số điện thoại, sau đó bị hệ thống ghi âm giả đòi đọc số thẻ tín dụng. Đây là hình thức nào?",
+    "originalAnswer": "Tấn công SMS (Smishing) kết hợp gọi tổng đài giả (Vishing)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-computer-based",
+    "conceptName": "Kỹ thuật Computer-based SE & SMS",
+    "options": [
+      {
+        "id": "A",
+        "text": "Email spam dạng Baiting dụ tải mã độc nghe lén Trojan",
+        "isCorrect": false,
+        "distractorRationale": "Kịch bản dụ tải công cụ nghe lén SMS chứa Trojan (SMS.exe, freetraial.exe) là email spam riêng biệt."
+      },
+      {
+        "id": "B",
+        "text": "Thư dây chuyền Chain Letters ép chuyển tiếp để gom email",
+        "isCorrect": false,
+        "distractorRationale": "Chain Letters hứa tặng quà miễn phí kèm điều kiện chuyển tiếp thư cho nhiều người khác."
+      },
+      {
+        "id": "C",
+        "text": "Tấn công SMS (Smishing) kết hợp gọi tổng đài giả (Vishing)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tấn công Phishing điều hướng sang tên miền giả đuôi .org",
+        "isCorrect": false,
+        "distractorRationale": "Ở tình huống này kẻ gian dùng tin nhắn SMS kết hợp cuộc gọi ghi âm giả, không gửi link tên miền .org."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 33 minh họa tấn công SE qua SMS (Smishing): lợi dụng thông báo khẩn cấp giả danh bảo mật ngân hàng để lừa nạn nhân tự gọi vào số tổng đài ghi âm giả (Vishing) và đọc số thẻ tín dụng/debit.",
+      "keyTakeaway": "Tách rõ: SMS giả ngân hàng dụ gọi đọc số thẻ (tr. 33) = Smishing + Vishing • Email dụ tải tool đọc trộm SMS (tr. 34) = Trojan."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 33"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4013,
+    "originalQuestion": "Mục đích thực sự của chiến dịch email spam mời tải công cụ \"Fake SMS Spying Tool\" (kèm các tệp SMS.exe, freetraial.exe, smstrrap.exe) là gì?",
+    "displayQuestion": "Mục đích thực sự của chiến dịch email spam mời tải công cụ \"Fake SMS Spying Tool\" (kèm các tệp SMS.exe, freetraial.exe, smstrrap.exe) là gì?",
+    "originalAnswer": "Đánh vào tính tò mò muốn đọc trộm tin nhắn người khác để dụ tải mã độc",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-computer-based",
+    "conceptName": "Kỹ thuật Computer-based SE & SMS",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thu thập danh sách số điện thoại nạn nhân để phát tán tin nhắn rác hàng loạt",
+        "isCorrect": false,
+        "distractorRationale": "Mục tiêu chính là dụ người dùng tải và chạy các tệp thực thi độc hại chứ không chỉ gom danh sách số."
+      },
+      {
+        "id": "B",
+        "text": "Đánh vào tính tò mò muốn đọc trộm tin nhắn người khác để dụ tải mã độc",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chuyển hướng trình duyệt sang trang ngân hàng giả để đánh cắp mã thẻ OTP",
+        "isCorrect": false,
+        "distractorRationale": "Chiến dịch không chuyển hướng sang trang web ngân hàng giả mà gửi link tải tệp .exe chứa mã độc."
+      },
+      {
+        "id": "D",
+        "text": "Khai thác lỗ hổng tổng đài nội bộ PBX nhằm thực hiện cuộc gọi quốc tế miễn phí",
+        "isCorrect": false,
+        "distractorRationale": "Tấn công PBX là nhánh xâm nhập hệ thống điện thoại nội bộ, khác với email spam dụ cài phần mềm."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 34, kẻ tấn công gửi email spam dụ dỗ người dùng tải ứng dụng hứa hẹn đọc trộm tin nhắn SMS của người khác, thực chất chèn xen kẽ các tệp thực thi độc hại như SMS.exe, freetraial.exe, smstrrap.exe.",
+      "keyTakeaway": "Mồi nhử đánh vào lòng tò mò ('xem trộm SMS') qua email spam = dạng Baiting cài mã độc Trojan."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 34"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4014,
+    "originalQuestion": "Phát biểu nào phản ánh đúng đặc điểm của mối đe dọa nội bộ (Insider Threat) và biện pháp giám sát cần áp dụng?",
+    "displayQuestion": "Phát biểu nào phản ánh đúng đặc điểm của mối đe dọa nội bộ (Insider Threat) và biện pháp giám sát cần áp dụng?",
+    "originalAnswer": "60% tấn công xảy ra sau tường lửa; dữ liệu giấu qua Steganography; cần ghi nhật ký kiểm toán",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-insider",
+    "conceptName": "Mối đe dọa nội bộ & ma trận phòng chống",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ xảy ra khi có gián điệp cài từ ngoài; dữ liệu lộ qua USB; chỉ cần kiểm soát đăng nhập",
+        "isCorrect": false,
+        "distractorRationale": "Còn động cơ trả thù (Revenge) của nhân viên bất mãn; \"Logging\" là ghi nhật ký, không phải chỉ đăng nhập."
+      },
+      {
+        "id": "B",
+        "text": "60% tấn công xảy ra ngoài tường lửa; dữ liệu gửi qua Phishing; cần tăng mật khẩu tĩnh VPN",
+        "isCorrect": false,
+        "distractorRationale": "Thống kê trên slide nêu 60% cuộc tấn công xảy ra PHÍA SAU tường lửa, không phải bên ngoài tường lửa."
+      },
+      {
+        "id": "C",
+        "text": "60% tấn công xảy ra sau tường lửa; dữ liệu lộ qua SQLi; chỉ cần kiểm toán sau khi thôi việc",
+        "isCorrect": false,
+        "distractorRationale": "Sơ đồ nhân viên bất mãn minh họa giấu tin bằng Steganography, và phải ghi nhật ký/kiểm toán thường xuyên."
+      },
+      {
+        "id": "D",
+        "text": "60% tấn công xảy ra sau tường lửa; dữ liệu giấu qua Steganography; cần ghi nhật ký kiểm toán",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Khớp chính xác 3 slide tr. 35–37: 60% tấn công xảy ra phía sau tường lửa; hai động cơ Spying & Revenge (tr. 36 minh họa gửi dữ liệu qua Steganography); và 6 lớp ngăn chặn gồm Logging & Auditing.",
+      "keyTakeaway": "60% sau tường lửa • Steganography tuồn bí mật • Logging & Auditing = Ghi nhật ký & kiểm toán."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 35-37"
+    ],
+    "academicNote": "Tầng 1 (Slide ghi gì): Một trong 6 biện pháp chống mối đe dọa nội bộ trên tr. 37 ghi \"Đăng nhập và kiểm toán\". Tầng 2 (Bản chất chuẩn): Đây là lỗi dịch máy cụm \"Logging and Auditing\" — Logging trong ATTT là Ghi nhật ký hệ thống để lưu vết hành vi và phục vụ kiểm toán/điều tra, KHÔNG phải hành động đăng nhập (Login).",
+    "reviewStatus": "academic_caution",
+    "tier": 3
+  },
+  {
+    "id": 4015,
+    "originalQuestion": "Theo bảng đối ứng phòng chống xâm nhập, hai biện pháp xử lý \"mạo danh cuộc gọi Help Desk\" và \"lang thang tìm phòng mở\" lần lượt là gì?",
+    "displayQuestion": "Theo bảng đối ứng phòng chống xâm nhập, hai biện pháp xử lý \"mạo danh cuộc gọi Help Desk\" và \"lang thang tìm phòng mở\" lần lượt là gì?",
+    "originalAnswer": "Gán mã PIN cho từng nhân viên được hỗ trợ và hộ tống tất cả khách ra vào",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-insider",
+    "conceptName": "Mối đe dọa nội bộ & ma trận phòng chống",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gán mã PIN cho từng nhân viên được hỗ trợ và hộ tống tất cả khách ra vào",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Khóa, theo dõi chặt phòng thư tín và từ chối chuyển tiếp cuộc gọi trên PBX",
+        "isCorrect": false,
+        "distractorRationale": "Khóa phòng thư tín chống chèn bản ghi nhớ giả; kiểm soát chuyển tiếp PBX chống ăn cắp số điện thoại."
+      },
+      {
+        "id": "C",
+        "text": "Quản lý chặt thẻ an ninh ra vào và cập nhật kiểm kê thiết bị phòng máy chủ",
+        "isCorrect": false,
+        "distractorRationale": "Thẻ an ninh chống truy cập vật lý trái phép ở lối vào; kiểm kê thiết bị dành cho phòng máy/điện thoại riêng."
+      },
+      {
+        "id": "D",
+        "text": "Không gõ mật khẩu khi có người đứng gần và đào tạo nhân viên bảo vệ sảnh",
+        "isCorrect": false,
+        "distractorRationale": "Không gõ mật khẩu khi có người đứng gần là biện pháp trực tiếp chống nhìn trộm (Shoulder surfing)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Khớp đúng dòng 4 và dòng 5 bảng tr. 38: chống mạo danh cuộc gọi trợ giúp bằng mã PIN xác thực cho từng nhân viên được Help Desk hỗ trợ; chống lang thang tìm phòng mở bằng cách hộ tống tất cả các khách.",
+      "keyTakeaway": "Mạo danh gọi Help Desk → mã PIN • Lang thang phòng mở → hộ tống khách • Ghi nhớ giả → khóa Mail Room."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 38"
+    ],
+    "academicNote": "Tầng 1 (Slide ghi gì): \"Gán một mã PIN cho mỗi nhân viên bàn hỗ trợ giúp đỡ\". Tầng 2 (Bản chất chuẩn CEH): Nguyên gốc là \"Assign a PIN to each employee that the help desk supports\" — nghĩa là cấp mã PIN xác thực cho từng nhân viên/người dùng mà bàn hỗ trợ phục vụ để xác minh khi họ gọi điện yêu cầu cấp lại mật khẩu, chứ không phải chỉ cấp PIN cho người trực tổng đài.",
+    "reviewStatus": "academic_caution",
+    "tier": 3
+  },
+  {
+    "id": 4016,
+    "originalQuestion": "Không có một giải pháp đơn lẻ nào ngăn chặn hoàn toàn mối đe dọa nội bộ, nên tổ chức phải kết hợp đồng bộ các biện pháp kiểm soát kỹ thuật, ghi nhật ký kiểm toán và chính sách.",
+    "displayQuestion": "Không có một giải pháp đơn lẻ nào ngăn chặn hoàn toàn mối đe dọa nội bộ, nên tổ chức phải kết hợp đồng bộ các biện pháp kiểm soát kỹ thuật, ghi nhật ký kiểm toán và chính sách.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-insider",
+    "conceptName": "Mối đe dọa nội bộ & ma trận phòng chống",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Sơ đồ phòng chống mối đe dọa nội bộ khẳng định không tồn tại một giải pháp duy nhất; cần phối hợp đủ 6 lớp bảo vệ."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Khớp nguyên văn sơ đồ 6 biện pháp và kết luận của slide tr. 37 về phòng chống Insider Threat.",
+      "keyTakeaway": "Chống Insider bắt buộc dùng đồng bộ cả 6 lớp quản trị + kỹ thuật."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 37"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4017,
+    "originalQuestion": "Sâu máy tính nào được nêu đích danh vì lan truyền nhanh nhắm vào người dùng mạng xã hội?",
+    "displayQuestion": "Sâu máy tính nào được nêu đích danh vì lan truyền nhanh nhắm vào người dùng mạng xã hội?",
+    "originalAnswer": "Koobface",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-social-identity",
+    "conceptName": "Mạng xã hội & Ăn cắp danh tính",
+    "options": [
+      {
+        "id": "A",
+        "text": "Morris",
+        "isCorrect": false,
+        "distractorRationale": "Morris là sâu mạng nổi tiếng năm 1988 xuất hiện ở bài Malware, không phải sâu mạng xã hội được nêu trên tr. 46 bài SE."
+      },
+      {
+        "id": "B",
+        "text": "Melissa",
+        "isCorrect": false,
+        "distractorRationale": "Melissa là virus macro lây qua email đính kèm Word ở bài Malware, không phải sâu trên tr. 46 bài SE."
+      },
+      {
+        "id": "C",
+        "text": "Koobface",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "ZeuS",
+        "isCorrect": false,
+        "distractorRationale": "ZeuS là mã độc đánh cắp dữ liệu ngân hàng (Data Stealer) trên PC được nhắc ở bài Malware."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 46 nhắc đích danh sâu Koobface (đảo chữ của 'Facebook') là ví dụ điển hình về mã độc phát tán nhanh qua mạng xã hội nhắm vào người dùng doanh nghiệp.",
+      "keyTakeaway": "Mẹo nhớ: 'Koobface' đọc ngược gần giống 'Facebook' → sâu mạng xã hội."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 46"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b4-s7",
+    "sequenceOrder": 14
+  },
+  {
+    "id": 4018,
+    "originalQuestion": "Trong case study ăn cắp danh tính Steven Charles, kẻ tấn công làm cách nào ở Bước 2 để có giấy tờ tùy thân dùng mở thẻ tín dụng mới?",
+    "displayQuestion": "Trong case study ăn cắp danh tính Steven Charles, kẻ tấn công làm cách nào ở Bước 2 để có giấy tờ tùy thân dùng mở thẻ tín dụng mới?",
+    "originalAnswer": "Dùng hóa đơn trộm được tới Sở GTVT xin cấp lại bằng lái thật mang ảnh mặt mình",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-social-identity",
+    "conceptName": "Mạng xã hội & Ăn cắp danh tính",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉnh sửa ảnh trên bản quét bằng lái cũ của nạn nhân rồi in lại bằng nhựa giả",
+        "isCorrect": false,
+        "distractorRationale": "Kẻ tấn công không tự in bằng lái giả mà lợi dụng quy trình hành chính để lấy bằng lái thật do cơ quan cấp."
+      },
+      {
+        "id": "B",
+        "text": "Dùng hóa đơn trộm được tới Sở GTVT xin cấp lại bằng lái thật mang ảnh mặt mình",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Gửi email Phishing giả ngân hàng để dụ nạn nhân chụp hai mặt thẻ gửi qua mạng",
+        "isCorrect": false,
+        "distractorRationale": "Tình huống Steven Charles thực hiện theo chuỗi vật lý: hóa đơn tiện ích → Sở GTVT → quầy giao dịch ngân hàng."
+      },
+      {
+        "id": "D",
+        "text": "Gọi cho bộ phận dịch vụ thẻ mạo danh nạn nhân để xin đổi địa chỉ giao thẻ mới",
+        "isCorrect": false,
+        "distractorRationale": "Kẻ gian trực tiếp tới quầy ngân hàng báo quên số tài khoản rồi xuất trình bằng lái thật vừa xin cấp lại."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 52–56, sau khi lấy hóa đơn điện/nước/điện thoại qua Dumpster Diving hoặc Stolen Mail (slide gõ nhầm 'Sotolen Email'), kẻ gian tới Sở giao thông báo mất bằng, điền 2 mẫu đơn (cấp lại bằng + đổi địa chỉ) và chụp ảnh mình để được cấp bằng lái thật, sau đó ra ngân hàng mở thẻ khiến Steven thật gánh nợ $40,000.",
+      "keyTakeaway": "Mấu chốt vụ Steven Charles: dùng hóa đơn trộm để đổi ra BẰNG LÁI THẬT gắn ảnh kẻ gian."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 49, 52-56"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4019,
+    "originalQuestion": "Phát biểu nào mô tả đúng 4 trụ cột quản trị vận hành để phòng chống Social Engineering trong tổ chức?",
+    "displayQuestion": "Phát biểu nào mô tả đúng 4 trụ cột quản trị vận hành để phòng chống Social Engineering trong tổ chức?",
+    "originalAnswer": "Phân loại 4 mức dữ liệu; ủy quyền đúng cấp; kiểm tra & đình chỉ chặt; ứng phó sự cố thích hợp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-countermeasures",
+    "conceptName": "Biện pháp đối phó SE & Phishing",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phân loại 2 mức dữ liệu; cấp đặc quyền rộng; giữ quyền nhân viên cũ; ứng phó sự cố định kỳ",
+        "isCorrect": false,
+        "distractorRationale": "Phân loại chuẩn gồm 4 mức (tối mật, độc quyền, nội bộ, công cộng) và phải thu hồi quyền ngay khi nhân sự nghỉ."
+      },
+      {
+        "id": "B",
+        "text": "Phân loại 4 mức dữ liệu; bỏ qua kiểm tra lý lịch; cấp quyền admin chung; tăng tần suất báo cáo",
+        "isCorrect": false,
+        "distractorRationale": "Cần kiểm tra lý lịch nhân viên và không hiểu nhầm \"Proper Incident Response\" thành tăng tần suất báo cáo."
+      },
+      {
+        "id": "C",
+        "text": "Phân loại 3 mức dữ liệu; ủy quyền qua điện thoại; kiểm tra lý lịch; thu hồi quyền sau 30 ngày",
+        "isCorrect": false,
+        "distractorRationale": "Số mức phân loại là 4 (không phải 3) và không được trì hoãn thu hồi quyền của nhân viên bị đình chỉ."
+      },
+      {
+        "id": "D",
+        "text": "Phân loại 4 mức dữ liệu; ủy quyền đúng cấp; kiểm tra & đình chỉ chặt; ứng phó sự cố thích hợp",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Khớp trọn vẹn 4 trụ cột quản trị trên slide tr. 61: phân loại thông tin (4 mức), đặc quyền truy cập, kiểm tra nhân viên & xử lý đình chỉ đúng đắn, và ứng phó sự cố thích hợp (Proper Incident Response).",
+      "keyTakeaway": "4 mức phân loại: tối mật, độc quyền, sử dụng nội bộ, sử dụng công cộng • 'tần xuất phản hồi' = Ứng phó sự cố."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 61-62"
+    ],
+    "academicNote": "Tầng 1 (Slide ghi gì): tr. 61 ghi \"tần xuất phản hồi thích hợp\" và tr. 62 ghi \"Thay đổi công tác quản lý: thay đổi quy trình quản lý tài liệu sẽ bảo mật hơn quá trình ad-hoc\". Tầng 2 (Bản chất chuẩn CEH): tr. 61 là lỗi dịch nhầm chữ Incident trong \"Proper Incident Response\" (Ứng phó sự cố thích hợp); tr. 62 là \"Change Management: A documented change management process is more secure than an ad-hoc process\" (quy trình quản lý thay đổi được văn bản hóa).",
+    "reviewStatus": "academic_caution",
+    "tier": 3
+  },
+  {
+    "id": 4020,
+    "originalQuestion": "Trong công tác quản lý thay đổi (Change Management) nhằm đối phó Social Engineering, quy trình tùy tiện/tự phát (ad-hoc) đảm bảo tính bảo mật cao hơn quy trình được văn bản hóa.",
+    "displayQuestion": "Trong công tác quản lý thay đổi (Change Management) nhằm đối phó Social Engineering, quy trình tùy tiện/tự phát (ad-hoc) đảm bảo tính bảo mật cao hơn quy trình được văn bản hóa.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-countermeasures",
+    "conceptName": "Biện pháp đối phó SE & Phishing",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Quy trình tự phát (ad-hoc) không có dấu vết phê duyệt, rất dễ bị kẻ tấn công SE lợi dụng để chèn thay đổi trái phép."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 62 khẳng định quy trình quản lý thay đổi có tài liệu/văn bản hóa bảo mật hơn hẳn quy trình tùy tiện tự phát (ad-hoc).",
+      "keyTakeaway": "Văn bản hóa (documented) luôn bảo mật hơn tự phát (ad-hoc)."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 62"
+    ],
+    "reviewStatus": "verified",
+    "tier": 3
+  },
+  {
+    "id": 4021,
+    "originalQuestion": "Cặp dịch vụ mạng nguy cơ cao nào cần ưu tiên xác thực 2FA, và lớp phòng thủ Anti-Virus/Anti-Phishing nên bố trí tại đâu?",
+    "displayQuestion": "Cặp dịch vụ mạng nguy cơ cao nào cần ưu tiên xác thực 2FA, và lớp phòng thủ Anti-Virus/Anti-Phishing nên bố trí tại đâu?",
+    "originalAnswer": "VPN và Modem Pool — đặt tại người dùng đầu cuối (Endpoint) và Mail Gateway",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-countermeasures",
+    "conceptName": "Biện pháp đối phó SE & Phishing",
+    "options": [
+      {
+        "id": "A",
+        "text": "VPN và Modem Pool — đặt tại người dùng đầu cuối (Endpoint) và Mail Gateway",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Web công khai và DNS — đặt tại bộ định tuyến biên (Router) và tường lửa DMZ",
+        "isCorrect": false,
+        "distractorRationale": "Web công khai và DNS không phải cặp dịch vụ truy cập từ xa được bài giảng nêu ưu tiên 2FA cùng Mail Gateway."
+      },
+      {
+        "id": "C",
+        "text": "Email nội bộ và File Server — đặt tại máy chủ xác thực và cổng mạng VLAN",
+        "isCorrect": false,
+        "distractorRationale": "Email nội bộ và File Server nằm bên trong mạng LAN; bài học nêu đích danh VPN/Modem Pool và Endpoint/Mail Gateway."
+      },
+      {
+        "id": "D",
+        "text": "VPN và máy chủ cơ sở dữ liệu — đặt tại tường lửa ứng dụng Web (WAF) và IDS",
+        "isCorrect": false,
+        "distractorRationale": "Cặp chuẩn theo bài giảng là VPN và Modem Pool, kết hợp lọc mã độc ở cả người dùng đầu cuối và Mail Gateway."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 62 nêu rõ dùng 2FA thay mật khẩu tĩnh cho dịch vụ nguy cơ cao như VPN và Modem Pool (vì đây là cửa ngõ vào thẳng mạng nội bộ — lộ mật khẩu tĩnh vẫn chưa vào được nếu thiếu yếu tố thứ hai), và triển khai Anti-Virus/Anti-Phishing nhiều lớp ở cả đầu cuối lẫn Mail Gateway.",
+      "keyTakeaway": "2FA = VPN & Modem Pool • AV/Anti-Phishing = Endpoint + Mail Gateway."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 62"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4022,
+    "originalQuestion": "Khi kiểm tra các trang web nghi ngờ lừa đảo Phishing, cặp công cụ Netcraft và PhishTank có chức năng gì?",
+    "displayQuestion": "Khi kiểm tra các trang web nghi ngờ lừa đảo Phishing, cặp công cụ Netcraft và PhishTank có chức năng gì?",
+    "originalAnswer": "Netcraft là thanh công cụ đánh giá website; PhishTank là CSDL cộng đồng xác minh Phishing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-countermeasures",
+    "conceptName": "Biện pháp đối phó SE & Phishing",
+    "options": [
+      {
+        "id": "A",
+        "text": "Netcraft thu thập danh sách email mục tiêu; PhishTank theo dõi người nhận mở tệp đính kèm",
+        "isCorrect": false,
+        "distractorRationale": "Thu thập email và theo dõi mở tệp là vai trò của Email Extractor và ReadNotify trong kiểm thử SE."
+      },
+      {
+        "id": "B",
+        "text": "Netcraft là CSDL cộng đồng xác minh link; PhishTank là thanh công cụ đánh giá tuổi đời web",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược vai trò giữa hai công cụ Netcraft (browser toolbar) và PhishTank (community database)."
+      },
+      {
+        "id": "C",
+        "text": "Netcraft là thanh công cụ đánh giá website; PhishTank là CSDL cộng đồng xác minh Phishing",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Netcraft lọc email rác ngay trên Mail Gateway; PhishTank tự động khóa cổng chuyển tiếp PBX",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều là công cụ nhận diện/tra cứu website lừa đảo, không phải bộ lọc Mail Gateway hay quản lý PBX."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 64–65, Netcraft (netcraft.com) cung cấp thanh công cụ trình duyệt đánh giá website, còn PhishTank (phishtank.com) là cơ sở dữ liệu cộng đồng cho phép Submit, Verify, tra cứu 'Is it a phish?' và tích hợp API.",
+      "keyTakeaway": "Netcraft = thanh công cụ trình duyệt • PhishTank = cộng đồng gửi & xác minh link Phishing."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 63-65"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4023,
+    "originalQuestion": "Trong kiểm thử xâm nhập SE qua email, vai trò của Email Extractor, ReadNotify và hành động ở nhánh YES là gì?",
+    "displayQuestion": "Trong kiểm thử xâm nhập SE qua email, vai trò của Email Extractor, ReadNotify và hành động ở nhánh YES là gì?",
+    "originalAnswer": "Email Extractor gom địa chỉ mail; ReadNotify theo dõi mở tệp; nhánh YES lập báo cáo mục tiêu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-pentest",
+    "conceptName": "Thử nghiệm xâm nhập Social Engineering",
+    "options": [
+      {
+        "id": "A",
+        "text": "Email Extractor theo dõi mở tệp; ReadNotify gom địa chỉ mail; nhánh YES gửi cảnh báo tự động",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược vai trò giữa Email Extractor (thu thập) và ReadNotify (theo dõi mở mail/tệp)."
+      },
+      {
+        "id": "B",
+        "text": "Email Extractor gom địa chỉ mail; ReadNotify theo dõi mở tệp; nhánh YES lập báo cáo mục tiêu",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Email Extractor quét cổng mở; ReadNotify lọc thư lừa đảo; nhánh YES thu hồi quyền truy cập",
+        "isCorrect": false,
+        "distractorRationale": "Hai công cụ này phục vụ kiểm thử SE qua email chứ không phải quét cổng mạng hay lọc thư trên Mail Gateway."
+      },
+      {
+        "id": "D",
+        "text": "Email Extractor kiểm tra DNS; ReadNotify theo dõi cuộc gọi; nhánh YES xóa sạch tệp đính kèm",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều gắn với kênh Email; nhánh YES yêu cầu lập tài liệu (Document) toàn bộ thông tin trích xuất theo nạn nhân."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Khớp lưu đồ tr. 69–70: Email Extractor hỗ trợ thu thập địa chỉ email mục tiêu ở bước chuẩn bị; ReadNotify theo dõi phản ứng mở email/tệp đính kèm; khi có thông tin trích xuất (nhánh YES), Pen Tester lập tài liệu ghi nhận gắn với từng nạn nhân.",
+      "keyTakeaway": "Extractor = gom mail (tr. 69) • ReadNotify = theo dõi mở mail/file (tr. 70) • YES = lập báo cáo (Document)."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 69-70"
+    ],
+    "academicNote": "Tầng 1 (Slide ghi gì): Nhánh YES trên tr. 70 ghi \"Tất cả các tài liệu được phục hồi thông tin và tương ứng với từng nạn nhân\". Tầng 2 (Bản chất chuẩn CEH): Lỗi dịch máy động từ \"Document\" trong \"Document all extracted info and corresponding targets\" — nghĩa đúng là lập tài liệu/ghi chép báo cáo toàn bộ thông tin trích xuất gắn với từng nạn nhân để tổ chức khắc phục.",
+    "reviewStatus": "academic_caution",
+    "tier": 3
+  },
+  {
+    "id": 4024,
+    "originalQuestion": "Bước khởi đầu bắt buộc trước khi thu thập thông tin hay gửi email giả lập trong kiểm thử Social Engineering là phải có sự ủy quyền quản lý và xác định rõ phạm vi.",
+    "displayQuestion": "Bước khởi đầu bắt buộc trước khi thu thập thông tin hay gửi email giả lập trong kiểm thử Social Engineering là phải có sự ủy quyền quản lý và xác định rõ phạm vi.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-pentest",
+    "conceptName": "Thử nghiệm xâm nhập Social Engineering",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Vì kiểm thử SE liên quan trực tiếp đến pháp lý và quyền riêng tư, lưu đồ quy trình bắt buộc đặt bước ủy quyền ngay sau điểm bắt đầu."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 68–70, Pen Tester bắt buộc phải có sự ủy quyền quản lý rõ ràng (phòng ban, nhân viên, mức xâm nhập vật lý) và đặc biệt phải có sự cho phép khi gửi email giả ngân hàng để tránh vi phạm pháp luật và quyền riêng tư.",
+      "keyTakeaway": "Không có ủy quyền bằng văn bản → tuyệt đối không thực hiện kiểm thử xâm nhập SE."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 68-70"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2
+  },
+  {
+    "id": 4025,
+    "originalQuestion": "Yếu tố nào là nền tảng cơ bản nhất của mọi cuộc tấn công Social Engineering?",
+    "displayQuestion": "Yếu tố nào là nền tảng cơ bản nhất của mọi cuộc tấn công Social Engineering?",
+    "originalAnswer": "Sự tin tưởng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-fundamentals",
+    "conceptName": "Bản chất & dấu hiệu Social Engineering",
+    "tier": 1,
+    "sectionId": "b4-s1",
+    "sequenceOrder": 1,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sự đe dọa trực tiếp",
+        "isCorrect": false,
+        "distractorRationale": "Đe dọa chỉ là một trong ba đòn tâm lý được kẻ tấn công sử dụng sau khi đã có nền tảng tin tưởng."
+      },
+      {
+        "id": "B",
+        "text": "Sự tin tưởng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Lòng tham vật chất",
+        "isCorrect": false,
+        "distractorRationale": "Hấp dẫn bằng lợi ích hứa hẹn là một chiêu thao túng cụ thể, không phải nền tảng cơ bản nhất."
+      },
+      {
+        "id": "D",
+        "text": "Cảm giác khẩn cấp",
+        "isCorrect": false,
+        "distractorRationale": "Tạo tình huống khẩn cấp là dấu hiệu thúc ép nạn nhân hành động nhanh, không phải gốc rễ của SE."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 6, trong 5 hành vi dễ bị tấn công SE, sự tin tưởng là nền tảng cơ bản nhất; từ đó kẻ gian mới dùng đe dọa, lời hứa hấp dẫn hoặc nhờ trợ giúp.",
+      "keyTakeaway": "Nền tảng gốc của mọi cuộc tấn công Social Engineering là sự tin tưởng của con người."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 6"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4026,
+    "originalQuestion": "Doanh nghiệp có thể loại bỏ hoàn toàn rủi ro Social Engineering chỉ bằng một biện pháp bảo vệ đơn lẻ.",
+    "displayQuestion": "Doanh nghiệp có thể loại bỏ hoàn toàn rủi ro Social Engineering chỉ bằng một biện pháp bảo vệ đơn lẻ.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-fundamentals",
+    "conceptName": "Bản chất & dấu hiệu Social Engineering",
+    "tier": 1,
+    "sectionId": "b4-s1",
+    "sequenceOrder": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 8 khẳng định không có phương pháp đơn lẻ nào đảm bảo an ninh tuyệt đối trước Social Engineering."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 8, SE khai thác tâm lý con người trong giao tiếp hằng ngày nên rất khó phát hiện và không có phương pháp đơn lẻ nào chống được hoàn toàn.",
+      "keyTakeaway": "Không có một giải pháp đơn lẻ nào loại bỏ triệt để được Social Engineering."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 8"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4027,
+    "originalQuestion": "Trong bước lựa chọn nạn nhân, kẻ tấn công Social Engineering thường ưu tiên nhóm nào nhất?",
+    "displayQuestion": "Trong bước lựa chọn nạn nhân, kẻ tấn công Social Engineering thường ưu tiên nhóm nào nhất?",
+    "originalAnswer": "Nhân viên bất mãn với chính sách",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-lifecycle",
+    "conceptName": "Tiến trình tấn công & hậu quả",
+    "tier": 1,
+    "sectionId": "b4-s2",
+    "sequenceOrder": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Lãnh đạo cấp cao vừa mới nhậm chức",
+        "isCorrect": false,
+        "distractorRationale": "Lãnh đạo là mục tiêu có giá trị nhưng không được nêu là nhóm dễ khai thác nhất ở bước chọn nạn nhân."
+      },
+      {
+        "id": "B",
+        "text": "Khách hàng mới đăng ký gói dịch vụ",
+        "isCorrect": false,
+        "distractorRationale": "Khách hàng không nắm thông tin nội bộ sâu như nhân viên đang làm việc trong công ty."
+      },
+      {
+        "id": "C",
+        "text": "Đối tác cung cấp hàng hóa bên ngoài",
+        "isCorrect": false,
+        "distractorRationale": "Đối tác giao hàng nằm ngoài cơ cấu nhân sự, không phải đối tượng bất mãn chính sách được nhấn mạnh ở tr. 10."
+      },
+      {
+        "id": "D",
+        "text": "Nhân viên bất mãn với chính sách",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 10, ở bước 2 (Lựa chọn nạn nhân), kẻ tấn công nhắm tới cá nhân dễ khai thác nhất, đặc biệt là nhân viên không hài lòng hoặc bất mãn với chính sách công ty.",
+      "keyTakeaway": "Bước 2 chọn nạn nhân ưu tiên nhân viên bất mãn với chính sách doanh nghiệp."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 10"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4028,
+    "originalQuestion": "Ba kênh tiếp cận chính để thu thập thông tin trong Social Engineering gồm những kênh nào?",
+    "displayQuestion": "Ba kênh tiếp cận chính để thu thập thông tin trong Social Engineering gồm những kênh nào?",
+    "originalAnswer": "Online, Telephone và Personal Approaches",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-approaches",
+    "conceptName": "3 kênh tiếp cận & nhóm mục tiêu",
+    "tier": 1,
+    "sectionId": "b4-s3",
+    "sequenceOrder": 5,
+    "options": [
+      {
+        "id": "A",
+        "text": "Email rác, tin nhắn SMS và USB độc hại",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các phương tiện phát tán kỹ thuật số cụ thể, không phải 3 kênh tiếp cận tổng quát ở tr. 12."
+      },
+      {
+        "id": "B",
+        "text": "Mạng LAN, đường hầm VPN và mạng Wi-Fi",
+        "isCorrect": false,
+        "distractorRationale": "Đây là hạ tầng kết nối mạng kỹ thuật, không phải ba kênh tiếp cận con người trong SE."
+      },
+      {
+        "id": "C",
+        "text": "Online, Telephone và Personal Approaches",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Pop-up Windows, Hoax Letters và Chain Letters",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các kỹ thuật con thuộc nhánh Computer-based SE (tr. 29), không phải 3 kênh tiếp cận chung."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 12, kẻ tấn công tiếp cận mục tiêu qua 3 kênh chính: Online (trực tuyến ẩn danh), Telephone (giả mạo qua điện thoại) và Personal Approaches (hỏi trực tiếp).",
+      "keyTakeaway": "Ba kênh tiếp cận SE chuẩn: Online, Telephone và Personal Approaches."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 12"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4029,
+    "originalQuestion": "Vì sao nhân viên tiếp tân và bàn trợ giúp dễ trở thành mục tiêu của Social Engineering?",
+    "displayQuestion": "Vì sao nhân viên tiếp tân và bàn trợ giúp dễ trở thành mục tiêu của Social Engineering?",
+    "originalAnswer": "Do nghề nghiệp luôn đòi hỏi giúp đỡ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-approaches",
+    "conceptName": "3 kênh tiếp cận & nhóm mục tiêu",
+    "tier": 1,
+    "sectionId": "b4-s3",
+    "sequenceOrder": 6,
+    "options": [
+      {
+        "id": "A",
+        "text": "Do nghề nghiệp luôn đòi hỏi giúp đỡ",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Do nắm quyền quản trị máy chủ lõi",
+        "isCorrect": false,
+        "distractorRationale": "Người nắm quyền quản trị máy chủ lõi là System Administrator, không phải tiếp tân."
+      },
+      {
+        "id": "C",
+        "text": "Do quản lý toàn bộ mật khẩu VPN",
+        "isCorrect": false,
+        "distractorRationale": "Tiếp tân không trực tiếp nắm toàn bộ mật khẩu VPN của doanh nghiệp."
+      },
+      {
+        "id": "D",
+        "text": "Do thường xuyên bảo trì thiết bị HVAC",
+        "isCorrect": false,
+        "distractorRationale": "Nhân viên sửa điều hòa (HVAC) là vỏ bọc mạo danh kỹ thuật viên ở tr. 22."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 14, tiếp tân và nhân viên hỗ trợ (Help Desk) dễ bị lợi dụng nhất vì đặc thù công việc đòi hỏi luôn niềm nở và sẵn lòng giúp đỡ người khác.",
+      "keyTakeaway": "Thiện chí nghề nghiệp khiến tiếp tân và Help Desk trở thành cửa ngõ dễ khai thác."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 14"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4030,
+    "originalQuestion": "Hành vi nhìn trộm qua vai hoặc dùng ống nhòm để lấy mật khẩu gọi là gì?",
+    "displayQuestion": "Hành vi nhìn trộm qua vai hoặc dùng ống nhòm để lấy mật khẩu gọi là gì?",
+    "originalAnswer": "Shoulder Surfing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-human-based",
+    "conceptName": "Kỹ thuật Human-based SE",
+    "tier": 1,
+    "sectionId": "b4-s4",
+    "sequenceOrder": 7,
+    "options": [
+      {
+        "id": "A",
+        "text": "Eavesdropping",
+        "isCorrect": false,
+        "distractorRationale": "Eavesdropping là nghe lén hoặc đọc trộm trái phép hội thoại và tin nhắn (tr. 23)."
+      },
+      {
+        "id": "B",
+        "text": "Shoulder Surfing",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Dumpster Diving",
+        "isCorrect": false,
+        "distractorRationale": "Dumpster Diving là lục thùng rác và hộp giấy máy in để tìm thông tin nhạy cảm (tr. 24)."
+      },
+      {
+        "id": "D",
+        "text": "Reverse Social Engineering",
+        "isCorrect": false,
+        "distractorRationale": "Reverse SE tạo sự cố trước rồi tiếp thị dịch vụ hỗ trợ để nạn nhân tự tìm đến gọi giúp (tr. 26)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 23, Shoulder Surfing là kỹ thuật quan sát trực tiếp qua vai hoặc nhìn từ xa bằng ống nhòm để đánh cắp mật khẩu, số CMND hoặc số tài khoản.",
+      "keyTakeaway": "Nhìn trộm qua vai lấy mật khẩu hoặc số tài khoản là Shoulder Surfing."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 23"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4031,
+    "originalQuestion": "Kỹ thuật Reverse Social Engineering diễn ra theo đúng thứ tự ba bước nào?",
+    "displayQuestion": "Kỹ thuật Reverse Social Engineering diễn ra theo đúng thứ tự ba bước nào?",
+    "originalAnswer": "Phá hoại, tiếp thị, rồi hỗ trợ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-human-based",
+    "conceptName": "Kỹ thuật Human-based SE",
+    "tier": 1,
+    "sectionId": "b4-s4",
+    "sequenceOrder": 8,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiếp thị, phá hoại, rồi khai thác",
+        "isCorrect": false,
+        "distractorRationale": "Phải phá hoại tạo sự cố trước thì mới tiếp thị dịch vụ sửa chữa ở bước kế tiếp."
+      },
+      {
+        "id": "B",
+        "text": "Nghiên cứu, chọn nạn nhân, rồi gọi",
+        "isCorrect": false,
+        "distractorRationale": "Đây là phiên bản rút gọn của tiến trình SE tổng quát, không phải 3 bước Reverse SE."
+      },
+      {
+        "id": "C",
+        "text": "Phá hoại, tiếp thị, rồi hỗ trợ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Giả danh, giữ cửa, rồi nghe lén",
+        "isCorrect": false,
+        "distractorRationale": "Đây là ghép nối rời rạc giữa Impersonation, Piggybacking và Eavesdropping."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 26, Reverse Social Engineering đảo ngược thế chủ động qua 3 bước liên hoàn: phá hoại (sabotage) -> tiếp thị (advertising) -> hỗ trợ công nghệ (assisting).",
+      "keyTakeaway": "Reverse SE luôn theo đúng chuỗi: Phá hoại -> Tiếp thị -> Hỗ trợ."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 26"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4032,
+    "originalQuestion": "Thư hứa tặng quà miễn phí kèm điều kiện chuyển tiếp cho nhiều người gọi là gì?",
+    "displayQuestion": "Thư hứa tặng quà miễn phí kèm điều kiện chuyển tiếp cho nhiều người gọi là gì?",
+    "originalAnswer": "Chain Letters",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-computer-based",
+    "conceptName": "Kỹ thuật Computer-based SE & SMS",
+    "tier": 1,
+    "sectionId": "b4-s5",
+    "sequenceOrder": 9,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoax Letters",
+        "isCorrect": false,
+        "distractorRationale": "Hoax Letters là thư cảnh báo giả về virus, Trojan hoặc sâu máy tính gây hoang mang."
+      },
+      {
+        "id": "B",
+        "text": "Spam Email",
+        "isCorrect": false,
+        "distractorRationale": "Spam Email là thư rác gửi hàng loạt để thu thập thông tin tài chính và an sinh xã hội."
+      },
+      {
+        "id": "C",
+        "text": "Pop-up Windows",
+        "isCorrect": false,
+        "distractorRationale": "Pop-up Windows là cửa sổ bật lên khi lướt web để dụ đăng nhập hoặc tải mã độc."
+      },
+      {
+        "id": "D",
+        "text": "Chain Letters",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 29, Chain Letters (thư dây chuyền) hứa hẹn phần thưởng miễn phí như tiền hay phần mềm kèm yêu cầu người nhận phải chuyển tiếp cho nhiều người khác.",
+      "keyTakeaway": "Hứa quà miễn phí ép chuyển tiếp là Chain Letters; cảnh báo virus giả là Hoax."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 29"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4033,
+    "originalQuestion": "Cửa sổ bật lên giả cảnh báo nhiễm virus để dụ tải mã độc thuộc nhóm Computer-based Social Engineering.",
+    "displayQuestion": "Cửa sổ bật lên giả cảnh báo nhiễm virus để dụ tải mã độc thuộc nhóm Computer-based Social Engineering.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-computer-based",
+    "conceptName": "Kỹ thuật Computer-based SE & SMS",
+    "tier": 1,
+    "sectionId": "b4-s5",
+    "sequenceOrder": 10,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 29–30 xếp Pop-up Windows giả cảnh báo virus (như Internet Antivirus Pro Warning) vào nhóm Computer-based SE."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 29–30, Pop-up Windows cảnh báo giả virus (Scareware) là kỹ thuật thuộc nhánh Computer-based nhằm dụ nạn nhân bấm liên kết và tải Keylogger, Trojan hoặc Spyware.",
+      "keyTakeaway": "Pop-up cảnh báo virus giả thuộc nhánh Computer-based Social Engineering."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 29-30"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4034,
+    "originalQuestion": "Theo tài liệu bài học, bao nhiêu phần trăm cuộc tấn công xảy ra phía sau tường lửa?",
+    "displayQuestion": "Theo tài liệu bài học, bao nhiêu phần trăm cuộc tấn công xảy ra phía sau tường lửa?",
+    "originalAnswer": "60%",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-insider",
+    "conceptName": "Mối đe dọa nội bộ & ma trận phòng chống",
+    "tier": 1,
+    "sectionId": "b4-s6",
+    "sequenceOrder": 11,
+    "options": [
+      {
+        "id": "A",
+        "text": "60%",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "20%",
+        "isCorrect": false,
+        "distractorRationale": "Con số 20% thấp hơn nhiều so với thống kê mối đe dọa nội bộ nêu trên slide tr. 35."
+      },
+      {
+        "id": "C",
+        "text": "40%",
+        "isCorrect": false,
+        "distractorRationale": "Con số 40% không khớp với thống kê được trích dẫn trong phần Insider Threat."
+      },
+      {
+        "id": "D",
+        "text": "80%",
+        "isCorrect": false,
+        "distractorRationale": "Con số 80% cao hơn thống kê chính xác trong slide về các vụ tấn công sau tường lửa."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 35, 60% các cuộc tấn công xảy ra phía sau tường lửa (bắt nguồn từ bên trong tổ chức), khiến mối đe dọa nội bộ đặc biệt nguy hiểm và khó phòng chống.",
+      "keyTakeaway": "Cột mốc cần nhớ: 60% các cuộc tấn công xảy ra phía sau tường lửa."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4035,
+    "originalQuestion": "Hai động cơ chính của các cuộc tấn công nội bộ trong doanh nghiệp là gì?",
+    "displayQuestion": "Hai động cơ chính của các cuộc tấn công nội bộ trong doanh nghiệp là gì?",
+    "originalAnswer": "Gián điệp và trả thù",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-insider",
+    "conceptName": "Mối đe dọa nội bộ & ma trận phòng chống",
+    "tier": 1,
+    "sectionId": "b4-s6",
+    "sequenceOrder": 12,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tò mò và thử nghiệm",
+        "isCorrect": false,
+        "distractorRationale": "Tò mò là yếu tố tâm lý bị lợi dụng ở các email baiting, không phải hai động cơ chính của Insider Threat."
+      },
+      {
+        "id": "B",
+        "text": "Gián điệp và trả thù",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Khen thưởng và thăng chức",
+        "isCorrect": false,
+        "distractorRationale": "Đây là yếu tố nhân sự tích cực, không phải động cơ tấn công từ bên trong."
+      },
+      {
+        "id": "D",
+        "text": "Lỗi mạng và quá tải",
+        "isCorrect": false,
+        "distractorRationale": "Sự cố kỹ thuật không phải động cơ cố ý của mối đe dọa nội bộ."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 35–36, mối đe dọa nội bộ xuất phát từ hai động cơ chính: gián điệp (Spying — đối thủ cài người) và trả thù (Revenge — nhân viên bất mãn tuồn bí mật).",
+      "keyTakeaway": "Hai động cơ chính của tấn công nội bộ là gián điệp (Spying) và trả thù (Revenge)."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 35-36"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4036,
+    "originalQuestion": "Theo thống kê ăn cắp danh tính trong bài, đối tượng nào bị nhắm tới nhiều nhất?",
+    "displayQuestion": "Theo thống kê ăn cắp danh tính trong bài, đối tượng nào bị nhắm tới nhiều nhất?",
+    "originalAnswer": "Tài khoản thẻ tín dụng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-social-identity",
+    "conceptName": "Mạng xã hội & Ăn cắp danh tính",
+    "tier": 1,
+    "sectionId": "b4-s7",
+    "sequenceOrder": 13,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hộp thư điện tử công vụ",
+        "isCorrect": false,
+        "distractorRationale": "Thống kê tr. 49 không ghi nhận hộp thư công vụ là mục tiêu chiếm 75% vụ lừa đảo danh tính."
+      },
+      {
+        "id": "B",
+        "text": "Hồ sơ mạng xã hội cá nhân",
+        "isCorrect": false,
+        "distractorRationale": "Mạng xã hội là kênh rò rỉ dữ liệu, nhưng không phải mục tiêu chiếm tỷ lệ 75% trên slide tr. 49."
+      },
+      {
+        "id": "C",
+        "text": "Tài khoản thẻ tín dụng",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chữ ký số của doanh nghiệp",
+        "isCorrect": false,
+        "distractorRationale": "Chữ ký số doanh nghiệp không nằm trong số liệu thống kê ăn cắp danh tính cá nhân tr. 49."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo số liệu thống kê ăn cắp danh tính trên slide tr. 49, có tới 75% các cuộc tấn công lừa đảo nhắm vào tài khoản thẻ tín dụng (trên tổng số 11.1 triệu nạn nhân và $54 tỷ thiệt hại).",
+      "keyTakeaway": "75% vụ lừa đảo ăn cắp danh tính nhắm thẳng vào tài khoản thẻ tín dụng."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 49"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4037,
+    "originalQuestion": "Bốn mức phân loại thông tin chuẩn trong biện pháp đối phó Social Engineering gồm những mức nào?",
+    "displayQuestion": "Bốn mức phân loại thông tin chuẩn trong biện pháp đối phó Social Engineering gồm những mức nào?",
+    "originalAnswer": "Tối mật, độc quyền, nội bộ, công cộng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-countermeasures",
+    "conceptName": "Biện pháp đối phó SE & Phishing",
+    "tier": 1,
+    "sectionId": "b4-s8",
+    "sequenceOrder": 15,
+    "options": [
+      {
+        "id": "A",
+        "text": "Thấp, trung bình, cao, nghiêm trọng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là thang đo mức độ rủi ro hoặc lỗ hổng, không phải 4 mức phân loại thông tin ở tr. 61."
+      },
+      {
+        "id": "B",
+        "text": "Cá nhân, phòng ban, chi nhánh, công ty",
+        "isCorrect": false,
+        "distractorRationale": "Đây là cấp đơn vị tổ chức, không phải 4 mức nhạy cảm dữ liệu theo bài học."
+      },
+      {
+        "id": "C",
+        "text": "Bản nháp, chờ duyệt, lưu trữ, tiêu hủy",
+        "isCorrect": false,
+        "distractorRationale": "Đây là trạng thái vòng đời tài liệu, không phải 4 cấp độ phân loại bảo mật."
+      },
+      {
+        "id": "D",
+        "text": "Tối mật, độc quyền, nội bộ, công cộng",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 61, tổ chức cần phân loại thông tin theo đúng 4 mức độ: tối mật, độc quyền, sử dụng nội bộ và sử dụng công cộng.",
+      "keyTakeaway": "4 mức phân loại thông tin: tối mật, độc quyền, nội bộ và công cộng."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 61"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4038,
+    "originalQuestion": "Khi nhận email nghi lừa đảo, nên di chuột qua liên kết để xem địa chỉ đích thực tế trước khi bấm.",
+    "displayQuestion": "Khi nhận email nghi lừa đảo, nên di chuột qua liên kết để xem địa chỉ đích thực tế trước khi bấm.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-countermeasures",
+    "conceptName": "Biện pháp đối phó SE & Phishing",
+    "tier": 1,
+    "sectionId": "b4-s8",
+    "sequenceOrder": 16,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 63 minh họa rõ mẹo di chuột (hover) qua link giả HSBC để phát hiện địa chỉ IP độc hại bên dưới."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo ảnh minh họa trên slide tr. 63, liên kết hiển thị tên ngân hàng hợp pháp (www.hsbc.com/...) nhưng khi di chuột qua sẽ lộ địa chỉ IP thật là 108.214.65.147.",
+      "keyTakeaway": "Luôn di chuột kiểm tra URL hoặc địa chỉ IP thật ẩn sau liên kết email."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 63"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4039,
+    "originalQuestion": "Công cụ nào trong kiểm thử xâm nhập Social Engineering dùng để theo dõi người nhận mở tệp đính kèm?",
+    "displayQuestion": "Công cụ nào trong kiểm thử xâm nhập Social Engineering dùng để theo dõi người nhận mở tệp đính kèm?",
+    "originalAnswer": "ReadNotify",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-pentest",
+    "conceptName": "Thử nghiệm xâm nhập Social Engineering",
+    "tier": 1,
+    "sectionId": "b4-s9",
+    "sequenceOrder": 17,
+    "options": [
+      {
+        "id": "A",
+        "text": "ReadNotify",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Email Extractor",
+        "isCorrect": false,
+        "distractorRationale": "Email Extractor dùng ở bước chuẩn bị để thu thập địa chỉ email mục tiêu (tr. 69)."
+      },
+      {
+        "id": "C",
+        "text": "Netcraft",
+        "isCorrect": false,
+        "distractorRationale": "Netcraft là thanh công cụ trình duyệt giúp đánh giá mức độ rủi ro website (tr. 64)."
+      },
+      {
+        "id": "D",
+        "text": "PhishTank",
+        "isCorrect": false,
+        "distractorRationale": "PhishTank là cơ sở dữ liệu cộng đồng gửi và xác minh liên kết Phishing (tr. 65)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo lưu đồ kiểm thử xâm nhập qua email trên slide tr. 70, ReadNotify được dùng để theo dõi phản ứng mở email và tệp đính kèm giả lập của nhân viên.",
+      "keyTakeaway": "ReadNotify theo dõi mở email/tệp; Email Extractor gom danh sách địa chỉ mail."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4040,
+    "originalQuestion": "Mục tiêu chính của việc thực hiện thử nghiệm xâm nhập Social Engineering đối với tổ chức là gì?",
+    "displayQuestion": "Mục tiêu chính của việc thực hiện thử nghiệm xâm nhập Social Engineering đối với tổ chức là gì?",
+    "originalAnswer": "Thử sức mạnh con người và nâng nhận thức",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-pentest",
+    "conceptName": "Thử nghiệm xâm nhập Social Engineering",
+    "tier": 1,
+    "sectionId": "b4-s9",
+    "sequenceOrder": 18,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tìm lỗ hổng cấu hình trên tường lửa biên",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm tra cấu hình tường lửa thuộc kiểm thử mạng kỹ thuật, không phải mục tiêu cốt lõi của SE PenTest."
+      },
+      {
+        "id": "B",
+        "text": "Thử sức mạnh con người và nâng nhận thức",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tăng tốc độ lọc thư rác tại Mail Gateway",
+        "isCorrect": false,
+        "distractorRationale": "Cải thiện hiệu năng Mail Gateway không phải mục đích chính của bài kiểm thử con người."
+      },
+      {
+        "id": "D",
+        "text": "Sao lưu dự phòng toàn bộ dữ liệu nhạy cảm",
+        "isCorrect": false,
+        "distractorRationale": "Sao lưu dữ liệu là biện pháp bảo toàn thông tin, không phải mục tiêu của thử nghiệm xâm nhập SE."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 68, thử nghiệm xâm nhập Social Engineering nhằm kiểm chứng sức mạnh của yếu tố con người trong chuỗi bảo mật và nâng cao nhận thức cho nhân viên.",
+      "keyTakeaway": "Mục tiêu của SE PenTest: kiểm thử yếu tố con người và nâng cao nhận thức bảo mật."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 68"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 4041,
+    "originalQuestion": "Trong sơ đồ hậu quả của Social Engineering lên tổ chức, cụm từ \"chính sách khủng bố\" phản ánh đúng bản chất rủi ro nào?",
+    "displayQuestion": "Trong sơ đồ hậu quả của Social Engineering lên tổ chức, cụm từ \"chính sách khủng bố\" phản ánh đúng bản chất rủi ro nào?",
+    "originalAnswer": "Nguy cơ dữ liệu hoặc hạ tầng bị lợi dụng cho mục đích khủng bố, phá hoại",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-lifecycle",
+    "conceptName": "Tiến trình tấn công & hậu quả",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Nguy cơ dữ liệu hoặc hạ tầng bị lợi dụng cho mục đích khủng bố, phá hoại",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Quy định kỷ luật nội bộ nghiêm khắc khi nhân viên tiết lộ mật khẩu ra ngoài",
+        "isCorrect": false,
+        "distractorRationale": "Đây không phải chính sách kỷ luật nội bộ mà là lỗi dịch sát từ \"Terrorism\" trong danh sách hậu quả bên ngoài."
+      },
+      {
+        "id": "C",
+        "text": "Hình phạt hành chính nặng nhất do cơ quan nhà nước áp dụng sau sự cố lộ lọt",
+        "isCorrect": false,
+        "distractorRationale": "Vấn đề xử phạt và tranh chấp pháp lý đã được tách thành ô riêng \"các vụ kiện và thủ tục pháp lý\"."
+      },
+      {
+        "id": "D",
+        "text": "Chiến dịch gửi email đe dọa hàng loạt nhằm ép nạn nhân chuyển tiếp dây chuyền",
+        "isCorrect": false,
+        "distractorRationale": "Email hứa quà ép chuyển tiếp là Chain Letters, còn cảnh báo virus giả là Hoax Letters — không phải hậu quả tr. 11."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Sơ đồ 6 hậu quả trên slide tr. 11 xoay quanh tâm điểm \"Mất sự riêng tư\" gồm: mất mát kinh tế, tổn hại uy tín, kiện tụng/pháp lý, đóng cửa tạm thời hoặc vĩnh viễn, và nguy cơ bị lợi dụng phục vụ khủng bố/phá hoại (Terrorism).",
+      "keyTakeaway": "Cụm \"chính sách khủng bố\" là lỗi dịch từ Terrorism — hiểu đúng là nguy cơ bị lợi dụng cho phá hoại/khủng bố."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 11"
+    ],
+    "reviewStatus": "academic_caution",
+    "academicNote": "Tầng 1 (Slide ghi gì): Một trong 6 ô ảnh hưởng của Social Engineering lên tổ chức trên tr. 11 ghi là \"chính sách khủng bố\". Tầng 2 (Bản chất chuẩn): Nguyên gốc giáo trình CEH ghi \"Terrorism\" — tức nguy cơ dữ liệu hoặc hạ tầng tổ chức bị kẻ xấu khai thác cho hành vi khủng bố, phá hoại chứ không phải một \"chính sách\" của doanh nghiệp."
+  },
+  {
+    "id": 4042,
+    "originalQuestion": "Trong Bước 1 vụ ăn cắp danh tính Steven Charles, kẻ gian không thể dùng cách nào sau đây để lấy hóa đơn giấy điện, nước, điện thoại?",
+    "displayQuestion": "Trong Bước 1 vụ ăn cắp danh tính Steven Charles, kẻ gian không thể dùng cách nào sau đây để lấy hóa đơn giấy điện, nước, điện thoại?",
+    "originalAnswer": "Giả danh nhân viên ngân hàng gửi tin nhắn SMS dụ nạn nhân đọc số thẻ",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "slide-4",
+    "topicName": "Bài 3: Social Engineering",
+    "conceptId": "b4-social-identity",
+    "conceptName": "Mạng xã hội & Ăn cắp danh tính",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Lục thùng rác gia đình để nhặt lại các hóa đơn chưa hủy (Dumpster Diving)",
+        "isCorrect": false,
+        "distractorRationale": "Dumpster Diving là một trong ba cách lấy hóa đơn phụ được nêu trực tiếp trên slide tr. 52."
+      },
+      {
+        "id": "B",
+        "text": "Lấy trộm thư tín giấy tại hộp thư vật lý trước nhà nạn nhân (Stolen Mail)",
+        "isCorrect": false,
+        "distractorRationale": "Trộm thư tín vật lý (Stolen Mail, slide gõ nhầm \"Sotolen Email\") là cách được nêu trực tiếp ở tr. 52."
+      },
+      {
+        "id": "C",
+        "text": "Giả danh nhân viên ngân hàng gửi tin nhắn SMS dụ nạn nhân đọc số thẻ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Lấy trộm trực tiếp hóa đơn giấy khi đột nhập hoặc tiếp cận tại chỗ sinh sống",
+        "isCorrect": false,
+        "distractorRationale": "Trộm trực tiếp tại chỗ cũng là một trong ba cách thu thập hóa đơn phụ được liệt kê trên slide tr. 52."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 52 chỉ rõ Bước 1 của vụ Steven Charles dùng 3 cách vật lý để lấy hóa đơn phụ: Dumpster Diving, trộm thư tín giấy (Stolen Mail, slide gõ nhầm \"Sotolen Email\") và trộm tại chỗ. Cách dụ gọi SMS/Smishing là kịch bản ngân hàng ACB ở tr. 33.",
+      "keyTakeaway": "Vụ Steven Charles (Bước 1) = Dumpster Diving + Stolen Mail (thư giấy) + trộm tại chỗ."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 52"
+    ],
+    "reviewStatus": "academic_caution",
+    "academicNote": "Tầng 1 (Slide ghi gì): Trang tr. 52 ghi \"sử dụng Dumpster Diving, Sotolen Email, hoặc ăn chộm tại chỗ\". Tầng 2 (Bản chất chuẩn): \"Sotolen Email\" là lỗi chính tả ghép nhầm của \"Stolen Mail\" (trộm thư tín giấy chứa hóa đơn điện, nước, điện thoại trong hòm thư vật lý) — không phải chỉ đánh cắp email điện tử."
+  }
+]

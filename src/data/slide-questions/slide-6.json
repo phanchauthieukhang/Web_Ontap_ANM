@@ -1,0 +1,2090 @@
+[
+  {
+    "id": 6001,
+    "originalQuestion": "Trong các mức bảo vệ mạng, lớp nào đứng trong cùng kiểm soát quyền thao tác trên tài nguyên thông tin?",
+    "displayQuestion": "Trong các mức bảo vệ mạng, lớp nào đứng trong cùng kiểm soát quyền thao tác trên tài nguyên thông tin?",
+    "originalAnswer": "Quyền truy nhập ở mức tài nguyên thông tin",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-fundamentals",
+    "conceptName": "Tổng quan ATTT & chiến lược bảo vệ",
+    "tier": 1,
+    "sectionId": "b6-s1",
+    "sequenceOrder": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đăng ký tên và mật khẩu ở mức hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Tên và mật khẩu là kiểm soát truy nhập ở mức hệ thống, đứng ngoài mức tài nguyên thông tin chi tiết."
+      },
+      {
+        "id": "B",
+        "text": "Quyền truy nhập ở mức tài nguyên thông tin",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tường lửa lọc gói tin ở biên mạng nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Tường lửa là lớp kiểm soát lưu lượng biên mạng, không phải lớp phân quyền đọc ghi trong cùng."
+      },
+      {
+        "id": "D",
+        "text": "Bảo vệ vật lý tại phòng máy chủ trung tâm",
+        "isCorrect": false,
+        "distractorRationale": "Bảo vệ vật lý ngăn tiếp cận trực tiếp thiết bị và cáp mạng, đứng ở vòng ngoài."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 15 khẳng định Quyền truy nhập là lớp bảo vệ trong cùng nhằm kiểm soát các tài nguyên của mạng và quyền hạn trên tài nguyên đó; còn Đăng ký tên/mật khẩu là kiểm soát truy nhập ở mức hệ thống.",
+      "keyTakeaway": "Quyền truy nhập = lớp trong cùng (mức thông tin); Tên/mật khẩu = mức hệ thống."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 15-16"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6002,
+    "originalQuestion": "Khi hệ thống cần chứng minh dữ liệu nhận được đúng là từ người gửi hợp pháp và không ai giả mạo nguồn gốc, mục tiêu bảo mật nào được nhấn mạnh?",
+    "displayQuestion": "Khi hệ thống cần chứng minh dữ liệu nhận được đúng là từ người gửi hợp pháp và không ai giả mạo nguồn gốc, mục tiêu bảo mật nào được nhấn mạnh?",
+    "originalAnswer": "Tính xác thực (Authentication)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-fundamentals",
+    "conceptName": "Tổng quan ATTT & chiến lược bảo vệ",
+    "tier": 3,
+    "sectionId": "b6-s1",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính bí mật (Confidentiality)",
+        "isCorrect": false,
+        "distractorRationale": "Tính bí mật bảo vệ nội dung không bị truy cập trái phép chứ không chứng minh danh tính người gửi."
+      },
+      {
+        "id": "B",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "Tính sẵn dùng đảm bảo hệ thống luôn hoạt động cho người dùng hợp pháp."
+      },
+      {
+        "id": "C",
+        "text": "Tính không thể chối bỏ (Non-repudiation)",
+        "isCorrect": false,
+        "distractorRationale": "Không thể chối bỏ ngăn người gửi hoặc người nhận phủ nhận trách nhiệm sau khi đã giao dịch."
+      },
+      {
+        "id": "D",
+        "text": "Tính xác thực (Authentication)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 12 xếp Tính xác thực (Authentication) vào nhóm đánh giá độ chính xác của thông tin bên cạnh tính không thể chối bỏ, nhằm xác minh dữ liệu đúng là dữ liệu gốc từ nguồn hợp pháp.",
+      "keyTakeaway": "Authentication trả lời 'ai gửi / có phải bản gốc hợp pháp không'; Integrity kiểm tra 'có bị sửa đổi không'."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 11-12"
+    ],
+    "academicNote": "Slide tr. 12 định nghĩa Authentication là 'đảm bảo rằng dữ liệu nhận được chắc chắn là dữ liệu gốc ban đầu'. Theo chuẩn quốc tế, xác minh danh tính/nguồn gốc thuộc Authentication, còn đảm bảo nội dung không bị chỉnh sửa thuộc Integrity (chữ ký số và MAC bảo đảm đồng thời cả hai).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 6003,
+    "originalQuestion": "Trong hệ mật mã bộ 5 (P, C, K, E, D), vì sao hàm mã hóa e_k với mỗi khóa k bắt buộc phải có tính đơn ánh?",
+    "displayQuestion": "Trong hệ mật mã bộ 5 (P, C, K, E, D), vì sao hàm mã hóa e_k với mỗi khóa k bắt buộc phải có tính đơn ánh?",
+    "originalAnswer": "Để hai bản rõ khác nhau không trùng bản mã và giải mã ngược duy nhất",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-cryptosystem-model",
+    "conceptName": "Mô hình hệ mật mã (P, C, K, E, D)",
+    "tier": 2,
+    "sectionId": "b6-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Để hai bản rõ khác nhau không trùng bản mã và giải mã ngược duy nhất",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Để khóa k có thể thay đổi linh hoạt phụ thuộc vào nội dung bản rõ x",
+        "isCorrect": false,
+        "distractorRationale": "Khóa k phải độc lập với bản rõ x; tính đơn ánh nói về đầu ra bản mã không được đụng hàng."
+      },
+      {
+        "id": "C",
+        "text": "Để kẻ nghe trộm Eve không thể quan sát được bản mã y trên kênh truyền",
+        "isCorrect": false,
+        "distractorRationale": "Eve luôn có thể thu được bản mã y trên kênh không an toàn; đơn ánh giúp người nhận giải mã chính xác."
+      },
+      {
+        "id": "D",
+        "text": "Để tốc độ mã hóa luôn bằng đúng tốc độ giải mã ở mọi hệ mật mã",
+        "isCorrect": false,
+        "distractorRationale": "Tính đơn ánh là điều kiện toán học để tồn tại ánh xạ ngược, không liên quan đến tốc độ xử lý."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 26, mọi hệ mật mã phải thỏa d_k(e_k(x)) = x với mọi x ∈ P. Nếu hai bản rõ khác nhau cùng biến thành một bản mã giống nhau với cùng khóa k, bên nhận không thể biết phải giải ngược về bản rõ nào.",
+      "keyTakeaway": "Đơn ánh = không 'đụng hàng' đầu ra → tồn tại ánh xạ ngược d_k khôi phục chính xác x."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 24-26"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6004,
+    "originalQuestion": "Quy trình tạo chữ ký số được mô tả đúng theo thứ tự nào?",
+    "displayQuestion": "Quy trình tạo chữ ký số được mô tả đúng theo thứ tự nào?",
+    "originalAnswer": "Băm thông điệp rồi mã hóa bất đối xứng giá trị băm bằng khóa riêng người ký",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-primitives",
+    "conceptName": "Phân loại mật mã & Chữ ký số",
+    "tier": 1,
+    "sectionId": "b6-s3",
+    "sequenceOrder": 6,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã hóa thông điệp bằng khóa công khai người nhận rồi mới đem đi băm",
+        "isCorrect": false,
+        "distractorRationale": "Chữ ký số phải băm trước rồi mã hóa giá trị băm bằng khóa riêng người ký, không dùng khóa công khai người nhận."
+      },
+      {
+        "id": "B",
+        "text": "Mã hóa toàn bộ thông điệp bằng khóa đối xứng rồi gắn kèm mã băm thô",
+        "isCorrect": false,
+        "distractorRationale": "Nếu chỉ gắn kèm mã băm thô không được ký bằng khóa riêng thì ai cũng có thể thay đổi và băm lại."
+      },
+      {
+        "id": "C",
+        "text": "Băm thông điệp rồi mã hóa bất đối xứng giá trị băm bằng khóa riêng người ký",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Băm thông điệp bằng MD5 rồi giải ngược lại bằng khóa công khai của người gửi",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm một chiều không giải ngược được và bước tạo chữ ký phải dùng khóa riêng của người ký."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Sơ đồ tr. 35 cho thấy thông báo đi qua hàm băm (SHA, MD5) tạo giá trị rút gọn, sau đó mã hóa bất đối xứng (RSA) bằng Private Key của người ký để ra chữ ký số, rồi gắn kèm vào tài liệu gốc.",
+      "keyTakeaway": "Tạo chữ ký số = Băm trước (SHA/MD5) → Ký bằng Private Key của người gửi."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6005,
+    "originalQuestion": "Vì hàm băm được xếp vào nhóm các phương pháp mật mã chính, biết giá trị băm h và thuật toán MD5 là có thể giải mã ngược lại thông điệp gốc m.",
+    "displayQuestion": "Vì hàm băm được xếp vào nhóm các phương pháp mật mã chính, biết giá trị băm h và thuật toán MD5 là có thể giải mã ngược lại thông điệp gốc m.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-primitives",
+    "conceptName": "Phân loại mật mã & Chữ ký số",
+    "tier": 3,
+    "sectionId": "b6-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm là hàm một chiều không có khóa nên không thể tính ngược lại đầu vào m từ đầu ra h."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 34 nêu rõ hàm băm là hàm một chiều: biến đầu vào độ dài bất kỳ thành xâu bit h độ dài cố định và không thể tính toán ngược lại đầu vào m khi biết đầu ra h.",
+      "keyTakeaway": "Hàm băm là một chiều — tuyệt đối không giải ngược được về bản gốc m."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 29, 34"
+    ],
+    "academicNote": "Slide tr. 29 gộp hàm băm vào '3 phương pháp chính cho việc mã hóa và giải mã'. Về bản chất chuẩn, hàm băm không phải thuật toán mã hóa 2 chiều (không có khóa, không giải mã được) mà là nguyên thủy mật mã kiểm tra toàn vẹn.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 6006,
+    "originalQuestion": "Khi Alice muốn mã hóa bảo mật một thông điệp bằng mật mã bất đối xứng RSA để chỉ mình Bob đọc được, cặp khóa nào được sử dụng?",
+    "displayQuestion": "Khi Alice muốn mã hóa bảo mật một thông điệp bằng mật mã bất đối xứng RSA để chỉ mình Bob đọc được, cặp khóa nào được sử dụng?",
+    "originalAnswer": "Alice mã bằng khóa công khai của Bob, Bob giải bằng khóa riêng của Bob",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-primitives",
+    "conceptName": "Phân loại mật mã & Chữ ký số",
+    "tier": 3,
+    "sectionId": "b6-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alice mã bằng khóa riêng của Alice, Bob giải bằng khóa công khai của Bob",
+        "isCorrect": false,
+        "distractorRationale": "Hai khóa không thuộc cùng một cặp khóa nên Bob không thể giải mã được."
+      },
+      {
+        "id": "B",
+        "text": "Alice mã bằng khóa công khai của Bob, Bob giải bằng khóa riêng của Bob",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Alice mã bằng khóa riêng của Bob, Bob giải bằng khóa công khai của Alice",
+        "isCorrect": false,
+        "distractorRationale": "Alice không sở hữu khóa riêng của Bob và hai khóa cũng không cùng cặp."
+      },
+      {
+        "id": "D",
+        "text": "Alice mã bằng khóa riêng của Alice, Bob giải bằng khóa công khai của Alice",
+        "isCorrect": false,
+        "distractorRationale": "Cơ chế này dùng cho chữ ký số/xác thực chứ không giữ bí mật vì ai cũng có khóa công khai của Alice."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo chuẩn mã hóa khóa công khai (tr. 28), để giữ bí mật thông điệp gửi cho người nhận, người gửi dùng Public Key của người nhận để mã hóa và chỉ Private Key của người nhận mới giải mã được.",
+      "keyTakeaway": "Bảo mật = Public/Private của người NHẬN; Ký số = Private/Public của người GỬI."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 28, 33"
+    ],
+    "academicNote": "Slide tr. 33 viết 'khóa private chỉ được biết đến bởi người gửi' — câu này dễ gây nhầm vì chỉ đúng trong tình huống ký số (tr. 35). Ngoài ra tr. 28 xếp Diffie-Hellman vào 'thuật toán mã hóa công khai', nhưng chuẩn mật mã học thì Diffie-Hellman là giao thức trao đổi khóa công khai.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 6007,
+    "originalQuestion": "Phát biểu nào thể hiện đúng tinh thần của nguyên lý Kerckhoffs trong thiết kế hệ mật mã?",
+    "displayQuestion": "Phát biểu nào thể hiện đúng tinh thần của nguyên lý Kerckhoffs trong thiết kế hệ mật mã?",
+    "originalAnswer": "Công khai thuật toán mã và giải mã, chỉ giữ bí mật khóa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-kerckhoffs-attacks",
+    "conceptName": "Tiêu chuẩn đánh giá & tấn công thám mã",
+    "tier": 3,
+    "sectionId": "b6-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giấu kín toàn bộ thuật toán để kẻ tấn công không phân tích được",
+        "isCorrect": false,
+        "distractorRationale": "Giấu kín thuật toán (security through obscurity) đi ngược hoàn toàn với nguyên lý Kerckhoffs."
+      },
+      {
+        "id": "B",
+        "text": "Tăng tối đa độ phức tạp thuật toán để thay thế cho việc bảo vệ khóa",
+        "isCorrect": false,
+        "distractorRationale": "Nếu khóa bị lộ thì thuật toán phức tạp đến đâu cũng không giữ được bí mật dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Đổi thuật toán mới sau mỗi phiên truyền thay vì thay đổi khóa bí mật",
+        "isCorrect": false,
+        "distractorRationale": "Thuật toán được cố định và công khai kiểm chứng; thứ cần thay đổi thường xuyên là khóa."
+      },
+      {
+        "id": "D",
+        "text": "Công khai thuật toán mã và giải mã, chỉ giữ bí mật khóa",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 38 và tr. 41, toàn bộ cơ chế mã hóa và giải mã trừ khóa phải được coi là không bí mật đối với kẻ địch; sự an toàn chỉ dựa trên tính bí mật của khóa.",
+      "keyTakeaway": "Nguyên lý Kerckhoffs: Công khai thuật toán, bí mật khóa."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 38, 40-41"
+    ],
+    "academicNote": "Slide tr. 41 viết tên tác giả là 'luật Kirchoff (1835–1903)'. Tên đúng của nhà mật mã học là Auguste Kerckhoffs (khác Kirchhoff trong mạch điện), và cốt lõi là không dựa vào sự bí mật của thuật toán.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 6008,
+    "originalQuestion": "Kẻ tấn công tự soạn nhiều thông điệp đầu vào, gửi qua cổng chuyển tiếp tự động mã hóa bằng khóa bí mật của công ty rồi thu lại bản mã đầu ra. Đây là kiểu tấn công nào?",
+    "displayQuestion": "Kẻ tấn công tự soạn nhiều thông điệp đầu vào, gửi qua cổng chuyển tiếp tự động mã hóa bằng khóa bí mật của công ty rồi thu lại bản mã đầu ra. Đây là kiểu tấn công nào?",
+    "originalAnswer": "Chosen-plaintext attack (chọn bản rõ)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-kerckhoffs-attacks",
+    "conceptName": "Tiêu chuẩn đánh giá & tấn công thám mã",
+    "tier": 2,
+    "sectionId": "b6-s4",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chosen-plaintext attack (chọn bản rõ)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Ciphertext-only attack (chỉ biết bản mã)",
+        "isCorrect": false,
+        "distractorRationale": "Ở COA, kẻ tấn công chỉ thu được bản mã Y chứ không thể tự soạn bản rõ X."
+      },
+      {
+        "id": "C",
+        "text": "Known-plaintext attack (biết sẵn bản rõ)",
+        "isCorrect": false,
+        "distractorRationale": "Ở KPA, kẻ tấn công chỉ có sẵn bị động vài cặp (X, Y), không chủ động tự soạn X theo ý muốn."
+      },
+      {
+        "id": "D",
+        "text": "Frequency analysis attack (phân tích tần suất)",
+        "isCorrect": false,
+        "distractorRationale": "Phân tích tần suất là kỹ thuật thám mã thống kê thường dùng trong kịch bản COA trên mã thay thế đơn bảng."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 42, khi kẻ tấn công E tự soạn được bản rõ X bất kỳ và thu về bản mã Y (cryptogram) tương ứng thì đó là Chosen-plaintext attack (CPA) — mức chủ động và nguy hiểm nhất trong 3 kiểu nêu trên slide.",
+      "keyTakeaway": "Tự chọn đầu vào X để lấy đầu ra Y = CPA; có sẵn cặp (X, Y) = KPA; chỉ có Y = COA."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6009,
+    "originalQuestion": "Trong số học modulo, giá trị thặng dư chuẩn không âm của -42 theo modulo 9 và điều kiện để số a có nghịch đảo nhân trên vành Z_N lần lượt là gì?",
+    "displayQuestion": "Trong số học modulo, giá trị thặng dư chuẩn không âm của -42 theo modulo 9 và điều kiện để số a có nghịch đảo nhân trên vành Z_N lần lượt là gì?",
+    "originalAnswer": "3 và gcd(a, N) = 1",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-modulo",
+    "conceptName": "Số học modulo, gcd & nghịch đảo",
+    "tier": 3,
+    "sectionId": "b6-s5",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 và gcd(a, N) = 1",
+        "isCorrect": false,
+        "distractorRationale": "-42 = -4×9 - 6 nên dư -6; cộng bù 9 phải ra 3, không phải 6."
+      },
+      {
+        "id": "B",
+        "text": "3 và a khác 0 trong Z_N",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ cần a khác 0 là chưa đủ khi N là hợp số (ví dụ trên Z_26, a = 2 khác 0 nhưng không có nghịch đảo)."
+      },
+      {
+        "id": "C",
+        "text": "3 và gcd(a, N) = 1",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "-6 và gcd(a, N) > 1",
+        "isCorrect": false,
+        "distractorRationale": "-6 là số âm nên chưa phải thặng dư chuẩn không âm, và gcd(a, N) > 1 làm mất nghịch đảo nhân."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo ví dụ tr. 46: -42 ≡ -6 ≡ -6 + 9 = 3 (mod 9). Theo định lý tồn tại nghịch đảo tr. 50: tồn tại duy nhất nghịch đảo b của a trên Z_N khi và chỉ khi gcd(a, N) = 1.",
+      "keyTakeaway": "Gặp số âm trong mod N thì cộng bù N; nghịch đảo nhân tồn tại ⇔ gcd(a, N) = 1."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 46, 50"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6010,
+    "originalQuestion": "Dù mã thay thế tổng quát (Substitution Cipher) có tới 26! ≈ 4×10²⁶ khóa khiến việc vét cạn bất khả thi, vì sao nó vẫn bị phá vỡ nhanh chóng?",
+    "displayQuestion": "Dù mã thay thế tổng quát (Substitution Cipher) có tới 26! ≈ 4×10²⁶ khóa khiến việc vét cạn bất khả thi, vì sao nó vẫn bị phá vỡ nhanh chóng?",
+    "originalAnswer": "Mỗi chữ gốc luôn đổi sang một chữ mã cố định nên lộ tần suất ngôn ngữ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-single",
+    "conceptName": "Mã thay thế đơn bảng",
+    "tier": 2,
+    "sectionId": "b6-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Các khóa thực tế đều tương đương với phép dịch vòng Caesar k = 3",
+        "isCorrect": false,
+        "distractorRationale": "Substitution dùng hoán vị tự do 26 chữ cái nên hoàn toàn khác phép dịch đều Caesar."
+      },
+      {
+        "id": "B",
+        "text": "Mỗi chữ gốc luôn đổi sang một chữ mã cố định nên lộ tần suất ngôn ngữ",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Phép biến đổi hoàn toàn tuyến tính nên kẻ địch giải hệ phương trình tìm khóa",
+        "isCorrect": false,
+        "distractorRationale": "Đó là điểm yếu của mã Hill (và Affine), không phải lý do chính phá mã thay thế tổng quát."
+      },
+      {
+        "id": "D",
+        "text": "Không gian khóa bị thu hẹp xuống còn 312 khóa hợp lệ trên bảng Z_26",
+        "isCorrect": false,
+        "distractorRationale": "312 là không gian khóa của mã Affine, còn Substitution có đủ 26! khóa hoán vị."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 58–63 giải thích: Substitution chống vét cạn nhờ 26! khóa nhưng vẫn bị phá bằng phân tích tần suất ký tự đơn (E, T...), nhóm 2 ký tự (TH, HE...) và nhóm 3 ký tự (THE, AND...) vì quy tắc thay thế giữ nguyên suốt văn bản.",
+      "keyTakeaway": "26! khóa chỉ chặn vét cạn; ánh xạ 1–1 cố định vẫn để lộ thống kê ngôn ngữ."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 58-63"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6011,
+    "originalQuestion": "Trong hệ mã Affine trên bảng 26 chữ cái Z_26, mọi cặp khóa (a, b) miễn sao a khác 0 đều dùng để mã hóa và giải mã chính xác duy nhất được.",
+    "displayQuestion": "Trong hệ mã Affine trên bảng 26 chữ cái Z_26, mọi cặp khóa (a, b) miễn sao a khác 0 đều dùng để mã hóa và giải mã chính xác duy nhất được.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-single",
+    "conceptName": "Mã thay thế đơn bảng",
+    "tier": 3,
+    "sectionId": "b6-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Nếu chọn a chẵn hoặc a = 13 (gcd(a, 26) > 1), hai chữ rõ khác nhau sẽ trùng bản mã nên không giải mã ngược được."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 65–67, để e_k(x) = (ax + b) mod 26 là song ánh và tồn tại a⁻¹ phục vụ giải mã, bắt buộc phải có gcd(a, 26) = 1. Do đó trên Z_26 chỉ có 12 giá trị a hợp lệ.",
+      "keyTakeaway": "Khóa Affine hợp lệ trên Z_26 bắt buộc thỏa gcd(a, 26) = 1 (không chỉ a ≠ 0)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 65-67"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6012,
+    "originalQuestion": "Không gian khóa hợp lệ của hệ mã Affine trên bảng 26 chữ cái Z_26 là bao nhiêu và nó có quan hệ bao hàm thế nào với Shift và Substitution?",
+    "displayQuestion": "Không gian khóa hợp lệ của hệ mã Affine trên bảng 26 chữ cái Z_26 là bao nhiêu và nó có quan hệ bao hàm thế nào với Shift và Substitution?",
+    "originalAnswer": "312 khóa; Shift là trường hợp riêng của Affine, Affine nằm trong Substitution",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-single",
+    "conceptName": "Mã thay thế đơn bảng",
+    "tier": 3,
+    "sectionId": "b6-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "312 khóa; Shift là trường hợp riêng của Affine, Affine nằm trong Substitution",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "676 khóa; Affine là trường hợp riêng của Shift, Shift nằm trong Substitution",
+        "isCorrect": false,
+        "distractorRationale": "26×26 = 676 bỏ sót điều kiện gcd(a, 26) = 1 và bị ngược quan hệ bao hàm Shift ⊂ Affine."
+      },
+      {
+        "id": "C",
+        "text": "650 khóa; Shift nằm ngoài Affine, còn Affine trùng hoàn toàn với Substitution",
+        "isCorrect": false,
+        "distractorRationale": "26×25 = 650 vẫn tính cả các số chẵn và 13 không nguyên tố cùng nhau với 26."
+      },
+      {
+        "id": "D",
+        "text": "312 khóa; Substitution là trường hợp riêng của Affine khi hệ số a bằng 1",
+        "isCorrect": false,
+        "distractorRationale": "Khi a = 1, Affine thu về Shift Cipher chứ không phải Substitution tổng quát."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 64, 67 và 70: Shift Cipher ⊂ Affine Cipher (a = 1) ⊂ Substitution Cipher. Số khóa Affine là n × φ(n) = 26 × φ(26) = 26 × 12 = 312 khóa.",
+      "keyTakeaway": "Shift (26, a=1) ⊂ Affine (26×12 = 312) ⊂ Substitution (26!)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 64, 67, 70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6013,
+    "originalQuestion": "Trong hệ mã đa bảng Vigenère với từ khóa dài m, khi kẻ tấn công đoán ra đúng độ dài chu kỳ m thì bài toán phá mã sẽ trở nên đơn giản như thế nào?",
+    "displayQuestion": "Trong hệ mã đa bảng Vigenère với từ khóa dài m, khi kẻ tấn công đoán ra đúng độ dài chu kỳ m thì bài toán phá mã sẽ trở nên đơn giản như thế nào?",
+    "originalAnswer": "Tách bản mã thành m nhóm vị trí để phá như m bài toán Shift riêng biệt",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-multi",
+    "conceptName": "Mã đa bảng Vigenère & mã khối Hill",
+    "tier": 2,
+    "sectionId": "b6-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dùng thuật toán Euclide mở rộng để tìm trực tiếp ma trận khóa nghịch đảo",
+        "isCorrect": false,
+        "distractorRationale": "Tìm ma trận nghịch đảo là đặc trưng của mã khối Hill, không phải Vigenère."
+      },
+      {
+        "id": "B",
+        "text": "Thực hiện phép XOR một lần duy nhất giữa hai bản mã để triệt tiêu hết khóa",
+        "isCorrect": false,
+        "distractorRationale": "Phép XOR hai bản mã dùng lại khóa thuộc đặc điểm tấn công mã dòng nhị phân."
+      },
+      {
+        "id": "C",
+        "text": "Tách bản mã thành m nhóm vị trí để phá như m bài toán Shift riêng biệt",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Đặt lại độ dài từ khóa bằng đúng chiều dài văn bản để ép về bài toán OTP",
+        "isCorrect": false,
+        "distractorRationale": "Kẻ tấn công không thể tự thay đổi khóa của người gửi; Vigenère chỉ lặp chu kỳ m ngắn."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 73, Vigenère thực chất là m phép mã hóa dịch chuyển (Shift) áp dụng luân phiên theo chu kỳ m. Do đó nếu biết m, chỉ cần gom các ký tự cách đều m vị trí thành m nhóm riêng rồi phá từng mã Shift một.",
+      "keyTakeaway": "Vigenère lặp chu kỳ m → lộ m sẽ quy về m bài toán Shift độc lập."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 73-75"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6014,
+    "originalQuestion": "Phát biểu nào nêu đúng đồng thời điều kiện khóa hợp lệ và điểm yếu thám mã đặc trưng của hệ mã Hill trên Z_26?",
+    "displayQuestion": "Phát biểu nào nêu đúng đồng thời điều kiện khóa hợp lệ và điểm yếu thám mã đặc trưng của hệ mã Hill trên Z_26?",
+    "originalAnswer": "gcd(det(K), 26) = 1; dễ bị phá bằng tấn công biết bản rõ (KPA)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-multi",
+    "conceptName": "Mã đa bảng Vigenère & mã khối Hill",
+    "tier": 3,
+    "sectionId": "b6-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "det(K) khác 0; dễ bị phá bằng cách vét cạn khóa như Caesar",
+        "isCorrect": false,
+        "distractorRationale": "Trên vành Z_26 chỉ det(K) ≠ 0 là chưa đủ (vd det(K) = 2 vẫn không khả nghịch)."
+      },
+      {
+        "id": "B",
+        "text": "gcd(det(K), 26) = 1; dễ bị phá bằng tấn công biết bản rõ (KPA)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "det(K) là số chẵn; dễ bị phá bằng đếm tần suất ký tự đơn (COA)",
+        "isCorrect": false,
+        "distractorRationale": "Số chẵn có ước chung 2 với 26 nên ma trận không khả nghịch; Hill lại giấu tần suất ký tự đơn tốt."
+      },
+      {
+        "id": "D",
+        "text": "gcd(det(K), 26) = 1; dễ bị phá do tính chất bù đảo bit giống DES",
+        "isCorrect": false,
+        "distractorRationale": "Tính chất bù đảo bit là đặc trưng của chuẩn DES, không phải của mã khối Hill."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 77 và tr. 80, ma trận khóa K phải khả nghịch trên Z_26 tức det(K) có nghịch đảo mod 26 (gcd(det(K), 26) = 1). Vì Hill dùng tổ hợp tuyến tính nên khi kẻ địch có m cặp bản rõ–bản mã độc lập (KPA) là giải hệ phương trình tìm ngược được K.",
+      "keyTakeaway": "Hill: gcd(det(K), 26) = 1 • Giấu tần suất đơn tốt • Tuyến tính nên sợ KPA."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 76-80"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6015,
+    "originalQuestion": "Trong mã dòng nhị phân, cả quá trình mã hóa và giải mã đều dùng cùng phép cộng modulo 2 (XOR).",
+    "displayQuestion": "Trong mã dòng nhị phân, cả quá trình mã hóa và giải mã đều dùng cùng phép cộng modulo 2 (XOR).",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-stream-otp",
+    "conceptName": "Mã dòng, OTP & nguyên lý Shannon",
+    "tier": 1,
+    "sectionId": "b6-s8",
+    "sequenceOrder": 14,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Do z_i + z_i ≡ 0 (mod 2), XOR lần thứ hai với cùng bit khóa z_i sẽ tự triệt tiêu về bit gốc x_i."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 83–85 chứng minh rõ: y_i = (x_i + z_i) mod 2 và giải mã cũng là (y_i + z_i) mod 2 = x_i + (z_i + z_i) ≡ x_i (mod 2), tương ứng hoàn toàn với phép XOR.",
+      "keyTakeaway": "Phép XOR giống công tắc đèn: áp dụng 2 lần với cùng dòng khóa sẽ về đúng bản gốc."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 83-85"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6016,
+    "originalQuestion": "Theo Shannon trong slide bài giảng, hai kỹ thuật nền tảng Confusion và Diffusion lần lượt gắn với phép biến đổi cơ bản nào?",
+    "displayQuestion": "Theo Shannon trong slide bài giảng, hai kỹ thuật nền tảng Confusion và Diffusion lần lượt gắn với phép biến đổi cơ bản nào?",
+    "originalAnswer": "Confusion gắn với thay thế, Diffusion gắn với hoán vị (đổi chỗ)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-stream-otp",
+    "conceptName": "Mã dòng, OTP & nguyên lý Shannon",
+    "tier": 3,
+    "sectionId": "b6-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confusion gắn với hoán vị, Diffusion gắn với thay thế ký tự",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược hoàn toàn hai phép biến đổi cơ bản của Shannon."
+      },
+      {
+        "id": "B",
+        "text": "Confusion gắn với hàm băm, Diffusion gắn với chữ ký điện tử",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm và chữ ký số không phải cặp phép biến đổi thay thế/hoán vị của Shannon."
+      },
+      {
+        "id": "C",
+        "text": "Confusion gắn với khóa công khai, Diffusion gắn với khóa đối xứng",
+        "isCorrect": false,
+        "distractorRationale": "Cặp kỹ thuật của Shannon áp dụng ngay bên trong các thuật toán mã hóa hiện đại."
+      },
+      {
+        "id": "D",
+        "text": "Confusion gắn với thay thế, Diffusion gắn với hoán vị (đổi chỗ)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 91–92 nêu: Confusion (dịch là 'lộn xộn') dễ nhất thực hiện qua kỹ thuật thay thế (như Caesar, S-box); Diffusion (dịch là 'rườm rà') dễ nhất thực hiện qua đổi chỗ / hoán vị (như IP, P trong DES).",
+      "keyTakeaway": "Confusion = 'lộn xộn' = thay thế; Diffusion = 'rườm rà' = hoán vị / đổi chỗ."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 90-92"
+    ],
+    "academicNote": "Slide tr. 91–92 dịch Confusion là 'lộn xộn' (gõ nhầm 'giữa bản rõ và gốc') và Diffusion là 'rườm rà'. Theo chuẩn mật mã học: Confusion (Xáo trộn) che giấu quan hệ giữa bản mã và KHÓA (nhờ thay thế phi tuyến); Diffusion (Khuếch tán) dàn trải ảnh hưởng bản rõ ra khắp bản mã (nhờ hoán vị).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 6017,
+    "originalQuestion": "Để One-Time Pad (OTP) đạt mức an toàn tuyệt đối và không tụt xuống ngang mức RC4, ba điều kiện bắt buộc cần thỏa là gì?",
+    "displayQuestion": "Để One-Time Pad (OTP) đạt mức an toàn tuyệt đối và không tụt xuống ngang mức RC4, ba điều kiện bắt buộc cần thỏa là gì?",
+    "originalAnswer": "Khóa dài bằng văn bản, dùng đúng một lần và sinh ngẫu nhiên thực (TRNG)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-stream-otp",
+    "conceptName": "Mã dòng, OTP & nguyên lý Shannon",
+    "tier": 2,
+    "sectionId": "b6-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khóa dài bằng văn bản, dùng đúng một lần và sinh ngẫu nhiên thực (TRNG)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Khóa dài 256 bit, dùng lại tối đa hai lần và sinh giả ngẫu nhiên (PRNG)",
+        "isCorrect": false,
+        "distractorRationale": "Khóa ngắn, lặp lại hoặc sinh bằng PRNG đều phá vỡ tính an toàn không điều kiện của OTP."
+      },
+      {
+        "id": "C",
+        "text": "Khóa dài bằng văn bản, dùng đúng một lần và sinh giả ngẫu nhiên (PRNG)",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 89 chỉ rõ thay TRNG bằng PRNG làm mức bảo mật tụt xuống gần 0 hoặc ngang RC4."
+      },
+      {
+        "id": "D",
+        "text": "Khóa công khai RSA, dài bằng nửa văn bản và chỉ dùng hết trong 60 giây",
+        "isCorrect": false,
+        "distractorRationale": "OTP là mã dòng XOR đối xứng, không phải RSA và không phải mã OTP 6 số hết hạn sau 60 giây (2FA)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 87–89, OTP đòi hỏi đủ 3 điều kiện: độ dài khóa bằng đúng độ dài văn bản (|P|=|C|=|K|), chìa khóa chỉ dùng 1 lần, và khóa phải ngẫu nhiên thực từ nguồn vật lý TRNG.",
+      "keyTakeaway": "3 chốt vàng OTP: Dài = tin • Dùng 1 lần • TRNG (cấm PRNG)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 87-89"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6018,
+    "originalQuestion": "Sự khác biệt bản chất giữa 'độ an toàn tính toán' (như AES, RSA) và 'độ an toàn không điều kiện' (như OTP chuẩn) là gì?",
+    "displayQuestion": "Sự khác biệt bản chất giữa 'độ an toàn tính toán' (như AES, RSA) và 'độ an toàn không điều kiện' (như OTP chuẩn) là gì?",
+    "originalAnswer": "An toàn tính toán tốn quá nhiều phép toán; an toàn không điều kiện bất khả phá kể cả tài nguyên vô hạn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-stream-otp",
+    "conceptName": "Mã dòng, OTP & nguyên lý Shannon",
+    "tier": 2,
+    "sectionId": "b6-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "An toàn tính toán chỉ dùng trong phần cứng; an toàn không điều kiện dùng rộng rãi trên mọi web HTTPS",
+        "isCorrect": false,
+        "distractorRationale": "Ngược thực tế: OTP chuẩn không khả thi đại trà còn AES/RSA mới chạy trên HTTPS và cả phần mềm lẫn phần cứng."
+      },
+      {
+        "id": "B",
+        "text": "An toàn tính toán không thể phá kể cả vô hạn máy; an toàn không điều kiện dễ gãy trước vét cạn",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược định nghĩa của hai cấp độ an toàn mật mã học."
+      },
+      {
+        "id": "C",
+        "text": "An toàn tính toán tốn quá nhiều phép toán; an toàn không điều kiện bất khả phá kể cả tài nguyên vô hạn",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "An toàn tính toán bắt buộc khóa dài bằng bản rõ; an toàn không điều kiện chỉ cần khóa ngắn 128 bit",
+        "isCorrect": false,
+        "distractorRationale": "Ngược lại: OTP (an toàn không điều kiện) mới bắt buộc khóa dài bằng bản rõ."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 93 định nghĩa: an toàn tính toán nghĩa là thuật toán phá tốt nhất đòi hỏi ít nhất N phép toán cực lớn; còn an toàn không điều kiện nghĩa là không thể bị phá ngay cả với khả năng tính toán không hạn chế.",
+      "keyTakeaway": "Tính toán = tính quá lâu nên an toàn; Không điều kiện = vô hạn tài nguyên vẫn không phá được (duy nhất OTP chuẩn)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 93"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6019,
+    "originalQuestion": "Bộ thông số nào sau đây mô tả chính xác chuẩn mã dữ liệu DES?",
+    "displayQuestion": "Bộ thông số nào sau đây mô tả chính xác chuẩn mã dữ liệu DES?",
+    "originalAnswer": "Khối 64 bit, khóa gốc 64 bit (56 bit thực + 8 bit kiểm lỗi), 16 vòng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-core",
+    "conceptName": "Kiến trúc Feistel & thông số DES",
+    "tier": 1,
+    "sectionId": "b6-s9",
+    "sequenceOrder": 16,
+    "options": [
+      {
+        "id": "A",
+        "text": "Khối 128 bit, khóa gốc 128 bit (120 bit thực + 8 bit kiểm lỗi), 16 vòng",
+        "isCorrect": false,
+        "distractorRationale": "Khối 128 bit và khóa 128 bit là đặc trưng của AES, không phải DES."
+      },
+      {
+        "id": "B",
+        "text": "Khối 64 bit, khóa gốc 64 bit (56 bit thực + 8 bit kiểm lỗi), 16 vòng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Khối 64 bit, khóa gốc 56 bit (48 bit thực + 8 bit kiểm lỗi), 12 vòng",
+        "isCorrect": false,
+        "distractorRationale": "Khóa gốc DES dài 64 bit (56 bit thực) và số vòng là 16, còn 48 bit là độ dài mỗi khóa con."
+      },
+      {
+        "id": "D",
+        "text": "Khối 48 bit, khóa gốc 64 bit (toàn bộ 64 bit đều tham gia mã hóa), 16 vòng",
+        "isCorrect": false,
+        "distractorRationale": "Khối dữ liệu DES dài 64 bit và 8 bit ở vị trí 8, 16, ..., 64 chỉ là bit kiểm tra lẻ (parity)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 96 và tr. 114, DES là mã khối 64 bit (xuất 64 bit), khóa gốc 64 bit nhưng chỉ 56 bit thực dùng (8 bit ở vị trí 8, 16, ..., 64 kiểm tra lẻ parity phát hiện lỗi bị bỏ đi khi sinh lịch khóa), thực hiện 16 vòng lặp.",
+      "keyTakeaway": "DES = khối 64b • khóa 64b (56b thật + 8b parity) • 16 vòng • khóa vòng 48b."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 96, 114"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6020,
+    "originalQuestion": "Để giải mã một khối dữ liệu đã mã hóa bằng DES, kỹ sư bắt buộc phải thiết kế một mạch nghịch đảo riêng cho hàm f và 8 hộp S-box.",
+    "displayQuestion": "Để giải mã một khối dữ liệu đã mã hóa bằng DES, kỹ sư bắt buộc phải thiết kế một mạch nghịch đảo riêng cho hàm f và 8 hộp S-box.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-core",
+    "conceptName": "Kiến trúc Feistel & thông số DES",
+    "tier": 2,
+    "sectionId": "b6-s9",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Kiến trúc Feistel kết hợp XOR giúp không cần đảo ngược hàm f hay hộp S-box khi giải mã."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 118 nêu rõ: giải mã DES dùng cùng một thuật toán như mã hóa, chỉ nạp các khóa phụ theo thứ tự ngược lại từ K₁₆ đến K₁ (K₁₇₋ᵢ).",
+      "keyTakeaway": "Giải mã DES = đúng bộ máy mã hóa, chỉ đảo thứ tự nạp khóa K₁₆ → K₁."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 101, 118"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6021,
+    "originalQuestion": "Khi mẩu 6 bit B₁ = 011000 đi vào hộp S₁ của DES, cách xác định số hàng và số cột để tra bảng là gì?",
+    "displayQuestion": "Khi mẩu 6 bit B₁ = 011000 đi vào hộp S₁ của DES, cách xác định số hàng và số cột để tra bảng là gì?",
+    "originalAnswer": "Hàng 0 (từ 2 bit ngoài 00) và cột 12 (từ 4 bit giữa 1100)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-f",
+    "conceptName": "Hàm f, S-box & lịch khóa DES",
+    "tier": 3,
+    "sectionId": "b6-s10",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hàng 0 (từ 2 bit ngoài 00) và cột 12 (từ 4 bit giữa 1100)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Hàng 1 (từ 2 bit đầu 01) và cột 8 (từ 4 bit cuối 1000)",
+        "isCorrect": false,
+        "distractorRationale": "DES không lấy 2 bit đầu làm hàng mà ghép bit đầu b₁ với bit cuối b₆ làm hàng."
+      },
+      {
+        "id": "C",
+        "text": "Hàng 3 (từ 2 bit giữa 11) và cột 0 (từ 4 bit biên 0000)",
+        "isCorrect": false,
+        "distractorRationale": "Quy tắc S-box là 2 bit ngoài (b₁b₆) = hàng, 4 bit giữa (b₂b₃b₄b₅) = cột."
+      },
+      {
+        "id": "D",
+        "text": "Hàng 12 (từ 4 bit giữa 1100) và cột 0 (từ 2 bit ngoài 00)",
+        "isCorrect": false,
+        "distractorRationale": "Mỗi hộp S-box chỉ có 4 hàng (0..3) và 16 cột (0..15) nên không thể có hàng 12."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 107 và ví dụ tr. 112: B₁ = 011000 tách thành b₁b₆ = 00₂ (hàng 0) và b₂b₃b₄b₅ = 1100₂ (cột 12). Tra ô (0, 12) trong bảng S₁ ra giá trị 5 = 0101₂.",
+      "keyTakeaway": "Tra S-box: 2 bit ngoài (b₁b₆) = Hàng (0..3) • 4 bit giữa (b₂..b₅) = Cột (0..15)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 107, 112"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6022,
+    "originalQuestion": "Trong DES, đâu là thành phần đóng vai trò tạo thay thế phi tuyến (Confusion) và thao tác bắt buộc ngay trước khi đưa 64 bit qua bảng hoán vị ngược IP⁻¹?",
+    "displayQuestion": "Trong DES, đâu là thành phần đóng vai trò tạo thay thế phi tuyến (Confusion) và thao tác bắt buộc ngay trước khi đưa 64 bit qua bảng hoán vị ngược IP⁻¹?",
+    "originalAnswer": "8 hộp S-box và bước đổi chỗ R₁₆ lên trước L₁₆",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-f",
+    "conceptName": "Hàm f, S-box & lịch khóa DES",
+    "tier": 3,
+    "sectionId": "b6-s10",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hàm mở rộng E và bước dịch vòng trái thanh ghi C, D",
+        "isCorrect": false,
+        "distractorRationale": "Hàm E chỉ lặp bit để mở rộng 32→48 bit, còn dịch vòng trái C, D nằm ở bộ sinh lịch khóa."
+      },
+      {
+        "id": "B",
+        "text": "Bảng hoán vị P và bước giữ nguyên thứ tự L₁₆ đứng trước R₁₆",
+        "isCorrect": false,
+        "distractorRationale": "Bảng P là hoán vị tuyến tính (Diffusion) và cuối vòng 16 bắt buộc phải tráo R₁₆ lên trước L₁₆."
+      },
+      {
+        "id": "C",
+        "text": "8 hộp S-box và bước đổi chỗ R₁₆ lên trước L₁₆",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Bảng chọn PC-1 và bước loại bỏ 8 bit kiểm tra lẻ parity",
+        "isCorrect": false,
+        "distractorRationale": "PC-1 và bỏ 8 bit parity thuộc lịch sinh khóa con, không nằm trước bảng IP⁻¹."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "8 hộp S-box (tr. 106–112) là thành phần phi tuyến duy nhất giúp DES chống lại phân tích tuyến tính như mã Hill. Ở bước cuối (tr. 102), R₁₆ đổi chỗ với L₁₆ (ghép R₁₆L₁₆) rồi mới qua IP⁻¹ để xuất bản mã 64 bit.",
+      "keyTakeaway": "S-box = phi tuyến duy nhất (Confusion); trước IP⁻¹ luôn tráo R₁₆L₁₆."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 102, 106-113"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6023,
+    "originalQuestion": "Trong mô tả Triple-DES dùng 2 khóa K₁ và K₂, vì sao bước ở giữa lại là Giải mã (E–D–E) thay vì ba lần Mã hóa liên tiếp (E–E–E)?",
+    "displayQuestion": "Trong mô tả Triple-DES dùng 2 khóa K₁ và K₂, vì sao bước ở giữa lại là Giải mã (E–D–E) thay vì ba lần Mã hóa liên tiếp (E–E–E)?",
+    "originalAnswer": "Để tương thích ngược với DES đơn khi đặt K₁ = K₂",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-properties",
+    "conceptName": "Đặc điểm DES & Triple-DES",
+    "tier": 3,
+    "sectionId": "b6-s11",
+    "options": [
+      {
+        "id": "A",
+        "text": "Để tương thích ngược với DES đơn khi đặt K₁ = K₂",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Để loại bỏ hoàn toàn 4 khóa yếu và 6 cặp khóa nửa yếu",
+        "isCorrect": false,
+        "distractorRationale": "Cấu trúc E–D–E không tự loại bỏ khóa yếu; vẫn phải kiểm tra né chúng khi sinh khóa."
+      },
+      {
+        "id": "C",
+        "text": "Để tự động biến Triple-DES thành hệ mã hóa khóa công khai",
+        "isCorrect": false,
+        "distractorRationale": "Triple-DES vẫn là hệ mật đối xứng dùng khóa bí mật dùng chung."
+      },
+      {
+        "id": "D",
+        "text": "Để rút gọn số vòng lặp từ 48 vòng xuống còn đúng 16 vòng",
+        "isCorrect": false,
+        "distractorRationale": "Triple-DES vẫn chạy đủ 3 lần bộ DES (3×16 = 48 vòng), bước D không làm giảm số vòng."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 121, 3DES chạy Mã(K₁) → Giải(K₂) → Mã(K₁). Khi K₁ ≠ K₂ thì bước giải bằng K₂ làm rối thêm lớp 2; khi đặt K₁ = K₂ thì hai bước đầu tự triệt tiêu nhau, giúp thiết bị 3DES giao tiếp tương thích ngược với DES đơn cũ.",
+      "keyTakeaway": "3DES = E–D–E: đặt K₁ = K₂ thì 2 bước đầu tự hủy ⇒ tương thích DES đơn."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 31, 121"
+    ],
+    "academicNote": "Slide tr. 31 ghi Triple DES có khóa 168 bit (biến thể 3 khóa độc lập K₁, K₂, K₃ — an toàn hiệu dụng ~112 bit do tấn công meet-in-the-middle), trong khi tr. 121 mô tả biến thể 2 khóa 56 bit (112 bit). Hiện nay cả DES và 3DES đều đã được thay thế bằng AES.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 6024,
+    "originalQuestion": "Nhờ tính chất bù của DES, kẻ tấn công có quyền chọn bản rõ (CPA) có thể giảm độ phức tạp của tấn công vét cạn khóa xuống 2 lần (tương ứng giảm 1 bit).",
+    "displayQuestion": "Nhờ tính chất bù của DES, kẻ tấn công có quyền chọn bản rõ (CPA) có thể giảm độ phức tạp của tấn công vét cạn khóa xuống 2 lần (tương ứng giảm 1 bit).",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-properties",
+    "conceptName": "Đặc điểm DES & Triple-DES",
+    "tier": 3,
+    "sectionId": "b6-s11",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Vì E_K(P) = C ⇔ E_K̄(P̄) = C̄, mỗi lần thử khóa K với cặp (P, P̄) kiểm tra được luôn cả khóa đối xứng K̄."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 119 khẳng định trực tiếp: do tính chất bù E_K(P)=C ⇔ E_K̄(P̄)=C̄, ta có thể giảm độ phức tạp tấn công duyệt toàn bộ xuống 2 lần (1 bit: từ 2⁵⁶ còn 2⁵⁵) với điều kiện lựa chọn được bản rõ.",
+      "keyTakeaway": "Tính chất bù giảm vét cạn 2 lần (2⁵⁶ → 2⁵⁵) khi kẻ địch thực hiện được CPA."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 119"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6025,
+    "originalQuestion": "Nguyên tắc bảo vệ nhấn mạnh độ vững của hệ thống do khâu yếu nhất quyết định là gì?",
+    "displayQuestion": "Nguyên tắc bảo vệ nhấn mạnh độ vững của hệ thống do khâu yếu nhất quyết định là gì?",
+    "originalAnswer": "Weakest Link (điểm nối yếu nhất)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-fundamentals",
+    "conceptName": "Tổng quan ATTT & chiến lược bảo vệ",
+    "tier": 1,
+    "sectionId": "b6-s1",
+    "sequenceOrder": 1,
+    "options": [
+      {
+        "id": "A",
+        "text": "Weakest Link (điểm nối yếu nhất)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Least Privilege (quyền hạn tối thiểu)",
+        "isCorrect": false,
+        "distractorRationale": "Least Privilege chỉ cấp đúng quyền cần thiết cho mỗi đối tượng trên tài nguyên."
+      },
+      {
+        "id": "C",
+        "text": "Choke Point (nút thắt kiểm soát)",
+        "isCorrect": false,
+        "distractorRationale": "Choke Point gom lưu lượng qua một cửa khẩu hẹp duy nhất để dễ giám sát và lọc."
+      },
+      {
+        "id": "D",
+        "text": "Defence In Depth (bảo vệ chiều sâu)",
+        "isCorrect": false,
+        "distractorRationale": "Defence In Depth xây dựng nhiều lớp bảo vệ tương hỗ lẫn nhau thay vì dựa vào một lớp."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 13–14, chiến lược Điểm nối yếu nhất (Weakest Link) chỉ ra rằng hệ thống an toàn không hơn gì mắt xích yếu nhất của nó; kẻ tấn công luôn nhắm vào khâu yếu nhất.",
+      "keyTakeaway": "Weakest Link = độ vững toàn hệ thống chỉ chắc bằng mắt xích yếu nhất."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 13-14"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6026,
+    "originalQuestion": "Trong mật mã học, nhánh nghiên cứu phương pháp phá mã hoặc giả mạo chữ ký được gọi là gì?",
+    "displayQuestion": "Trong mật mã học, nhánh nghiên cứu phương pháp phá mã hoặc giả mạo chữ ký được gọi là gì?",
+    "originalAnswer": "Phá mã (Cryptanalysis)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-cryptosystem-model",
+    "conceptName": "Mô hình hệ mật mã (P, C, K, E, D)",
+    "tier": 1,
+    "sectionId": "b6-s2",
+    "sequenceOrder": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Lập mã (Cryptography)",
+        "isCorrect": false,
+        "distractorRationale": "Lập mã thiết kế hệ mật mã, hàm băm, chữ ký số và giao thức mã hóa/giải mã."
+      },
+      {
+        "id": "B",
+        "text": "Hoán vị (Transposition)",
+        "isCorrect": false,
+        "distractorRationale": "Hoán vị là một trong hai phép biến đổi cơ bản sắp xếp lại vị trí ký tự."
+      },
+      {
+        "id": "C",
+        "text": "Phá mã (Cryptanalysis)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Thay thế (Substitution)",
+        "isCorrect": false,
+        "distractorRationale": "Thay thế là phép đổi từng ký tự hoặc nhóm ký tự bản rõ sang ký hiệu khác."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 19 chia mật mã học thành hai nhánh: Lập mã (Cryptography) tạo cơ chế bảo mật và Phá mã (Cryptanalysis) nghiên cứu cách thám mã, giả mạo chữ ký và tấn công hàm băm/giao thức.",
+      "keyTakeaway": "Cryptography = lập mã (phòng thủ); Cryptanalysis = phá mã (thám mã)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 19"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6027,
+    "originalQuestion": "Trong bộ 5 ký hiệu hệ mật mã (P, C, K, E, D), chữ cái K biểu diễn đại lượng nào?",
+    "displayQuestion": "Trong bộ 5 ký hiệu hệ mật mã (P, C, K, E, D), chữ cái K biểu diễn đại lượng nào?",
+    "originalAnswer": "Không gian khóa (mọi khóa hợp lệ)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-cryptosystem-model",
+    "conceptName": "Mô hình hệ mật mã (P, C, K, E, D)",
+    "tier": 1,
+    "sectionId": "b6-s2",
+    "sequenceOrder": 4,
+    "options": [
+      {
+        "id": "A",
+        "text": "Không gian bản rõ (tập mọi tin gốc)",
+        "isCorrect": false,
+        "distractorRationale": "Không gian bản rõ được ký hiệu là P (Plaintext), không phải K."
+      },
+      {
+        "id": "B",
+        "text": "Không gian bản mã (tập mọi tin mã)",
+        "isCorrect": false,
+        "distractorRationale": "Không gian bản mã được ký hiệu là C (Ciphertext), không phải K."
+      },
+      {
+        "id": "C",
+        "text": "Tập các quy tắc giải mã tương ứng",
+        "isCorrect": false,
+        "distractorRationale": "Tập các quy tắc giải mã được ký hiệu là D (Decrypt)."
+      },
+      {
+        "id": "D",
+        "text": "Không gian khóa (mọi khóa hợp lệ)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 24–25, trong bộ 5 (P, C, K, E, D), chữ in hoa K là tập hợp hữu hạn chứa mọi khóa có thể dùng (Key space), còn chữ thường k ∈ K là một khóa cụ thể.",
+      "keyTakeaway": "P = bản rõ • C = bản mã • K = không gian khóa • E = mã hóa • D = giải mã."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 24-25"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6028,
+    "originalQuestion": "Hệ mật mã đối xứng sử dụng bao nhiêu khóa cho cả hai quá trình mã hóa và giải mã?",
+    "displayQuestion": "Hệ mật mã đối xứng sử dụng bao nhiêu khóa cho cả hai quá trình mã hóa và giải mã?",
+    "originalAnswer": "Một khóa bí mật dùng chung",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-primitives",
+    "conceptName": "Phân loại mật mã & Chữ ký số",
+    "tier": 1,
+    "sectionId": "b6-s3",
+    "sequenceOrder": 5,
+    "options": [
+      {
+        "id": "A",
+        "text": "Một cặp khóa công khai và riêng",
+        "isCorrect": false,
+        "distractorRationale": "Cặp khóa Public/Private thuộc hệ mật mã bất đối xứng (khóa công khai)."
+      },
+      {
+        "id": "B",
+        "text": "Không sử dụng bất kỳ khóa nào",
+        "isCorrect": false,
+        "distractorRationale": "Không dùng khóa là đặc điểm của hàm băm một chiều (MD5, SHA)."
+      },
+      {
+        "id": "C",
+        "text": "Hai khóa ngẫu nhiên tách biệt",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa đối xứng cơ bản dùng chung đúng một khóa bí mật để mã hóa và giải mã."
+      },
+      {
+        "id": "D",
+        "text": "Một khóa bí mật dùng chung",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 28–30, mã hóa đối xứng (khóa bí mật) dùng cùng một khóa K cho cả hai chiều mã hóa và giải mã, vì vậy khóa phải được giữ bí mật tuyệt đối.",
+      "keyTakeaway": "Đối xứng = 1 khóa bí mật chung; Bất đối xứng = 1 cặp khóa; Hàm băm = không khóa."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 28-30"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6029,
+    "originalQuestion": "Theo tiêu chuẩn đánh giá hệ mật mã, độ an toàn là tiêu chí được xét đến đầu tiên.",
+    "displayQuestion": "Theo tiêu chuẩn đánh giá hệ mật mã, độ an toàn là tiêu chí được xét đến đầu tiên.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-kerckhoffs-attacks",
+    "conceptName": "Tiêu chuẩn đánh giá & tấn công thám mã",
+    "tier": 1,
+    "sectionId": "b6-s4",
+    "sequenceOrder": 7,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Trong 3 tiêu chí chính (độ an toàn, tốc độ, phân phối khóa), độ an toàn luôn đứng đầu tiên."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 38 nêu rõ ba tiêu chí đánh giá hệ mật mã, trong đó độ an toàn là tiêu chí đầu tiên, đứng trước tốc độ mã/giải mã và khả năng phân phối khóa.",
+      "keyTakeaway": "3 tiêu chí đánh giá hệ mật: Độ an toàn (đầu tiên) → Tốc độ → Phân phối khóa."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 38-39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6030,
+    "originalQuestion": "Trong ba kiểu tấn công thám mã nêu trong bài, kiểu nào kẻ tấn công có ít dữ kiện nhất?",
+    "displayQuestion": "Trong ba kiểu tấn công thám mã nêu trong bài, kiểu nào kẻ tấn công có ít dữ kiện nhất?",
+    "originalAnswer": "Ciphertext-only attack (chỉ biết bản mã)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-kerckhoffs-attacks",
+    "conceptName": "Tiêu chuẩn đánh giá & tấn công thám mã",
+    "tier": 1,
+    "sectionId": "b6-s4",
+    "sequenceOrder": 8,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ciphertext-only attack (chỉ biết bản mã)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Known-plaintext attack (biết sẵn bản rõ)",
+        "isCorrect": false,
+        "distractorRationale": "Ở KPA, kẻ tấn công có thêm một số cặp bản rõ – bản mã (X, Y) nên nhiều dữ kiện hơn COA."
+      },
+      {
+        "id": "C",
+        "text": "Chosen-plaintext attack (tự chọn bản rõ)",
+        "isCorrect": false,
+        "distractorRationale": "Ở CPA, kẻ tấn công chủ động tự chọn bản rõ X để lấy bản mã Y tương ứng."
+      },
+      {
+        "id": "D",
+        "text": "Chosen-ciphertext attack (chọn bản mã)",
+        "isCorrect": false,
+        "distractorRationale": "CCA là mức mở rộng mạnh hơn cả ba kiểu trên slide, cho phép kẻ địch chọn bản mã Y để giải mã."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 42, Ciphertext-only attack (COA) chỉ có bản mã Y bắt được trên kênh truyền nên kẻ tấn công có ít thông tin nhất và khó phá nhất.",
+      "keyTakeaway": "Tăng dần lợi thế kẻ địch: COA (ít nhất) < KPA < CPA (chủ động nhất trong slide)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6031,
+    "originalQuestion": "Trong tập số nguyên modulo N (Z_N), thuật toán Euclide mở rộng chủ yếu được dùng để tìm đại lượng nào?",
+    "displayQuestion": "Trong tập số nguyên modulo N (Z_N), thuật toán Euclide mở rộng chủ yếu được dùng để tìm đại lượng nào?",
+    "originalAnswer": "Số nghịch đảo nhân modulo N",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-modulo",
+    "conceptName": "Số học modulo, gcd & nghịch đảo",
+    "tier": 1,
+    "sectionId": "b6-s5",
+    "sequenceOrder": 9,
+    "options": [
+      {
+        "id": "A",
+        "text": "Không gian khóa của mã Caesar",
+        "isCorrect": false,
+        "distractorRationale": "Không gian khóa Caesar đơn giản là 26 bước dịch, không cần thuật toán Euclide mở rộng."
+      },
+      {
+        "id": "B",
+        "text": "Số nghịch đảo nhân modulo N",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Số bit kiểm tra lẻ của DES",
+        "isCorrect": false,
+        "distractorRationale": "8 bit parity của DES nằm cố định ở các vị trí 8, 16, ..., 64 và bị loại bỏ bởi bảng PC-1."
+      },
+      {
+        "id": "D",
+        "text": "Ma trận hoán vị khởi tạo IP",
+        "isCorrect": false,
+        "distractorRationale": "Bảng IP của DES là bảng sắp xếp bit cố định, không tính bằng Euclide mở rộng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 50 và tr. 71–72, thuật toán Euclide mở rộng vừa kiểm tra gcd(a, N) = 1 vừa tính nhanh số nghịch đảo nhân a⁻¹ sao cho (a × a⁻¹) mod N = 1.",
+      "keyTakeaway": "Euclide mở rộng kiểm tra gcd(a, N) = 1 và tìm nhanh nghịch đảo nhân a⁻¹ mod N."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 50, 71-72"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6032,
+    "originalQuestion": "Mã hóa Caesar là trường hợp đặc biệt của mã dịch vòng (Shift Cipher) với giá trị khóa dịch k bằng bao nhiêu?",
+    "displayQuestion": "Mã hóa Caesar là trường hợp đặc biệt của mã dịch vòng (Shift Cipher) với giá trị khóa dịch k bằng bao nhiêu?",
+    "originalAnswer": "k = 3",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-single",
+    "conceptName": "Mã thay thế đơn bảng",
+    "tier": 1,
+    "sectionId": "b6-s6",
+    "sequenceOrder": 10,
+    "options": [
+      {
+        "id": "A",
+        "text": "k = 5",
+        "isCorrect": false,
+        "distractorRationale": "k = 5 là một khóa dịch vòng thông thường (và là hệ số nhân a trong ví dụ Affine), không phải Caesar."
+      },
+      {
+        "id": "B",
+        "text": "k = 13",
+        "isCorrect": false,
+        "distractorRationale": "13 là số lần thử trung bình khi vét cạn mã Shift trên bảng 26 chữ cái, không phải khóa Caesar."
+      },
+      {
+        "id": "C",
+        "text": "k = 3",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "k = 17",
+        "isCorrect": false,
+        "distractorRationale": "k = 17 là khóa minh họa mã hóa từ ATTACK trong slide, còn mã Caesar kinh điển dùng k = 3."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo tr. 52–55, mã Caesar là trường hợp kinh điển của Shift Cipher với độ dịch tiến cố định k = 3 vị trí (A → D, B → E, ...).",
+      "keyTakeaway": "Caesar = Shift Cipher với k = 3 (chỉ có 26 khóa, vét cạn trung bình ~13 lần)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 52-55"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6033,
+    "originalQuestion": "Trên bảng 26 chữ cái tiếng Anh, không gian khóa của mã thay thế tổng quát (Substitution Cipher) bằng bao nhiêu?",
+    "displayQuestion": "Trên bảng 26 chữ cái tiếng Anh, không gian khóa của mã thay thế tổng quát (Substitution Cipher) bằng bao nhiêu?",
+    "originalAnswer": "26! (xấp xỉ 4 × 10²⁶)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-single",
+    "conceptName": "Mã thay thế đơn bảng",
+    "tier": 1,
+    "sectionId": "b6-s6",
+    "sequenceOrder": 11,
+    "options": [
+      {
+        "id": "A",
+        "text": "26 (số chữ cái bảng Z_26)",
+        "isCorrect": false,
+        "distractorRationale": "26 là không gian khóa của mã dịch vòng Shift Cipher."
+      },
+      {
+        "id": "B",
+        "text": "312 (bằng 26 × 12 khóa)",
+        "isCorrect": false,
+        "distractorRationale": "312 là không gian khóa của mã tuyến tính Affine Cipher trên Z_26."
+      },
+      {
+        "id": "C",
+        "text": "26⁵ (hơn 11 triệu khóa)",
+        "isCorrect": false,
+        "distractorRationale": "26⁵ là không gian khóa của mã đa bảng Vigenère với độ dài từ khóa m = 5."
+      },
+      {
+        "id": "D",
+        "text": "26! (xấp xỉ 4 × 10²⁶)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 58 và tr. 62, Substitution Cipher cho phép tráo tự do bảng 26 chữ cái nên có 26! ≈ 4 × 10²⁶ phép hoán vị khóa.",
+      "keyTakeaway": "Không gian khóa: Shift = 26 • Affine = 312 • Substitution = 26! ≈ 4 × 10²⁶."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 58, 62"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6034,
+    "originalQuestion": "Trong hệ mã Vigenère với bảng chữ n ký tự và từ khóa dài m, không gian khóa bằng bao nhiêu?",
+    "displayQuestion": "Trong hệ mã Vigenère với bảng chữ n ký tự và từ khóa dài m, không gian khóa bằng bao nhiêu?",
+    "originalAnswer": "nᵐ (hàm mũ theo độ dài m)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-multi",
+    "conceptName": "Mã đa bảng Vigenère & mã khối Hill",
+    "tier": 1,
+    "sectionId": "b6-s7",
+    "sequenceOrder": 12,
+    "options": [
+      {
+        "id": "A",
+        "text": "nᵐ (hàm mũ theo độ dài m)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "n × m (tích bảng chữ và m)",
+        "isCorrect": false,
+        "distractorRationale": "Mỗi vị trí trong m chữ khóa có độc lập n lựa chọn nên phải nhân n với chính nó m lần (nᵐ), không phải n × m."
+      },
+      {
+        "id": "C",
+        "text": "n! (giai thừa số ký tự n)",
+        "isCorrect": false,
+        "distractorRationale": "n! là không gian khóa của mã thay thế đơn bảng tổng quát Substitution."
+      },
+      {
+        "id": "D",
+        "text": "n × φ(n) (số cặp tuyến tính)",
+        "isCorrect": false,
+        "distractorRationale": "n × φ(n) là số khóa hợp lệ của hệ mã Affine (trên Z_26 là 26 × 12 = 312)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo tr. 73–74, từ khóa Vigenère gồm m ký tự độc lập lấy từ bảng n chữ cái nên tổng số khóa khả dĩ tăng theo hàm mũ nᵐ (với n = 26, m = 5 là 26⁵ ≈ 1,1 × 10⁷).",
+      "keyTakeaway": "Vigenère độ dài từ khóa m trên bảng n chữ có không gian khóa nᵐ."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 73-74"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6035,
+    "originalQuestion": "Hệ mã khối tuyến tính Hill xử lý từng ký tự độc lập bằng phép cộng dịch vòng giống mã Caesar.",
+    "displayQuestion": "Hệ mã khối tuyến tính Hill xử lý từng ký tự độc lập bằng phép cộng dịch vòng giống mã Caesar.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-multi",
+    "conceptName": "Mã đa bảng Vigenère & mã khối Hill",
+    "tier": 1,
+    "sectionId": "b6-s7",
+    "sequenceOrder": 13,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Mã Hill cắt bản rõ thành từng khối m chữ rồi trộn bằng ma trận vuông m × m, không xử lý từng chữ rời rạc."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 76–78, mã Hill là mã khối: gom bản rõ thành từng khối m ký tự rồi biến đổi tuyến tính đồng thời bằng ma trận khóa vuông m × m khả nghịch trên Z_n.",
+      "keyTakeaway": "Hill = mã khối m chữ nhân ma trận m × m (không dịch vòng từng chữ rời rạc)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 76-78"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6036,
+    "originalQuestion": "Hệ mật mã duy nhất được chứng minh lý thuyết đạt độ an toàn không điều kiện là thuật toán nào?",
+    "displayQuestion": "Hệ mật mã duy nhất được chứng minh lý thuyết đạt độ an toàn không điều kiện là thuật toán nào?",
+    "originalAnswer": "One-Time Pad (OTP / Vernam)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-stream-otp",
+    "conceptName": "Mã dòng, OTP & nguyên lý Shannon",
+    "tier": 1,
+    "sectionId": "b6-s8",
+    "sequenceOrder": 15,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã dòng nhị phân thường (RC4)",
+        "isCorrect": false,
+        "distractorRationale": "RC4 dùng bộ sinh giả ngẫu nhiên từ khóa ngắn nên chỉ hướng tới an toàn tính toán (và nay đã lỗi thời)."
+      },
+      {
+        "id": "B",
+        "text": "One-Time Pad (OTP / Vernam)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chuẩn mã dữ liệu khối (DES)",
+        "isCorrect": false,
+        "distractorRationale": "DES dùng khóa thực 56 bit nên chỉ có an toàn tính toán và hiện đã bị vét cạn dễ dàng."
+      },
+      {
+        "id": "D",
+        "text": "Mã khối tuyến tính (Hill Cipher)",
+        "isCorrect": false,
+        "distractorRationale": "Mã Hill có tính tuyến tính nên dễ bị phá nhanh bằng tấn công biết bản rõ (KPA)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 87–89 và tr. 93, One-Time Pad (OTP) là thuật toán duy nhất chứng minh được đạt độ an toàn không điều kiện khi thỏa đủ 3 điều kiện vàng (dài bằng tin, dùng 1 lần, ngẫu nhiên thực TRNG).",
+      "keyTakeaway": "OTP chuẩn là hệ mật duy nhất đạt an toàn không điều kiện (trên lý thuyết)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 87-89, 93"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6037,
+    "originalQuestion": "Mỗi hộp S-box trong hàm f của DES nhận đầu vào bao nhiêu bit và xuất ra bao nhiêu bit?",
+    "displayQuestion": "Mỗi hộp S-box trong hàm f của DES nhận đầu vào bao nhiêu bit và xuất ra bao nhiêu bit?",
+    "originalAnswer": "Nhận 6 bit, xuất 4 bit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-f",
+    "conceptName": "Hàm f, S-box & lịch khóa DES",
+    "tier": 1,
+    "sectionId": "b6-s10",
+    "sequenceOrder": 17,
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhận 4 bit, xuất 6 bit",
+        "isCorrect": false,
+        "distractorRationale": "Chiều đúng là nén từ 6 bit xuống 4 bit để giảm tổng 48 bit về 32 bit qua 8 hộp S-box."
+      },
+      {
+        "id": "B",
+        "text": "Nhận 8 bit, xuất 4 bit",
+        "isCorrect": false,
+        "distractorRationale": "48 bit sau bước XOR với K_i chia đều cho 8 hộp S-box nên mỗi hộp nhận 6 bit chứ không phải 8 bit."
+      },
+      {
+        "id": "C",
+        "text": "Nhận 6 bit, xuất 4 bit",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Nhận 6 bit, xuất 8 bit",
+        "isCorrect": false,
+        "distractorRationale": "Đầu ra của 8 hộp S-box phải ghép lại vừa đúng 32 bit (8 × 4 = 32 bit), không phải 64 bit."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo tr. 106–107, 48 bit sau khi XOR khóa vòng K_i được chia thành 8 mẩu 6 bit đi vào 8 hộp S₁..S₈; mỗi hộp tra bảng 4×16 để nén mỗi 6 bit thành 4 bit (8 × 4 = 32 bit).",
+      "keyTakeaway": "Mỗi S-box DES là bảng 4 × 16 thực hiện nén phi tuyến 6 bit → 4 bit."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 106-107"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6038,
+    "originalQuestion": "Chuẩn DES có tất cả bao nhiêu khóa yếu và bao nhiêu cặp khóa nửa yếu?",
+    "displayQuestion": "Chuẩn DES có tất cả bao nhiêu khóa yếu và bao nhiêu cặp khóa nửa yếu?",
+    "originalAnswer": "4 khóa yếu và 6 cặp nửa yếu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-properties",
+    "conceptName": "Đặc điểm DES & Triple-DES",
+    "tier": 1,
+    "sectionId": "b6-s11",
+    "sequenceOrder": 18,
+    "options": [
+      {
+        "id": "A",
+        "text": "6 khóa yếu và 4 cặp nửa yếu",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược số lượng giữa khóa yếu (4) và cặp khóa nửa yếu (6)."
+      },
+      {
+        "id": "B",
+        "text": "8 khóa yếu và 8 cặp nửa yếu",
+        "isCorrect": false,
+        "distractorRationale": "Tổng số khóa trong danh sách đen là 16 khóa (4 yếu + 6×2 nửa yếu), không phải 8 + 16."
+      },
+      {
+        "id": "C",
+        "text": "2 khóa yếu và 12 cặp nửa yếu",
+        "isCorrect": false,
+        "distractorRationale": "12 là tổng số khóa lẻ nằm trong 6 cặp khóa nửa yếu, không phải 12 cặp."
+      },
+      {
+        "id": "D",
+        "text": "4 khóa yếu và 6 cặp nửa yếu",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 120, DES có đúng 4 khóa yếu (tự nghịch đảo E_K = D_K) và 6 cặp khóa nửa yếu (12 khóa riêng lẻ thỏa E_K₁ = D_K₂), tổng cộng 16 khóa cần loại trừ.",
+      "keyTakeaway": "DES danh sách đen = 4 khóa yếu + 6 cặp (12 khóa) nửa yếu = 16 khóa."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 120"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6039,
+    "originalQuestion": "Một công ty ép toàn bộ lưu lượng Internet đi qua duy nhất một cổng biên có tường lửa lọc gói tin để dễ giám sát. Cách thiết kế này áp dụng chiến lược an toàn nào?",
+    "displayQuestion": "Một công ty ép toàn bộ lưu lượng Internet đi qua duy nhất một cổng biên có tường lửa lọc gói tin để dễ giám sát. Cách thiết kế này áp dụng chiến lược an toàn nào?",
+    "originalAnswer": "Nút thắt kiểm soát (Choke Point)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-fundamentals",
+    "conceptName": "Tổng quan ATTT & chiến lược bảo vệ",
+    "tier": 2,
+    "sectionId": "b6-s1",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giới hạn quyền tối thiểu (Least Privilege)",
+        "isCorrect": false,
+        "distractorRationale": "Least Privilege là nguyên tắc chỉ cấp đúng quyền cần thiết cho từng người dùng/tài nguyên, không phải gom cổng mạng."
+      },
+      {
+        "id": "B",
+        "text": "Nút thắt kiểm soát (Choke Point)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tính đa dạng của cơ chế bảo vệ",
+        "isCorrect": false,
+        "distractorRationale": "Tính đa dạng dùng nhiều công nghệ khác nhau cho các hệ thống để tránh lỗi dây chuyền đồng loạt."
+      },
+      {
+        "id": "D",
+        "text": "Bảo vệ theo chiều sâu (Defence In Depth)",
+        "isCorrect": false,
+        "distractorRationale": "Defence In Depth nhấn mạnh nhiều lớp phòng thủ nối tiếp nhau chứ không phải tạo một cửa khẩu hẹp duy nhất."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 13–14, Nút thắt (Choke Point) là chiến lược tạo một cửa khẩu hẹp duy nhất ép toàn bộ lưu lượng ra vào đi qua để dễ kiểm soát, giám sát và lọc gói tin.",
+      "keyTakeaway": "1 cửa khẩu hẹp để lọc toàn bộ lưu lượng = Choke Point; nhiều lớp chồng nhau = Defence In Depth."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 13-14"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6040,
+    "originalQuestion": "Khi mã hóa thông điệp \"ANM2026\", phương pháp giữ nguyên toàn bộ ký tự gốc nhưng sắp xếp lại thứ tự vị trí của chúng thuộc kỹ thuật cơ bản nào?",
+    "displayQuestion": "Khi mã hóa thông điệp \"ANM2026\", phương pháp giữ nguyên toàn bộ ký tự gốc nhưng sắp xếp lại thứ tự vị trí của chúng thuộc kỹ thuật cơ bản nào?",
+    "originalAnswer": "Hoán vị (Transposition / Permutation)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-cryptosystem-model",
+    "conceptName": "Mô hình hệ mật mã (P, C, K, E, D)",
+    "tier": 2,
+    "sectionId": "b6-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thay thế đơn bảng (Substitution Cipher)",
+        "isCorrect": false,
+        "distractorRationale": "Thay thế (Substitution) đổi ký tự gốc sang ký hiệu khác thay vì giữ nguyên ký tự và đảo vị trí."
+      },
+      {
+        "id": "B",
+        "text": "Hàm băm một chiều (One-way Hash)",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm nén dữ liệu thành chuỗi cố định không giải ngược được, không bảo toàn tập ký tự gốc."
+      },
+      {
+        "id": "C",
+        "text": "Mã dòng nhị phân (Binary Stream Cipher)",
+        "isCorrect": false,
+        "distractorRationale": "Mã dòng nhị phân XOR từng bit bản rõ với dòng khóa để đổi giá trị bit, không đơn thuần hoán vị ký tự."
+      },
+      {
+        "id": "D",
+        "text": "Hoán vị (Transposition / Permutation)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 22, mọi hệ mật khởi nguồn từ 2 phép biến đổi cơ bản: Thay thế (đổi ký tự sang ký hiệu khác) và Hoán vị (giữ nguyên tập ký tự nhưng xáo trộn lại vị trí).",
+      "keyTakeaway": "Đổi giá trị ký tự = Thay thế (Substitution); Giữ nguyên ký tự, đổi vị trí = Hoán vị (Transposition)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 22"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6041,
+    "originalQuestion": "Trong cuộc gọi thoại trực tiếp cần độ trễ thấp, nên ưu tiên mã dòng (Stream Cipher) thay vì mã khối (Block Cipher) vì lý do nào?",
+    "displayQuestion": "Trong cuộc gọi thoại trực tiếp cần độ trễ thấp, nên ưu tiên mã dòng (Stream Cipher) thay vì mã khối (Block Cipher) vì lý do nào?",
+    "originalAnswer": "Mã hóa ngay từng bit hoặc byte chảy tới mà không cần chờ gom khối",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-stream-otp",
+    "conceptName": "Mã dòng, OTP & nguyên lý Shannon",
+    "tier": 2,
+    "sectionId": "b6-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bắt buộc sinh khóa ngẫu nhiên dài bằng toàn bộ thời lượng cuộc gọi",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ OTP mới cần khóa dài bằng toàn bộ dữ liệu; mã dòng thực tế sinh dòng khóa từ khóa ngắn."
+      },
+      {
+        "id": "B",
+        "text": "Chạy cố định qua 16 vòng Feistel cùng 8 hộp S-box phi tuyến cứng hóa",
+        "isCorrect": false,
+        "distractorRationale": "16 vòng Feistel và 8 hộp S-box là kiến trúc của mã khối DES, không phải mã dòng."
+      },
+      {
+        "id": "C",
+        "text": "Không cần dùng chung khóa bí mật hay dòng khóa giữa hai đầu gọi thoại",
+        "isCorrect": false,
+        "distractorRationale": "Mã dòng vẫn là hệ mật đối xứng bắt buộc hai đầu dùng chung khóa gốc/dòng khóa."
+      },
+      {
+        "id": "D",
+        "text": "Mã hóa ngay từng bit hoặc byte chảy tới mà không cần chờ gom khối",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo tr. 82–86, khác với mã khối (như Hill, DES) phải đợi gom đủ một khối cố định mới mã hóa, mã dòng xử lý tức thì từng bit/byte chạy qua bằng bộ sinh khóa F và phép XOR.",
+      "keyTakeaway": "Mã khối = gom thùng cố định; Mã dòng = băng chuyền xử lý tức thì từng bit."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 82-86"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6042,
+    "originalQuestion": "Mã OTP 6 chữ số gửi qua SMS ngân hàng (hết hạn sau 30–60 giây) là mật khẩu xác thực dùng một lần, không phải thuật toán mã hóa One-Time Pad.",
+    "displayQuestion": "Mã OTP 6 chữ số gửi qua SMS ngân hàng (hết hạn sau 30–60 giây) là mật khẩu xác thực dùng một lần, không phải thuật toán mã hóa One-Time Pad.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-stream-otp",
+    "conceptName": "Mã dòng, OTP & nguyên lý Shannon",
+    "tier": 2,
+    "sectionId": "b6-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "One-Time Pad là mã dòng XOR mã hóa dữ liệu (khóa dài bằng bản rõ), hoàn toàn khác One-Time Password dùng cho xác thực 2FA."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Cần phân biệt rõ viết tắt OTP: One-Time Pad (Bài 4, tr. 87–89) là thuật toán mã hóa dữ liệu bằng khóa ngẫu nhiên dài bằng văn bản; còn One-Time Password (SMS/Authenticator) là mật khẩu dùng một lần phục vụ xác thực đăng nhập (2FA).",
+      "keyTakeaway": "One-Time Pad = mã hóa (an toàn không điều kiện); One-Time Password = xác thực 2FA."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 87-89"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6043,
+    "originalQuestion": "Trong hàm f của DES, sau khi 8 hộp S-box nén dữ liệu về 32 bit, bước nào giúp khuếch tán (Diffusion) bit đầu ra sang nhiều hộp ở vòng sau?",
+    "displayQuestion": "Trong hàm f của DES, sau khi 8 hộp S-box nén dữ liệu về 32 bit, bước nào giúp khuếch tán (Diffusion) bit đầu ra sang nhiều hộp ở vòng sau?",
+    "originalAnswer": "Bảng hoán vị cố định P (32 → 32 bit)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-f",
+    "conceptName": "Hàm f, S-box & lịch khóa DES",
+    "tier": 2,
+    "sectionId": "b6-s10",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bảng mở rộng E lặp bit (32 → 48 bit)",
+        "isCorrect": false,
+        "distractorRationale": "Bảng E nằm ở bước đầu tiên của hàm f trước khi XOR khóa vòng K_i, không đứng sau S-box."
+      },
+      {
+        "id": "B",
+        "text": "Bảng hoán vị cố định P (32 → 32 bit)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Bảng chọn lọc khóa PC-1 (64 → 56 bit)",
+        "isCorrect": false,
+        "distractorRationale": "PC-1 nằm ở bộ sinh lịch khóa để bỏ 8 bit parity từ khóa gốc K, không xử lý dữ liệu sau S-box."
+      },
+      {
+        "id": "D",
+        "text": "Bảng nén khóa vòng PC-2 (56 → 48 bit)",
+        "isCorrect": false,
+        "distractorRationale": "PC-2 chọn ra khóa vòng K_i dài 48 bit từ cặp thanh ghi C_i, D_i trong lịch khóa."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 103–113, sau 8 hộp S-box (nén 48 → 32 bit, tạo Confusion), DES đưa kết quả qua bảng hoán vị cố định P (32 → 32 bit) để đảo trộn vị trí và khuếch tán (Diffusion) ra nhiều S-box ở vòng tiếp theo.",
+      "keyTakeaway": "Hàm f: E (32→48) → XOR K_i → S-box (48→32, Confusion) → P (32→32, Diffusion)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 103-116"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6044,
+    "originalQuestion": "Một cặp khóa DES (K₁, K₂) có dãy 16 khóa vòng của K₁ đảo ngược hệt dãy khóa vòng của K₂ khiến E_K₁(E_K₂(P)) = P. Đây là hiện tượng gì?",
+    "displayQuestion": "Một cặp khóa DES (K₁, K₂) có dãy 16 khóa vòng của K₁ đảo ngược hệt dãy khóa vòng của K₂ khiến E_K₁(E_K₂(P)) = P. Đây là hiện tượng gì?",
+    "originalAnswer": "Cặp khóa nửa yếu (Semi-Weak Keys)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-des-properties",
+    "conceptName": "Đặc điểm DES & Triple-DES",
+    "tier": 2,
+    "sectionId": "b6-s11",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bốn khóa yếu tự nghịch đảo (Weak Keys)",
+        "isCorrect": false,
+        "distractorRationale": "Khóa yếu chỉ dùng 1 khóa duy nhất có cả 16 khóa vòng giống hệt nhau (E_K(E_K(P)) = P)."
+      },
+      {
+        "id": "B",
+        "text": "Tính chất bù đảo bit (Complementation)",
+        "isCorrect": false,
+        "distractorRationale": "Tính chất bù liên quan việc lật ngược toàn bộ bit 0 ↔ 1 của cả bản rõ, khóa và bản mã."
+      },
+      {
+        "id": "C",
+        "text": "Cặp khóa nửa yếu (Semi-Weak Keys)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tương thích ngược Triple-DES (E–D–E)",
+        "isCorrect": false,
+        "distractorRationale": "Tương thích ngược của 3DES xảy ra khi đặt K₁ = K₂ trong chuỗi E(K₁) → D(K₂) → E(K₁)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo tr. 120, 6 cặp khóa nửa yếu (Semi-Weak Keys) gồm 2 khóa phân biệt (K₁, K₂) mà dãy khóa vòng của K₁ ngược hoàn toàn với K₂, khiến mã hóa bằng K₁ rồi mã hóa tiếp bằng K₂ lại trả về bản rõ gốc.",
+      "keyTakeaway": "Weak Key: 1 khóa tự mở (E_K = D_K); Semi-Weak: 2 khóa mở chéo nhau (E_K₁ = D_K₂)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 119-121"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 6045,
+    "originalQuestion": "Với hệ mã Affine trên bảng Z_26 (A = 0, ..., Z = 25) dùng khóa (a = 5, b = 3), chữ N (vị trí 13) sau khi mã hóa sẽ thành chữ cái nào?",
+    "displayQuestion": "Với hệ mã Affine trên bảng Z_26 (A = 0, ..., Z = 25) dùng khóa (a = 5, b = 3), chữ N (vị trí 13) sau khi mã hóa sẽ thành chữ cái nào?",
+    "originalAnswer": "Q (vị trí 16)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-6",
+    "topicName": "Bài 4: Các hệ mật mã",
+    "conceptId": "b6-classical-single",
+    "conceptName": "Mã thay thế đơn bảng",
+    "tier": 3,
+    "sectionId": "b6-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "L (vị trí 11)",
+        "isCorrect": false,
+        "distractorRationale": "L (11) xảy ra nếu gán nhầm chỉ số N = 12 (tính 5 × 12 + 3 = 63 ≡ 11 mod 26)."
+      },
+      {
+        "id": "B",
+        "text": "S (vị trí 18)",
+        "isCorrect": false,
+        "distractorRationale": "S (18) xảy ra nếu lấy nhầm 68 mod 25 = 18 thay vì chia dư chuẩn modulo 26."
+      },
+      {
+        "id": "C",
+        "text": "Q (vị trí 16)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "K (vị trí 10)",
+        "isCorrect": false,
+        "distractorRationale": "K (10) xảy ra nếu trừ nhầm b khi mã hóa (5 × 13 − 3 = 62 ≡ 10 mod 26)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo ví dụ tr. 68: E(x) = (5x + 3) mod 26. Thay x = 13 (N): 5 × 13 + 3 = 68 = 2 × 26 + 16 ≡ 16 (mod 26), ứng với chữ Q. Khi giải mã dùng 5⁻¹ mod 26 = 21 tính 21 × (16 − 3) mod 26 = 13 (N).",
+      "keyTakeaway": "Affine mã hóa: (ax + b) mod 26; giải mã: a⁻¹(y − b) mod 26 (với 5⁻¹ ≡ 21)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 68"
+    ],
+    "reviewStatus": "verified"
+  }
+]

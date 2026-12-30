@@ -4294,6 +4294,543 @@ const Des3DesPropertiesDiagram: React.FC = () => (
   </svg>
 );
 
+const RiskApproachesDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 300"
+    className="w-full h-auto"
+    role="img"
+    aria-label="So sánh 4 phương pháp tiếp cận đánh giá rủi ro ATTT: Đường cơ sở, Không chính thức, Phân tích chi tiết và Kết hợp"
+  >
+    <ArrowDefs prefix="b7a" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="280"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      4 PHƯƠNG PHÁP ĐÁNH GIÁ RỦI RO ATTT THEO QUY MÔ &amp; CHI PHÍ (TR. 3–5, SL. 10–18)
+    </text>
+
+    {/* Top row: 3 standalone approaches as ascending steps */}
+    <rect x="34" y="78" width="234" height="84" rx="12" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/50 dark:stroke-sky-500" strokeWidth="1.5" />
+    <text x="151" y="100" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[11px] font-bold">1. Đường cơ sở (Baseline)</text>
+    <text x="151" y="119" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.5px]">Áp bộ chuẩn &amp; best practices chung</text>
+    <text x="151" y="135" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[9px]">Chi phí thấp • Nhân bản nhanh</text>
+    <text x="151" y="151" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[9px] font-bold">Quy mô: Nhỏ</text>
+
+    <line x1="268" y1="112" x2="309" y2="104" stroke="#0ea5e9" strokeWidth="1.7" markerEnd="url(#b7a-arrow-sky)" />
+
+    <rect x="313" y="64" width="234" height="98" rx="12" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/45 dark:stroke-amber-500" strokeWidth="1.5" />
+    <text x="430" y="88" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[11px] font-bold">2. Không chính thức (Informal)</text>
+    <text x="430" y="108" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.5px]">Kinh nghiệm chuyên gia nội bộ / tư vấn</text>
+    <text x="430" y="124" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[9px]">Không toàn diện • Nhanh &amp; sát hơn</text>
+    <text x="430" y="140" textAnchor="middle" className="fill-rose-600 dark:fill-rose-300 text-[8.7px]">Dễ sót rủi ro / cảm tính cá nhân</text>
+    <text x="430" y="154" textAnchor="middle" className="fill-amber-800 dark:fill-amber-300 text-[9px] font-bold">Quy mô: Nhỏ &amp; Vừa</text>
+
+    <line x1="547" y1="98" x2="588" y2="90" stroke="#f59e0b" strokeWidth="1.7" markerEnd="url(#b7a-arrow-amber)" />
+
+    <rect x="592" y="50" width="234" height="112" rx="12" className="fill-rose-50 stroke-rose-400 dark:fill-rose-950/45 dark:stroke-rose-500" strokeWidth="1.5" />
+    <text x="709" y="75" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[11px] font-bold">3. Phân tích chi tiết (Detailed)</text>
+    <text x="709" y="96" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.5px]">Đánh giá toàn diện, chính thức (9 bước)</text>
+    <text x="709" y="112" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[9px]">Lý giải rõ chi phí • Hồ sơ nâng cấp tốt</text>
+    <text x="709" y="128" textAnchor="middle" className="fill-rose-600 dark:fill-rose-300 text-[8.7px]">Tốn thời gian, nguồn lực, chuyên gia cao</text>
+    <text x="709" y="149" textAnchor="middle" className="fill-rose-800 dark:fill-rose-300 text-[9px] font-bold">Chính phủ / Lớn / Hạ tầng QG</text>
+
+    {/* Axis hint */}
+    <text x="34" y="64" className="fill-slate-500 dark:fill-slate-400 text-[8.8px] font-semibold">↑ Chi phí &amp; độ chi tiết tăng dần →</text>
+
+    {/* Dashed vertical mapping arrows */}
+    <line x1="151" y1="202" x2="151" y2="166" stroke="#10b981" strokeWidth="1.4" strokeDasharray="4 3" markerEnd="url(#b7a-arrow-emerald)" />
+    <line x1="430" y1="202" x2="430" y2="166" stroke="#10b981" strokeWidth="1.4" strokeDasharray="4 3" markerEnd="url(#b7a-arrow-emerald)" />
+    <line x1="709" y1="202" x2="709" y2="166" stroke="#10b981" strokeWidth="1.4" strokeDasharray="4 3" markerEnd="url(#b7a-arrow-emerald)" />
+
+    {/* Bottom row: Combined approach */}
+    <rect x="28" y="190" width="804" height="86" rx="14" className="fill-emerald-50/85 stroke-emerald-500 dark:fill-emerald-950/30 dark:stroke-emerald-500" strokeWidth="1.6" />
+    <text x="430" y="210" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10.8px] font-bold">
+      4. PHƯƠNG PHÁP KẾT HỢP (COMBINED) — QUY MÔ VỪA &amp; LỚN (SL. 17–18)
+    </text>
+
+    <rect x="46" y="220" width="210" height="44" rx="9" className="fill-white stroke-emerald-400 dark:fill-slate-800 dark:stroke-emerald-500" strokeWidth="1.3" />
+    <text x="151" y="238" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.8px] font-bold">Tầng 1: Baseline</text>
+    <text x="151" y="253" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.8px]">Phủ nhanh toàn hệ thống</text>
+
+    <line x1="256" y1="242" x2="321" y2="242" stroke="#10b981" strokeWidth="1.9" markerEnd="url(#b7a-arrow-emerald)" />
+
+    <rect x="325" y="220" width="210" height="44" rx="9" className="fill-white stroke-emerald-400 dark:fill-slate-800 dark:stroke-emerald-500" strokeWidth="1.3" />
+    <text x="430" y="238" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.8px] font-bold">Tầng 2: Informal</text>
+    <text x="430" y="253" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.8px]">Thành phần rủi ro cao / trọng yếu</text>
+
+    <line x1="535" y1="242" x2="600" y2="242" stroke="#10b981" strokeWidth="1.9" markerEnd="url(#b7a-arrow-emerald)" />
+
+    <rect x="604" y="220" width="210" height="44" rx="9" className="fill-white stroke-emerald-400 dark:fill-slate-800 dark:stroke-emerald-500" strokeWidth="1.3" />
+    <text x="709" y="238" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.8px] font-bold">Tầng 3: Detailed</text>
+    <text x="709" y="253" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.8px]">Đánh giá toàn diện hệ thống</text>
+  </svg>
+);
+
+const NineStepRiskAnalysisDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 326"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Lưu đồ 3 chặng của quy trình 9 bước phân tích chi tiết rủi ro ATTT"
+  >
+    <ArrowDefs prefix="b7b" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="306"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      QUY TRÌNH 9 BƯỚC PHÂN TÍCH CHI TIẾT RỦI RO ATTT — NIST SP 800-30 (TR. 5–7, SL. 19–27)
+    </text>
+
+    {/* Stage 1 container */}
+    <rect x="28" y="48" width="214" height="236" rx="12" className="fill-sky-50/80 stroke-sky-400 dark:fill-sky-950/30 dark:stroke-sky-500" strokeWidth="1.4" />
+    <text x="135" y="68" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[10.2px] font-bold">CHẶNG 1: NỀN TẢNG (B1–B4)</text>
+
+    <rect x="42" y="78" width="186" height="42" rx="8" className="fill-white stroke-sky-400 dark:fill-slate-800 dark:stroke-sky-500" strokeWidth="1.2" />
+    <text x="135" y="96" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.6px] font-bold">B1: Mô tả đặc điểm hệ thống</text>
+    <text x="135" y="110" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.4px]">Ranh giới • Trọng yếu • Nhạy cảm</text>
+
+    <rect x="42" y="128" width="186" height="42" rx="8" className="fill-white stroke-sky-400 dark:fill-slate-800 dark:stroke-sky-500" strokeWidth="1.2" />
+    <text x="135" y="146" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.6px] font-bold">B2: Nhận dạng mối đe dọa</text>
+    <text x="135" y="160" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.4px]">Lịch sử • Tổ chức ATTT • Báo chí</text>
+
+    <rect x="42" y="178" width="186" height="42" rx="8" className="fill-white stroke-sky-400 dark:fill-slate-800 dark:stroke-sky-500" strokeWidth="1.2" />
+    <text x="135" y="196" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.6px] font-bold">B3: Nhận dạng lỗ hổng</text>
+    <text x="135" y="210" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.4px]">Kiểm toán • Test an ninh • ĐGRR cũ</text>
+
+    <rect x="42" y="228" width="186" height="44" rx="8" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/50 dark:stroke-amber-500" strokeWidth="1.2" />
+    <text x="135" y="246" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[9.6px] font-bold">B4: Phân tích kiểm soát</text>
+    <text x="135" y="261" textAnchor="middle" className="fill-amber-700 dark:fill-amber-300 text-[8.3px]">Hiện có &amp; Đã lập kế hoạch</text>
+
+    {/* Stage 2 container */}
+    <rect x="284" y="48" width="302" height="236" rx="12" className="fill-amber-50/75 stroke-amber-400 dark:fill-amber-950/25 dark:stroke-amber-500" strokeWidth="1.4" />
+    <text x="435" y="68" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.2px] font-bold">CHẶNG 2: ĐỊNH LƯỢNG RỦI RO (B5–B7)</text>
+
+    <rect x="298" y="84" width="136" height="62" rx="9" className="fill-white stroke-amber-400 dark:fill-slate-800 dark:stroke-amber-500" strokeWidth="1.2" />
+    <text x="366" y="106" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.8px] font-bold">B6: Phân tích</text>
+    <text x="366" y="120" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.8px] font-bold">ảnh hưởng</text>
+    <text x="366" y="136" textAnchor="middle" className="fill-rose-600 dark:fill-rose-300 text-[8.4px] font-semibold">Vi phạm CIA tài sản</text>
+
+    <rect x="298" y="168" width="136" height="62" rx="9" className="fill-white stroke-amber-400 dark:fill-slate-800 dark:stroke-amber-500" strokeWidth="1.2" />
+    <text x="366" y="190" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.8px] font-bold">B5: Xác định</text>
+    <text x="366" y="204" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.8px] font-bold">xác suất rủi ro</text>
+    <text x="366" y="220" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[8.3px]">B2 + B3 + KS hiện có</text>
+
+    <rect x="456" y="124" width="116" height="72" rx="10" className="fill-rose-100 stroke-rose-500 dark:fill-rose-950/60 dark:stroke-rose-400" strokeWidth="1.5" />
+    <text x="514" y="148" textAnchor="middle" className="fill-rose-900 dark:fill-rose-100 text-[10px] font-bold">B7: Xác định</text>
+    <text x="514" y="162" textAnchor="middle" className="fill-rose-900 dark:fill-rose-100 text-[10px] font-bold">các rủi ro</text>
+    <text x="514" y="180" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[8.5px]">Mức rủi ro liên quan</text>
+
+    {/* Stage 3 container */}
+    <rect x="628" y="48" width="204" height="236" rx="12" className="fill-emerald-50/80 stroke-emerald-400 dark:fill-emerald-950/25 dark:stroke-emerald-500" strokeWidth="1.4" />
+    <text x="730" y="68" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10.2px] font-bold">CHẶNG 3: HỒ SƠ (B8–B9)</text>
+
+    <rect x="644" y="96" width="172" height="62" rx="9" className="fill-white stroke-emerald-500 dark:fill-slate-800 dark:stroke-emerald-400" strokeWidth="1.4" />
+    <text x="730" y="117" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.8px] font-bold">B8: Đề xuất kiểm soát</text>
+    <text x="730" y="133" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.5px]">Khuyến nghị xử lý rủi ro</text>
+    <text x="730" y="148" textAnchor="middle" className="fill-amber-700 dark:fill-amber-300 text-[8.2px] font-bold">Vào ngoài: Không</text>
+
+    <line x1="730" y1="158" x2="730" y2="188" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b7b-arrow-emerald)" />
+
+    <rect x="644" y="192" width="172" height="64" rx="9" className="fill-emerald-100 stroke-emerald-600 dark:fill-emerald-950/70 dark:stroke-emerald-400" strokeWidth="1.5" />
+    <text x="730" y="213" textAnchor="middle" className="fill-emerald-950 dark:fill-emerald-100 text-[9.8px] font-bold">B9: Viết tài liệu kết quả</text>
+    <text x="730" y="229" textAnchor="middle" className="fill-emerald-800 dark:fill-emerald-200 text-[8.8px] font-semibold">Báo cáo đánh giá rủi ro</text>
+    <text x="730" y="245" textAnchor="middle" className="fill-amber-700 dark:fill-amber-300 text-[8.2px] font-bold">Vào ngoài: Không</text>
+
+    {/* Connectors Stage 1 -> Stage 2 */}
+    <path d="M 228 99 L 294 99" fill="none" stroke="#0ea5e9" strokeWidth="1.7" markerEnd="url(#b7b-arrow-sky)" />
+    <path d="M 228 149 L 260 149 Q 266 149 266 155 L 266 178 Q 266 184 272 184 L 294 184" fill="none" stroke="#0ea5e9" strokeWidth="1.6" markerEnd="url(#b7b-arrow-sky)" />
+    <path d="M 228 199 L 294 199" fill="none" stroke="#0ea5e9" strokeWidth="1.6" markerEnd="url(#b7b-arrow-sky)" />
+    <path d="M 228 242 L 266 242 Q 272 242 272 236 L 272 222 Q 272 216 278 216 L 294 216" fill="none" stroke="#f59e0b" strokeWidth="1.6" markerEnd="url(#b7b-arrow-amber)" />
+    {/* B4 -> B7 (controls existing & planned) */}
+    <path d="M 228 258 L 514 258 L 514 200" fill="none" stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="5 3" markerEnd="url(#b7b-arrow-amber)" />
+    <text x="372" y="272" textAnchor="middle" className="fill-amber-800 dark:fill-amber-300 text-[8px] font-semibold">KS hiện có &amp; kế hoạch → B7</text>
+
+    {/* Inside Stage 2 -> B7 */}
+    <path d="M 434 115 L 444 115 L 444 146 L 452 146" fill="none" stroke="#f43f5e" strokeWidth="1.7" markerEnd="url(#b7b-arrow-rose)" />
+    <path d="M 434 199 L 444 199 L 444 174 L 452 174" fill="none" stroke="#f43f5e" strokeWidth="1.7" markerEnd="url(#b7b-arrow-rose)" />
+
+    {/* B7 -> B8 */}
+    <path d="M 572 160 L 606 160 L 606 127 L 640 127" fill="none" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b7b-arrow-emerald)" />
+
+    {/* Footnote */}
+    <text x="430" y="303" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9px]">
+      Lưu ý: B4 = kiểm kê kiểm soát hiện có/kế hoạch • B8 = đề xuất kiểm soát mới (chưa phải bước thực thi tại 5.1.4).
+    </text>
+  </svg>
+);
+
+const ControlMatrixDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 304"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Ma trận 2 trục trực giao phân loại 6 nhóm kiểm soát ATTT: Bản chất thực thi và Chức năng tác động"
+  >
+    <ArrowDefs prefix="b7c" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="284"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      MA TRẬN 2 TRỤC PHÂN LOẠI 6 NHÓM KIỂM SOÁT ATTT (TR. 8–9, SL. 29–35)
+    </text>
+
+    {/* Column headers (Axis 2: Function) */}
+    <rect x="28" y="48" width="166" height="40" rx="8" className="fill-slate-200 stroke-slate-400 dark:fill-slate-800 dark:stroke-slate-600" strokeWidth="1.2" />
+    <text x="111" y="65" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.8px] font-bold">TRỤC 1: BẢN CHẤT ↓</text>
+    <text x="111" y="79" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.6px] font-semibold">TRỤC 2: CHỨC NĂNG →</text>
+
+    <rect x="204" y="48" width="202" height="40" rx="8" className="fill-sky-100 stroke-sky-400 dark:fill-sky-950/70 dark:stroke-sky-500" strokeWidth="1.3" />
+    <text x="305" y="66" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[10px] font-bold">Hỗ trợ (Supportive)</text>
+    <text x="305" y="80" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[8.5px]">Lớp nền dùng chung</text>
+
+    <rect x="416" y="48" width="202" height="40" rx="8" className="fill-emerald-100 stroke-emerald-400 dark:fill-emerald-950/70 dark:stroke-emerald-500" strokeWidth="1.3" />
+    <text x="517" y="66" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10px] font-bold">Ngăn ngừa (Preventive)</text>
+    <text x="517" y="80" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[8.5px]">Chặn trước khi vi phạm</text>
+
+    <rect x="628" y="48" width="204" height="40" rx="8" className="fill-rose-100 stroke-rose-400 dark:fill-rose-950/70 dark:stroke-rose-500" strokeWidth="1.3" />
+    <text x="730" y="66" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[9.6px] font-bold">Phát hiện &amp; Phục hồi</text>
+    <text x="730" y="80" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[8.5px]">Cảnh báo &amp; khôi phục tài nguyên</text>
+
+    {/* Row 1: Management */}
+    <rect x="28" y="96" width="166" height="54" rx="8" className="fill-purple-100 stroke-purple-400 dark:fill-purple-950/60 dark:stroke-purple-500" strokeWidth="1.3" />
+    <text x="111" y="119" textAnchor="middle" className="fill-purple-900 dark:fill-purple-200 text-[10px] font-bold">Quản lý</text>
+    <text x="111" y="135" textAnchor="middle" className="fill-purple-700 dark:fill-purple-300 text-[8.4px]">Chính sách, chuẩn, kế hoạch</text>
+
+    <rect x="204" y="96" width="202" height="54" rx="8" className="fill-white stroke-slate-300 dark:fill-slate-800/80 dark:stroke-slate-600" strokeWidth="1.1" />
+    <text x="305" y="119" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.3px] font-semibold">Khung quản trị &amp; phân loại tài sản</text>
+    <text x="305" y="135" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.3px]">Định hướng toàn tổ chức</text>
+
+    <rect x="416" y="96" width="202" height="54" rx="8" className="fill-white stroke-slate-300 dark:fill-slate-800/80 dark:stroke-slate-600" strokeWidth="1.1" />
+    <text x="517" y="119" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.3px] font-semibold">Chính sách mật khẩu &amp; truy nhập</text>
+    <text x="517" y="135" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.3px]">Đánh giá rủi ro định kỳ</text>
+
+    <rect x="628" y="96" width="204" height="54" rx="8" className="fill-white stroke-slate-300 dark:fill-slate-800/80 dark:stroke-slate-600" strokeWidth="1.1" />
+    <text x="730" y="119" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.3px] font-semibold">Kế hoạch ứng phó &amp; BCP/DRP</text>
+    <text x="730" y="135" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.3px]">Rà soát kiểm toán ATTT</text>
+
+    {/* Row 2: Operational */}
+    <rect x="28" y="158" width="166" height="54" rx="8" className="fill-amber-100 stroke-amber-400 dark:fill-amber-950/60 dark:stroke-amber-500" strokeWidth="1.3" />
+    <text x="111" y="181" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10px] font-bold">Vận hành</text>
+    <text x="111" y="197" textAnchor="middle" className="fill-amber-700 dark:fill-amber-300 text-[8.4px]">Chủ yếu bởi con người</text>
+
+    <rect x="204" y="158" width="202" height="54" rx="8" className="fill-white stroke-slate-300 dark:fill-slate-800/80 dark:stroke-slate-600" strokeWidth="1.1" />
+    <text x="305" y="181" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.3px] font-semibold">Đào tạo nhận thức ATTT</text>
+    <text x="305" y="197" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.3px]">Quy trình bàn giao thiết bị</text>
+
+    <rect x="416" y="158" width="202" height="54" rx="8" className="fill-white stroke-slate-300 dark:fill-slate-800/80 dark:stroke-slate-600" strokeWidth="1.1" />
+    <text x="517" y="181" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.3px] font-semibold">Bảo vệ vật lý &amp; gác phòng máy</text>
+    <text x="517" y="197" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.3px]">Kiểm soát khách ra vào</text>
+
+    <rect x="628" y="158" width="204" height="54" rx="8" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/35 dark:stroke-amber-500" strokeWidth="1.3" />
+    <text x="730" y="181" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[9.3px] font-bold">Kiểm toán log thủ công</text>
+    <text x="730" y="197" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.3px]">Diễn tập khôi phục sự cố</text>
+
+    {/* Row 3: Technical */}
+    <rect x="28" y="220" width="166" height="54" rx="8" className="fill-emerald-100 stroke-emerald-400 dark:fill-emerald-950/60 dark:stroke-emerald-500" strokeWidth="1.3" />
+    <text x="111" y="243" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10px] font-bold">Kỹ thuật</text>
+    <text x="111" y="259" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[8.4px]">Phần cứng &amp; phần mềm</text>
+
+    <rect x="204" y="220" width="202" height="54" rx="8" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/35 dark:stroke-sky-500" strokeWidth="1.3" />
+    <text x="305" y="243" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[9.3px] font-bold">Hạ tầng PKI, quản lý khóa, NTP</text>
+    <text x="305" y="259" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.3px]">Định danh/xác thực nền</text>
+
+    <rect x="416" y="220" width="202" height="54" rx="8" className="fill-emerald-50 stroke-emerald-500 dark:fill-emerald-950/35 dark:stroke-emerald-400" strokeWidth="1.4" />
+    <text x="517" y="243" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.3px] font-bold">Tường lửa, RBAC, Mã hóa</text>
+    <text x="517" y="259" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.3px]">Khóa tài khoản sai mật khẩu</text>
+
+    <rect x="628" y="220" width="204" height="54" rx="8" className="fill-white stroke-slate-300 dark:fill-slate-800/80 dark:stroke-slate-600" strokeWidth="1.1" />
+    <text x="730" y="243" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9.3px] font-semibold">IDS, SIEM, Backup tự động</text>
+    <text x="730" y="259" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.3px]">Cảnh báo &amp; phục hồi dữ liệu</text>
+  </svg>
+);
+
+const ImplFollowupDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 286"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Sơ đồ 2 pha của Thực thi quản lý ATTT: 7 bước triển khai và vòng lặp 4 trụ cột thực thi tiếp tục"
+  >
+    <ArrowDefs prefix="b7d" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="266"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      THỰC THI QUẢN LÝ ATTT: 7 BƯỚC TRIỂN KHAI &amp; 4 TRỤ CỘT FOLLOW-UP (TR. 7, 9–11, SL. 28, 36–44)
+    </text>
+
+    {/* Phase 1: 7 steps */}
+    <rect x="26" y="48" width="808" height="96" rx="12" className="fill-white/90 stroke-sky-400 dark:fill-slate-800/70 dark:stroke-sky-500" strokeWidth="1.4" />
+    <text x="430" y="67" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[10.4px] font-bold">
+      PHA 1: THỰC THI (IMPLEMENTATION) — 7 BƯỚC TUẦN TỰ (SL. 36–39)
+    </text>
+
+    {[
+      { x: 38, num: 'B1', l1: 'Ưu tiên', l2: 'hành động', cls: 'fill-sky-50 stroke-sky-400 dark:fill-sky-950/60 dark:stroke-sky-500' },
+      { x: 150, num: 'B2', l1: 'Đánh giá', l2: 'khuyến nghị', cls: 'fill-sky-50 stroke-sky-400 dark:fill-sky-950/60 dark:stroke-sky-500' },
+      { x: 262, num: 'B3', l1: 'Phân tích', l2: 'Lợi ích–Chi phí', cls: 'fill-amber-100 stroke-amber-500 dark:fill-amber-950/70 dark:stroke-amber-400' },
+      { x: 374, num: 'B4', l1: 'Lựa chọn', l2: 'kiểm soát', cls: 'fill-emerald-50 stroke-emerald-400 dark:fill-emerald-950/60 dark:stroke-emerald-500' },
+      { x: 486, num: 'B5', l1: 'Giao trách', l2: 'nhiệm', cls: 'fill-emerald-50 stroke-emerald-400 dark:fill-emerald-950/60 dark:stroke-emerald-500' },
+      { x: 598, num: 'B6', l1: 'Security Plan', l2: '8 mục NIST', cls: 'fill-purple-100 stroke-purple-500 dark:fill-purple-950/70 dark:stroke-purple-400' },
+      { x: 710, num: 'B7', l1: 'Thực thi &', l2: 'Đào tạo 2 tầng', cls: 'fill-emerald-100 stroke-emerald-600 dark:fill-emerald-950/70 dark:stroke-emerald-400' },
+    ].map((s, idx) => (
+      <g key={s.num}>
+        <rect x={s.x} y="78" width="98" height="52" rx="8" className={s.cls} strokeWidth="1.3" />
+        <text x={s.x + 49} y="94" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.5px] font-bold">{s.num}</text>
+        <text x={s.x + 49} y="108" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.8px]">{s.l1}</text>
+        <text x={s.x + 49} y="121" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.3px]">{s.l2}</text>
+        {idx < 6 && (
+          <line x1={s.x + 98} y1="104" x2={s.x + 109} y2="104" stroke="#0ea5e9" strokeWidth="1.6" markerEnd="url(#b7d-arrow-sky)" />
+        )}
+      </g>
+    ))}
+
+    {/* Transition arrow B7 -> Phase 2 */}
+    <path d="M 759 130 L 759 160" fill="none" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b7d-arrow-emerald)" />
+
+    {/* Phase 2: 4 pillars follow-up */}
+    <rect x="26" y="164" width="808" height="96" rx="12" className="fill-emerald-50/75 stroke-emerald-500 dark:fill-emerald-950/25 dark:stroke-emerald-500" strokeWidth="1.4" />
+    <text x="430" y="183" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10.4px] font-bold">
+      PHA 2: THỰC THI TIẾP TỤC (FOLLOW-UP) — VÒNG LẶP 4 TRỤ CỘT (SL. 40–44)
+    </text>
+
+    {[
+      { x: 46, t: '1. Bảo trì kiểm soát', d1: 'Xem xét định kỳ, nâng cấp', d2: 'Rà đe dọa / lỗ hổng mới' },
+      { x: 244, t: '2. Kiểm tra hợp chuẩn', d1: 'Kiểm toán nội bộ / bên ngoài', d2: 'Checklist 3 điểm phù hợp' },
+      { x: 442, t: '3. Thay đổi & Cấu hình', d1: 'Xét: vận hành • tính năng • an toàn', d2: 'Lưu vết phiên bản (Rollback)' },
+      { x: 640, t: '4. Xử lý các sự cố', d1: 'Thủ tục phản ứng sự cố', d2: 'Gắn đào tạo 2 tầng' },
+    ].map((f, idx) => (
+      <g key={f.t}>
+        <rect x={f.x} y="194" width="174" height="52" rx="9" className="fill-white stroke-emerald-400 dark:fill-slate-800 dark:stroke-emerald-500" strokeWidth="1.3" />
+        <text x={f.x + 87} y="212" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.6px] font-bold">{f.t}</text>
+        <text x={f.x + 87} y="226" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.4px]">{f.d1}</text>
+        <text x={f.x + 87} y="239" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.2px]">{f.d2}</text>
+        {idx < 3 && (
+          <line x1={f.x + 174} y1="220" x2={f.x + 194} y2="220" stroke="#10b981" strokeWidth="1.6" markerEnd="url(#b7d-arrow-emerald)" />
+        )}
+      </g>
+    ))}
+
+    {/* Feedback loop from Follow-up back to B1 */}
+    <path d="M 46 220 L 18 220 L 18 104 L 34 104" fill="none" stroke="#f59e0b" strokeWidth="1.6" strokeDasharray="5 3" markerEnd="url(#b7d-arrow-amber)" />
+  </svg>
+);
+
+const Iso27000PdcaDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 304"
+    className="w-full h-auto"
+    role="img"
+    aria-label="Phả hệ bộ chuẩn ISO/IEC 27000 và chu trình PDCA của ISO/IEC 27001:2005"
+  >
+    <ArrowDefs prefix="b7e" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="284"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      HỌ CHUẨN ISO/IEC 27000 &amp; CHU TRÌNH PDCA TRONG ISO/IEC 27001:2005 (TR. 12–14, SL. 46–55)
+    </text>
+
+    {/* Left: ISO 27000 family */}
+    <rect x="28" y="48" width="388" height="232" rx="12" className="fill-white/90 stroke-sky-400 dark:fill-slate-800/70 dark:stroke-sky-500" strokeWidth="1.4" />
+    <text x="222" y="69" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[10.4px] font-bold">
+      NGUỒN GỐC &amp; CÁC CHUẨN CON ISO/IEC 27000
+    </text>
+
+    {/* Row 1: BS 7799:1 -> 17799 -> 27002 */}
+    <rect x="42" y="84" width="84" height="36" rx="7" className="fill-slate-100 stroke-slate-400 dark:fill-slate-800 dark:stroke-slate-500" strokeWidth="1.1" />
+    <text x="84" y="106" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9px] font-bold">BS 7799:1</text>
+    <line x1="126" y1="102" x2="144" y2="102" stroke="#0ea5e9" strokeWidth="1.5" markerEnd="url(#b7e-arrow-sky)" />
+
+    <rect x="148" y="84" width="98" height="36" rx="7" className="fill-sky-50 stroke-sky-400 dark:fill-sky-950/60 dark:stroke-sky-500" strokeWidth="1.1" />
+    <text x="197" y="100" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[8.8px] font-bold">ISO/IEC 17799</text>
+    <text x="197" y="113" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8px]">2000 / 2005</text>
+    <line x1="246" y1="102" x2="264" y2="102" stroke="#0ea5e9" strokeWidth="1.5" markerEnd="url(#b7e-arrow-sky)" />
+
+    <rect x="268" y="80" width="134" height="44" rx="8" className="fill-sky-100 stroke-sky-500 dark:fill-sky-950/70 dark:stroke-sky-400" strokeWidth="1.4" />
+    <text x="335" y="99" textAnchor="middle" className="fill-sky-900 dark:fill-sky-100 text-[9.6px] font-bold">ISO/IEC 27002</text>
+    <text x="335" y="113" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[8.1px]">127 điều khuyến nghị</text>
+
+    {/* Row 2: BS 7799:2 -> 27001 */}
+    <rect x="42" y="138" width="84" height="36" rx="7" className="fill-slate-100 stroke-slate-400 dark:fill-slate-800 dark:stroke-slate-500" strokeWidth="1.1" />
+    <text x="84" y="160" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[9px] font-bold">BS 7799:2</text>
+    <line x1="126" y1="156" x2="264" y2="156" stroke="#10b981" strokeWidth="1.6" markerEnd="url(#b7e-arrow-emerald)" />
+
+    <rect x="268" y="134" width="134" height="46" rx="8" className="fill-emerald-100 stroke-emerald-500 dark:fill-emerald-950/70 dark:stroke-emerald-400" strokeWidth="1.5" />
+    <text x="335" y="153" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-100 text-[9.6px] font-bold">ISO/IEC 27001:2005</text>
+    <text x="335" y="168" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[8.1px]">ISMS • Chỉ nói What</text>
+
+    <line x1="335" y1="124" x2="335" y2="132" stroke="#0ea5e9" strokeWidth="1.3" strokeDasharray="3 2" />
+
+    {/* Row 3: Supporting standards */}
+    <rect x="42" y="194" width="174" height="72" rx="9" className="fill-slate-50 stroke-slate-300 dark:fill-slate-800/80 dark:stroke-slate-600" strokeWidth="1.2" />
+    <text x="129" y="212" textAnchor="middle" className="fill-slate-900 dark:fill-white text-[9.2px] font-bold">Nhóm nền tảng &amp; hỗ trợ</text>
+    <text x="129" y="227" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.2px]">27000: Khái quát &amp; thuật ngữ</text>
+    <text x="129" y="241" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.2px]">27003: Thực thi • 27004: Đo kiểm</text>
+    <text x="129" y="255" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.2px]">27005: Rủi ro (không ép 1 PP)</text>
+
+    <rect x="226" y="194" width="176" height="72" rx="9" className="fill-amber-50 stroke-amber-400 dark:fill-amber-950/35 dark:stroke-amber-500" strokeWidth="1.2" />
+    <text x="314" y="212" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[9.2px] font-bold">Bộ ba Kiểm toán &amp; Chứng nhận</text>
+    <text x="314" y="227" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.2px]">27006: Tổ chức chứng nhận ISMS</text>
+    <text x="314" y="241" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.2px]">27007: Kiểm toán hệ thống quản lý</text>
+    <text x="314" y="255" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.2px]">27008: Kiểm toán kiểm soát an ninh</text>
+
+    {/* Connector 27001 -> PDCA */}
+    <line x1="402" y1="157" x2="438" y2="157" stroke="#10b981" strokeWidth="2" markerEnd="url(#b7e-arrow-emerald)" />
+
+    {/* Right: PDCA quadrants */}
+    <rect x="442" y="48" width="390" height="232" rx="12" className="fill-white/90 stroke-emerald-400 dark:fill-slate-800/70 dark:stroke-emerald-500" strokeWidth="1.4" />
+    <text x="637" y="69" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10.4px] font-bold">
+      CHU TRÌNH PDCA (ISO/IEC 27001:2005 — SL. 50–53)
+    </text>
+
+    {/* Q1: PLAN (top-left) */}
+    <rect x="458" y="84" width="166" height="82" rx="10" className="fill-sky-50 stroke-sky-500 dark:fill-sky-950/55 dark:stroke-sky-400" strokeWidth="1.4" />
+    <text x="541" y="103" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[10.2px] font-bold">1. PLAN (Lập KH)</text>
+    <text x="541" y="120" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Phạm vi, chính sách ISMS</text>
+    <text x="541" y="134" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Nhận dạng &amp; đánh giá rủi ro</text>
+    <text x="541" y="149" textAnchor="middle" className="fill-sky-700 dark:fill-sky-300 text-[8.2px] font-bold">Chọn KS &amp; Tuyên bố áp dụng (SoA)</text>
+
+    <line x1="624" y1="125" x2="646" y2="125" stroke="#0ea5e9" strokeWidth="1.8" markerEnd="url(#b7e-arrow-sky)" />
+
+    {/* Q2: DO (top-right) */}
+    <rect x="650" y="84" width="166" height="82" rx="10" className="fill-emerald-50 stroke-emerald-500 dark:fill-emerald-950/55 dark:stroke-emerald-400" strokeWidth="1.4" />
+    <text x="733" y="103" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[10.2px] font-bold">2. DO (Thực thi)</text>
+    <text x="733" y="120" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Lập &amp; chạy KH xử lý rủi ro*</text>
+    <text x="733" y="134" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Thực thi KS, đào tạo, tài nguyên</text>
+    <text x="733" y="149" textAnchor="middle" className="fill-emerald-700 dark:fill-emerald-300 text-[8.2px] font-bold">Phát hiện &amp; phản ứng sự cố</text>
+
+    <line x1="733" y1="166" x2="733" y2="184" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#b7e-arrow-emerald)" />
+
+    {/* Q3: CHECK (bottom-right) */}
+    <rect x="650" y="188" width="166" height="78" rx="10" className="fill-amber-50 stroke-amber-500 dark:fill-amber-950/55 dark:stroke-amber-400" strokeWidth="1.4" />
+    <text x="733" y="207" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[10.2px] font-bold">3. CHECK (Kiểm tra)</text>
+    <text x="733" y="224" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Giám sát &amp; đánh giá hiệu quả</text>
+    <text x="733" y="238" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Kiểm toán nội bộ &amp; rà soát QL</text>
+    <text x="733" y="252" textAnchor="middle" className="fill-amber-700 dark:fill-amber-300 text-[8.2px] font-bold">Ghi sự kiện ảnh hưởng ISMS</text>
+
+    <line x1="650" y1="227" x2="628" y2="227" stroke="#f59e0b" strokeWidth="1.8" markerEnd="url(#b7e-arrow-amber)" />
+
+    {/* Q4: ACT (bottom-left) */}
+    <rect x="458" y="188" width="166" height="78" rx="10" className="fill-purple-50 stroke-purple-500 dark:fill-purple-950/55 dark:stroke-purple-400" strokeWidth="1.4" />
+    <text x="541" y="207" textAnchor="middle" className="fill-purple-900 dark:fill-purple-200 text-[10.2px] font-bold">4. ACT (Hành động)</text>
+    <text x="541" y="224" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Triển khai cải tiến đã nhận dạng</text>
+    <text x="541" y="238" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[8.3px]">Sửa chữa &amp; ngăn chặn</text>
+    <text x="541" y="252" textAnchor="middle" className="fill-purple-700 dark:fill-purple-300 text-[8.2px] font-bold">Bài học KN &amp; trao đổi các bên</text>
+
+    <line x1="541" y1="188" x2="541" y2="170" stroke="#a855f7" strokeWidth="1.8" markerEnd="url(#b7e-arrow-purple)" />
+  </svg>
+);
+
+const LawPolicyEthicsDiagram: React.FC = () => (
+  <svg
+    viewBox="0 0 860 288"
+    className="w-full h-auto"
+    role="img"
+    aria-label="So sánh 3 trụ cột Đạo đức, Chính sách và Pháp luật ATTT cùng Trách nhiệm tổ chức và Quy tắc ứng xử"
+  >
+    <ArrowDefs prefix="b7f" />
+    <rect
+      x="14"
+      y="10"
+      width="832"
+      height="268"
+      rx="16"
+      className="fill-slate-100/90 stroke-slate-300 dark:fill-slate-900/80 dark:stroke-slate-700"
+      strokeWidth="1.5"
+    />
+    <text x="430" y="34" textAnchor="middle" className="fill-slate-800 dark:fill-slate-100 text-[12px] font-bold tracking-wide">
+      3 TRỤ CỘT: ĐẠO ĐỨC – CHÍNH SÁCH – PHÁP LUẬT ATTT (TR. 15–16, 18; SL. 58–62, 70)
+    </text>
+
+    {/* Column 1: Ethics */}
+    <rect x="30" y="50" width="252" height="142" rx="12" className="fill-amber-50/90 stroke-amber-400 dark:fill-amber-950/35 dark:stroke-amber-500" strokeWidth="1.5" />
+    <text x="156" y="72" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[11px] font-bold">1. ĐẠO ĐỨC (Ethics)</text>
+    <text x="156" y="92" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.3px]">Hành vi xã hội chấp nhận được</text>
+    <text x="156" y="110" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[9px]">Dựa trên văn hóa • Khác giữa các nơi</text>
+    <rect x="52" y="122" width="208" height="26" rx="6" className="fill-white/90 stroke-amber-300 dark:fill-slate-800 dark:stroke-amber-600" strokeWidth="1" />
+    <text x="156" y="139" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[8.8px] font-bold">KHÔNG do chính quyền thực thi</text>
+    <text x="156" y="168" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.6px]">10 điều răn Viện Đạo đức Máy tính</text>
+    <text x="156" y="182" textAnchor="middle" className="fill-slate-500 dark:fill-slate-400 text-[8.6px]">Bản quyền • Lạm dụng tài nguyên</text>
+
+    {/* Column 2: Policy */}
+    <rect x="304" y="50" width="252" height="142" rx="12" className="fill-sky-50/90 stroke-sky-400 dark:fill-sky-950/35 dark:stroke-sky-500" strokeWidth="1.5" />
+    <text x="430" y="72" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[11px] font-bold">2. CHÍNH SÁCH (Policy)</text>
+    <text x="430" y="92" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.3px]">&quot;Luật&quot; nội bộ tại nơi làm việc</text>
+    <rect x="320" y="102" width="220" height="28" rx="6" className="fill-white/90 stroke-sky-400 dark:fill-slate-800 dark:stroke-sky-500" strokeWidth="1.1" />
+    <text x="430" y="120" textAnchor="middle" className="fill-rose-700 dark:fill-rose-300 text-[8.7px] font-bold">Không biết: ĐƯỢC bào chữa!</text>
+    <text x="430" y="145" textAnchor="middle" className="fill-sky-900 dark:fill-sky-200 text-[8.8px] font-bold">⇒ Bắt buộc đủ 5 yêu cầu (sl. 61):</text>
+    <text x="430" y="162" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.5px]">Phổ biến • Xem xét • Có thể hiểu</text>
+    <text x="430" y="177" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.5px]">Tuân thủ (ký) • Áp dụng đồng đều</text>
+
+    {/* Column 3: Law */}
+    <rect x="578" y="50" width="252" height="142" rx="12" className="fill-rose-50/90 stroke-rose-400 dark:fill-rose-950/35 dark:stroke-rose-500" strokeWidth="1.5" />
+    <text x="704" y="72" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[11px] font-bold">3. PHÁP LUẬT (Law)</text>
+    <text x="704" y="92" textAnchor="middle" className="fill-slate-700 dark:fill-slate-200 text-[9.3px]">Điều khoản bắt buộc / cấm hành vi</text>
+    <rect x="594" y="102" width="220" height="28" rx="6" className="fill-white/90 stroke-rose-400 dark:fill-slate-800 dark:stroke-rose-500" strokeWidth="1.1" />
+    <text x="704" y="120" textAnchor="middle" className="fill-rose-800 dark:fill-rose-200 text-[8.7px] font-bold">Chính quyền thực thi • Luôn bắt buộc</text>
+    <text x="704" y="145" textAnchor="middle" className="fill-rose-900 dark:fill-rose-200 text-[8.8px] font-bold">4 kiểu luật trên slide (sl. 62):</text>
+    <text x="704" y="162" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.5px]">Dân sự (Civil) • Hình sự (Criminal)</text>
+    <text x="704" y="177" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.5px]">Công cộng (Public) • Riêng (Private)</text>
+
+    {/* Connecting arrows top */}
+    <line x1="282" y1="121" x2="300" y2="121" stroke="#f59e0b" strokeWidth="1.6" strokeDasharray="3 2" markerEnd="url(#b7f-arrow-amber)" />
+    <line x1="556" y1="121" x2="574" y2="121" stroke="#0ea5e9" strokeWidth="1.6" strokeDasharray="3 2" markerEnd="url(#b7f-arrow-sky)" />
+
+    {/* Bottom left: Code of conduct */}
+    <rect x="30" y="210" width="386" height="54" rx="10" className="fill-white/95 stroke-amber-400 dark:fill-slate-800 dark:stroke-amber-500" strokeWidth="1.3" />
+    <text x="223" y="230" textAnchor="middle" className="fill-amber-900 dark:fill-amber-200 text-[9.6px] font-bold">
+      Quy tắc ứng xử nghề nghiệp (Code of Conduct — sl. 70)
+    </text>
+    <text x="223" y="248" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.7px]">
+      Luật sư / Bác sĩ: bắt buộc • ACM / ISSA / VNISA (2015): chỉ khuyến nghị
+    </text>
+
+    {/* Bottom right: Organizational liability */}
+    <rect x="444" y="210" width="386" height="54" rx="10" className="fill-emerald-50/90 stroke-emerald-500 dark:fill-emerald-950/35 dark:stroke-emerald-400" strokeWidth="1.3" />
+    <text x="637" y="230" textAnchor="middle" className="fill-emerald-900 dark:fill-emerald-200 text-[9.6px] font-bold">
+      Trách nhiệm của tổ chức (Organizational Liability — sl. 59)
+    </text>
+    <text x="637" y="248" textAnchor="middle" className="fill-slate-600 dark:fill-slate-300 text-[8.7px]">
+      Nhân viên phạm pháp / gây hại ⇒ Tổ chức vẫn chịu trách nhiệm đền bù
+    </text>
+
+    <line x1="156" y1="192" x2="156" y2="207" stroke="#f59e0b" strokeWidth="1.4" markerEnd="url(#b7f-arrow-amber)" />
+    <line x1="486" y1="192" x2="530" y2="207" stroke="#10b981" strokeWidth="1.4" markerEnd="url(#b7f-arrow-emerald)" />
+    <line x1="704" y1="192" x2="704" y2="207" stroke="#10b981" strokeWidth="1.4" markerEnd="url(#b7f-arrow-emerald)" />
+  </svg>
+);
+
 export const SlideDiagram: React.FC<SlideDiagramProps> = ({ diagramId, caption }) => {
   const renderDiagram = () => {
     switch (diagramId) {
@@ -4381,6 +4918,18 @@ export const SlideDiagram: React.FC<SlideDiagramProps> = ({ diagramId, caption }
         return <DesFAndKeyScheduleDiagram />;
       case 'b6-des-3des-properties':
         return <Des3DesPropertiesDiagram />;
+      case 'b7-risk-approaches':
+        return <RiskApproachesDiagram />;
+      case 'b7-9step-risk-analysis':
+        return <NineStepRiskAnalysisDiagram />;
+      case 'b7-control-matrix':
+        return <ControlMatrixDiagram />;
+      case 'b7-impl-followup':
+        return <ImplFollowupDiagram />;
+      case 'b7-iso27000-pdca':
+        return <Iso27000PdcaDiagram />;
+      case 'b7-law-policy-ethics':
+        return <LawPolicyEthicsDiagram />;
       default:
         return null;
     }

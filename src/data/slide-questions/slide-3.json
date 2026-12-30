@@ -1,0 +1,1896 @@
+[
+  {
+    "id": 3001,
+    "originalQuestion": "Theo sơ đồ cây phân loại mã độc của giáo trình, nhóm mã độc vừa thực thi độc lập vừa thuộc nhánh tự sao gồm những loại nào?",
+    "displayQuestion": "Theo sơ đồ cây phân loại mã độc của giáo trình, nhóm mã độc vừa thực thi độc lập vừa thuộc nhánh tự sao gồm những loại nào?",
+    "originalAnswer": "Worm (Sâu) và Zombie",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus và Worm",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều tự sao nhưng Virus thuộc nhánh cần vật chủ (need to host), không phải nhánh thực thi độc lập (tr. 10)."
+      },
+      {
+        "id": "B",
+        "text": "Worm (Sâu) và Zombie",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Trojan Horse và Worm",
+        "isCorrect": false,
+        "distractorRationale": "Trojan Horse thuộc nhánh cần vật chủ và không có khả năng tự sao (tr. 10)."
+      },
+      {
+        "id": "D",
+        "text": "Trapdoor, Logic Bomb và Trojan",
+        "isCorrect": false,
+        "distractorRationale": "Bộ ba này đều thuộc nhánh cần vật chủ và không tự sao (tr. 10)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Trên sơ đồ cây phân loại mã độc ở slide tr. 10 (lấy từ giáo trình William Stallings), nhánh Độc lập gồm Worm (Sâu) và Zombie, và cả hai cùng nằm trong ngoặc nét đứt Tự sao (cùng với Virus ở nhánh Cần vật chủ).",
+      "keyTakeaway": "Hỏi sát sơ đồ cây tr. 10 (Độc lập + Tự sao) → chọn cả Worm và Zombie."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 9-10, 28"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Sơ đồ cây tr. 10 (Stallings) ngoặc cả Virus, Worm và Zombie vào nhóm Tự sao. Về bản chất kỹ thuật (và chính tr. 28 của slide), chương trình Bot/Zombie thuần túy không tự nhân bản mà thường được cài lên máy nạn nhân nhờ payload của Virus hoặc Worm; chỉ một số biến thể botnet tích hợp thêm module sâu mạng (như Mirai) mới tự quét và lây lan.",
+    "reviewStatus": "academic_caution",
+    "tier": 3,
+    "sectionId": "b3-s1"
+  },
+  {
+    "id": 3002,
+    "originalQuestion": "Ngựa thành Troa (Trojan Horse) có khả năng tự nhân bản và lây lan độc lập qua mạng.",
+    "displayQuestion": "Ngựa thành Troa (Trojan Horse) có khả năng tự nhân bản và lây lan độc lập qua mạng.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Trojan không có khả năng tự nhân bản hay chạy độc lập như Worm; nó thuộc nhóm cần vật chủ và không tự sao (tr. 10, 13)."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 10 và tr. 13, Trojan Horse là mã độc cần vật chủ và KHÔNG tự sao; nó chỉ có thể được dùng để truyền bá virus/worm hoặc cài đặt backdoor chứ tự thân không tự nhân bản.",
+      "keyTakeaway": "Trojan không tự sao — chỉ lừa người dùng chạy và có thể thả thêm Virus/Worm/Backdoor."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 10, 13"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b3-s2",
+    "sequenceOrder": 4
+  },
+  {
+    "id": 3003,
+    "originalQuestion": "Một lập trình viên cài sẵn tài khoản bí mật để bỏ qua xác thực khi bảo trì nhưng quên gỡ trước khi phát hành. Đây là mã độc nào và cách phòng ngừa phù hợp nhất?",
+    "displayQuestion": "Một lập trình viên cài sẵn tài khoản bí mật để bỏ qua xác thực khi bảo trì nhưng quên gỡ trước khi phát hành. Đây là mã độc nào và cách phòng ngừa phù hợp nhất?",
+    "originalAnswer": "Trapdoor / Backdoor — siết quy trình phát triển và cập nhật phần mềm",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trapdoor / Backdoor — siết quy trình phát triển và cập nhật phần mềm",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Logic Bomb — quét chữ ký tĩnh bằng phần mềm diệt virus trên máy trạm",
+        "isCorrect": false,
+        "distractorRationale": "Logic Bomb kích hoạt phá hoại theo điều kiện thời gian/sự kiện chứ không tạo cửa hậu vượt xác thực."
+      },
+      {
+        "id": "C",
+        "text": "Macro Virus — vô hiệu hóa tính năng kịch bản trong trình đọc email",
+        "isCorrect": false,
+        "distractorRationale": "Macro Virus lây nhiễm qua tài liệu văn phòng như Word/Excel, không phải tài khoản bí mật trong mã nguồn."
+      },
+      {
+        "id": "D",
+        "text": "Network Worm — chặn cổng HTTP 80 và 443 trên tường lửa biên mạng",
+        "isCorrect": false,
+        "distractorRationale": "Worm tự nhân bản qua mạng độc lập, không phải lối tắt xác thực do lập trình viên để sót."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 11 định nghĩa Trapdoor/Backdoor là 'cửa vào' bí mật cho phép bỏ qua các thủ tục an ninh thông thường, từng được nhà phát triển dùng phổ biến, rất khó chặn trong HĐH và đòi hỏi phát triển cùng cập nhật phần mềm tốt.",
+      "keyTakeaway": "Cửa vào bí mật bỏ qua xác thực + khó chặn ở HĐH = Trapdoor / Backdoor."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 11"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s2"
+  },
+  {
+    "id": 3004,
+    "originalQuestion": "Trước khi rút khỏi hệ thống vừa xâm nhập, kẻ tấn công cài mã độc tự kích hoạt theo điều kiện ngày giờ để xóa dấu vết. Đây là kỹ thuật nào?",
+    "displayQuestion": "Trước khi rút khỏi hệ thống vừa xâm nhập, kẻ tấn công cài mã độc tự kích hoạt theo điều kiện ngày giờ để xóa dấu vết. Đây là kỹ thuật nào?",
+    "originalAnswer": "Bom hẹn giờ (Logic Bomb)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cửa sập (Trapdoor)",
+        "isCorrect": false,
+        "distractorRationale": "Trapdoor mở sẵn lối tắt vượt xác thực để quay lại hệ thống, không chờ điều kiện ngày giờ để phát nổ."
+      },
+      {
+        "id": "B",
+        "text": "Mã độc quảng cáo (Adware)",
+        "isCorrect": false,
+        "distractorRationale": "Adware chủ yếu hiển thị quảng cáo không mong muốn và thu thập thói quen duyệt web."
+      },
+      {
+        "id": "C",
+        "text": "Bom hẹn giờ (Logic Bomb)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Ẩn tầng lõi (Rootkit)",
+        "isCorrect": false,
+        "distractorRationale": "Rootkit che giấu sự hiện diện của mã độc ở tầng hệ thống/hypervisor chứ không phải cơ chế hẹn giờ."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 12 nêu rõ: trước khi thoát khỏi hệ thống, hacker thường cài lại Logic Bomb để xóa mọi chứng cứ, dấu vết thâm nhập; kỹ thuật này cũng được virus Friday, Chernobyl (24/04), Michelangelo (06/03), Valentine khai thác.",
+      "keyTakeaway": "Kích hoạt theo điều kiện ngày/giờ/sự kiện = Logic Bomb (nhớ phân biệt với virus dùng kỹ thuật bom hẹn giờ)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 12"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s2"
+  },
+  {
+    "id": 3005,
+    "originalQuestion": "Khi phân tích các dòng Ngựa thành Troa (như Zeus, Back Orifice, NetBus), đặc điểm nào giúp nhận diện cách chúng liên lạc và tồn tại?",
+    "displayQuestion": "Khi phân tích các dòng Ngựa thành Troa (như Zeus, Back Orifice, NetBus), đặc điểm nào giúp nhận diện cách chúng liên lạc và tồn tại?",
+    "originalAnswer": "Dùng cổng mạng (Port) để nhận diện/liên lạc và ngụy trang thành ứng dụng hữu ích",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tự nhân bản qua lỗ hổng SMB và không cần ngụy trang dưới phần mềm hợp lệ",
+        "isCorrect": false,
+        "distractorRationale": "Đó là đặc trưng của Network service worm, không phải Trojan (Trojan không tự sao chép)."
+      },
+      {
+        "id": "B",
+        "text": "Ghi đè trực tiếp vào mẫu tin khởi động MBR 512 byte để nạp trước hệ điều hành",
+        "isCorrect": false,
+        "distractorRationale": "Ghi đè MBR 512 byte là đặc trưng của Boot virus, không phải Trojan thông thường."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ hoạt động ở tầng hypervisor và nạp toàn bộ hệ điều hành nạn nhân vào máy ảo",
+        "isCorrect": false,
+        "distractorRationale": "Chạy ở tầng hypervisor là kỹ thuật kinh điển của Rootkit, không phải Trojan phổ biến."
+      },
+      {
+        "id": "D",
+        "text": "Dùng cổng mạng (Port) để nhận diện/liên lạc và ngụy trang thành ứng dụng hữu ích",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 13–15 liệt kê đúng 7 loại Trojan (truy cập từ xa, gửi dữ liệu, hủy hoại, proxy, FTP, tắt phần mềm an ninh, DoS), các ví dụ Zeus, Clampi, Back Orifice, NetBus, QAZ và cơ chế dùng cổng Port(s)/trjPort(s) để liên lạc với hacker.",
+      "keyTakeaway": "Trojan = 7 loại chức năng + ngụy trang bề ngoài + dùng Port(s) liên lạc (Zeus, Back Orifice, NetBus)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 13-15"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 14–15 mô tả mô hình Trojan/RAT cổ điển mở cổng lắng nghe (bind-shell) trên máy nạn nhân (như Back Orifice 31337, NetBus 12345). Trong thực tế hiện đại, đa số Trojan sử dụng kết nối ngược (reverse connection) từ máy nạn nhân đi ra máy chủ C2 qua cổng web thông dụng (80/443) để vượt tường lửa, nên quét cổng LISTENING trên máy đích không phải lúc nào cũng thấy cổng lạ.",
+    "reviewStatus": "academic_caution",
+    "tier": 3,
+    "sectionId": "b3-s2"
+  },
+  {
+    "id": 3006,
+    "originalQuestion": "Thứ tự 4 pha hoạt động của virus máy tính là gì?",
+    "displayQuestion": "Thứ tự 4 pha hoạt động của virus máy tính là gì?",
+    "originalAnswer": "Không hoạt động → Lan truyền → Kích hoạt → Thực thi",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không hoạt động → Lan truyền → Kích hoạt → Thực thi",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Lan truyền → Xóa dấu vết → Kích hoạt → Khôi phục",
+        "isCorrect": false,
+        "distractorRationale": "Xóa dấu vết thuộc vòng đời tấn công của hacker (Bài 2.1) và Khôi phục thuộc quy trình xử lý sự cố (tr. 67)."
+      },
+      {
+        "id": "C",
+        "text": "Chuẩn bị → Phát hiện → Kích hoạt → Loại bỏ",
+        "isCorrect": false,
+        "distractorRationale": "Chuẩn bị, Phát hiện, Loại bỏ là các pha trong vòng đời ứng phó sự cố mã độc (tr. 58), không phải pha hoạt động của virus."
+      },
+      {
+        "id": "D",
+        "text": "Không hoạt động → Thực thi → Kích hoạt → Lan truyền",
+        "isCorrect": false,
+        "distractorRationale": "Đảo sai thứ tự: virus phải lan truyền và gặp sự kiện kích hoạt rồi mới thực thi payload."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 17 liệt kê đúng trình tự 4 pha hoạt động của virus: Không hoạt động (chờ sự kiện) → Lan truyền (sao chép mình) → Kích hoạt (theo sự kiện) → Thực thi (theo payload).",
+      "keyTakeaway": "4 pha Virus: Không hoạt động → Lan truyền → Kích hoạt → Thực thi."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 17"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b3-s3",
+    "sequenceOrder": 5
+  },
+  {
+    "id": 3007,
+    "originalQuestion": "Khi người dùng chạy một ứng dụng chủ đã nhiễm virus ký sinh, trình tự chuyển giao quyền kiểm soát CPU diễn ra như thế nào?",
+    "displayQuestion": "Khi người dùng chạy một ứng dụng chủ đã nhiễm virus ký sinh, trình tự chuyển giao quyền kiểm soát CPU diễn ra như thế nào?",
+    "originalAnswer": "Pay-load nắm quyền CPU → Vir-code chạy phá hoại với Vir-data → Trả lại ứng dụng chủ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ứng dụng chủ chạy xong → Vir-code nạp Vir-data → Trả quyền về cho hệ điều hành",
+        "isCorrect": false,
+        "distractorRationale": "Virus ký sinh chiếm quyền CPU ngay khi khởi chạy tệp chủ rồi mới trả lại quyền cho ứng dụng chủ."
+      },
+      {
+        "id": "B",
+        "text": "Pay-load nắm quyền CPU → Vir-code chạy phá hoại với Vir-data → Trả lại ứng dụng chủ",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Vir-data chiếm quyền CPU → Xóa ứng dụng chủ → Nạp Pay-load vào mẫu tin MBR",
+        "isCorrect": false,
+        "distractorRationale": "Vir-data chỉ chứa dữ liệu phục vụ Vir-code chứ không tự điều phối CPU hay xóa ứng dụng chủ."
+      },
+      {
+        "id": "D",
+        "text": "Hệ điều hành chạy Vir-code → Pay-load xóa file chủ → Trả quyền về cho trình diệt virus",
+        "isCorrect": false,
+        "distractorRationale": "Virus ký sinh luôn cố gắng trả lại quyền thực thi cho ứng dụng chủ để tránh bị người dùng phát hiện."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 19, virus ký sinh ghép vào đầu, giữa hoặc cuối file thực thi (.com, .exe, .pif, .scr, .dll...); khi chạy ứng dụng chủ, Pay-load nắm CPU → Vir-code thực thi phá hoại dùng Vir-data → trả CPU về cho ứng dụng chủ.",
+      "keyTakeaway": "Mượn CPU (Pay-load) → Phá hoại (Vir-code + Vir-data) → Trả CPU về ứng dụng chủ."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 19"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s3"
+  },
+  {
+    "id": 3008,
+    "originalQuestion": "Dù đã diệt sạch tệp .exe bị nhiễm, sau khi khởi động lại máy thì virus vẫn xuất hiện lại do còn ẩn trong MBR 512 byte. Đây là loại virus nào?",
+    "displayQuestion": "Dù đã diệt sạch tệp .exe bị nhiễm, sau khi khởi động lại máy thì virus vẫn xuất hiện lại do còn ẩn trong MBR 512 byte. Đây là loại virus nào?",
+    "originalAnswer": "Virus đa phần (Multi-partite virus)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus tài liệu (Macro virus)",
+        "isCorrect": false,
+        "distractorRationale": "Macro virus chỉ lây nhiễm vào các tệp dữ liệu văn phòng như .doc, .xls, .ppt."
+      },
+      {
+        "id": "B",
+        "text": "Sâu gửi thư (Mass Mailing worm)",
+        "isCorrect": false,
+        "distractorRationale": "Mass Mailing worm là sâu phát tán qua email độc lập, không ẩn vào mẫu tin khởi động MBR."
+      },
+      {
+        "id": "C",
+        "text": "Virus đa phần (Multi-partite virus)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Virus thư điện tử (Email virus)",
+        "isCorrect": false,
+        "distractorRationale": "Email virus lây lan qua thư điện tử và kịch bản đính kèm chứ không kết hợp MBR + file .exe."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 20 định nghĩa Multi-partite là loại virus tổ hợp tính năng của virus ký sinh và boot virus, nhiễm cả file lẫn boot sector (512 byte ở side 0, track 0, sector 0).",
+      "keyTakeaway": "Multi-partite = Virus ký sinh + Boot virus (phải diệt cả file lẫn MBR/boot record 512 byte)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 20"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s3"
+  },
+  {
+    "id": 3009,
+    "originalQuestion": "Virus máy tính chỉ có thể lây nhiễm qua tệp thực thi (.exe, .com, .dll) và Email virus chỉ kích hoạt khi người dùng bấm mở tệp đính kèm.",
+    "displayQuestion": "Virus máy tính chỉ có thể lây nhiễm qua tệp thực thi (.exe, .com, .dll) và Email virus chỉ kích hoạt khi người dùng bấm mở tệp đính kèm.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Sai ở cả hai vế: Macro/Data virus lây qua .doc, .xls, .ppt, .pdf (tr. 21) và Email virus có thể chạy ngay khi xem thư bằng script (tr. 22)."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 21 chứng minh Macro/Data virus bám vào .doc, .xls, .ppt, .pdf, .vbs, .js, .bat. Slide tr. 22 nêu rõ trường hợp tệ hơn của Email virus (như Melissa) là kích hoạt ngay cả khi chỉ xem thư nhờ tính năng kịch bản (script) trong email client.",
+      "keyTakeaway": "Tài liệu dữ liệu vẫn nhiễm Macro virus; Email virus có thể tự chạy ngay khi XEM thư nếu bật script."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 21-22"
+    ],
+    "reviewStatus": "verified",
+    "tier": 3,
+    "sectionId": "b3-s3"
+  },
+  {
+    "id": 3010,
+    "originalQuestion": "Cặp ghép nào mô tả đúng lần lượt ba cơ chế của virus Thường trú bộ nhớ, Lén lút (Stealth) và Đa hình (Polymorphic)?",
+    "displayQuestion": "Cặp ghép nào mô tả đúng lần lượt ba cơ chế của virus Thường trú bộ nhớ, Lén lút (Stealth) và Đa hình (Polymorphic)?",
+    "originalAnswer": "Nằm sẵn trong RAM để lây tiếp; che giấu dấu vết trước HĐH; biến đổi mã né chữ ký",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ẩn trong MBR 512 byte; lây vào tài liệu Word/Excel; tự phát tán qua danh bạ email",
+        "isCorrect": false,
+        "distractorRationale": "Đây là đặc điểm của Boot virus, Macro virus và Email virus/Mass Mailing worm."
+      },
+      {
+        "id": "B",
+        "text": "Che giấu dấu vết trước HĐH; nằm sẵn trong RAM để lây tiếp; biến đổi mã né chữ ký",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược đặc trưng giữa Thường trú bộ nhớ (RAM) và Lén lút (Stealth)."
+      },
+      {
+        "id": "C",
+        "text": "Biến đổi mã né chữ ký; nằm sẵn trong RAM để lây tiếp; che giấu dấu vết trước HĐH",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược đặc trưng giữa Thường trú bộ nhớ (RAM) và Đa hình (Polymorphic)."
+      },
+      {
+        "id": "D",
+        "text": "Nằm sẵn trong RAM để lây tiếp; che giấu dấu vết trước HĐH; biến đổi mã né chữ ký",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 18 liệt kê nhóm 3 kỹ thuật cư trú & né tránh này tách biệt với vật chủ: Thường trú bộ nhớ sống trong RAM; Lén lút (Stealth) che giấu dấu vết thay đổi; Đa hình (Polymorphic) đổi dạng mã sau mỗi lần nhân bản để qua mặt chữ ký tĩnh.",
+      "keyTakeaway": "RAM = Thường trú • Giấu vết trước AV = Lén lút (Stealth) • Đổi khóa/dạng mã = Đa hình (Polymorphic)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 18"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s3"
+  },
+  {
+    "id": 3011,
+    "originalQuestion": "Theo giáo trình, Worm gồm hai loại (Network service và Mass Mailing), tự lây không cần file chủ và không thể dùng phần mềm quét virus thông thường để diệt.",
+    "displayQuestion": "Theo giáo trình, Worm gồm hai loại (Network service và Mass Mailing), tự lây không cần file chủ và không thể dùng phần mềm quét virus thông thường để diệt.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Theo đúng nội dung slide (tr. 23), nhận định này là Đúng; lưu ý phần mềm AV/EDR hiện đại vẫn hỗ trợ phát hiện nhưng cần kết hợp vá lỗi và tường lửa/IPS."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 23 nêu đầy đủ các đặc điểm này: tự nhân bản/tự lây không cần file chủ, ghi chú '(không thể dùng các phần mềm quét virus diệt worm)', và chia 2 loại gồm Network service worm & Mass Mailing worm.",
+      "keyTakeaway": "Worm ≠ Virus: không cần file chủ; có 2 loại (Network service & Mass Mailing)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 23"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Câu '(không thể dùng các phần mềm quét virus diệt worm)' ở tr. 23 phản ánh bối cảnh trình quét virus tĩnh cổ điển chỉ kiểm tra tệp trên đĩa nên khó xử lý sâu chỉ chạy trên RAM hoặc liên tục tái nhiễm qua mạng. Thực tế hiện nay, AV/EDR hiện đại kết hợp phân tích hành vi và tường lửa có thể diệt nhiều loại worm, nhưng vẫn bắt buộc vá lỗ hổng hệ thống và chặn lưu lượng qua Firewall/IPS để cắt đứt lây lan triệt để.",
+    "reviewStatus": "academic_caution",
+    "tier": 3,
+    "sectionId": "b3-s4"
+  },
+  {
+    "id": 3012,
+    "originalQuestion": "Một mã độc được cài đặt ở tầng thấp như công cụ quản trị máy ảo (hypervisor), sau đó nạp toàn bộ hệ điều hành nạn nhân vào chạy trong máy ảo khiến phần mềm anti-virus không thể phát hiện. Đây là kỹ thuật đặc trưng của nhóm mã độc nào?",
+    "displayQuestion": "Một mã độc được cài đặt ở tầng thấp như công cụ quản trị máy ảo (hypervisor), sau đó nạp toàn bộ hệ điều hành nạn nhân vào chạy trong máy ảo khiến phần mềm anti-virus không thể phát hiện. Đây là kỹ thuật đặc trưng của nhóm mã độc nào?",
+    "originalAnswer": "Rootkit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rootkit",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Ransomware",
+        "isCorrect": false,
+        "distractorRationale": "Ransomware khóa quyền truy cập máy hoặc mã hóa tệp để đòi tiền chuộc (tr. 26), không ẩn bằng máy ảo."
+      },
+      {
+        "id": "C",
+        "text": "Spyware",
+        "isCorrect": false,
+        "distractorRationale": "Spyware tập trung thu thập thông tin cá nhân khi người dùng tải phần mềm (tr. 25)."
+      },
+      {
+        "id": "D",
+        "text": "Macro virus",
+        "isCorrect": false,
+        "distractorRationale": "Macro virus chạy trong ứng dụng văn phòng/dữ liệu như Word, Excel, PDF (tr. 21)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 24 mô tả rõ Rootkit giúp hacker khống chế mức root bằng cách sửa kernel/driver, thay chương trình dùng chung, hoặc cài như công cụ quản trị máy ảo rồi nạp OS nạn nhân vào trong khiến anti-virus không phát hiện được.",
+      "keyTakeaway": "Cài tầng hypervisor + nạp OS nạn nhân vào máy ảo để qua mặt AV = Rootkit."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 24"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s4"
+  },
+  {
+    "id": 3013,
+    "originalQuestion": "Phát biểu nào mô tả chính xác đường lây nhiễm, tác hại chính của Spyware và bản chất của Adware?",
+    "displayQuestion": "Phát biểu nào mô tả chính xác đường lây nhiễm, tác hại chính của Spyware và bản chất của Adware?",
+    "originalAnswer": "Lây khi tải phần mềm; lộ thông tin, tốn tài nguyên; Adware là spyware quảng cáo",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lây qua boot sector; xóa sạch phân vùng ổ cứng; Adware là sâu phát tán thư rác",
+        "isCorrect": false,
+        "distractorRationale": "Lây qua boot sector là Boot virus; xóa sạch phân vùng không phải tác hại đặc trưng của Spyware."
+      },
+      {
+        "id": "B",
+        "text": "Lây qua lỗ hổng SMB; mã hóa tệp đòi tiền chuộc; Adware là tài khoản hậu gỡ lỗi",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa tệp đòi tiền chuộc là đặc trưng của Ransomware, không phải Spyware."
+      },
+      {
+        "id": "C",
+        "text": "Lây khi tải phần mềm; lộ thông tin, tốn tài nguyên; Adware là spyware quảng cáo",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Lây qua mạng P2P; vô hiệu hóa hypervisor máy ảo; Adware là tường lửa cá nhân",
+        "isCorrect": false,
+        "distractorRationale": "Can thiệp hypervisor máy ảo là đặc trưng của Rootkit, và Adware không phải tường lửa cá nhân."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 25 nêu đúng 3 tác hại của Spyware (rò rỉ thông tin cá nhân, tiêu thụ tài nguyên máy đích, hệ thống mất ổn định), nguồn lây qua download phần mềm và định nghĩa ngắn gọn Adware là 'spyware quảng cáo'.",
+      "keyTakeaway": "Spyware: download phần mềm → rò rỉ thông tin + tốn tài nguyên + mất ổn định; Adware = spyware quảng cáo."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 25"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 25 xếp gọn Adware là 'spyware quảng cáo'. Trong thực tế chuẩn ATTT, hai nhóm thường giao thoa nhưng không phải mọi Adware đều bí mật đánh cắp dữ liệu nhạy cảm — một số phần mềm miễn phí hợp pháp nhúng quảng cáo minh bạch (nhóm PUP: Potentially Unwanted Program), còn Spyware cố ý ẩn mình thu thập dữ liệu trái phép.",
+    "reviewStatus": "academic_caution",
+    "tier": 3,
+    "sectionId": "b3-s4"
+  },
+  {
+    "id": 3014,
+    "originalQuestion": "Khi đánh giá bản chất và rủi ro của mã độc tống tiền (Ransomware), nhận định nào sau đây là đúng?",
+    "displayQuestion": "Khi đánh giá bản chất và rủi ro của mã độc tống tiền (Ransomware), nhận định nào sau đây là đúng?",
+    "originalAnswer": "Có loại chỉ hù dọa giả đòi tiền, và trả tiền chuộc vẫn có thể không mở được dữ liệu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mọi ransomware đều mã hóa toàn bộ ổ cứng và luôn trả khóa giải mã khi đã nộp tiền",
+        "isCorrect": false,
+        "distractorRationale": "Sai ở cả hai vế: có ransomware chỉ hiển thị thông báo dọa giả và trả tiền không đảm bảo nhận được khóa."
+      },
+      {
+        "id": "B",
+        "text": "Có loại chỉ hù dọa giả đòi tiền, và trả tiền chuộc vẫn có thể không mở được dữ liệu",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chỉ cần khởi động lại máy vào chế độ an toàn là mọi ransomware đều tự động biến mất",
+        "isCorrect": false,
+        "distractorRationale": "Với ransomware đã mã hóa dữ liệu, khởi động lại ở chế độ an toàn không thể tự giải mã tệp."
+      },
+      {
+        "id": "D",
+        "text": "Không bao giờ có biện pháp khôi phục dữ liệu hay gỡ bỏ hạn chế nếu không trả tiền chuộc",
+        "isCorrect": false,
+        "distractorRationale": "Thực tế vẫn có trường hợp khôi phục được từ bản sao lưu hoặc công cụ giải mã mà không cần nộp tiền."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 nhấn mạnh 2 lưu ý quan trọng: một số ransomware chỉ hiện thông điệp lừa trả tiền (không thực sự khóa máy/file); và trả tiền chuộc không đảm bảo loại bỏ được hạn chế, trong khi có trường hợp khắc phục được không cần trả tiền.",
+      "keyTakeaway": "Không tin hacker ransomware: có bản giả mạo, và trả tiền chưa chắc lấy lại được dữ liệu."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 26-27"
+    ],
+    "reviewStatus": "verified",
+    "tier": 3,
+    "sectionId": "b3-s4"
+  },
+  {
+    "id": 3015,
+    "originalQuestion": "Phát biểu nào giải thích chính xác mối quan hệ giữa ba khái niệm Bot, Zombie và Botnet?",
+    "displayQuestion": "Phát biểu nào giải thích chính xác mối quan hệ giữa ba khái niệm Bot, Zombie và Botnet?",
+    "originalAnswer": "Bot là mã lệnh cài trên máy; Zombie là máy nạn nhân bị kiểm soát; Botnet là mạng Zombie",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zombie là mã lệnh điều khiển; Bot là máy nạn nhân bị nhiễm; Botnet là cổng liên lạc IRC",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược vai trò giữa chương trình Bot và máy tính bị lây nhiễm Zombie."
+      },
+      {
+        "id": "B",
+        "text": "Botnet là công cụ phát tán; Bot là phần mềm diệt mã độc; Zombie là máy chủ nhận tiền",
+        "isCorrect": false,
+        "distractorRationale": "Sai cả ba khái niệm: Botnet là mạng máy tính ma, không phải công cụ phát tán hay phần mềm diệt mã độc."
+      },
+      {
+        "id": "C",
+        "text": "Bot là mạng máy tính lớn; Zombie là payload chưa kích hoạt; Botnet là máy tính nạn nhân",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược giữa Bot (chương trình đơn lẻ trên máy) và Botnet (tập hợp hàng trăm nghìn Zombie)."
+      },
+      {
+        "id": "D",
+        "text": "Bot là mã lệnh cài trên máy; Zombie là máy nạn nhân bị kiểm soát; Botnet là mạng Zombie",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 28–29: virus/worm payload cài chương trình bot trên máy nạn nhân → biến máy thành zombie âm thầm đợi lệnh từ xa → tập hợp hàng trăm nghìn zombie tạo thành botnet.",
+      "keyTakeaway": "Bot (chương trình) → Zombie (máy bị cài bot) → Botnet (hàng trăm nghìn zombie)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 28-29"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s5"
+  },
+  {
+    "id": 3016,
+    "originalQuestion": "Vì sao thư rác (Spam) phát tán thông qua mạng Botnet lại rất khó bị các hệ thống phòng thủ ngăn chặn?",
+    "displayQuestion": "Vì sao thư rác (Spam) phát tán thông qua mạng Botnet lại rất khó bị các hệ thống phòng thủ ngăn chặn?",
+    "originalAnswer": "Vì thư được gửi đồng thời từ hàng nghìn địa chỉ IP và máy nạn nhân khác nhau",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì thư được gửi đồng thời từ hàng nghìn địa chỉ IP và máy nạn nhân khác nhau",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Vì toàn bộ nội dung thư luôn được mã hóa bất đối xứng bằng khóa công khai đích",
+        "isCorrect": false,
+        "distractorRationale": "Spam thông thường không mã hóa nội dung bằng khóa công khai đích mà phát tán hàng loạt văn bản/link."
+      },
+      {
+        "id": "C",
+        "text": "Vì thư luôn được giả mạo gửi từ duy nhất một máy chủ thư uy tín của doanh nghiệp",
+        "isCorrect": false,
+        "distractorRationale": "Nếu chỉ xuất phát từ một máy chủ duy nhất thì bộ lọc IP sẽ chặn đứng rất nhanh chóng."
+      },
+      {
+        "id": "D",
+        "text": "Vì thư rác từ Botnet luôn chứa tệp đính kèm siêu nhỏ vượt qua giới hạn quét tệp",
+        "isCorrect": false,
+        "distractorRationale": "Yếu tố cốt lõi khiến khó chặn là phân tán hàng nghìn nguồn gửi, không phải kích thước tệp đính kèm."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 31 nêu trực tiếp lý do tạo botnet gửi spam: 'Các bản tin khó bị chặn vì có hàng nghìn người gửi'.",
+      "keyTakeaway": "2 mục tiêu Botnet trên slide: DDoS (ngập lụt mạng) và Spam (khó chặn vì hàng nghìn người gửi)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 30-31"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b3-s5",
+    "sequenceOrder": 10
+  },
+  {
+    "id": 3017,
+    "originalQuestion": "Cặp biện pháp nào tương ứng đúng với cách phổ biến nhất để loại bỏ điểm yếu phần mềm và nguy cơ từ mã độc?",
+    "displayQuestion": "Cặp biện pháp nào tương ứng đúng với cách phổ biến nhất để loại bỏ điểm yếu phần mềm và nguy cơ từ mã độc?",
+    "originalAnswer": "Quản lý bản vá — Phần mềm diệt virus",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phần mềm diệt virus — Quản lý bản vá",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược thứ tự: quản lý bản vá loại bỏ lỗ hổng/điểm yếu; diệt virus loại bỏ nguy cơ mã độc."
+      },
+      {
+        "id": "B",
+        "text": "Quản lý bản vá — Phần mềm diệt virus",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tắt AutoPlay — Lọc gói tin trên Router",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các biện pháp bổ trợ, không phải cặp phương pháp phổ biến nhất mà giáo trình nhấn mạnh."
+      },
+      {
+        "id": "D",
+        "text": "Hạn chế Web cookie — Cấp quyền tối thiểu",
+        "isCorrect": false,
+        "distractorRationale": "Hạn chế cookie và cấp quyền tối thiểu là biện pháp tăng cường, không phải cặp đối ứng chính."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 40 khẳng định 'Quản lý bản vá là cách phổ biến nhất để loại bỏ các lỗi đã phát hiện trên phần mềm hoặc HĐH'; slide tr. 42 khẳng định 'Phần mềm diệt virus là phương pháp phổ biến nhất để đảm bảo loại bỏ các nguy cơ từ phần mềm mã độc'.",
+      "keyTakeaway": "Loại bỏ điểm yếu phổ biến nhất = Quản lý bản vá • Loại bỏ nguy cơ phổ biến nhất = Phần mềm diệt virus."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 33, 40, 42"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s6"
+  },
+  {
+    "id": 3018,
+    "originalQuestion": "Khuyến nghị tắt AutoPlay, cảnh giác thư giả mạo và tránh dán mã vào Console (F12) do tổ chức nào ban hành?",
+    "displayQuestion": "Khuyến nghị tắt AutoPlay, cảnh giác thư giả mạo và tránh dán mã vào Console (F12) do tổ chức nào ban hành?",
+    "originalAnswer": "Trung tâm ứng cứu sự cố VNCERT",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhóm phát triển công cụ Acunetix",
+        "isCorrect": false,
+        "distractorRationale": "Acunetix là công cụ quét lỗ hổng ứng dụng web, không phải cơ quan ban hành khuyến nghị phòng chống."
+      },
+      {
+        "id": "B",
+        "text": "Bộ phận vận hành tường lửa mạng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là bộ phận kỹ thuật nội bộ, không phải tổ chức ban hành các khuyến nghị toàn quốc trên slide."
+      },
+      {
+        "id": "C",
+        "text": "Trung tâm ứng cứu sự cố VNCERT",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Nhóm điều phối khôi phục hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Nhóm điều phối ứng phó nằm trong pha Chuẩn bị/Xử lý sự cố, không phải tổ chức ban hành khuyến nghị."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Các trang 36–39 ngay sau mục 2.2 Nhận thức người dùng trích dẫn trực tiếp 4 khuyến nghị của VNCERT: cảnh giác thư giả mạo, tắt Autorun Windows, cảnh giác lừa đảo F12 Console và app câu view Facebook.",
+      "keyTakeaway": "Khuyến nghị của VNCERT (tr. 36–39) nằm trong trụ cột Nhận thức người dùng."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 36-39"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b3-s6",
+    "sequenceOrder": 12
+  },
+  {
+    "id": 3019,
+    "originalQuestion": "Phát biểu nào mô tả đúng vị trí và vai trò của bộ ba Router, Firewall và IPS trong phòng chống mã độc?",
+    "displayQuestion": "Phát biểu nào mô tả đúng vị trí và vai trò của bộ ba Router, Firewall và IPS trong phòng chống mã độc?",
+    "originalAnswer": "Router đứng trước Firewall để lọc cơ bản; IPS bảo vệ cả DNS và chặn đe dọa chưa biết",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Router đứng trước Firewall để lọc cơ bản; IPS bảo vệ cả DNS và chặn đe dọa chưa biết",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Router đứng sau Firewall để quét mã độc tệp; IPS chỉ dùng chữ ký tĩnh như diệt virus",
+        "isCorrect": false,
+        "distractorRationale": "Router thường đặt trước Firewall để lọc thô, và IPS không chỉ dựa vào chữ ký tĩnh mà chặn cả đe dọa chưa biết."
+      },
+      {
+        "id": "C",
+        "text": "Firewall thay thế hoàn toàn nhu cầu vá lỗi; IPS đặt trước Router để điều phối gói tin",
+        "isCorrect": false,
+        "distractorRationale": "Firewall không thay thế được quản lý bản vá hay đặc quyền tối thiểu, và không đặt IPS trước Router biên."
+      },
+      {
+        "id": "D",
+        "text": "IPS chỉ bảo vệ riêng máy trạm đầu cuối; Host Firewall chỉ lọc thư rác ở cổng Mail GW",
+        "isCorrect": false,
+        "distractorRationale": "IPS bảo vệ cả dịch vụ mạng như DNS; Host Firewall chặn mã độc từ chính máy nhiễm phát tán ra ngoài."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Khớp chính xác 3 trang slide tr. 44–46: IPS dùng chữ ký + phân tích mạng/giao thức để chặn mối đe dọa chưa biết, bảo vệ DNS và chặn lưu lượng lớn từ worm; Firewall chặn IP cụ thể & Host FW ngăn phát tán (vd gửi nhiều email); Router đứng trước Firewall lọc đầu vào/đầu ra.",
+      "keyTakeaway": "Router đứng trước FW • IPS bảo vệ cả DNS & chặn lưu lượng worm • Host FW ngăn phát tán từ máy."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 44-46"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s6"
+  },
+  {
+    "id": 3020,
+    "originalQuestion": "Bộ ghép công cụ và đối tượng giám sát nào sau đây hoàn toàn chính xác khi rà soát máy nghi nhiễm mã độc?",
+    "displayQuestion": "Bộ ghép công cụ và đối tượng giám sát nào sau đây hoàn toàn chính xác khi rà soát máy nghi nhiễm mã độc?",
+    "originalAnswer": "netstat (cổng mạng mở); regshot (Registry); Tripwire (toàn vẹn tập tin)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "regshot (cổng mạng mở); WinMD5 (Registry); Driverview (hoạt động mạng)",
+        "isCorrect": false,
+        "distractorRationale": "regshot giám sát Registry; WinMD5 kiểm tra toàn vẹn tệp; Driverview liệt kê trình điều khiển thiết bị."
+      },
+      {
+        "id": "B",
+        "text": "Autorun (driver thiết bị); SrvMan (cổng mạng mở); TCPView (toàn vẹn tệp)",
+        "isCorrect": false,
+        "distractorRationale": "Autorun kiểm tra mục tự khởi động; SrvMan kiểm tra dịch vụ; TCPView kiểm tra kết nối/cổng mạng mở."
+      },
+      {
+        "id": "C",
+        "text": "Tripwire (tiến trình chạy); currport (dịch vụ Windows); Capsa (Registry)",
+        "isCorrect": false,
+        "distractorRationale": "Tripwire kiểm tra toàn vẹn tệp; currport liệt kê cổng mở; Capsa giám sát hoạt động lưu lượng mạng."
+      },
+      {
+        "id": "D",
+        "text": "netstat (cổng mạng mở); regshot (Registry); Tripwire (toàn vẹn tập tin)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Đối chiếu đúng slide tr. 52–57: cổng mở (netstat, currport, TCPView); tiến trình (Task Manager, What is running?); Registry (regshot); driver (Driverview, Driverscanner); dịch vụ (SrvMan, Process Hacker); khởi động (Autorun, Starter); toàn vẹn file/thư mục (Tripwire, Sigverif, WinMD5); mạng (Capsa NetworkAnalyzer).",
+      "keyTakeaway": "Học thuộc bộ 4 dễ hỏi nhất: regshot=Registry • Tripwire/WinMD5=Toàn vẹn file • SrvMan=Service • netstat/TCPView=Cổng mở."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 52-57"
+    ],
+    "reviewStatus": "verified",
+    "tier": 3,
+    "sectionId": "b3-s7"
+  },
+  {
+    "id": 3021,
+    "originalQuestion": "Việc xây dựng chính sách/thủ tục xử lý sự cố phân rõ vai trò, tổ chức đào tạo định kỳ, chỉ định nhóm điều phối và thiết lập điểm liên lạc xác minh tính hợp pháp của các cảnh báo mã độc thuộc pha nào trong vòng đời xử lý sự cố?",
+    "displayQuestion": "Việc xây dựng chính sách/thủ tục xử lý sự cố phân rõ vai trò, tổ chức đào tạo định kỳ, chỉ định nhóm điều phối và thiết lập điểm liên lạc xác minh tính hợp pháp của các cảnh báo mã độc thuộc pha nào trong vòng đời xử lý sự cố?",
+    "originalAnswer": "Pha 1 — Chuẩn bị",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pha 2 — Phát hiện và Phân tích",
+        "isCorrect": false,
+        "distractorRationale": "Phát hiện và Phân tích tập trung giám sát tiền thân sự cố, nhận diện dấu hiệu bất thường và tương quan 3 nguồn dữ liệu (tr. 61–63)."
+      },
+      {
+        "id": "B",
+        "text": "Pha 1 — Chuẩn bị",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Pha 3 — Ngăn chặn (Containment)",
+        "isCorrect": false,
+        "distractorRationale": "Ngăn chặn diễn ra khi sự cố đã bùng phát để chặn lây lan và thiệt hại thêm (tr. 64–65)."
+      },
+      {
+        "id": "D",
+        "text": "Pha 4 — Hoạt động sau sự cố",
+        "isCorrect": false,
+        "distractorRationale": "Hoạt động sau sự cố rút bài học và cập nhật chính sách/cấu hình sau khi xử lý xong sự cố (tr. 68)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 59–60 liệt kê toàn bộ các công việc này trong Pha 1 — Chuẩn bị, đặc biệt có ý 'thiết lập một điểm liên lạc để trả lời câu hỏi về tính hợp pháp của các cảnh báo về phần mềm độc hại'.",
+      "keyTakeaway": "Mọi việc xây quy trình, đào tạo, chỉ định nhóm & lập điểm liên lạc trước khi có sự cố = Pha 1 Chuẩn bị."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 59-60"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s8"
+  },
+  {
+    "id": 3022,
+    "originalQuestion": "Ở pha Phát hiện và Phân tích sự cố mã độc, tổ chức cần tương quan dữ liệu từ ba nguồn chính nào sau đây?",
+    "displayQuestion": "Ở pha Phát hiện và Phân tích sự cố mã độc, tổ chức cần tương quan dữ liệu từ ba nguồn chính nào sau đây?",
+    "originalAnswer": "Báo cáo người dùng, báo cáo nhân viên IT và công cụ bảo mật (AV/IDS)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Báo cáo khách hàng, dữ liệu quét cổng mạng và lịch sao lưu định kỳ",
+        "isCorrect": false,
+        "distractorRationale": "Quét cổng mạng và lịch sao lưu không phải 3 nguồn tương quan chính để phát hiện sớm mã độc."
+      },
+      {
+        "id": "B",
+        "text": "Nhật ký bộ định tuyến, bảng phân quyền vật lý và báo cáo tài sản số",
+        "isCorrect": false,
+        "distractorRationale": "Bảng phân quyền vật lý và báo cáo tài sản không trực tiếp cung cấp dấu hiệu lây nhiễm theo thời gian thực."
+      },
+      {
+        "id": "C",
+        "text": "Báo cáo người dùng, báo cáo nhân viên IT và công cụ bảo mật (AV/IDS)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Danh sách bản vá hệ điều hành, chính sách mật khẩu và cảnh báo ISP",
+        "isCorrect": false,
+        "distractorRationale": "Chính sách mật khẩu và danh sách bản vá thuộc pha Chuẩn bị, không phải 3 nguồn tương quan phát hiện."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 61–62 liệt kê 9 dấu hiệu (trong đó có AV/FW cá nhân bị vô hiệu hóa, lượng lớn email trả về, lưu lượng mạng bất thường), và tr. 63 nhấn mạnh việc tương quan 3 nguồn dữ liệu chính: báo cáo người dùng, báo cáo nhân viên IT, và công cụ bảo mật (AV, IDS).",
+      "keyTakeaway": "Phát hiện & Phân tích = bắt 9 nhóm dấu hiệu bất thường + tương quan 3 nguồn (User • IT • AV/IDS)."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 61-63"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b3-s8",
+    "sequenceOrder": 15
+  },
+  {
+    "id": 3023,
+    "originalQuestion": "Cặp ghép nào đúng giữa hành động ứng phó và ba bước Ngăn chặn, Loại bỏ, Khôi phục trong xử lý sự cố mã độc?",
+    "displayQuestion": "Cặp ghép nào đúng giữa hành động ứng phó và ba bước Ngăn chặn, Loại bỏ, Khôi phục trong xử lý sự cố mã độc?",
+    "originalAnswer": "Ngắt mạng máy nhiễm = Ngăn chặn; cài lại HĐH = Loại bỏ; gỡ chặn tạm = Khôi phục",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ngắt mạng máy nhiễm = Loại bỏ; cài lại HĐH = Khôi phục; gỡ chặn tạm = Ngăn chặn",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo cả ba bước: ngắt mạng cô lập là Ngăn chặn, cài lại HĐH là Loại bỏ, gỡ chặn tạm là Khôi phục."
+      },
+      {
+        "id": "B",
+        "text": "Ngắt mạng máy nhiễm = Khôi phục; cài lại HĐH = Ngăn chặn; gỡ chặn tạm = Loại bỏ",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo thứ tự giữa bước đầu (Ngăn chặn) và bước cuối (Khôi phục)."
+      },
+      {
+        "id": "C",
+        "text": "Ngắt mạng máy nhiễm = Ngăn chặn; cài lại HĐH = Loại bỏ; gỡ chặn tạm = Khôi phục",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Ngắt mạng máy nhiễm = Ngăn chặn; gỡ chặn tạm = Loại bỏ; cài lại HĐH = Khôi phục",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược giữa Loại bỏ (xóa sạch/cài lại HĐH) và Khôi phục (dỡ bỏ biện pháp ngăn chặn tạm)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Khớp chính xác slide tr. 64–67: vô hiệu hóa dịch vụ/kết nối mạng = Ngăn chặn (Containment); xóa sạch/cấu hình lại HĐH & ứng dụng = Loại bỏ (Eradication); khôi phục chức năng/dữ liệu & xác định khi nào dỡ bỏ biện pháp ngăn chặn tạm thời = Khôi phục (Recovery).",
+      "keyTakeaway": "Cô lập = Ngăn chặn • Xóa sạch/cài lại = Loại bỏ • Gỡ chặn tạm & mở lại = Khôi phục."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 64-67"
+    ],
+    "reviewStatus": "verified",
+    "tier": 2,
+    "sectionId": "b3-s8"
+  },
+  {
+    "id": 3024,
+    "originalQuestion": "Hoạt động sau sự cố (Pha 4) luôn tạo vòng phản hồi để cải tiến ngược lại pha Chuẩn bị.",
+    "displayQuestion": "Hoạt động sau sự cố (Pha 4) luôn tạo vòng phản hồi để cải tiến ngược lại pha Chuẩn bị.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Vòng đời ứng phó sự cố mã độc là chu trình khép kín; Pha 4 luôn phản hồi bài học, cập nhật chính sách và cấu hình về Pha 1."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ tr. 58 và nội dung tr. 68, Hoạt động sau sự cố gồm rút bài học, thay đổi chính sách bảo mật, cấu hình phần mềm và cải tiến phát hiện/phòng chống — tạo thành vòng phản hồi khép kín quay về pha Chuẩn bị.",
+      "keyTakeaway": "Xử lý xong sự cố không phải kết thúc — Pha 4 luôn phản hồi quay về nâng cấp Pha 1."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 58, 68"
+    ],
+    "reviewStatus": "verified",
+    "tier": 1,
+    "sectionId": "b3-s8",
+    "sequenceOrder": 16
+  },
+  {
+    "id": 3025,
+    "originalQuestion": "Giáo trình phân loại phần mềm mã độc dựa trên hai trục tiêu chí chính nào?",
+    "displayQuestion": "Giáo trình phân loại phần mềm mã độc dựa trên hai trục tiêu chí chính nào?",
+    "originalAnswer": "Đặc trưng thi hành và khả năng tự sao",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "tier": 1,
+    "sectionId": "b3-s1",
+    "sequenceOrder": 1,
+    "options": [
+      {
+        "id": "A",
+        "text": "Nguồn gốc phát tán và hệ điều hành mục tiêu",
+        "isCorrect": false,
+        "distractorRationale": "Kênh phát tán và hệ điều hành không phải hai trục chính của cây phân loại mã độc."
+      },
+      {
+        "id": "B",
+        "text": "Đặc trưng thi hành và khả năng tự sao",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Mức độ thiệt hại và ngôn ngữ lập trình tạo ra",
+        "isCorrect": false,
+        "distractorRationale": "Ngôn ngữ lập trình và mức thiệt hại không được dùng để dựng sơ đồ cây phân loại trong bài."
+      },
+      {
+        "id": "D",
+        "text": "Phương thức mã hóa và cổng mạng liên lạc",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa và cổng mạng là đặc điểm kỹ thuật của từng họ cụ thể (như Virus đa hình hay Trojan)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ phân loại mã độc (tr. 9–10), giáo trình chia mã độc theo 2 trục: đặc trưng thi hành (cần vật chủ hay độc lập) và khả năng tự sao (tự sao hay không tự sao).",
+      "keyTakeaway": "2 trục phân loại mã độc: Cần vật chủ / Độc lập × Tự sao / Không tự sao."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 9-10"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3026,
+    "originalQuestion": "Các họ mã độc vốn mất hơn 15 năm trên PC đã tái diễn trên Android chỉ trong chưa đầy 2 năm.",
+    "displayQuestion": "Các họ mã độc vốn mất hơn 15 năm trên PC đã tái diễn trên Android chỉ trong chưa đầy 2 năm.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "tier": 1,
+    "sectionId": "b3-s1",
+    "sequenceOrder": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Biểu đồ lịch sử trên slide tr. 7 cho thấy mã độc Android giai đoạn 2010–2012 tái diễn dồn dập đúng các họ từng mất hơn 15 năm xuất hiện trên PC."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo biểu đồ lịch sử trên slide tr. 7, các họ mã độc từ Worm Morris (1988), Ransomware PC Cyborg (1989) đến Data Stealer ZeuS (2000) trên PC đã lặp lại trên Android chỉ trong chưa đầy 2 năm (2010–2012).",
+      "keyTakeaway": "Lịch sử mã độc di động (Android) nén hơn 15 năm phát triển PC vào chưa đầy 2 năm."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 7"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3027,
+    "originalQuestion": "Theo chức năng, bài giảng phân loại Ngựa thành Troa (Trojan Horse) thành bao nhiêu nhóm?",
+    "displayQuestion": "Theo chức năng, bài giảng phân loại Ngựa thành Troa (Trojan Horse) thành bao nhiêu nhóm?",
+    "originalAnswer": "7 nhóm",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "tier": 1,
+    "sectionId": "b3-s2",
+    "sequenceOrder": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "4 nhóm",
+        "isCorrect": false,
+        "distractorRationale": "4 là số pha hoạt động của virus hoặc số trụ cột phòng chống mã độc, không phải số nhóm Trojan."
+      },
+      {
+        "id": "B",
+        "text": "5 nhóm",
+        "isCorrect": false,
+        "distractorRationale": "5 là số lớp kỹ thuật phòng chống mã độc từ Internet đến ứng dụng, không phải số nhóm Trojan."
+      },
+      {
+        "id": "C",
+        "text": "6 nhóm",
+        "isCorrect": false,
+        "distractorRationale": "6 là số kiểu virus liệt kê trên slide tr. 18, không phải số nhóm Trojan."
+      },
+      {
+        "id": "D",
+        "text": "7 nhóm",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 13 chia Trojan theo chức năng thành đúng 7 nhóm: truy cập từ xa (RAT), gửi dữ liệu, hủy hoại, proxy, FTP, tắt phần mềm an ninh và DoS.",
+      "keyTakeaway": "Trojan có 7 loại theo chức năng: RAT, gửi dữ liệu, hủy hoại, proxy, FTP, tắt an ninh, DoS."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 13"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3028,
+    "originalQuestion": "Mẫu tin khởi động (boot record) mà Boot virus lây nhiễm có kích thước bao nhiêu byte?",
+    "displayQuestion": "Mẫu tin khởi động (boot record) mà Boot virus lây nhiễm có kích thước bao nhiêu byte?",
+    "originalAnswer": "512 byte",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "tier": 1,
+    "sectionId": "b3-s3",
+    "sequenceOrder": 6,
+    "options": [
+      {
+        "id": "A",
+        "text": "128 byte",
+        "isCorrect": false,
+        "distractorRationale": "128 byte nhỏ hơn chuẩn kích thước một sector khởi động truyền thống."
+      },
+      {
+        "id": "B",
+        "text": "256 byte",
+        "isCorrect": false,
+        "distractorRationale": "256 byte không phải kích thước chuẩn của boot record / MBR được nêu trên slide."
+      },
+      {
+        "id": "C",
+        "text": "512 byte",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "1024 byte",
+        "isCorrect": false,
+        "distractorRationale": "1024 byte gấp đôi kích thước một mẫu tin khởi động tiêu chuẩn (1 sector)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 20, mẫu tin khởi động (boot record) có kích thước 512 byte, nằm ở side 0, track 0, sector 0 trên đĩa mềm hoặc tại MBR và đầu mỗi phân khu luận lý trên đĩa cứng.",
+      "keyTakeaway": "Boot record / MBR chuẩn = 512 byte tại side 0, track 0, sector 0."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 20"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3029,
+    "originalQuestion": "Giáo trình chia sâu mạng (Worm) thành hai loại nào?",
+    "displayQuestion": "Giáo trình chia sâu mạng (Worm) thành hai loại nào?",
+    "originalAnswer": "Network service và Mass Mailing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "tier": 1,
+    "sectionId": "b3-s4",
+    "sequenceOrder": 7,
+    "options": [
+      {
+        "id": "A",
+        "text": "Boot worm và Macro worm truyền thống",
+        "isCorrect": false,
+        "distractorRationale": "Boot và Macro là cách phân loại của Virus theo vật chủ, không phải hai loại Worm."
+      },
+      {
+        "id": "B",
+        "text": "Network service và Mass Mailing",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Polymorphic và Memory-resident",
+        "isCorrect": false,
+        "distractorRationale": "Đa hình và thường trú bộ nhớ là kỹ thuật cư trú/né tránh của Virus, không phải hai loại Worm."
+      },
+      {
+        "id": "D",
+        "text": "Stealth worm và Hypervisor worm",
+        "isCorrect": false,
+        "distractorRationale": "Stealth là kỹ thuật virus lén lút; Hypervisor là kỹ thuật ẩn mình tầng thấp của Rootkit."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 23 chia Worm thành đúng 2 loại: Network service worm (khai thác lỗ hổng dịch vụ mạng) và Mass Mailing worm (tự thu thập danh bạ và gửi thư hàng loạt).",
+      "keyTakeaway": "2 loại Worm: Network service worm và Mass Mailing worm."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 23"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3030,
+    "originalQuestion": "Trong minh họa Ransomware của bài giảng, CryptoLocker đòi tiền chuộc qua hình thức nào?",
+    "displayQuestion": "Trong minh họa Ransomware của bài giảng, CryptoLocker đòi tiền chuộc qua hình thức nào?",
+    "originalAnswer": "Tiền ảo Bitcoin hoặc MoneyPak",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "tier": 1,
+    "sectionId": "b3-s4",
+    "sequenceOrder": 8,
+    "options": [
+      {
+        "id": "A",
+        "text": "Chuyển khoản qua ngân hàng nội địa",
+        "isCorrect": false,
+        "distractorRationale": "Chuyển khoản ngân hàng nội địa dễ bị truy vết nên CryptoLocker không yêu cầu hình thức này."
+      },
+      {
+        "id": "B",
+        "text": "Thẻ cào điện thoại nạp trả trước",
+        "isCorrect": false,
+        "distractorRationale": "Hình minh họa CryptoLocker trên slide không dùng thẻ cào điện thoại."
+      },
+      {
+        "id": "C",
+        "text": "Séc du lịch gửi qua đường bưu điện",
+        "isCorrect": false,
+        "distractorRationale": "Séc du lịch và bưu điện không phải kênh thanh toán trong minh họa CryptoLocker."
+      },
+      {
+        "id": "D",
+        "text": "Tiền ảo Bitcoin hoặc MoneyPak",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Hình minh họa CryptoLocker trên slide tr. 27 thông báo các tệp cá nhân đã bị mã hóa, đếm ngược thời gian hủy khóa và đòi $300 qua Bitcoin hoặc MoneyPak.",
+      "keyTakeaway": "CryptoLocker (tr. 27): mã hóa tệp cá nhân, đếm ngược và đòi $300 qua Bitcoin/MoneyPak."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 27"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3031,
+    "originalQuestion": "Hai lý do phổ biến nhất khiến kẻ tấn công xây dựng mạng Botnet là gì?",
+    "displayQuestion": "Hai lý do phổ biến nhất khiến kẻ tấn công xây dựng mạng Botnet là gì?",
+    "originalAnswer": "Tấn công DDoS và phát tán Spam",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-worm-rootkit-ransom",
+    "conceptName": "Worm, Rootkit, Spyware, Ransomware & Botnet",
+    "tier": 1,
+    "sectionId": "b3-s5",
+    "sequenceOrder": 9,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã hóa ổ cứng và ghi đè vùng MBR",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa ổ cứng đòi tiền là Ransomware; ghi đè MBR là hành vi đặc trưng của Boot virus."
+      },
+      {
+        "id": "B",
+        "text": "Đánh cắp cookie và chèn quảng cáo",
+        "isCorrect": false,
+        "distractorRationale": "Chèn quảng cáo là mục tiêu chính của Adware, không phải hai lý do hàng đầu dựng Botnet trên slide."
+      },
+      {
+        "id": "C",
+        "text": "Gỡ bỏ bản vá và mở cổng gỡ lỗi",
+        "isCorrect": false,
+        "distractorRationale": "Mở cổng gỡ lỗi là nguồn gốc của Trapdoor/Backdoor chứ không phải mục tiêu vận hành Botnet."
+      },
+      {
+        "id": "D",
+        "text": "Tấn công DDoS và phát tán Spam",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 30–31 nêu trực tiếp 2 lý do phổ biến nhất để tạo mạng Botnet: thực hiện tấn công DDoS (ngập lụt mạng nạn nhân) và phát tán thư rác Spam từ hàng nghìn nguồn khác nhau.",
+      "keyTakeaway": "2 mục tiêu phổ biến nhất của Botnet: DDoS và Spam."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 30-31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3032,
+    "originalQuestion": "Bốn trụ cột trong giải pháp tổng thể phòng chống mã độc của bài giảng gồm những gì?",
+    "displayQuestion": "Bốn trụ cột trong giải pháp tổng thể phòng chống mã độc của bài giảng gồm những gì?",
+    "originalAnswer": "Chính sách, Nhận thức, Loại bỏ điểm yếu và nguy cơ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "tier": 1,
+    "sectionId": "b3-s6",
+    "sequenceOrder": 11,
+    "options": [
+      {
+        "id": "A",
+        "text": "Phát hiện, Ngăn chặn, Loại bỏ và Khôi phục",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các bước trong vòng đời xử lý sự cố mã độc, không phải 4 trụ cột phòng chống tổng thể."
+      },
+      {
+        "id": "B",
+        "text": "Chính sách, Nhận thức, Loại bỏ điểm yếu và nguy cơ",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tường lửa, IPS, Router và Phần mềm diệt virus",
+        "isCorrect": false,
+        "distractorRationale": "Đây chỉ là các lớp công cụ kỹ thuật nằm gọn bên trong trụ cột thứ 4 (Loại bỏ nguy cơ)."
+      },
+      {
+        "id": "D",
+        "text": "Mã hóa, Sao lưu, Phân quyền và Nhật ký kiểm toán",
+        "isCorrect": false,
+        "distractorRationale": "Các biện pháp này không khớp đúng 4 trụ cột phòng chống mã độc nêu ở slide tr. 33."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 33 liệt kê 4 trụ cột giải pháp tổng thể phòng chống mã độc: (1) Chính sách, (2) Nhận thức người dùng, (3) Loại bỏ điểm yếu và (4) Loại bỏ các nguy cơ.",
+      "keyTakeaway": "4 trụ cột phòng chống: Chính sách • Nhận thức • Loại bỏ điểm yếu • Loại bỏ nguy cơ."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 33"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3033,
+    "originalQuestion": "Công cụ nào dùng để kiểm tra các thay đổi đáng ngờ trong Windows Registry?",
+    "displayQuestion": "Công cụ nào dùng để kiểm tra các thay đổi đáng ngờ trong Windows Registry?",
+    "originalAnswer": "regshot",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "tier": 1,
+    "sectionId": "b3-s7",
+    "sequenceOrder": 13,
+    "options": [
+      {
+        "id": "A",
+        "text": "regshot",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Driverview",
+        "isCorrect": false,
+        "distractorRationale": "Driverview dùng để rà soát trình điều khiển thiết bị (driver), không giám sát Registry."
+      },
+      {
+        "id": "C",
+        "text": "Tripwire",
+        "isCorrect": false,
+        "distractorRationale": "Tripwire dùng để kiểm tra tính toàn vẹn của tập tin và thư mục, không kiểm tra Registry."
+      },
+      {
+        "id": "D",
+        "text": "netstat",
+        "isCorrect": false,
+        "distractorRationale": "netstat liệt kê cổng mạng đang mở và kết nối mạng, không chụp so sánh Registry."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo bản đồ công cụ rà soát mã độc (tr. 54), regshot là công cụ chuyên kiểm tra các khóa Windows Registry bị chèn hoặc thay đổi đáng ngờ.",
+      "keyTakeaway": "Kiểm tra Registry đáng ngờ → regshot."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3034,
+    "originalQuestion": "Công cụ nào chuyên dùng để theo dõi hoạt động và lưu lượng mạng đáng ngờ?",
+    "displayQuestion": "Công cụ nào chuyên dùng để theo dõi hoạt động và lưu lượng mạng đáng ngờ?",
+    "originalAnswer": "Capsa NetworkAnalyzer",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "tier": 1,
+    "sectionId": "b3-s7",
+    "sequenceOrder": 14,
+    "options": [
+      {
+        "id": "A",
+        "text": "Autorun, Starter",
+        "isCorrect": false,
+        "distractorRationale": "Autorun và Starter dùng để rà soát chương trình tự khởi động cùng hệ điều hành."
+      },
+      {
+        "id": "B",
+        "text": "SrvMan, ProcessHacker",
+        "isCorrect": false,
+        "distractorRationale": "SrvMan và Process Hacker dùng để kiểm tra các dịch vụ (service) đang chạy."
+      },
+      {
+        "id": "C",
+        "text": "Driverview, Driverscanner",
+        "isCorrect": false,
+        "distractorRationale": "Driverview và Driverscanner dùng để xác minh trình điều khiển thiết bị (driver)."
+      },
+      {
+        "id": "D",
+        "text": "Capsa NetworkAnalyzer",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 57 chỉ định Capsa NetworkAnalyzer là công cụ theo dõi hoạt động và lưu lượng mạng đáng ngờ nhằm phát hiện kết nối tới địa chỉ lạ.",
+      "keyTakeaway": "Theo dõi hoạt động mạng đáng ngờ → Capsa NetworkAnalyzer."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 57"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3035,
+    "originalQuestion": "Virus hẹn ngày như Chernobyl (24/04) và Michelangelo (06/03) khác Logic Bomb thuần túy ở chỗ chúng có khả năng tự sao chép.",
+    "displayQuestion": "Virus hẹn ngày như Chernobyl (24/04) và Michelangelo (06/03) khác Logic Bomb thuần túy ở chỗ chúng có khả năng tự sao chép.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "tier": 2,
+    "sectionId": "b3-s2",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Chernobyl và Michelangelo là virus dùng kỹ thuật bom hẹn giờ nên vẫn tự sao; còn Logic Bomb thuần túy thuộc nhóm không tự sao (tr. 10, 12)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 10 xếp Logic Bomb vào nhóm không tự sao. Slide tr. 12 giải thích các virus như Friday, Chernobyl (24/04), Michelangelo (06/03), Valentine chỉ mượn kỹ thuật bom hẹn giờ làm điều kiện kích hoạt, còn bản chất vẫn là virus nên tự sao chép được.",
+      "keyTakeaway": "Logic Bomb thuần túy không tự sao; virus hẹn ngày vẫn là virus nên tự sao chép được."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 10, 12"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3036,
+    "originalQuestion": "Trong tuyến phòng thủ kỹ thuật, phần mềm diệt virus có thể bảo vệ trực tiếp giao thức DNS và thay thế hoàn toàn nhu cầu dùng IPS.",
+    "displayQuestion": "Trong tuyến phòng thủ kỹ thuật, phần mềm diệt virus có thể bảo vệ trực tiếp giao thức DNS và thay thế hoàn toàn nhu cầu dùng IPS.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "tier": 2,
+    "sectionId": "b3-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Slide tr. 44 khẳng định DNS chính là thành phần mà phần mềm diệt virus KHÔNG bảo vệ được, đòi hỏi vai trò của IPS."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 44, IPS phân tích chữ ký kết hợp lưu lượng mạng/giao thức để chặn mối đe dọa chưa biết, chặn lưu lượng lớn do worm sinh ra và bảo vệ các thành phần mà phần mềm diệt virus không bảo vệ được như DNS.",
+      "keyTakeaway": "AV không bảo vệ được DNS và không thay thế được IPS trong phòng thủ chiều sâu."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 42, 44"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3037,
+    "originalQuestion": "Mã độc được mô tả là \"thực thi tự chủ\" nghĩa là mọi họ mã độc đều tự kích hoạt không cần người dùng tương tác và tách rời hoàn toàn kẻ tấn công.",
+    "displayQuestion": "Mã độc được mô tả là \"thực thi tự chủ\" nghĩa là mọi họ mã độc đều tự kích hoạt không cần người dùng tương tác và tách rời hoàn toàn kẻ tấn công.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-taxonomy-host",
+    "conceptName": "Phân loại & Nhóm cần vật chủ",
+    "tier": 3,
+    "sectionId": "b3-s1",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Hiểu quá rộng cụm từ \"tự chủ\": Trojan và Email virus vẫn cần người dùng mở tệp; RAT và Botnet vẫn nhận lệnh từ kẻ tấn công."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Thuật ngữ \"thực thi tự chủ\" (tr. 8) chỉ mang nghĩa mã độc tự chạy các lệnh đã lập trình sẵn sau khi xâm nhập. Nhiều họ mã độc vẫn cần người dùng tương tác để kích hoạt (Trojan, Macro virus) hoặc duy trì kênh nhận lệnh C2 từ hacker (RAT, Botnet).",
+      "keyTakeaway": "\"Tự chủ\" = tự chạy lệnh đã lập trình, KHÔNG phải luôn tự kích hoạt hay cắt đứt với hacker."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 8, 13, 28"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 8 ghi mã độc là \"tập mã thực thi tự chủ, không đòi hỏi sự can thiệp của hacker\". Về bản chất chuẩn, câu này chỉ đúng ở góc độ mã độc tự chạy kịch bản lập trình sẵn thay cho thao tác thủ công của hacker; thực tế Trojan/Email virus vẫn cần người dùng mở tệp, còn RAT Trojan/Botnet vẫn duy trì kênh điều khiển từ xa (C2).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 3038,
+    "originalQuestion": "Người dùng nhận liên kết câu view \"Top 10 người lén vào tường bạn\" kèm lời dụ nhấn F12 dán mã vào Console trình duyệt. Hành động nào KHÔNG giúp phòng chống các chiêu trò mà VNCERT cảnh báo?",
+    "displayQuestion": "Người dùng nhận liên kết câu view \"Top 10 người lén vào tường bạn\" kèm lời dụ nhấn F12 dán mã vào Console trình duyệt. Hành động nào KHÔNG giúp phòng chống các chiêu trò mà VNCERT cảnh báo?",
+    "originalAnswer": "Bật lại tính năng AutoPlay trên Windows để tự quét USB khi vừa cắm vào máy",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "tier": 3,
+    "sectionId": "b3-s6",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bật lại tính năng AutoPlay trên Windows để tự quét USB khi vừa cắm vào máy",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Cảnh giác với thư điện tử giả mạo từ địa chỉ Gmail cá nhân gửi vào cơ quan",
+        "isCorrect": false,
+        "distractorRationale": "Đây là một trong 4 khuyến nghị trực tiếp của VNCERT (tr. 36) nên CÓ tác dụng phòng chống."
+      },
+      {
+        "id": "C",
+        "text": "Từ chối dán đoạn mã lạ vào cửa sổ Console trình duyệt dù hứa hẹn tăng tương tác",
+        "isCorrect": false,
+        "distractorRationale": "Đây là khuyến nghị VNCERT chống chiêu Self-XSS qua F12 Console (tr. 38) nên CÓ tác dụng phòng chống."
+      },
+      {
+        "id": "D",
+        "text": "Bỏ qua các ứng dụng câu view đánh vào tâm lý tò mò trên mạng xã hội",
+        "isCorrect": false,
+        "distractorRationale": "Đây là khuyến nghị VNCERT cảnh giác ứng dụng câu view giả mạo (tr. 39) nên CÓ tác dụng phòng chống."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Ngược hoàn toàn với khuyến nghị của VNCERT (tr. 37): người dùng phải TẮT chức năng Autorun/AutoPlay trong Control Panel để ngăn mã độc trên USB tự thực thi, chứ không phải bật lại.",
+      "keyTakeaway": "4 khuyến nghị VNCERT: Cảnh giác thư giả • Tắt AutoPlay • Tránh F12 Console • Bỏ qua app câu view."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 36-39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3039,
+    "originalQuestion": "Một mẫu virus lây vào tệp .exe, tự nạp vào RAM để lây sang chương trình khác, đồng thời mỗi lần nhân bản lại đổi khóa mã hóa thân mã. Cách phân loại chuẩn nào mô tả đúng mẫu virus này?",
+    "displayQuestion": "Một mẫu virus lây vào tệp .exe, tự nạp vào RAM để lây sang chương trình khác, đồng thời mỗi lần nhân bản lại đổi khóa mã hóa thân mã. Cách phân loại chuẩn nào mô tả đúng mẫu virus này?",
+    "originalAnswer": "Kết hợp đồng thời ba kiểu khác nhau: Ký sinh, Thường trú bộ nhớ và Đa hình",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-virus-variants",
+    "conceptName": "Virus máy tính & Biến thể",
+    "tier": 3,
+    "sectionId": "b3-s3",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ thuộc duy nhất kiểu Đa hình vì kỹ thuật né chữ ký luôn bao trùm hai kiểu còn lại",
+        "isCorrect": false,
+        "distractorRationale": "Đa hình chỉ nói về cách đổi dạng mã né chữ ký tĩnh, không bao hàm vật chủ (.exe) hay cư trú trong RAM."
+      },
+      {
+        "id": "B",
+        "text": "Thuộc kiểu Lén lút do kết hợp cả khả năng nằm trong RAM lẫn mã hóa giấu kích thước tệp",
+        "isCorrect": false,
+        "distractorRationale": "Virus lén lút (Stealth) can thiệp lời gọi hệ thống để che dấu vết trước HĐH/AV, khác với Thường trú và Đa hình."
+      },
+      {
+        "id": "C",
+        "text": "Kết hợp đồng thời ba kiểu khác nhau: Ký sinh, Thường trú bộ nhớ và Đa hình",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Thuộc kiểu Multi-partite vì vừa lây tệp thực thi vừa hoạt động thường trực trong bộ nhớ",
+        "isCorrect": false,
+        "distractorRationale": "Multi-partite là tổ hợp virus ký sinh + boot virus (lây cả file lẫn MBR), không phải ký sinh + RAM."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Ba đặc tính trong tình huống thuộc các góc nhìn độc lập: lây .exe là Ký sinh (vật chủ), nằm lì trong RAM là Thường trú bộ nhớ (cư trú), đổi khóa mã hóa thân mã khi lây là Đa hình (né chữ ký). Một mẫu virus thực tế hoàn toàn có thể kết hợp đồng thời cả ba.",
+      "keyTakeaway": "Thường trú RAM, Lén lút (Stealth) và Đa hình là 3 kiểu khác nhau và có thể cùng có ở một mẫu virus."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 18-20"
+    ],
+    "academicNote": "Đối chiếu 2 tầng: Slide tr. 18 liệt kê phẳng 6 kiểu virus (ký sinh, thường trú bộ nhớ, boot sector, lén lút, đa hình, macro) dưới cùng một mục. Về bản chất chuẩn, các tên này thuộc 3 trục độc lập (vật chủ, kỹ thuật cư trú/né tránh, kênh phát tán) và Thường trú bộ nhớ, Lén lút, Đa hình là 3 cơ chế khác nhau có thể kết hợp trong cùng một con virus.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 3040,
+    "originalQuestion": "Một máy trạm nghi nhiễm Trojan giả dạng dịch vụ svchost và dùng rootkit khóa Registry. Cặp công cụ nào phù hợp nhất để kiểm tra đúng dịch vụ và tính toàn vẹn tệp hệ thống?",
+    "displayQuestion": "Một máy trạm nghi nhiễm Trojan giả dạng dịch vụ svchost và dùng rootkit khóa Registry. Cặp công cụ nào phù hợp nhất để kiểm tra đúng dịch vụ và tính toàn vẹn tệp hệ thống?",
+    "originalAnswer": "Process Hacker kiểm tra dịch vụ giả; WinMD5 kiểm tra toàn vẹn tệp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-defense-detection",
+    "conceptName": "Phòng chống & Phát hiện mã độc",
+    "tier": 3,
+    "sectionId": "b3-s7",
+    "options": [
+      {
+        "id": "A",
+        "text": "Autorun kiểm tra dịch vụ giả mạo; regshot xác minh tính toàn vẹn tệp",
+        "isCorrect": false,
+        "distractorRationale": "Autorun kiểm tra mục tự khởi động; regshot giám sát thay đổi Registry, không tính mã băm toàn vẹn tệp."
+      },
+      {
+        "id": "B",
+        "text": "Process Hacker kiểm tra dịch vụ giả; WinMD5 kiểm tra toàn vẹn tệp",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Driverview kiểm tra dịch vụ giả mạo; TCPView kiểm tra toàn vẹn tệp",
+        "isCorrect": false,
+        "distractorRationale": "Driverview rà soát driver thiết bị; TCPView theo dõi cổng và kết nối mạng mở, không kiểm tra toàn vẹn tệp."
+      },
+      {
+        "id": "D",
+        "text": "Capsa NetworkAnalyzer kiểm tra dịch vụ; Starter kiểm tra toàn vẹn tệp",
+        "isCorrect": false,
+        "distractorRationale": "Capsa NetworkAnalyzer giám sát lưu lượng mạng; Starter liệt kê chương trình khởi động cùng HĐH."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 56–57, SrvMan và Process Hacker chuyên rà soát dịch vụ (kể cả dịch vụ ngụy trang dùng rootkit khóa Registry); Tripwire, Sigverif và WinMD5 chuyên kiểm tra tính toàn vẹn của tệp và thư mục.",
+      "keyTakeaway": "Dịch vụ giả (svchost) → SrvMan/Process Hacker • Toàn vẹn tệp → Tripwire/Sigverif/WinMD5."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 56-57"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 3041,
+    "originalQuestion": "Khi sâu mạng chưa có chữ ký cập nhật từ phần mềm diệt virus, đội ứng phó ngắt phân đoạn mạng nhiễm và tạm khóa dịch vụ chia sẻ tệp sau khi cân nhắc tác động nghiệp vụ. Hành động này thể hiện nguyên tắc nào của pha Ngăn chặn?",
+    "displayQuestion": "Khi sâu mạng chưa có chữ ký cập nhật từ phần mềm diệt virus, đội ứng phó ngắt phân đoạn mạng nhiễm và tạm khóa dịch vụ chia sẻ tệp sau khi cân nhắc tác động nghiệp vụ. Hành động này thể hiện nguyên tắc nào của pha Ngăn chặn?",
+    "originalAnswer": "Dùng biện pháp cô lập mạng/dịch vụ tạm thời nhưng phải hiểu rõ hậu quả",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-3",
+    "topicName": "Chương 2.3: Phần mềm mã độc",
+    "conceptId": "b3-incident-response",
+    "conceptName": "Vòng đời ứng phó sự cố mã độc",
+    "tier": 3,
+    "sectionId": "b3-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dùng biện pháp cô lập mạng/dịch vụ tạm thời nhưng phải hiểu rõ hậu quả",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chờ có bản vá và chữ ký diệt virus mới rồi mới xử lý đồng bộ toàn mạng",
+        "isCorrect": false,
+        "distractorRationale": "Chờ đợi khi sâu mạng đang lan rộng khiến thiệt hại tăng nhanh; cần dùng công cụ và cô lập tạm ngay."
+      },
+      {
+        "id": "C",
+        "text": "Tiến hành gỡ bỏ hoàn toàn mọi biện pháp phong tỏa ngay khi tắt dịch vụ",
+        "isCorrect": false,
+        "distractorRationale": "Dỡ bỏ biện pháp ngăn chặn tạm thời chỉ được quyết định ở pha Khôi phục sau khi đã loại bỏ sạch mã độc."
+      },
+      {
+        "id": "D",
+        "text": "Cài đặt lại hệ điều hành hàng loạt ngay trước khi thu thập bằng chứng",
+        "isCorrect": false,
+        "distractorRationale": "Cài lại HĐH thuộc pha Loại bỏ chứ không phải pha Ngăn chặn và có thể làm mất dấu vết phân tích."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 64–65 nhấn mạnh trong pha Ngăn chặn: phải chuẩn bị biện pháp thay thế khi chưa có bản cập nhật AV, vô hiệu hóa dịch vụ (lưu ý hiểu rõ hậu quả nghiệp vụ) và vô hiệu hóa kết nối mạng để chặn lây lan.",
+      "keyTakeaway": "Ngăn chặn khi chưa có bản cập nhật AV: cô lập mạng/dịch vụ và luôn lường trước hậu quả nghiệp vụ."
+    },
+    "sourceReferences": [
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 64-65"
+    ],
+    "reviewStatus": "verified"
+  }
+]

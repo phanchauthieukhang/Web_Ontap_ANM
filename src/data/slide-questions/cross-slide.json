@@ -1,0 +1,1298 @@
+[
+  {
+    "id": 8001,
+    "originalQuestion": "Một nhân viên cơ quan nhận email mạo danh từ địa chỉ cá nhân gửi vào hộp thư nội bộ, đính kèm tệp bảng tính chứa mã macro tự gửi tiếp tới toàn bộ danh bạ khi mở. Chuỗi phòng vệ phối hợp nào chặn hiệu quả nhất kịch bản xuyên suốt này?",
+    "displayQuestion": "Một nhân viên cơ quan nhận email mạo danh từ địa chỉ cá nhân gửi vào hộp thư nội bộ, đính kèm tệp bảng tính chứa mã macro tự gửi tiếp tới toàn bộ danh bạ khi mở. Chuỗi phòng vệ phối hợp nào chặn hiệu quả nhất kịch bản xuyên suốt này?",
+    "originalAnswer": "Lọc thư tại Mail Gateway, cảnh giác email giả theo khuyến nghị VNCERT và cấu hình ứng dụng chặn đính kèm độc hại",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-se-malware-netdef",
+    "conceptName": "Chuỗi SE → Malware → Phòng vệ mạng",
+    "tier": 4,
+    "relatedSlideIds": ["slide-4", "slide-3", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Lọc thư tại Mail Gateway, cảnh giác email giả theo khuyến nghị VNCERT và cấu hình ứng dụng chặn đính kèm độc hại",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chỉ đặt tường lửa lọc gói tin ở biên mạng chặn cổng Telnet và đóng mọi kết nối UDP từ bên ngoài đi vào mạng nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Tường lửa biên không kiểm soát nội dung thư điện tử hợp lệ và không ngăn được tệp macro đi qua cổng email được phép."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ tắt chức năng AutoPlay trên hệ điều hành Windows để ngăn mã độc tự thực thi khi nhân viên cắm thiết bị lưu trữ rời",
+        "isCorrect": false,
+        "distractorRationale": "Tắt AutoPlay chặn mã độc lây qua USB, không chặn được email virus chứa macro như Melissa mở từ hộp thư."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ triển khai hệ thống NIDS dựa trên chữ ký để phát hiện gói tin quét cổng và thay thế toàn bộ đào tạo nhận thức người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Không giải pháp kỹ thuật đơn lẻ nào thay thế được đào tạo nhận thức trước lừa đảo xã hội, và quét cổng không phải vectơ của email virus."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-4 tr. 62): Anti-Virus/Anti-Phishing nhiều lớp phải đặt ở cả đầu cuối lẫn Mail Gateway để lọc thư mạo danh. Mắt xích 2 (slide-3 tr. 21–22, 36, 47): email giả kèm tệp .xls chứa macro (giống Melissa) cần nhận thức theo khuyến nghị VNCERT kết hợp lớp cấu hình ứng dụng chặn đính kèm đáng ngờ. Mắt xích 3 (slide-5 tr. 51): tường lửa đơn lẻ không ngăn được tệp nhiễm mã độc hay tấn công SE đi qua kênh hợp pháp.",
+      "keyTakeaway": "Chặn chuỗi email giả kèm macro cần kết hợp Mail Gateway, nhận thức người dùng và cấu hình ứng dụng thay vì trông chờ tường lửa biên."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 62",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 21–22, 36, 47",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 51"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8002,
+    "originalQuestion": "Nhân viên mở một liên kết từ cửa sổ bật lên trúng thưởng giả mạo và tự tải một tệp cài đặt ngụy trang. Sau đó máy tính âm thầm mở kết nối ra ngoài theo chu kỳ. Nhận định nào kết nối đúng nguyên nhân lọt lưới và công cụ phát hiện?",
+    "displayQuestion": "Nhân viên mở một liên kết từ cửa sổ bật lên trúng thưởng giả mạo và tự tải một tệp cài đặt ngụy trang. Sau đó máy tính âm thầm mở kết nối ra ngoài theo chu kỳ. Nhận định nào kết nối đúng nguyên nhân lọt lưới và công cụ phát hiện?",
+    "originalAnswer": "Tường lửa biên không ngăn được Trojan do người dùng tự tải; cần rà cổng mở bằng netstat và kết hợp giám sát máy chủ HIDS",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-se-malware-netdef",
+    "conceptName": "Chuỗi SE → Malware → Phòng vệ mạng",
+    "tier": 4,
+    "relatedSlideIds": ["slide-4", "slide-3", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Gói tin lọt vào do tường lửa bị lỗi định tuyến; chỉ cần dùng phần mềm quét lỗ hổng web và thay đổi mật khẩu Wi-Fi văn phòng",
+        "isCorrect": false,
+        "distractorRationale": "Tình huống phát sinh từ Pop-up/Baiting lừa người dùng tải Trojan hợp lệ qua web, không phải do lỗi định tuyến hay mật khẩu Wi-Fi."
+      },
+      {
+        "id": "B",
+        "text": "Tường lửa biên không ngăn được Trojan do người dùng tự tải; cần rà cổng mở bằng netstat và kết hợp giám sát máy chủ HIDS",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tệp ngụy trang là sâu mạng tự nhân bản độc lập qua mạng; chỉ cần chạy công cụ regshot để chặn toàn bộ kết nối ra bên ngoài",
+        "isCorrect": false,
+        "distractorRationale": "Trojan không tự sao và cần người dùng chạy tệp ngụy trang; regshot chỉ kiểm tra thay đổi Registry chứ không chặn kết nối mạng."
+      },
+      {
+        "id": "D",
+        "text": "Kẻ xấu đã dùng kỹ thuật IP Spoofing vượt tường lửa; chỉ cần bật lọc cổng TCP chiều vào có cờ ACK bằng 0 để gỡ bỏ mã độc",
+        "isCorrect": false,
+        "distractorRationale": "IP Spoofing là giả địa chỉ nguồn từ ngoài vào, khác hoàn toàn với kịch bản lừa tải Trojan, và lọc ACK=0 không gỡ bỏ được mã độc đã cài."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-4 tr. 29–30, 34): cửa sổ Pop-up hoặc mồi câu giả mạo đánh vào tâm lý tò mò/tham lam để dụ người dùng tải Trojan. Mắt xích 2 (slide-3 tr. 10, 13, 52): Trojan cần vật chủ và không tự sao, dấu hiệu nhận biết là cổng/kết nối lạ kiểm tra bằng netstat, currport hoặc TCPView. Mắt xích 3 (slide-5 tr. 51, 54): tường lửa có điểm yếu không chặn được SE hay file nhiễm mã độc tải qua luồng hợp pháp, nên cần HIDS giám sát hành vi trên từng máy chủ/máy trạm.",
+      "keyTakeaway": "Tấn công lừa tải Trojan đi qua luồng hợp pháp của người dùng nên phải phát hiện tại máy đầu cuối bằng rà cổng/tiến trình và HIDS."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 29–30, 34",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 10, 13, 52",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 51, 54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8003,
+    "originalQuestion": "Một quản trị viên bất mãn chuẩn bị nghỉ việc đã giấu bí mật kinh doanh ra ngoài bằng kỹ thuật che giấu tin và cài sẵn đoạn mã hẹn ngày tự xóa cơ sở dữ liệu khi tên mình rời bảng lương. Tổ hợp biện pháp nào xử lý đúng bản chất sự cố này?",
+    "displayQuestion": "Một quản trị viên bất mãn chuẩn bị nghỉ việc đã giấu bí mật kinh doanh ra ngoài bằng kỹ thuật che giấu tin và cài sẵn đoạn mã hẹn ngày tự xóa cơ sở dữ liệu khi tên mình rời bảng lương. Tổ hợp biện pháp nào xử lý đúng bản chất sự cố này?",
+    "originalAnswer": "Tách biệt nhiệm vụ, ghi nhật ký kiểm toán, thu hồi quyền khi nghỉ việc và giám sát toàn vẹn hệ thống",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-se-malware-netdef",
+    "conceptName": "Chuỗi SE → Malware → Phòng vệ mạng",
+    "tier": 4,
+    "relatedSlideIds": ["slide-4", "slide-3", "slide-7"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Tăng cường bộ lọc thư rác trên cổng mạng và triển khai mã hóa Wi-Fi nội bộ để ngăn nhân viên đọc trộm mật khẩu nhau",
+        "isCorrect": false,
+        "distractorRationale": "Lọc thư rác và mã hóa Wi-Fi không ngăn được nhân viên nội bộ hợp pháp dùng Steganography hay cấy Logic Bomb."
+      },
+      {
+        "id": "B",
+        "text": "Áp dụng đánh giá rủi ro đường cơ sở chung cho mọi bộ phận và miễn trừ kiểm soát với tài khoản cấp quản lý hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "Miễn trừ cấp quản lý vi phạm nguyên tắc áp dụng đồng đều của chính sách ATTT và bỏ lọt rủi ro nội bộ trọng yếu."
+      },
+      {
+        "id": "C",
+        "text": "Tách biệt nhiệm vụ, ghi nhật ký kiểm toán, thu hồi quyền khi nghỉ việc và giám sát toàn vẹn hệ thống",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chỉ dựa vào phần mềm diệt virus quét định kỳ trên ổ đĩa để loại bỏ đoạn mã hẹn giờ vì bom hẹn giờ luôn tự nhân bản",
+        "isCorrect": false,
+        "distractorRationale": "Logic Bomb thuộc nhóm không tự sao và ẩn trong mã hợp lệ nên phần mềm diệt virus đơn lẻ không đủ ngăn chặn."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-4 tr. 35–37, 61): mối đe dọa nội bộ (60% tấn công xảy ra sau tường lửa) do nhân viên bất mãn có thể dùng Steganography tuồn bí mật; cần tách biệt/luân phiên nhiệm vụ, tối thiểu đặc quyền, ghi nhật ký và kiểm toán (Logging & Auditing) và thu hồi quyền khi nghỉ việc. Mắt xích 2 (slide-3 tr. 10, 12): đoạn mã kích hoạt khi rời bảng lương là Logic Bomb (không tự sao), cần kiểm soát mã nguồn và giám sát toàn vẹn hệ thống. Mắt xích 3 (slide-7 tr. 8–9 sl. 31–35; tr. 16 sl. 61): chính sách phải áp dụng đồng đều (kể cả quản lý) và kết hợp kiểm soát quản lý, vận hành lẫn kỹ thuật.",
+      "keyTakeaway": "Chống nội gián dùng Steganography và Logic Bomb đòi hỏi kết hợp phân quyền tối thiểu, kiểm toán log, gỡ quyền thôi việc và chính sách áp dụng đồng đều."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 35–37, 61",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 10, 12",
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 8–9, sl. 31–35; tr. 16, sl. 61"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8004,
+    "originalQuestion": "Kẻ tấn công lén làm chập chờn dịch vụ in ấn nội bộ rồi dán tờ rơi số điện thoại hỗ trợ giả; nhân viên tự gọi nhờ sửa và làm theo hướng dẫn cài đặt công cụ điều khiển từ xa. Chuỗi khái niệm nào mô tả chính xác toàn bộ cuộc tấn công?",
+    "displayQuestion": "Kẻ tấn công lén làm chập chờn dịch vụ in ấn nội bộ rồi dán tờ rơi số điện thoại hỗ trợ giả; nhân viên tự gọi nhờ sửa và làm theo hướng dẫn cài đặt công cụ điều khiển từ xa. Chuỗi khái niệm nào mô tả chính xác toàn bộ cuộc tấn công?",
+    "originalAnswer": "Reverse Social Engineering cài RAT/Backdoor và cần IDS bất thường cảnh báo lưu lượng lệch chuẩn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-se-malware-netdef",
+    "conceptName": "Chuỗi SE → Malware → Phòng vệ mạng",
+    "tier": 4,
+    "relatedSlideIds": ["slide-4", "slide-3", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Tấn công Piggybacking dẫn tới cài đặt Boot virus và cần bộ lọc gói tin chặn hoàn toàn lưu lượng giao thức ICMP",
+        "isCorrect": false,
+        "distractorRationale": "Piggybacking là nhờ giữ cửa vào khu vực vật lý, không phải quy trình phá hoại–tiếp thị–hỗ trợ để nạn nhân tự gọi."
+      },
+      {
+        "id": "B",
+        "text": "Tấn công Pharming dẫn tới lây nhiễm sâu dịch vụ mạng và cần tường lửa mức ứng dụng chặn toàn bộ kết nối IMAP",
+        "isCorrect": false,
+        "distractorRationale": "Pharming khai thác DNS giả mạo tên miền, còn sâu mạng tự lây không cần nạn nhân gọi hỗ trợ cài công cụ."
+      },
+      {
+        "id": "C",
+        "text": "Tấn công Dumpster Diving dẫn tới lây nhiễm Macro virus và cần chứng chỉ số do CA ký để bảo vệ máy in nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Dumpster Diving là lục thùng rác thu thập tài liệu; kịch bản này nạn nhân chủ động tìm đến kẻ giả danh hỗ trợ."
+      },
+      {
+        "id": "D",
+        "text": "Reverse Social Engineering cài RAT/Backdoor và cần IDS bất thường cảnh báo lưu lượng lệch chuẩn",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-4 tr. 26): đúng đủ 3 bước phá hoại (làm hỏng dịch vụ) → tiếp thị (dán số hỗ trợ giả) → hỗ trợ (để nạn nhân tự gọi giao quyền) là Reverse Social Engineering. Mắt xích 2 (slide-3 tr. 11, 13–15, 56): công cụ điều khiển từ xa tạo cửa hậu/RAT/Backdoor bám trụ, rà soát qua SrvMan hoặc Process Hacker. Mắt xích 3 (slide-5 tr. 54): lưu lượng điều khiển bất thường chưa có chữ ký cụ thể cần IDS dựa trên bất thường (Anomaly detection) đối chiếu baseline để cảnh báo.",
+      "keyTakeaway": "Reverse Social Engineering đảo ngược vai trò khiến nạn nhân tự mở cửa cho RAT/Backdoor, buộc phòng thủ kết hợp xác minh nguồn hỗ trợ và IDS bất thường."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 26",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 11, 13–15, 56",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8005,
+    "originalQuestion": "Nhiều nhân viên làm theo hướng dẫn giả trên mạng xã hội để mở cửa sổ lệnh trình duyệt chạy mã lạ nhằm tăng tương tác, khiến máy tính bị cài chương trình chờ lệnh từ xa phát tán thư rác hàng loạt. Vì sao thư rác này đặc biệt khó chặn ở phía máy chủ nhận?",
+    "displayQuestion": "Nhiều nhân viên làm theo hướng dẫn giả trên mạng xã hội để mở cửa sổ lệnh trình duyệt chạy mã lạ nhằm tăng tương tác, khiến máy tính bị cài chương trình chờ lệnh từ xa phát tán thư rác hàng loạt. Vì sao thư rác này đặc biệt khó chặn ở phía máy chủ nhận?",
+    "originalAnswer": "Thư rác phát đi từ hàng nghìn địa chỉ máy tính Zombie khác nhau trong mạng Botnet nên chặn một nguồn đơn lẻ không hiệu quả",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-se-malware-netdef",
+    "conceptName": "Chuỗi SE → Malware → Phòng vệ mạng",
+    "tier": 4,
+    "relatedSlideIds": ["slide-4", "slide-3", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Thư rác phát đi từ hàng nghìn địa chỉ máy tính Zombie khác nhau trong mạng Botnet nên chặn một nguồn đơn lẻ không hiệu quả",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Mỗi bức thư rác đều được ký số hợp lệ bởi CA gốc nên tường lửa ứng dụng buộc phải cho phép chuyển tiếp toàn bộ",
+        "isCorrect": false,
+        "distractorRationale": "Botnet gửi thư rác không dùng chứng chỉ số do CA gốc ký cho từng máy tính bị chiếm quyền."
+      },
+      {
+        "id": "C",
+        "text": "Mã lệnh trình duyệt tự chuyển toàn bộ lưu lượng email sang giao thức IPsec chế độ ESP khiến cổng lọc không đọc được IP nguồn",
+        "isCorrect": false,
+        "distractorRationale": "Chế độ ESP của IPsec mã hóa phần tải dữ liệu bên trong chứ không che giấu hoàn toàn IP nguồn ở IP header và không do Self-XSS tạo ra."
+      },
+      {
+        "id": "D",
+        "text": "Chương trình chờ lệnh tự động biến đổi địa chỉ MAC thành dải nội bộ nên bộ lọc gói tin biên cho phép gửi thư không giới hạn",
+        "isCorrect": false,
+        "distractorRationale": "Địa chỉ MAC chỉ hoạt động trong mạng cục bộ Layer 2, không đi xuyên Internet để vượt bộ lọc của máy chủ thư nhận."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-4 tr. 46): mạng xã hội tạo rủi ro kép khi nhân viên dễ tin và phát tán mã độc (như sâu Koobface) vào mạng nội bộ. Mắt xích 2 (slide-3 tr. 28–31, 38): chiêu dụ dán mã vào Console trình duyệt (Self-XSS theo khuyến nghị VNCERT) có thể cài bot biến máy thành Zombie trong mạng Botnet; thư rác từ Botnet rất khó chặn vì phát đi từ hàng nghìn người gửi/IP khác nhau. Mắt xích 3 (slide-5 tr. 50–51): kiểm soát hành vi ở Firewall (lọc spam) và Host Firewall chặn phát tán hàng loạt giúp giảm tác hại.",
+      "keyTakeaway": "Kẻ xấu tận dụng lừa đảo trên mạng xã hội để mở rộng mạng Botnet; thư rác từ Botnet khó chặn vì phân tán trên hàng nghìn địa chỉ nguồn."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 46",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 28–31, 38",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 50–51"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8006,
+    "originalQuestion": "Khi thực hiện phân tích chi tiết rủi ro theo quy trình 9 bước, nhóm chuyên viên kết hợp lịch sử bị tấn công, danh sách lỗ hổng từ báo cáo kiểm toán và kiểm soát hiện có để ước lượng khả năng sự cố xảy ra. Tổ hợp này ứng đúng với bước nào và minh họa quy tắc nào?",
+    "displayQuestion": "Khi thực hiện phân tích chi tiết rủi ro theo quy trình 9 bước, nhóm chuyên viên kết hợp lịch sử bị tấn công, danh sách lỗ hổng từ báo cáo kiểm toán và kiểm soát hiện có để ước lượng khả năng sự cố xảy ra. Tổ hợp này ứng đúng với bước nào và minh họa quy tắc nào?",
+    "originalAnswer": "Bước 5 xác định xác suất; không triệt tiêu hết mối đe dọa nhưng giảm lỗ hổng sẽ kéo giảm rủi ro",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-cia-risk-governance",
+    "conceptName": "Mô hình CIA / Rủi ro → Quản trị ISO 27001 & Pháp luật",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-7"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Bước 1 mô tả đặc điểm hệ thống; chỉ cần loại bỏ hoàn toàn mọi mối đe dọa từ bên ngoài là đạt an toàn tuyệt đối",
+        "isCorrect": false,
+        "distractorRationale": "Bước 1 khảo sát tài sản/ranh giới/sứ mệnh; ngoài ra không thể triệt tiêu hoàn toàn mọi mối đe dọa và không tồn tại an toàn tuyệt đối."
+      },
+      {
+        "id": "B",
+        "text": "Bước 5 xác định xác suất; không triệt tiêu hết mối đe dọa nhưng giảm lỗ hổng sẽ kéo giảm rủi ro",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Bước 6 phân tích ảnh hưởng; tập trung đo mức thiệt hại vi phạm bộ ba CIA mà chưa cần xét đến lỗ hổng bảo mật",
+        "isCorrect": false,
+        "distractorRationale": "Bước 6 đo lường tác động lên CIA dựa vào tầm quan trọng tài sản và sứ mệnh từ Bước 1, không phải ước lượng xác suất khai thác."
+      },
+      {
+        "id": "D",
+        "text": "Bước 8 đề xuất kiểm soát; nạp trực tiếp nguồn dữ liệu truyền thông mới vào để tự động triển khai toàn bộ biện pháp",
+        "isCorrect": false,
+        "distractorRationale": "Bước 8 không có đầu vào nguồn ngoài mới và chỉ đưa ra khuyến nghị kiểm soát chứ chưa phải bước triển khai thực thi."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-1 tr. 25–26): Risk là tiềm năng Threat khai thác Vulnerability; quy tắc vàng là không thể triệt tiêu hết Threat nhưng giảm Vulnerability sẽ giảm Risk. Mắt xích 2 (slide-7 tr. 6, sl. 21–24): trong quy trình 9 bước (NIST SP 800-30), Bước 5 (Xác định xác suất rủi ro) tổng hợp động cơ/khả năng đe dọa (từ B2), bản chất lỗ hổng (từ B3) và kiểm soát hiện có (từ B4).",
+      "keyTakeaway": "Chuỗi Threat–Vulnerability–Risk ở Bài 1 được hiện thực hóa thành đầu vào Bước 2, 3, 4 hội tụ tại Bước 5 và Bước 7 trong quy trình 9 bước Bài 5."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 25–26",
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 6, sl. 21–24"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8007,
+    "originalQuestion": "Một doanh nghiệp đạt độ sẵn dùng 99% trong tháng 30 ngày (ngừng 7,2 giờ) muốn kéo giảm thời gian sửa chữa thực tế và đáp ứng yêu cầu kiểm toán định kỳ hệ thống quản lý ATTT. Bộ chỉ số và cặp chuẩn ISO/IEC nào ghép đúng nhất theo giáo trình?",
+    "displayQuestion": "Một doanh nghiệp đạt độ sẵn dùng 99% trong tháng 30 ngày (ngừng 7,2 giờ) muốn kéo giảm thời gian sửa chữa thực tế và đáp ứng yêu cầu kiểm toán định kỳ hệ thống quản lý ATTT. Bộ chỉ số và cặp chuẩn ISO/IEC nào ghép đúng nhất theo giáo trình?",
+    "originalAnswer": "Giảm MTTR so với ngưỡng RTO mục tiêu; dùng ISO/IEC 27004 đo kiểm chỉ số và pha Check của ISO/IEC 27001 để kiểm toán nội bộ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-cia-risk-governance",
+    "conceptName": "Mô hình CIA / Rủi ro → Quản trị ISO 27001 & Pháp luật",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-7"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Giảm MTBF càng thấp càng tốt; dùng ISO/IEC 27002 để cấp chứng nhận độc lập và đặt kiểm toán nội bộ trong pha Plan",
+        "isCorrect": false,
+        "distractorRationale": "MTBF đo khoảng thời gian giữa các sự cố nên càng lớn càng tốt; ISO/IEC 27002 là quy phạm thực hành không dùng cấp chứng nhận độc lập."
+      },
+      {
+        "id": "B",
+        "text": "Tăng MTTR vượt quá ngưỡng RTO cam kết; dùng ISO/IEC 27005 bắt buộc một phương pháp rủi ro duy nhất ở pha Act",
+        "isCorrect": false,
+        "distractorRationale": "MTTR là thời gian sửa chữa thực tế nên càng nhỏ càng tốt; ISO/IEC 27005 không khuyến nghị duy nhất một phương pháp đánh giá rủi ro."
+      },
+      {
+        "id": "C",
+        "text": "Giảm MTTR so với ngưỡng RTO mục tiêu; dùng ISO/IEC 27004 đo kiểm chỉ số và pha Check của ISO/IEC 27001 để kiểm toán nội bộ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Giữ nguyên MTBF và bỏ qua Downtime; dùng ISO/IEC 27006 hướng dẫn kiểm toán các kiểm soát kỹ thuật chi tiết từng máy",
+        "isCorrect": false,
+        "distractorRationale": "Availability phụ thuộc trực tiếp vào Downtime; ISO/IEC 27006 đặt yêu cầu cho tổ chức chứng nhận ISMS, còn kiểm toán kiểm soát an ninh là 27008."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-1 tr. 31, 41): A = Uptime / (Uptime + Downtime); MTTR là thời gian sửa chữa thực tế (cần giảm nhỏ hơn ngưỡng mục tiêu RTO), còn pha Check gắn với giám sát và rà soát ISMS. Mắt xích 2 (slide-7 tr. 13–14, sl. 52, 54–55): ISO/IEC 27004 chuyên về đo kiểm và chỉ số ATTT; kiểm toán nội bộ ISMS và đánh giá thường xuyên thuộc pha Check của ISO/IEC 27001:2005.",
+      "keyTakeaway": "Cải thiện Availability cần phân biệt MTTR (thực tế) với RTO (mục tiêu), đo bằng ISO/IEC 27004 và rà soát qua pha Check của ISO/IEC 27001."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31, 41",
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 13–14, sl. 52, 54–55"
+    ],
+    "academicNote": "Slide ghi gì: trong bài 5 tồn tại lệch vị trí nhỏ giữa sl. 8 (đặt 'xây dựng kế hoạch xử lý rủi ro' ở Plan) và sl. 51 trích ISO/IEC 27001:2005 (đặt ở Do); ngoài ra slide bám bản 27001:2005. Bản chất chuẩn: kiểm toán nội bộ luôn ở pha Check, và từ ISO/IEC 27001:2013 đến 2022 chuẩn không còn bắt buộc duy nhất sơ đồ PDCA.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 8008,
+    "originalQuestion": "Một nhân viên bệnh viện bị kẻ xấu giả danh qua điện thoại lừa cung cấp hồ sơ bệnh nhân, làm lộ dữ liệu y tế nhạy cảm. Công ty chưa từng phổ biến hay yêu cầu nhân viên ký cam kết chính sách nội bộ. Phân tích trách nhiệm nào đúng nhất?",
+    "displayQuestion": "Một nhân viên bệnh viện bị kẻ xấu giả danh qua điện thoại lừa cung cấp hồ sơ bệnh nhân, làm lộ dữ liệu y tế nhạy cảm. Công ty chưa từng phổ biến hay yêu cầu nhân viên ký cam kết chính sách nội bộ. Phân tích trách nhiệm nào đúng nhất?",
+    "originalAnswer": "Tổ chức vẫn chịu trách nhiệm đền bù theo Organizational Liability, thiếu điều kiện xử phạt nội bộ và vi phạm tính bí mật theo HIPAA",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-cia-risk-governance",
+    "conceptName": "Mô hình CIA / Rủi ro → Quản trị ISO 27001 & Pháp luật",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-7", "slide-4"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Bệnh viện hoàn toàn miễn trách nhiệm pháp lý vì lỗi do nhân viên bị lừa đảo qua điện thoại và dữ liệu không bị sửa đổi",
+        "isCorrect": false,
+        "distractorRationale": "Lộ dữ liệu là vi phạm tính bí mật (Confidentiality), và theo Organizational Liability tổ chức vẫn phải chịu trách nhiệm đền bù."
+      },
+      {
+        "id": "B",
+        "text": "Nhân viên không thể lấy lý do chưa biết chính sách nội bộ để bào chữa nhưng được miễn hoàn toàn trách nhiệm với pháp luật",
+        "isCorrect": false,
+        "distractorRationale": "Đảo ngược quy tắc: không biết pháp luật thì không được bào chữa, còn thiếu hiểu biết chính sách nội bộ lại là lý do bào chữa hợp lệ."
+      },
+      {
+        "id": "C",
+        "text": "Sự cố vi phạm tính sẵn dùng và được điều chỉnh chủ yếu bởi đạo luật GLBA dành cho bệnh viện với mức phạt tối đa 20 năm tù",
+        "isCorrect": false,
+        "distractorRationale": "GLBA (1999) áp dụng cho ngân hàng/bảo hiểm/chứng khoán, còn 20 năm tù thuộc NIIPA (1996); dữ liệu y tế thuộc HIPAA (1996)."
+      },
+      {
+        "id": "D",
+        "text": "Tổ chức vẫn chịu trách nhiệm đền bù theo Organizational Liability, thiếu điều kiện xử phạt nội bộ và vi phạm tính bí mật theo HIPAA",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-1 tr. 28–29): tiết lộ thông tin trái phép làm mất tính bí mật (Confidentiality). Mắt xích 2 (slide-4 tr. 18, 59–60): giả danh qua điện thoại moi thông tin là kỹ thuật SE nhánh Human-based khi thiếu chính sách xác minh và đào tạo. Mắt xích 3 (slide-7 tr. 15–17, sl. 59–61, 65): thiếu phổ biến và ký cam kết (5 yêu cầu sl. 61) khiến 'không biết chính sách' thành lời bào chữa hợp lệ, nhưng tổ chức vẫn chịu trách nhiệm đền bù (Organizational Liability); dữ liệu y tế thuộc HIPAA (1996, phạt tới 250.000 USD hoặc 10 năm tù).",
+      "keyTakeaway": "Sự cố lộ dữ liệu y tế do SE gắn liền tính bí mật (CIA), 5 yêu cầu bắt buộc của chính sách nội bộ, trách nhiệm tổ chức và luật HIPAA."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 28–29",
+      "bai_3._social_engineering.pdf - tr. 18, 59–60",
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 15–17, sl. 59–61, 65"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8009,
+    "originalQuestion": "Một tập đoàn đa chi nhánh có rủi ro nhân viên bị lừa tiết lộ tài liệu do cơ cấu phân tán và chưa phân loại dữ liệu. Để vừa sớm có lớp bảo vệ vừa tối ưu chi phí rồi chuẩn hóa ISMS, lộ trình nào đúng nhất?",
+    "displayQuestion": "Một tập đoàn đa chi nhánh có rủi ro nhân viên bị lừa tiết lộ tài liệu do cơ cấu phân tán và chưa phân loại dữ liệu. Để vừa sớm có lớp bảo vệ vừa tối ưu chi phí rồi chuẩn hóa ISMS, lộ trình nào đúng nhất?",
+    "originalAnswer": "Đánh giá rủi ro Combined (Baseline → Informal → Detailed), phân loại 4 mức thông tin và kết hợp ISO 27001 với 127 điều của 27002",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-cia-risk-governance",
+    "conceptName": "Mô hình CIA / Rủi ro → Quản trị ISO 27001 & Pháp luật",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-7", "slide-4"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Đánh giá rủi ro Combined (Baseline → Informal → Detailed), phân loại 4 mức thông tin và kết hợp ISO 27001 với 127 điều của 27002",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bắt đầu ngay bằng đánh giá Detailed toàn tập đoàn rồi chỉ áp dụng duy nhất chính sách mức vật lý bỏ qua tổ chức và logic",
+        "isCorrect": false,
+        "distractorRationale": "Làm Detailed ngay từ đầu tốn thời gian, dễ chậm bảo vệ; chính sách ATTT phải đủ 3 trụ cột Vật lý, Tổ chức và Logic."
+      },
+      {
+        "id": "C",
+        "text": "Chỉ áp dụng đánh giá Informal cho vài máy trạm, dùng ISO 27001 để tra cách cấu hình chi tiết từng thiết bị và bỏ qua bước CBA",
+        "isCorrect": false,
+        "distractorRationale": "Informal dễ bỏ sót rủi ro nghiêm trọng ở tổ chức lớn; ISO 27001 chỉ nêu việc PHẢI làm (What), không chỉ cách thực hiện (How)."
+      },
+      {
+        "id": "D",
+        "text": "Thực hiện đánh giá Combined theo thứ tự Detailed trước rồi thu gọn về Baseline, sau đó dùng mã 27007 để thay thế hoàn toàn 27001",
+        "isCorrect": false,
+        "distractorRationale": "Thứ tự đúng của Combined là Baseline → Informal → Detailed; 27007 chỉ hướng dẫn kiểm toán hệ thống quản lý chứ không thay thế 27001."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-4 tr. 7, 61): cơ cấu nhiều đơn vị tổ chức làm doanh nghiệp dễ dính SE; cần trụ cột phân loại 4 mức thông tin (tối mật, độc quyền, nội bộ, công cộng). Mắt xích 2 (slide-1 tr. 42–44): chính sách ATTT phải cân bằng đủ 3 mức Vật lý, Tổ chức và Logic. Mắt xích 3 (slide-7 tr. 5 sl. 17–18; tr. 12 sl. 46–48): tổ chức vừa–lớn chọn Combined (Baseline → Informal → Detailed) để có lớp bảo vệ sớm, sau đó dùng ISO/IEC 27001 (khung yêu cầu What) kết hợp ISO/IEC 27002 (127 điều khuyến nghị thực hành).",
+      "keyTakeaway": "Tập đoàn đa chi nhánh chống rò rỉ dữ liệu bằng phân loại 4 mức, 3 trụ cột chính sách, lộ trình Combined và bộ đôi ISO 27001/27002."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 42–44",
+      "bai_3._social_engineering.pdf - tr. 7, 61",
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 5, sl. 17–18; tr. 12, sl. 46–48"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8010,
+    "originalQuestion": "Cả thuật toán One-Time Pad (OTP) lẫn giao thức Wi-Fi đời đầu WEP đều dùng phép XOR giữa dữ liệu gốc và dòng khóa nhị phân. Vì sao OTP an toàn không điều kiện về lý thuyết còn WEP lại bị bẻ khóa nhanh chóng trong thực tế?",
+    "displayQuestion": "Cả thuật toán One-Time Pad (OTP) lẫn giao thức Wi-Fi đời đầu WEP đều dùng phép XOR giữa dữ liệu gốc và dòng khóa nhị phân. Vì sao OTP an toàn không điều kiện về lý thuyết còn WEP lại bị bẻ khóa nhanh chóng trong thực tế?",
+    "originalAnswer": "WEP lặp lại IV 24-bit ở dạng rõ, còn OTP đòi khóa ngẫu nhiên thật dài bằng tin và dùng một lần",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-crypto-protocols",
+    "conceptName": "Mật mã → Giao thức mạng (PGP / SSL / IPsec / Wi-Fi)",
+    "tier": 4,
+    "relatedSlideIds": ["slide-6", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Phép XOR của WEP không tự đảo ngược khi giải mã giống OTP nên bên nhận buộc phải dùng khóa công cộng để mở lại khung tin",
+        "isCorrect": false,
+        "distractorRationale": "Phép XOR luôn tự đảo ngược ở cả OTP và WEP; vấn đề của WEP nằm ở việc tái sử dụng dòng khóa chứ không phải tính chất XOR."
+      },
+      {
+        "id": "B",
+        "text": "WEP lặp lại IV 24-bit ở dạng rõ, còn OTP đòi khóa ngẫu nhiên thật dài bằng tin và dùng một lần",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "OTP dùng bộ sinh giả ngẫu nhiên PRNG cho mọi bản tin còn WEP dùng khóa 40-bit dài hơn kích thước khung dữ liệu cần truyền",
+        "isCorrect": false,
+        "distractorRationale": "Ngược bản chất: nếu OTP dùng PRNG thì mức an toàn tụt gần về 0; OTP bắt buộc dùng TRNG và khóa dài bằng đúng bản rõ."
+      },
+      {
+        "id": "D",
+        "text": "WEP mã hóa theo từng khối 128-bit cố định bằng AES nên bị lộ mẫu, trong khi OTP luôn giữ cố định một khóa bí mật dùng lâu dài",
+        "isCorrect": false,
+        "distractorRationale": "WEP không dùng AES 128-bit (đó là chuẩn mới hơn), và OTP tuyệt đối cấm dùng lại khóa cho nhiều bản tin."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-6 tr. 87–89): OTP chỉ đạt an toàn không điều kiện khi hội đủ 3 điều kiện vàng: khóa dài bằng văn bản (|P|=|C|=|K|), dùng đúng 1 lần duy nhất và sinh ngẫu nhiên thực bằng TRNG. Mắt xích 2 (slide-5 tr. 68–70): WEP ghép khóa 40-bit cố định với IV 24-bit gửi dạng rõ để sinh dòng khóa XOR; do IV ngắn chắc chắn bị lặp và lộ rõ, kẻ tấn công chỉ cần biết 1 mẫu bản rõ là suy ngược dòng khóa dùng lại.",
+      "keyTakeaway": "XOR chỉ an toàn tuyệt đối khi dòng khóa thỏa 3 điều kiện của OTP; lặp lại IV ngắn dạng rõ trong WEP phá vỡ hoàn toàn tính bí mật của mã dòng."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 87–89",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 68–70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8011,
+    "originalQuestion": "Một ngân hàng nâng cấp kênh truyền dữ liệu từ chuẩn DES sang AES và công bố toàn bộ đặc tả thuật toán cho cộng đồng kiểm chứng. Tổ hợp thông số kỹ thuật và nguyên lý bảo mật nào phản ánh chính xác nhất quyết định này?",
+    "displayQuestion": "Một ngân hàng nâng cấp kênh truyền dữ liệu từ chuẩn DES sang AES và công bố toàn bộ đặc tả thuật toán cho cộng đồng kiểm chứng. Tổ hợp thông số kỹ thuật và nguyên lý bảo mật nào phản ánh chính xác nhất quyết định này?",
+    "originalAnswer": "Chuyển từ khối 64-bit/khóa thực 56-bit sang khối 128-bit/khóa 128–256-bit, tuân thủ Nguyên lý Kerckhoffs giữ bí mật khóa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-crypto-protocols",
+    "conceptName": "Mật mã → Giao thức mạng (PGP / SSL / IPsec / Wi-Fi)",
+    "tier": 4,
+    "relatedSlideIds": ["slide-6", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Chuyển từ khóa thực 64-bit sang khóa cố định 128-bit, và giấu kín cấu trúc thuật toán AES để đảm bảo an toàn tuyệt đối",
+        "isCorrect": false,
+        "distractorRationale": "Khóa thực dùng của DES chỉ là 56-bit (8 bit còn lại là kiểm lỗi parity); AES có 3 mức khóa 128/192/256-bit và không giấu thuật toán."
+      },
+      {
+        "id": "B",
+        "text": "Dùng Triple-DES theo trình tự Mã–Mã–Mã để tương thích ngược máy ATM cũ chạy DES đơn thay vì chuyển sang chuẩn AES",
+        "isCorrect": false,
+        "distractorRationale": "Triple-DES phải chạy theo trình tự Mã–Giải–Mã (E–D–E) thì đặt K1=K2 mới tự hủy 2 trạm đầu để tương thích ngược với DES đơn."
+      },
+      {
+        "id": "C",
+        "text": "Chuyển từ khối 64-bit/khóa thực 56-bit sang khối 128-bit/khóa 128–256-bit, tuân thủ Nguyên lý Kerckhoffs giữ bí mật khóa",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Áp dụng Nguyên lý Kerckhoffs bằng cách chọn một trong bốn khóa yếu của DES để quá trình mã hóa nhanh gấp đôi trên mạch cứng",
+        "isCorrect": false,
+        "distractorRationale": "4 khóa yếu của DES khiến E_K = D_K (mã hóa 2 lần tự mở về bản rõ) nên phải đưa vào danh sách đen để tránh, không được sử dụng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-6 tr. 40–41, 96, 114, 120–121): DES có khối 64-bit và khóa 64-bit nhưng 8 bit là kiểm lỗi parity nên chỉ có 56 bit thực dùng; 3DES chạy E–D–E; Nguyên lý Kerckhoffs khẳng định thuật toán công khai và an toàn nằm ở tính bí mật của khóa. Mắt xích 2 (slide-5 tr. 12–13): AES (NIST 11/2001) mở rộng khối lên 128-bit và khóa 128/192/256-bit để thay thế DES 56-bit dễ bị vét cạn.",
+      "keyTakeaway": "Nâng cấp DES (64/56-bit) lên AES (128/128–256-bit) vẫn công khai thuật toán theo Kerckhoffs vì độ an toàn dựa vào bí mật và độ dài khóa."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 40–41, 96, 114, 120–121",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 12–13"
+    ],
+    "academicNote": "Slide ghi gì: bài Chương 3 Extra ghi DES [NIST 1993], còn Bài 4 ghi IBM công bố 1975 và nêu 3DES 168-bit (tr. 31) lẫn 2 khóa 56-bit (tr. 121). Bản chất chuẩn: DES ban hành lần đầu 1977 (FIPS 46), tái xác nhận 1993 (FIPS 46-2); 3DES có cả biến thể 2-key (112-bit) và 3-key (168-bit danh nghĩa, thực tế ~112-bit) nhưng hiện đều khuyến nghị thay bằng AES.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 8012,
+    "originalQuestion": "Trong thám mã học, mô hình tấn công biết bản rõ (KPA) và chọn bản rõ (CPA) đều mạnh hơn chỉ biết bản mã (COA). Cặp ví dụ nào ánh xạ chính xác các mô hình tấn công này lên hệ mã cổ điển và giao thức mạng?",
+    "displayQuestion": "Trong thám mã học, mô hình tấn công biết bản rõ (KPA) và chọn bản rõ (CPA) đều mạnh hơn chỉ biết bản mã (COA). Cặp ví dụ nào ánh xạ chính xác các mô hình tấn công này lên hệ mã cổ điển và giao thức mạng?",
+    "originalAnswer": "KPA phá nhanh mã khối tuyến tính Hill hoặc suy khóa WEP từ header cố định; CPA khai thác tính chất bù giảm đôi công sức dò DES",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-crypto-protocols",
+    "conceptName": "Mật mã → Giao thức mạng (PGP / SSL / IPsec / Wi-Fi)",
+    "tier": 4,
+    "relatedSlideIds": ["slide-6", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "COA phá ngay mã Hill bằng cách đoán ma trận ngẫu nhiên; KPA chỉ hoạt động khi kẻ tấn công hoàn toàn không biết nội dung gói tin",
+        "isCorrect": false,
+        "distractorRationale": "Ngược định nghĩa: COA chỉ có bản mã nên ít thông tin nhất; còn KPA bắt buộc biết trước một số cặp bản rõ – bản mã."
+      },
+      {
+        "id": "B",
+        "text": "CPA bẻ gãy hoàn toàn One-Time Pad dùng TRNG; KPA làm sập mã AES 256-bit chỉ bằng một cặp tiêu đề gói tin IP lặp lại",
+        "isCorrect": false,
+        "distractorRationale": "OTP đủ 3 điều kiện vàng an toàn không điều kiện trước cả CPA; AES 256-bit an toàn tính toán trước KPA trên thực tế."
+      },
+      {
+        "id": "C",
+        "text": "KPA dùng để vét cạn 25 khóa của mã Caesar trong một giây; COA khai thác phép nhân ma trận để rút ngắn khóa RSA một nửa",
+        "isCorrect": false,
+        "distractorRationale": "Vét cạn Caesar không cần cặp bản rõ – bản mã đặc biệt; COA không rút ngắn khóa RSA bằng phép nhân ma trận."
+      },
+      {
+        "id": "D",
+        "text": "KPA phá nhanh mã khối tuyến tính Hill hoặc suy khóa WEP từ header cố định; CPA khai thác tính chất bù giảm đôi công sức dò DES",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-6 tr. 42, 76–81, 119): KPA biết cặp (X, Y) phá ngay hệ tuyến tính như Hill bằng giải hệ phương trình; CPA tự chọn bản rõ (như cặp P và đảo bit P) khai thác tính chất bù của DES giảm vét cạn từ 2^56 còn 2^55. Mắt xích 2 (slide-5 tr. 70): kẻ nghe trộm WEP tận dụng phần header gói ARP/IP cố định đã biết (KPA) hoặc gửi gói mồi biết trước nội dung (CPA) để suy ngược dòng khóa.",
+      "keyTakeaway": "Khai thác bản rõ biết trước (KPA) hoặc tự chọn (CPA) là cầu nối trực tiếp từ lý thuyết thám mã đến việc bẻ khóa WEP và tính chất bù DES."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 42, 76–81, 119",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8013,
+    "originalQuestion": "Vì sao cả giao thức bảo mật thư điện tử PGP lẫn giao thức lớp vận chuyển SSL/TLS đều kết hợp đồng thời mã hóa khóa công cộng với mã hóa khóa đối xứng thay vì chỉ dùng duy nhất RSA mã hóa toàn bộ dữ liệu?",
+    "displayQuestion": "Vì sao cả giao thức bảo mật thư điện tử PGP lẫn giao thức lớp vận chuyển SSL/TLS đều kết hợp đồng thời mã hóa khóa công cộng với mã hóa khóa đối xứng thay vì chỉ dùng duy nhất RSA mã hóa toàn bộ dữ liệu?",
+    "originalAnswer": "Khóa công cộng dễ phân phối khóa nhưng chạy chậm, còn khóa đối xứng (IDEA, AES) mã nhanh dữ liệu lớn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-crypto-protocols",
+    "conceptName": "Mật mã → Giao thức mạng (PGP / SSL / IPsec / Wi-Fi)",
+    "tier": 4,
+    "relatedSlideIds": ["slide-6", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Khóa công cộng dễ phân phối khóa nhưng chạy chậm, còn khóa đối xứng (IDEA, AES) mã nhanh dữ liệu lớn",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Khóa đối xứng tự tạo ra được chữ ký số không thể bác bỏ, còn khóa công cộng chỉ dùng để kiểm tra độ toàn vẹn của tiêu đề TCP",
+        "isCorrect": false,
+        "distractorRationale": "Khóa đối xứng không cung cấp tính không thể bác bỏ vì cả hai bên cùng biết một khóa; chữ ký số cần khóa riêng của người gửi."
+      },
+      {
+        "id": "C",
+        "text": "SSL chỉ hoạt động trên nền UDP không tin cậy nên bắt buộc ghép thêm RSA để đảm bảo gói tin web được truyền lại khi thất lạc",
+        "isCorrect": false,
+        "distractorRationale": "SSL chạy trên nền TCP (Web, IMAP...), không chạy trên UDP và RSA không có chức năng truyền lại gói tin."
+      },
+      {
+        "id": "D",
+        "text": "Trong PGP muốn đủ cả ba mục tiêu bí mật, toàn vẹn và chứng thực thì Alice chỉ dùng duy nhất một khóa công cộng của chính Alice",
+        "isCorrect": false,
+        "distractorRationale": "Để đạt cả 3 mục tiêu, Alice phải dùng đúng 3 khóa gồm khóa riêng của Alice (ký), khóa đối xứng phiên K_S (mã dữ liệu) và khóa công cộng Bob (bọc K_S)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-6 tr. 28–31, 38–39): mã hóa đối xứng (AES, IDEA — nền tảng PGP) xử lý nhanh khối lượng lớn nhưng khó phân phối khóa; khóa công cộng giải bài toán phân phối khóa và ký số nhưng chi phí tính toán đắt. Mắt xích 2 (slide-5 tr. 14–15, 56–62): PGP (dùng 3 khóa K_A-, K_S, K_B+ khi cần đủ 3 mục tiêu) và SSL/TLS (chạy trên TCP, vd HTTPS/IMAP) đều bọc khóa phiên đối xứng bằng khóa công cộng người nhận để vừa an toàn vừa nhanh.",
+      "keyTakeaway": "Mật mã lai trong PGP và SSL/TLS tận dụng tốc độ của khóa đối xứng cho dữ liệu lớn và khả năng trao đổi khóa/ký số của khóa công cộng."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 28–31, 38–39",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 14–15, 56–62"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8014,
+    "originalQuestion": "Khi thiết lập đường hầm bảo mật lớp mạng bằng IPsec để bảo vệ dữ liệu mật tránh bị nghe lén, kỹ sư chọn ESP thay vì AH và ưu tiên thuật toán khối hiện đại áp dụng chặt chẽ hai nguyên lý Shannon. Kết luận nào đúng nhất?",
+    "displayQuestion": "Khi thiết lập đường hầm bảo mật lớp mạng bằng IPsec để bảo vệ dữ liệu mật tránh bị nghe lén, kỹ sư chọn ESP thay vì AH và ưu tiên thuật toán khối hiện đại áp dụng chặt chẽ hai nguyên lý Shannon. Kết luận nào đúng nhất?",
+    "originalAnswer": "ESP (số hiệu 50) mới mã hóa đoạn TCP/UDP và ESP trailer; kết hợp thay thế phi tuyến (Confusion) với hoán vị (Diffusion)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-crypto-protocols",
+    "conceptName": "Mật mã → Giao thức mạng (PGP / SSL / IPsec / Wi-Fi)",
+    "tier": 4,
+    "relatedSlideIds": ["slide-6", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "AH (số hiệu 50) mã hóa toàn bộ gói IP để chống nghe lén; Confusion gắn với phép hoán vị còn Diffusion gắn với hộp thay thế S-box",
+        "isCorrect": false,
+        "distractorRationale": "Sai cả 2 vế: AH có số hiệu 51 và không mã hóa bí mật; cặp Shannon đúng là Confusion = thay thế, Diffusion = hoán vị."
+      },
+      {
+        "id": "B",
+        "text": "ESP (số hiệu 50) mới mã hóa đoạn TCP/UDP và ESP trailer; kết hợp thay thế phi tuyến (Confusion) với hoán vị (Diffusion)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Mỗi liên kết bảo mật SA tự động bảo vệ cả hai chiều gửi và nhận; trong gói ESP cả ESP header cũng được mã hóa kín hoàn toàn",
+        "isCorrect": false,
+        "distractorRationale": "Mỗi SA chỉ bảo vệ 1 chiều (2 chiều cần 2 SA), và trong ESP phần ESP header chỉ được chứng thực chứ không nằm trong vùng mã hóa."
+      },
+      {
+        "id": "D",
+        "text": "AH (số hiệu 51) được chọn vì không đáng tin cậy để thay thế mã hóa; thuật toán khối chỉ cần dùng phép hoán vị là đủ an toàn",
+        "isCorrect": false,
+        "distractorRationale": "AH vẫn chứng thực và bảo đảm toàn vẹn rất chặt (lỗi dịch 'không tin cậy' thực chất là 'no confidentiality' — không mã hóa); chỉ hoán vị sẽ lộ tần suất."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-5 tr. 63–65): SA chỉ theo 1 chiều; AH (protocol 51) không mã hóa bí mật, chỉ ESP (protocol 50) mã hóa phần TCP/UDP segment + ESP trailer (còn ESP header chỉ được chứng thực). Mắt xích 2 (slide-6 tr. 90–92, 106–113): mật mã khối hiện đại như DES/AES kết hợp Confusion (thay thế phi tuyến như S-box) và Diffusion (hoán vị như bảng P) để che giấu cả quan hệ khóa lẫn phân bố bản rõ.",
+      "keyTakeaway": "Muốn chống nghe lén ở lớp mạng phải chọn IPsec ESP (50) thay vì AH (51), và dựa trên thuật toán kết hợp đủ Confusion lẫn Diffusion."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 63–65",
+      "bai_4_cac_he_mat_ma.pdf - tr. 90–92, 106–113"
+    ],
+    "academicNote": "Slide ghi gì: ở tr. 64 của Chương 3 Extra ghi AH 'không tin cậy', tr. 63 ghi định danh SA dùng 'IP nguồn'; ở Bài 4 tr. 91–92 dịch Confusion là 'lộn xộn', Diffusion là 'rườm rà'. Bản chất chuẩn: 'no confidentiality' là không mã hóa bí mật, RFC 4301 định danh SA bằng (SPI, IP đích, giao thức), và Confusion = xáo trộn / Diffusion = khuếch tán.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 8015,
+    "originalQuestion": "Sau khi dò được các cổng dịch vụ mở bằng Nmap, kẻ tấn công ở ngoài Internet sửa trường IP nguồn của gói tin thành địa chỉ thuộc dải LAN nội bộ hòng đánh lừa tường lửa. Cấu hình biên nào chặn đúng kỹ thuật này và bảo vệ máy chủ công khai?",
+    "displayQuestion": "Sau khi dò được các cổng dịch vụ mở bằng Nmap, kẻ tấn công ở ngoài Internet sửa trường IP nguồn của gói tin thành địa chỉ thuộc dải LAN nội bộ hòng đánh lừa tường lửa. Cấu hình biên nào chặn đúng kỹ thuật này và bảo vệ máy chủ công khai?",
+    "originalAnswer": "Đặt vùng DMZ sau tường lửa lớp ngoài, áp dụng Ingress Filter chặn gói từ ngoài mang IP nguồn LAN và lọc TCP có ACK=0 chiều vào",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-infra-defense-ir",
+    "conceptName": "Tấn công hạ tầng → Firewall / IDS / DMZ & Ứng phó sự cố",
+    "tier": 4,
+    "relatedSlideIds": ["slide-2", "slide-5", "slide-3"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Đặt máy chủ web chung vùng với máy trạm nội bộ, mở toàn bộ cổng từ 1 đến 65535 và chỉ dựa vào trình quét virus đầu cuối",
+        "isCorrect": false,
+        "distractorRationale": "Không cô lập máy chủ công khai trong DMZ và mở toàn bộ cổng khiến bề mặt tấn công cực rộng; AV không chặn được IP Spoofing."
+      },
+      {
+        "id": "B",
+        "text": "Chặn các gói tin đi từ trong LAN ra Internet mang IP nguồn nội bộ và tắt hoàn toàn Router đứng phía trước tường lửa biên",
+        "isCorrect": false,
+        "distractorRationale": "Chặn gói đi ra mang IP nội bộ sẽ ngắt mạng hợp pháp của công ty; Router thường đứng trước Firewall để lọc cơ bản và chặn sâu mạng."
+      },
+      {
+        "id": "C",
+        "text": "Đặt vùng DMZ sau tường lửa lớp ngoài, áp dụng Ingress Filter chặn gói từ ngoài mang IP nguồn LAN và lọc TCP có ACK=0 chiều vào",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chặn toàn bộ gói tin có cờ ACK=1 chiều vào để ngăn bên ngoài khởi tạo kết nối TCP mới tới máy chủ nội bộ của công ty",
+        "isCorrect": false,
+        "distractorRationale": "Gói khởi tạo kết nối TCP (SYN) có ACK=0; chặn ACK=1 sẽ phá hỏng cả các gói phản hồi của kết nối hợp pháp từ trong đi ra."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-2 tr. 23–24, 39): sau khi quét cổng bằng Port Scanner (Nmap), IP Spoofing giả địa chỉ nguồn nội bộ bị chặn bằng Ingress Filter kiểm tra gói từ ngoài vào LAN. Mắt xích 2 (slide-5 tr. 45, 48): mô hình 2 lớp tách Web/FTP/DNS vào vùng DMZ; chặn gói TCP ACK=0 chiều vào ngăn bên ngoài chủ động mở kết nối mới vào LAN. Mắt xích 3 (slide-3 tr. 45–46): phối hợp Router đứng trước Firewall giúp lọc sơ bộ dịch vụ phát tán worm.",
+      "keyTakeaway": "Chống IP Spoofing và cô lập dịch vụ công khai đòi hỏi phối hợp Router biên, Ingress Filter, luật TCP ACK=0 chiều vào và vùng DMZ."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 23–24, 39",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 45, 48",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 45–46"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8016,
+    "originalQuestion": "Một người dùng tự tay gõ đúng tên miền ngân hàng thật trên thanh địa chỉ nhưng trình duyệt vẫn bị bẻ hướng sang máy chủ giả mạo, đồng thời hệ thống phát hiện lưu lượng sâu mạng tăng vọt qua DNS. Phân tích nào nhận định đúng cặp kỹ thuật này?",
+    "displayQuestion": "Một người dùng tự tay gõ đúng tên miền ngân hàng thật trên thanh địa chỉ nhưng trình duyệt vẫn bị bẻ hướng sang máy chủ giả mạo, đồng thời hệ thống phát hiện lưu lượng sâu mạng tăng vọt qua DNS. Phân tích nào nhận định đúng cặp kỹ thuật này?",
+    "originalAnswer": "Pharming đầu độc DNS (khác Phishing link giả), cần IPS bảo vệ DNS và chặn lưu lượng worm lớn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-infra-defense-ir",
+    "conceptName": "Tấn công hạ tầng → Firewall / IDS / DMZ & Ứng phó sự cố",
+    "tier": 4,
+    "relatedSlideIds": ["slide-2", "slide-5", "slide-3"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Đó là Phishing đổi đuôi tên miền lừa bấm chuột, và chỉ cần cài phần mềm diệt virus là bảo vệ trọn vẹn máy chủ phân giải DNS",
+        "isCorrect": false,
+        "distractorRationale": "Gõ đúng tên miền thật mà vẫn sang web giả là Pharming chứ không phải Phishing; phần mềm diệt virus thông thường không bảo vệ trực tiếp DNS."
+      },
+      {
+        "id": "B",
+        "text": "Đó là Browser Hijacking đánh vào cookie lưu mật khẩu, và chỉ cần chạy công cụ netstat định kỳ là xóa sạch lưu lượng sâu mạng",
+        "isCorrect": false,
+        "distractorRationale": "Cookies là file văn bản không phát tán virus; netstat chỉ hiển thị cổng/kết nối chứ không thể tự chặn lưu lượng worm trên đường mạng."
+      },
+      {
+        "id": "C",
+        "text": "Đó là Replaying phát lại gói tin hợp lệ cũ, và chỉ cần đặt tường lửa lọc gói tin chặn UDP cổng 23 là xử lý xong tấn công",
+        "isCorrect": false,
+        "distractorRationale": "Replaying là gửi lại gói cũ để máy chủ thực thi lặp lại; Telnet cổng 23 chạy TCP chứ không phải UDP và không liên quan đầu độc DNS."
+      },
+      {
+        "id": "D",
+        "text": "Pharming đầu độc DNS (khác Phishing link giả), cần IPS bảo vệ DNS và chặn lưu lượng worm lớn",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-2 tr. 46): khi nạn nhân tự gõ đúng địa chỉ thật mà vẫn bị chuyển sang web giả do DNS xấu/đầu độc thì đó là Pharming (khác Phishing dụ bấm link giả đổi đuôi). Mắt xích 2 (slide-3 tr. 44): IPS kết hợp chữ ký với phân tích mạng/giao thức nên bảo vệ được thành phần AV không bảo vệ trực tiếp như DNS và chặn lưu lượng lớn do worm sinh ra. Mắt xích 3 (slide-5 tr. 53–54): IPS có nhiệm vụ giám sát, ghi log, ngăn chặn/dừng xâm nhập và cảnh báo quản trị viên.",
+      "keyTakeaway": "Tự gõ đúng URL vẫn bị lừa hướng là Pharming tấn công hạ tầng DNS; phòng tuyến hiệu quả gồm IPS bảo vệ dịch vụ mạng mà AV không phủ tới."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 46",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 44",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 53–54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8017,
+    "originalQuestion": "Kẻ tấn công đã chiếm quyền máy chủ, cài cổng hậu bám trụ và xóa nhật ký hệ thống để tiếp tục truy cập bí mật. Khi đội ứng phó phát hiện sự cố nhờ tương quan 3 nguồn cảnh báo, cặp pha nào mô tả đúng hành vi của đôi bên?",
+    "displayQuestion": "Kẻ tấn công đã chiếm quyền máy chủ, cài cổng hậu bám trụ và xóa nhật ký hệ thống để tiếp tục truy cập bí mật. Khi đội ứng phó phát hiện sự cố nhờ tương quan 3 nguồn cảnh báo, cặp pha nào mô tả đúng hành vi của đôi bên?",
+    "originalAnswer": "Kẻ tấn công ở giai đoạn 4–5 (duy trì & xóa dấu vết); đội phòng thủ tương quan người dùng, IT, AV/IDS ở pha 2 rồi chuyển sang pha 3",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-infra-defense-ir",
+    "conceptName": "Tấn công hạ tầng → Firewall / IDS / DMZ & Ứng phó sự cố",
+    "tier": 4,
+    "relatedSlideIds": ["slide-2", "slide-5", "slide-3"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Kẻ tấn công ở giai đoạn 4–5 (duy trì & xóa dấu vết); đội phòng thủ tương quan người dùng, IT, AV/IDS ở pha 2 rồi chuyển sang pha 3",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Kẻ tấn công ở giai đoạn 1–2 (trinh sát & điểm danh mạng); đội phòng thủ gỡ bỏ ngay mọi biện pháp ngăn chặn tạm thời ở pha 1",
+        "isCorrect": false,
+        "distractorRationale": "GĐ 1–2 chỉ thu thập thông tin và dò tên máy/tài khoản; việc gỡ chặn tạm nằm ở bước Khôi phục (pha 3C) chứ không phải Chuẩn bị (pha 1)."
+      },
+      {
+        "id": "C",
+        "text": "Kẻ tấn công mới đột nhập lần đầu ở giai đoạn 3; đội phòng thủ chỉ dùng duy nhất nhật ký từ tường lửa để bỏ qua báo cáo người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Xóa log để bám trụ thuộc GĐ 5; pha Phát hiện & Phân tích bắt buộc tương quan cả 3 nguồn (người dùng, nhân viên IT, AV/IDS)."
+      },
+      {
+        "id": "D",
+        "text": "Kẻ tấn công hoàn tất giai đoạn 5 không còn giữ quyền truy cập; đội phòng thủ kết thúc quy trình sau khi ghi log IDS mà không cần cải tiến",
+        "isCorrect": false,
+        "distractorRationale": "Xóa dấu vết có mục đích kép (tránh bị phát hiện VÀ tiếp tục truy cập được); pha 4 sau sự cố bắt buộc quay vòng cải tiến về pha 1."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-2 tr. 56, 60–61): cài backdoor/rootkit giữ quyền là GĐ 4 (Creating Backdoors), xóa log và ẩn mã độc để tiếp tục truy cập bí mật là GĐ 5 (Covering Tracks). Mắt xích 2 (slide-3 tr. 58, 61–67): pha 2 (Phát hiện & Phân tích) tương quan 3 nguồn (người dùng, nhân viên IT, AV/IDS) trước khi sang pha 3 (Ngăn chặn → Loại bỏ → Khôi phục). Mắt xích 3 (slide-5 tr. 53): IDS/IPS ghi log và gửi thông báo phục vụ tương quan điều tra.",
+      "keyTakeaway": "Cần đối chiếu giai đoạn bám trụ/xóa log của kẻ tấn công với pha tương quan 3 nguồn (người dùng, IT, AV/IDS) và vòng lặp khép kín 4 pha ứng phó."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 56, 60–61",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 58, 61–67",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 53"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8018,
+    "originalQuestion": "Một người dùng cần tránh để nhà mạng (ISP) biết mình đang truy cập mạng Tor, đồng thời muốn bảo vệ mật khẩu và dữ liệu khỏi bị nghe lén (Sniffing) hoặc sửa đổi trên mạng Wi-Fi công cộng. Cấu hình kết hợp nào đáp ứng đúng nhất yêu cầu?",
+    "displayQuestion": "Một người dùng cần tránh để nhà mạng (ISP) biết mình đang truy cập mạng Tor, đồng thời muốn bảo vệ mật khẩu và dữ liệu khỏi bị nghe lén (Sniffing) hoặc sửa đổi trên mạng Wi-Fi công cộng. Cấu hình kết hợp nào đáp ứng đúng nhất yêu cầu?",
+    "originalAnswer": "Dùng mô hình VPN to Tor kết hợp mã hóa đầu cuối SSL/TLS để xác thực máy chủ đích và bảo vệ tính toàn vẹn gói tin",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-infra-defense-ir",
+    "conceptName": "Tấn công hạ tầng → Firewall / IDS / DMZ & Ứng phó sự cố",
+    "tier": 4,
+    "relatedSlideIds": ["slide-2", "slide-5"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Dùng mô hình Tor to VPN và gửi trực tiếp mật khẩu qua HTTP Basic Authentication để giảm độ trễ xử lý đường hầm",
+        "isCorrect": false,
+        "distractorRationale": "Trong Tor to VPN, ISP vẫn nhìn thấy kết nối đi vào Tor; HTTP Basic Auth chỉ dùng Base64 dạng rõ rất dễ bị nghe lén."
+      },
+      {
+        "id": "B",
+        "text": "Dùng mô hình VPN to Tor kết hợp mã hóa đầu cuối SSL/TLS để xác thực máy chủ đích và bảo vệ tính toàn vẹn gói tin",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chỉ dùng chuỗi Proxy Chaining không mã hóa để giấu địa chỉ IP đích và tắt xác thực chứng chỉ server trên trình duyệt",
+        "isCorrect": false,
+        "distractorRationale": "Proxy không mã hóa không chống được nghe lén nội dung; tắt xác thực chứng chỉ tạo lỗ hổng trực tiếp cho tấn công MITM."
+      },
+      {
+        "id": "D",
+        "text": "Kết nối thẳng qua mạng Wi-Fi dùng giao thức WEP khóa 40-bit để thay thế hoàn toàn VPN và SSL/TLS trên lớp vận chuyển",
+        "isCorrect": false,
+        "distractorRationale": "WEP khóa 40-bit dễ bị bẻ khóa qua IV lặp lại và không cung cấp xác thực máy chủ đích hay bảo vệ đầu cuối sau điểm phát sóng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-2 tr. 41, 43, 53–54): theo chiều rời khỏi máy, VPN to Tor đi qua VPN trước nên ISP chỉ thấy kết nối VPN (giấu việc dùng Tor); chống nghe lén và chiếm quyền (MITM) cần mã hóa đường truyền, xác thực nhận dạng và toàn vẹn thông điệp. Mắt xích 2 (slide-5 tr. 61–62, 68–70): SSL/TLS trên TCP bắt buộc chứng thực server qua CA và mã hóa toàn bộ socket, giúp bảo vệ đầu cuối ngay cả khi dùng mạng Wi-Fi công cộng kém an toàn.",
+      "keyTakeaway": "VPN to Tor giấu ISP việc dùng Tor, nhưng vẫn bắt buộc kết hợp SSL/TLS đầu cuối để xác thực máy chủ và chống nghe lén/MITM."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 41, 43, 53–54",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 61–62, 68–70"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8019,
+    "originalQuestion": "Hệ thống điều khiển nhà máy điện (DCS/SCADA) phát hiện nguy cơ sâu dịch vụ mạng tự lây lan qua cổng chia sẻ tệp chưa vá lỗi. Vì nhà máy không thể dừng máy đột ngột như văn phòng IT, ưu tiên kiến trúc phòng vệ nào phù hợp nhất?",
+    "displayQuestion": "Hệ thống điều khiển nhà máy điện (DCS/SCADA) phát hiện nguy cơ sâu dịch vụ mạng tự lây lan qua cổng chia sẻ tệp chưa vá lỗi. Vì nhà máy không thể dừng máy đột ngột như văn phòng IT, ưu tiên kiến trúc phòng vệ nào phù hợp nhất?",
+    "originalAnswer": "Ưu tiên tính sẵn dùng và an toàn vận hành bằng Security cells & DMZ cô lập phân vùng, Whitelisting và vá lỗi có kiểm soát",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-ot-malware-defense",
+    "conceptName": "Bảo mật OT (DCS / SCADA) ↔ Malware & Phòng vệ nhiều lớp",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-2", "slide-3"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Cho toàn bộ máy điều khiển kết nối thẳng Internet để tự động tải bản vá hàng đêm và dùng mô hình quét mật khẩu vét cạn",
+        "isCorrect": false,
+        "distractorRationale": "Nối thẳng OT ra Internet mở rộng bề mặt tấn công cực nguy hiểm; tự động cập nhật đột ngột có thể làm gián đoạn sản xuất sống còn."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ dựa vào phần mềm diệt virus cổ điển quét tệp trên đĩa cứng mà không cần phân vùng mạng hay chặn cổng dịch vụ tại router",
+        "isCorrect": false,
+        "distractorRationale": "Sâu dịch vụ mạng lây qua lỗ hổng mạng (không cần file chủ); AV quét tệp tĩnh đơn lẻ không cô lập được luồng lây lan ngang."
+      },
+      {
+        "id": "C",
+        "text": "Ưu tiên tính sẵn dùng và an toàn vận hành bằng Security cells & DMZ cô lập phân vùng, Whitelisting và vá lỗi có kiểm soát",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Xem DCS/SCADA là một mô hình bảo mật lý thuyết dùng thay thế cho tường lửa biên và tắt mọi ghi nhận sự cố để tăng tốc CPU",
+        "isCorrect": false,
+        "distractorRationale": "DCS/SCADA là hệ thống điều khiển mục tiêu (OT) cần được bảo vệ, không phải tên một mô hình bảo mật lý thuyết."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-1 tr. 60): DCS/SCADA là hệ thống mục tiêu OT ưu tiên sống còn Availability và Integrity/Safety, bảo vệ bằng Security cells & DMZ, Firewall/VPN, System Hardening, Patch Mgmt có kiểm soát và Whitelisting. Mắt xích 2 (slide-2 tr. 58–59): sâu dịch vụ mạng khai thác lỗ hổng ở giai đoạn truy cập/lây lan khi chưa vá. Mắt xích 3 (slide-3 tr. 23, 44–46): Network service worm tự lây độc lập không cần file chủ nên cần phân vùng mạng, chặn cổng tại router/firewall/IPS thay vì chỉ trông chờ AV cổ điển.",
+      "keyTakeaway": "Bảo vệ lõi OT (DCS/SCADA) trước sâu dịch vụ mạng phải cô lập qua Security cells & DMZ, chạy Whitelisting và vá lỗi có kiểm soát."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60",
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 58–59",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 23, 44–46"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8020,
+    "originalQuestion": "Khi đối chiếu mô hình Defense in Depth 7 lớp cho doanh nghiệp IT với 4 trụ cột phòng chống mã độc và 3 nhóm kiểm soát quản trị, phát biểu nào đặt đúng các lớp bảo vệ vào cùng hệ quy chiếu?",
+    "displayQuestion": "Khi đối chiếu mô hình Defense in Depth 7 lớp cho doanh nghiệp IT với 4 trụ cột phòng chống mã độc và 3 nhóm kiểm soát quản trị, phát biểu nào đặt đúng các lớp bảo vệ vào cùng hệ quy chiếu?",
+    "originalAnswer": "Chính sách và nhận thức người dùng là lớp ngoài cùng mang tính quản lý/vận hành; dữ liệu là lõi cần bảo vệ bằng nhiều lớp kỹ thuật",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-ot-malware-defense",
+    "conceptName": "Bảo mật OT (DCS / SCADA) ↔ Malware & Phòng vệ nhiều lớp",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-3", "slide-7"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Lõi của mô hình Defense in Depth 7 lớp là thiết bị vật lý (Device), còn lớp ngoài cùng chỉ gồm bộ định tuyến và phần mềm AV",
+        "isCorrect": false,
+        "distractorRationale": "Lõi là Device thuộc Layered Security Model 5 lớp; Defense in Depth 7 lớp đặt Policies/Procedures/Awareness ngoài cùng và Data ở lõi."
+      },
+      {
+        "id": "B",
+        "text": "Kiểm soát vận hành hoàn toàn do phần cứng tự thực thi, tách biệt hẳn với trụ cột đào tạo nhận thức người dùng chống mã độc",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm soát vận hành (Operational) do con người thực thi là chính, bao gồm cả đào tạo nhận thức và rà soát thủ tục."
+      },
+      {
+        "id": "C",
+        "text": "Quản lý bản vá là phương pháp phổ biến nhất để loại bỏ nguy cơ mã độc còn phần mềm diệt virus chuyên loại bỏ điểm yếu HĐH",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược: Quản lý bản vá phổ biến nhất để loại bỏ điểm yếu (lỗi phần mềm/HĐH), còn AV phổ biến nhất để loại bỏ nguy cơ mã độc."
+      },
+      {
+        "id": "D",
+        "text": "Chính sách và nhận thức người dùng là lớp ngoài cùng mang tính quản lý/vận hành; dữ liệu là lõi cần bảo vệ bằng nhiều lớp kỹ thuật",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-1 tr. 58–59): Defense in Depth 7 lớp bao ngoài bởi Policies/Procedures/Awareness và đặt Data ở lõi (khác Layered Security 5 lớp dừng ở Device). Mắt xích 2 (slide-3 tr. 33–47): 4 trụ cột phòng chống mã độc đi từ Chính sách, Nhận thức người dùng đến Loại bỏ điểm yếu (Quản lý bản vá) và 5 lớp kỹ thuật (Router → Firewall → IPS → AV → Cấu hình ứng dụng). Mắt xích 3 (slide-7 tr. 8–9, sl. 31–33): chính sách là kiểm soát quản lý, đào tạo/thủ tục là kiểm soát vận hành (do con người), còn tường lửa/AV là kiểm soát kỹ thuật.",
+      "keyTakeaway": "Phòng vệ chiều sâu IT đồng bộ chặt chẽ với 4 trụ cột chống mã độc và 3 loại kiểm soát Quản lý – Vận hành – Kỹ thuật."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 58–59",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 33–47",
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 8–9, sl. 31–33"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8021,
+    "originalQuestion": "Một nhân viên tự ý cắm USB cá nhân vào máy trạm kỹ thuật gần khu điều khiển nhà máy khiến cả tệp thực thi lẫn vùng khởi động MBR đều bị nhiễm mã độc; sau khi xóa tệp sạch, khởi động lại máy vẫn tái nhiễm. Biện pháp nào xác định đúng bệnh và cách xử lý?",
+    "displayQuestion": "Một nhân viên tự ý cắm USB cá nhân vào máy trạm kỹ thuật gần khu điều khiển nhà máy khiến cả tệp thực thi lẫn vùng khởi động MBR đều bị nhiễm mã độc; sau khi xóa tệp sạch, khởi động lại máy vẫn tái nhiễm. Biện pháp nào xác định đúng bệnh và cách xử lý?",
+    "originalAnswer": "Virus Multi-partite vùng User/Workstation; tắt AutoPlay, làm sạch MBR/tệp và rà bằng WinMD5/Tripwire",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-ot-malware-defense",
+    "conceptName": "Bảo mật OT (DCS / SCADA) ↔ Malware & Phòng vệ nhiều lớp",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-2", "slide-3"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus Multi-partite vùng User/Workstation; tắt AutoPlay, làm sạch MBR/tệp và rà bằng WinMD5/Tripwire",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Worm phát tán qua Remote Access; chỉ cần chạy công cụ Sniffer như Wireshark để xóa sạch mã độc nằm trong bộ nhớ khởi động",
+        "isCorrect": false,
+        "distractorRationale": "USB cá nhân thuộc vùng User/Workstation, không phải Remote Access; Wireshark chỉ bắt gói tin mạng chứ không làm sạch MBR."
+      },
+      {
+        "id": "C",
+        "text": "Adware tự lây qua Cookies văn bản; chỉ cần thay mật khẩu đăng nhập hệ điều hành là làm sạch vùng boot record 512 byte",
+        "isCorrect": false,
+        "distractorRationale": "Cookies là file văn bản không thể phát tán virus, và đổi mật khẩu không xóa được mã độc bám trên MBR 512 byte."
+      },
+      {
+        "id": "D",
+        "text": "Keylogger phần cứng tự chạy trên ổ đĩa; chỉ cần quét cổng TCP bằng Nmap để khôi phục tệp thực thi bị thay đổi kích thước",
+        "isCorrect": false,
+        "distractorRationale": "Keylogger phần cứng ghi phím gõ vật lý, không lây nhiễm tệp thực thi lẫn MBR; Nmap dùng quét cổng chứ không khôi phục tệp."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-1 tr. 46–48, 60): cắm USB cá nhân là đe dọa vùng User và Workstation; môi trường OT cần System Hardening và chính sách kiểm soát. Mắt xích 2 (slide-2 tr. 26–27): phân biệt rõ với Cookies (không tự phát tán virus) hay Keylogger phần cứng (chỉ ghi phím). Mắt xích 3 (slide-3 tr. 20, 34, 37, 57): virus lây đồng thời tệp thực thi và boot record (512 byte / MBR) là Multi-partite; phải quét USB trước khi dùng, tắt Autorun/AutoPlay và kiểm tra toàn vẹn file bằng Tripwire, Sigverif hoặc WinMD5.",
+      "keyTakeaway": "Tái nhiễm sau khởi động lại báo hiệu virus Multi-partite ăn cả tệp lẫn MBR; phải kiểm soát USB vùng User/Workstation và rà toàn vẹn file."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 46–48, 60",
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 26–27",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 20, 34, 37, 57"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8022,
+    "originalQuestion": "Một doanh nghiệp vận hành máy chủ sẵn dùng cao bị mã hóa dữ liệu tống tiền đòi tiền chuộc kèm đồng hồ đếm ngược hủy khóa. Chiến lược bảo đảm nào giúp khôi phục vận hành đáng tin cậy nhất mà không sập bẫy kẻ tấn công?",
+    "displayQuestion": "Một doanh nghiệp vận hành máy chủ sẵn dùng cao bị mã hóa dữ liệu tống tiền đòi tiền chuộc kèm đồng hồ đếm ngược hủy khóa. Chiến lược bảo đảm nào giúp khôi phục vận hành đáng tin cậy nhất mà không sập bẫy kẻ tấn công?",
+    "originalAnswer": "Dựa vào Information Assurance với bản sao lưu ngoại vi sạch (offsite backup) bám sát mục tiêu RTO vì trả tiền chuộc không đảm bảo mở khóa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-ot-malware-defense",
+    "conceptName": "Bảo mật OT (DCS / SCADA) ↔ Malware & Phòng vệ nhiều lớp",
+    "tier": 4,
+    "relatedSlideIds": ["slide-1", "slide-2", "slide-3"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Lập tức trả tiền chuộc theo đếm ngược vì mọi phần mềm tống tiền đều cam kết hoàn trả đầy đủ dữ liệu trong thời gian ngắn nhất",
+        "isCorrect": false,
+        "distractorRationale": "Với nhiều loại Ransomware, ngay cả khi trả tiền chuộc nạn nhân vẫn không loại bỏ được hạn chế hoặc không lấy lại được dữ liệu."
+      },
+      {
+        "id": "B",
+        "text": "Dựa vào Information Assurance với bản sao lưu ngoại vi sạch (offsite backup) bám sát mục tiêu RTO vì trả tiền chuộc không đảm bảo mở khóa",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Đổi địa chỉ IP máy chủ bị nhiễm sang VPN to Tor để vô hiệu hóa đồng hồ đếm ngược của phần mềm tống tiền trên ổ cứng cục bộ",
+        "isCorrect": false,
+        "distractorRationale": "VPN to Tor chỉ che giấu đường đi gói tin khỏi ISP, không thể giải mã tệp đã bị Ransomware mã hóa trên máy chủ."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ dựa vào tăng cường IT Security tại tường lửa biên mà bỏ qua sao lưu ngoại vi vì dữ liệu máy chủ sẵn dùng cao không bao giờ hỏng",
+        "isCorrect": false,
+        "distractorRationale": "Vùng Systems/Applications vẫn luôn đối mặt rủi ro hỏng/mất dữ liệu; IT Security khác Information Assurance ở khả năng bảo toàn khi xảy ra sự cố."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-1 tr. 20, 31, 53–54): IT Security bảo vệ trước tấn công, còn Information Assurance (IA) bảo đảm thông tin không mất khi gặp sự cố bằng dự phòng ngoại vi (offsite backup); RTO là mục tiêu tối đa để khôi phục vùng Systems/Applications. Mắt xích 2 (slide-2 tr. 9–10, 54): tống tiền trên mạng đánh thẳng vào tài sản 'dịch vụ sẵn sàng' gây chi phí cơ hội và ngừng dịch vụ; ẩn danh không giải mã được máy nhiễm. Mắt xích 3 (slide-3 tr. 26–27, 66–67): với Ransomware (như CryptoLocker), trả tiền chưa chắc gỡ được hạn chế — cần loại bỏ triệt để và khôi phục từ nguồn sao lưu sạch.",
+      "keyTakeaway": "Bản sao lưu ngoại vi sạch theo tư duy Information Assurance là phương án sống còn trước Ransomware vì trả tiền chuộc không đảm bảo khôi phục dữ liệu."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 20, 31, 53–54",
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 9–10, 54",
+      "chuong_2_-_3._phan_mem_ma_doc.pdf - tr. 26–27, 66–67"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8023,
+    "originalQuestion": "Trong quá trình thiết kế hệ thống đăng nhập, một kỹ sư đề xuất gửi mật khẩu đã mã hóa cố định qua mạng để chống phát lại, đồng thời nhầm lẫn mã OTP 6 số của ngân hàng với thuật toán One-Time Pad. Đánh giá nào sửa đúng cả hai điểm sai?",
+    "displayQuestion": "Trong quá trình thiết kế hệ thống đăng nhập, một kỹ sư đề xuất gửi mật khẩu đã mã hóa cố định qua mạng để chống phát lại, đồng thời nhầm lẫn mã OTP 6 số của ngân hàng với thuật toán One-Time Pad. Đánh giá nào sửa đúng cả hai điểm sai?",
+    "originalAnswer": "Bản mã tĩnh vẫn bị Replay Attack nên phải dùng nonce R; One-Time Password dùng xác thực 2FA khác hẳn One-Time Pad dùng mã hóa dữ liệu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-auth-pki-2fa",
+    "conceptName": "Định danh / Xác thực (ap1.0–ap5.0) ↔ Chữ ký số / KDC-CA & 2FA",
+    "tier": 4,
+    "relatedSlideIds": ["slide-5", "slide-6", "slide-4"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Gửi mật khẩu đã mã hóa cố định đã chặn hoàn toàn Replay Attack; mã OTP 6 số ngân hàng chính là dạng rút gọn của One-Time Pad",
+        "isCorrect": false,
+        "distractorRationale": "ap3.1 chứng minh Trudy chỉ cần phát lại nguyên bản mã tĩnh mà không cần giải mã; OTP ngân hàng là mật khẩu xác thực chứ không phải thuật toán mã hóa."
+      },
+      {
+        "id": "B",
+        "text": "Nên lưu mật khẩu dạng rõ kèm tên đăng nhập như ap3.0 rồi ẩn số nonce R thật kỹ để kẻ tấn công không bao giờ đoán được",
+        "isCorrect": false,
+        "distractorRationale": "ap3.0 để lộ mật khẩu khi nghe lén; nonce R không cần giữ bí mật — cái bí mật thật là chiếc khóa dùng để mã hóa R."
+      },
+      {
+        "id": "C",
+        "text": "Bản mã tĩnh vẫn bị Replay Attack nên phải dùng nonce R; One-Time Password dùng xác thực 2FA khác hẳn One-Time Pad dùng mã hóa dữ liệu",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chỉ cần đổi từ mật khẩu tĩnh sang địa chỉ IP nguồn như ap2.0 là chống được cả Replay Attack lẫn lừa đảo đánh cắp danh tính",
+        "isCorrect": false,
+        "distractorRationale": "Địa chỉ IP nguồn rất dễ bị giả mạo (IP Spoofing) nên ap2.0 không bảo đảm chứng thực người dùng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-5 tr. 23–25): ở ap3.1, chuỗi mật khẩu mã hóa cố định vẫn bị Replay Attack vì kẻ xấu chỉ phát lại nguyên gói tin cũ; ap4.0 thêm số ngẫu nhiên dùng 1 lần (nonce R — không cần bí mật) để chống phát lại. Mắt xích 2 (slide-6 tr. 87–89): One-Time Pad là thuật toán mã hóa dữ liệu dài bằng văn bản, còn One-Time Password là mật khẩu xác thực dùng 1 lần. Mắt xích 3 (slide-4 tr. 62): mã OTP 6 số đóng vai trò yếu tố thứ hai trong 2FA để bảo vệ VPN/Modem Pool khi mật khẩu tĩnh bị lộ do SE.",
+      "keyTakeaway": "Mọi chuỗi tĩnh đều thất bại trước Replay Attack nên phải dùng nonce R; tách bạch One-Time Password (2FA) với One-Time Pad (mã hóa)."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 23–25",
+      "bai_4_cac_he_mat_ma.pdf - tr. 87–89",
+      "bai_3._social_engineering.pdf - tr. 62"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8024,
+    "originalQuestion": "Trong giao thức ap5.0, dù đã dùng số ngẫu nhiên R và cặp khóa công cộng nhưng kẻ tấn công đứng giữa vẫn đọc trộm được dữ liệu mật. Biện pháp nào giải quyết triệt để lỗ hổng này và đối phó khi người dùng bị lừa lộ mật khẩu tĩnh qua Phishing?",
+    "displayQuestion": "Trong giao thức ap5.0, dù đã dùng số ngẫu nhiên R và cặp khóa công cộng nhưng kẻ tấn công đứng giữa vẫn đọc trộm được dữ liệu mật. Biện pháp nào giải quyết triệt để lỗ hổng này và đối phó khi người dùng bị lừa lộ mật khẩu tĩnh qua Phishing?",
+    "originalAnswer": "Dùng chứng chỉ số do CA ký bằng khóa riêng CA xác minh khóa công cộng, kèm 2FA và Hover link",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-auth-pki-2fa",
+    "conceptName": "Định danh / Xác thực (ap1.0–ap5.0) ↔ Chữ ký số / KDC-CA & 2FA",
+    "tier": 4,
+    "relatedSlideIds": ["slide-5", "slide-6", "slide-4"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Để nhà mạng ISP tự sinh hộ cặp khóa công cộng lẫn khóa riêng cho người dùng rồi gửi khóa riêng qua email kèm mật khẩu tĩnh",
+        "isCorrect": false,
+        "distractorRationale": "Người dùng phải tự tạo cặp khóa và giữ kín tuyệt đối khóa riêng; gửi khóa riêng qua email hoặc nhờ ISP tạo sẽ mất tính bí mật."
+      },
+      {
+        "id": "B",
+        "text": "Chuyển từ RSA sang hàm băm MD5 để mã hóa ngược dữ liệu tài chính mật nhằm không cần dùng khóa công cộng nữa",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm MD5 là hàm một chiều không có khóa và không giải ngược được về dữ liệu gốc."
+      },
+      {
+        "id": "C",
+        "text": "Yêu cầu người nhận tự lấy khóa công cộng của chính mình để mở chữ ký số trong thông điệp và bỏ qua bước kiểm tra URL email",
+        "isCorrect": false,
+        "distractorRationale": "Chữ ký số phải kiểm tra bằng khóa công cộng của NGƯỜI KÝ (hoặc của CA khi kiểm tra chứng chỉ), không phải khóa của người nhận."
+      },
+      {
+        "id": "D",
+        "text": "Dùng chứng chỉ số do CA ký bằng khóa riêng CA xác minh khóa công cộng, kèm 2FA và Hover link",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-5 tr. 26–28, 40–42): ap5.0 gãy vì MITM đánh tráo K_A+ thành K_T+; CA giải quyết bằng cách ký số chứng chỉ gắn danh tính với khóa công cộng bằng K_CA- (chủ sở hữu tự tạo cặp khóa, giữ kín khóa riêng). Mắt xích 2 (slide-6 tr. 33–35): chữ ký số ký trên giá trị băm bằng Private Key người ký và kiểm tra bằng Public Key người ký. Mắt xích 3 (slide-4 tr. 62–65): chống Phishing mất mật khẩu tĩnh cần kết hợp 2FA, soi URL thật (hover link) và công cụ Netcraft/PhishTank.",
+      "keyTakeaway": "Nonce R không chống được MITM đánh tráo khóa trong ap5.0; phải có chứng chỉ số do CA ký kết hợp 2FA và kỹ năng nhận diện Phishing."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 26–28, 40–42",
+      "bai_4_cac_he_mat_ma.pdf - tr. 33–35",
+      "bai_3._social_engineering.pdf - tr. 62–65"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 8025,
+    "originalQuestion": "Một tổ chức có 1.000 nhân viên triển khai cả phân phối khóa đối xứng lẫn chữ ký số theo danh mục tiêu chuẩn bắt buộc tại Việt Nam. Tổ hợp phát biểu nào đúng cả về số lượng khóa, cơ chế hàm băm và văn bản pháp lý?",
+    "displayQuestion": "Một tổ chức có 1.000 nhân viên triển khai cả phân phối khóa đối xứng lẫn chữ ký số theo danh mục tiêu chuẩn bắt buộc tại Việt Nam. Tổ hợp phát biểu nào đúng cả về số lượng khóa, cơ chế hàm băm và văn bản pháp lý?",
+    "originalAnswer": "Dùng KDC chỉ cần 1.000 khóa đăng ký thay vì gần 500.000 khóa cặp; băm MD5 (128-bit) hoặc SHA-1 (160-bit) trước khi ký; tham chiếu QĐ 59/2008",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-auth-pki-2fa",
+    "conceptName": "Định danh / Xác thực (ap1.0–ap5.0) ↔ Chữ ký số / KDC-CA & 2FA",
+    "tier": 4,
+    "relatedSlideIds": ["slide-5", "slide-6", "slide-7"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Dùng KDC chỉ cần 1.000 khóa đăng ký thay vì gần 500.000 khóa cặp; băm MD5 (128-bit) hoặc SHA-1 (160-bit) trước khi ký; tham chiếu QĐ 59/2008",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Dùng KDC phải lưu gần 500.000 khóa bí mật; dùng Internet Checksum 16-bit thay hàm băm mật mã; tham chiếu Nghị định 90/2008 về thư rác",
+        "isCorrect": false,
+        "distractorRationale": "KDC giảm từ N(N-1)/2 xuống N khóa; Internet Checksum 16-bit dễ bị trùng mã (vd B2 C1 D2 AC); NĐ 90/2008 là chống thư rác, không phải chữ ký số."
+      },
+      {
+        "id": "C",
+        "text": "Dùng CA để cấp khóa phiên đối xứng tạm thời cho từng cặp nhân viên; ký trực tiếp toàn bộ tệp gốc dài bằng Diffie-Hellman; tham chiếu TT 23/2011",
+        "isCorrect": false,
+        "distractorRationale": "CA chứng nhận khóa công cộng chứ không cấp khóa đối xứng; Diffie-Hellman dùng trao đổi khóa chứ không ký số; TT 23/2011 về mạng chuyên dùng."
+      },
+      {
+        "id": "D",
+        "text": "Mỗi nhân viên chỉ cần 1 khóa đối xứng dùng chung cho cả công ty; băm SHA-1 tạo dấu tay 128-bit ngắn hơn MD5; tham chiếu Luật 24/2018",
+        "isCorrect": false,
+        "distractorRationale": "Dùng chung 1 khóa toàn công ty mất bí mật giữa các cặp nhân viên; SHA-1 dài 160-bit (dài hơn MD5 128-bit); QĐ 59/2008 mới là tiêu chuẩn chữ ký số."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-5 tr. 34–36, 39): KDC giảm số khóa cho 1.000 nhân viên từ 1000×999/2 ≈ 500.000 xuống 1.000 khóa; Internet Checksum 16-bit dễ đụng độ; MD5 dài 128-bit (RFC 1321), SHA-1 dài 160-bit (FIPS PUB 180-1). Mắt xích 2 (slide-6 tr. 34–35): chữ ký số băm thông điệp trước rồi mã hóa giá trị băm bằng Private Key người gửi (không phải mã hóa trực tiếp toàn bộ thông điệp dài). Mắt xích 3 (slide-7 tr. 18, sl. 68): QĐ 59/2008/QĐ-BTTTT quy định danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số tại Việt Nam.",
+      "keyTakeaway": "KDC tối ưu phân phối khóa đối xứng (N thay vì N(N-1)/2); chữ ký số thực tế ký trên giá trị băm và tại Việt Nam gắn với QĐ 59/2008/QĐ-BTTTT."
+    },
+    "sourceReferences": [
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 34–36, 39",
+      "bai_4_cac_he_mat_ma.pdf - tr. 34–35",
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 18, sl. 68"
+    ],
+    "academicNote": "Slide ghi gì: bài Chương 3 Extra nêu MD5 'sử dụng rất phổ biến', SHA-1 'cũng được dùng'; Bài 4 xếp Diffie-Hellman cạnh RSA trong nhóm mã hóa công khai. Bản chất chuẩn: hiện nay MD5 và SHA-1 đã bị chứng minh tồn tại tấn công đụng độ (collision) nên thay bằng SHA-256/SHA-3, và Diffie-Hellman là giao thức trao đổi khóa.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 8026,
+    "originalQuestion": "Để bảo vệ đồng bộ cửa ngõ truy cập từ xa của doanh nghiệp (VPN, Modem Pool) lẫn hệ thống Wi-Fi chuẩn mới IEEE 802.11i khỏi tấn công lừa mật khẩu tĩnh và nghe lén, kiến trúc xác thực nào chuẩn xác nhất?",
+    "displayQuestion": "Để bảo vệ đồng bộ cửa ngõ truy cập từ xa của doanh nghiệp (VPN, Modem Pool) lẫn hệ thống Wi-Fi chuẩn mới IEEE 802.11i khỏi tấn công lừa mật khẩu tĩnh và nghe lén, kiến trúc xác thực nào chuẩn xác nhất?",
+    "originalAnswer": "Bật 2FA cho VPN và Modem Pool; trong 802.11i tách máy chủ AS khỏi AP, chạy EAPoL trên 802.11 tới AP rồi RADIUS/UDP tới AS",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "cross-slide",
+    "topicName": "Thi tổng hợp — Liên kết chéo 7 Slide",
+    "conceptId": "cross-auth-pki-2fa",
+    "conceptName": "Định danh / Xác thực (ap1.0–ap5.0) ↔ Chữ ký số / KDC-CA & 2FA",
+    "tier": 4,
+    "relatedSlideIds": ["slide-5", "slide-6", "slide-4"],
+    "options": [
+      {
+        "id": "A",
+        "text": "Dùng duy nhất mật khẩu tĩnh cho Modem Pool; trong 802.11i gộp máy chủ AS ngay trên AP và chạy RADIUS trực tiếp trên giao thức TCP",
+        "isCorrect": false,
+        "distractorRationale": "Mật khẩu tĩnh dễ mất do SE; 802.11i tách riêng AS khỏi AP và chặng AP → AS chạy RADIUS trên UDP/IP chứ không phải TCP."
+      },
+      {
+        "id": "B",
+        "text": "Bật 2FA cho VPN và Modem Pool; trong 802.11i tách máy chủ AS khỏi AP, chạy EAPoL trên 802.11 tới AP rồi RADIUS/UDP tới AS",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chỉ dùng giao thức Diffie-Hellman mã hóa thẳng mật khẩu gửi qua sóng Wi-Fi và dùng chuỗi khóa TK → PMK → MK theo thứ tự ngược",
+        "isCorrect": false,
+        "distractorRationale": "Diffie-Hellman chỉ dùng trao đổi khóa chứ không mã hóa dữ liệu; thứ tự sinh khóa 802.11i đúng là MK → PMK → TK."
+      },
+      {
+        "id": "D",
+        "text": "Thay 2FA bằng chứng thực một yếu tố đơn giản kèm quy trình thay đổi tự phát ad-hoc để giảm thời gian xử lý truy cập từ xa",
+        "isCorrect": false,
+        "distractorRationale": "Quy trình thay đổi tự phát (ad-hoc) kém an toàn hơn nhiều so với Change Management có văn bản hóa; 1 yếu tố không đủ chống lộ mật khẩu."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Mắt xích 1 (slide-4 tr. 62): VPN và Modem Pool là 2 dịch vụ truy cập từ xa nguy cơ cao cần bật 2FA để mật khẩu tĩnh bị lừa vẫn vô dụng, kèm quản lý thay đổi có văn bản hóa. Mắt xích 2 (slide-5 tr. 71–73): IEEE 802.11i tách riêng Authentication Server (AS) khỏi AP theo chuỗi khóa MK → PMK → TK; giao thức EAP chạy 2 chặng gồm EAPoL trên 802.11 (STA → AP) và RADIUS trên UDP/IP (AP → AS). Mắt xích 3 (slide-6 tr. 28, 36–37): các phương thức xác thực hiện đại phối hợp mật mã khóa công cộng/đối xứng, phần cứng Token và chứng thư SSL/TLS thay vì mật khẩu tĩnh đơn lẻ.",
+      "keyTakeaway": "Bảo vệ truy cập từ xa và Wi-Fi doanh nghiệp phải kết hợp 2FA (VPN/Modem Pool), tách AS khỏi AP (802.11i) và chuỗi EAPoL + RADIUS/UDP."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 62",
+      "chuong_3_-_extra_-_mmt_bao_mat_mang.pdf - tr. 71–73",
+      "bai_4_cac_he_mat_ma.pdf - tr. 28, 36–37"
+    ],
+    "reviewStatus": "verified"
+  }
+]

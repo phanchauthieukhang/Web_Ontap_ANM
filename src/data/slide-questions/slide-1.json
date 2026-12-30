@@ -1,0 +1,1850 @@
+[
+  {
+    "id": 1001,
+    "originalQuestion": "An toàn thông tin chỉ bao gồm việc bảo vệ dữ liệu, không bao gồm việc đảm bảo an toàn cho các thành phần hoặc hệ thống dùng để lưu trữ, xử lý và trao đổi thông tin.",
+    "displayQuestion": "An toàn thông tin chỉ bảo vệ dữ liệu, không bảo vệ hệ thống lưu trữ và xử lý thông tin.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-definition",
+    "conceptName": "Khái niệm ATTT & Lĩnh vực",
+    "tier": 1,
+    "sectionId": "b1-s1",
+    "sequenceOrder": 1,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Định nghĩa ATTT trên slide nêu rõ cả vế bảo vệ các thành phần/hệ thống quản lý, lưu trữ, xử lý và trao đổi thông tin."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 19, An toàn thông tin không chỉ chống truy nhập, sử dụng, tiết lộ, sửa đổi hay phá hủy thông tin trái phép mà còn bao gồm đảm bảo an toàn cho các thành phần, hệ thống dùng để quản lý, lưu trữ, xử lý và trao đổi thông tin.",
+      "keyTakeaway": "ATTT bảo vệ cả 2 đối tượng: bản thân THÔNG TIN và HỆ THỐNG/THÀNH PHẦN xử lý thông tin đó."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 19"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1002,
+    "originalQuestion": "Một tổ chức triển khai kỹ thuật dự phòng ngoại vi (offsite backup) nhằm đảm bảo thông tin không bị mất khi xảy ra thiên tai hoặc hỏng hóc hệ thống. Hoạt động này thuộc lĩnh vực chính nào của ATTT?",
+    "displayQuestion": "Một tổ chức triển khai kỹ thuật dự phòng ngoại vi (offsite backup) nhằm đảm bảo thông tin không bị mất khi xảy ra thiên tai hoặc hỏng hóc hệ thống. Hoạt động này thuộc lĩnh vực chính nào của ATTT?",
+    "originalAnswer": "Đảm bảo thông tin (Information Assurance)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-definition",
+    "conceptName": "Khái niệm ATTT & Lĩnh vực",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "An toàn công nghệ thông tin (IT Security)",
+        "isCorrect": false,
+        "distractorRationale": "IT Security (Computer Security) nhấn mạnh bảo vệ hệ thống CNTT khỏi các cuộc tấn công mạng, khác với trọng tâm sao lưu chống thiên tai của IA."
+      },
+      {
+        "id": "B",
+        "text": "Đảm bảo thông tin (Information Assurance)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Quản lý an toàn thông tin (IS Management)",
+        "isCorrect": false,
+        "distractorRationale": "Quản lý ATTT là 1 trong 4 thành phần ATTT (gồm rủi ro, chuẩn, PDCA, đào tạo), không phải tên 1 trong 2 lĩnh vực chính đối lập với IT Security."
+      },
+      {
+        "id": "D",
+        "text": "Chính sách an toàn thông tin (IS Policy)",
+        "isCorrect": false,
+        "distractorRationale": "Chính sách ATTT gồm 3 mức Vật lý, Tổ chức, Logic; không phải lĩnh vực đặc trưng bởi kỹ thuật offsite backup."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 20, Information Assurance đảm bảo thông tin không bị mất khi xảy ra sự cố (thiên tai, hỏng hóc, trộm cắp, phá hoại...) và thường dùng kỹ thuật dự phòng ngoại vi (offsite backup).",
+      "keyTakeaway": "Tư duy nhanh: chống tấn công mạng → IT Security; chống mất mát do sự cố/thiên tai bằng offsite backup → Information Assurance."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 20"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1003,
+    "originalQuestion": "Hệ thống thông tin dựa trên máy tính (CBIS) gồm 5 thành phần nào sau đây?",
+    "displayQuestion": "Hệ thống thông tin dựa trên máy tính (CBIS) gồm 5 thành phần nào sau đây?",
+    "originalAnswer": "Hardware, Software, Databases, Networks, Procedures",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-is-cbis",
+    "conceptName": "Mô hình IS & CBIS",
+    "tier": 1,
+    "sectionId": "b1-s1",
+    "sequenceOrder": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Hardware, Software, Databases, Networks, Procedures",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Hardware, Software, Firewall, VPN, Policies",
+        "isCorrect": false,
+        "distractorRationale": "Firewall và VPN là công cụ an ninh mạng, không phải 5 thành phần cấu tạo CBIS."
+      },
+      {
+        "id": "C",
+        "text": "Input, Processing, Output, Feedback, Environment",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các khâu vận hành và bối cảnh trong mô hình hoạt động IS, không phải 5 thành phần CBIS."
+      },
+      {
+        "id": "D",
+        "text": "Hardware, Operating System, Cloud, Users, Standards",
+        "isCorrect": false,
+        "distractorRationale": "Danh sách này thiếu Databases, Networks, Procedures theo đúng định nghĩa CBIS trên slide."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 23 liệt kê đúng 5 thành phần của Computer-Based Information System: Hardware (phần cứng), Software (phần mềm), Databases (CSDL), Networks (mạng truyền dẫn) và Procedures (tập hợp lệnh/quy trình kết hợp 4 bộ phận trên).",
+      "keyTakeaway": "Tách rõ 2 câu hỏi: IS vận hành thế nào (Input–Processing–Output–Feedback) vs CBIS cấu tạo gồm gì (5 mảnh: HW–SW–DB–Net–Proc)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 23"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1004,
+    "originalQuestion": "Trong mô hình Hệ thống thông tin (IS), thành phần nào truyền kết quả từ đầu ra (Output) quay ngược về đầu vào (Input) để hỗ trợ điều chỉnh quá trình xử lý?",
+    "displayQuestion": "Trong mô hình IS, thành phần nào đưa thông tin từ đầu ra quay về đầu vào để điều chỉnh?",
+    "originalAnswer": "Feedback",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-is-cbis",
+    "conceptName": "Mô hình IS & CBIS",
+    "tier": 1,
+    "sectionId": "b1-s1",
+    "sequenceOrder": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Classify",
+        "isCorrect": false,
+        "distractorRationale": "Classify (phân loại) nằm bên trong khối Processing cùng với Arrange và Calculate."
+      },
+      {
+        "id": "B",
+        "text": "Procedures",
+        "isCorrect": false,
+        "distractorRationale": "Procedures là thành phần quy trình trong CBIS, không phải mũi tên phản hồi trong sơ đồ IS."
+      },
+      {
+        "id": "C",
+        "text": "Feedback",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Regulatory Agencies",
+        "isCorrect": false,
+        "distractorRationale": "Regulatory Agencies (cơ quan quản lý nhà nước) là tác nhân bên ngoài thuộc Environment."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Trong sơ đồ IS tại tr. 22, dữ liệu đi theo chiều Input → Processing (Classify, Arrange, Calculate) → Output, sau đó vòng Feedback đưa thông tin phản hồi quay ngược từ Output về Input.",
+      "keyTakeaway": "Nhớ luồng kín bên trong Organization: Input → Processing → Output → Feedback → Input."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 22"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1005,
+    "originalQuestion": "Kẻ tấn công chặn gói tin chuyển khoản ngân hàng đang gửi đi và thay đổi số tiền từ 1.000.000đ thành 10.000.000đ. Thuộc tính nào trong tam giác CIA bị vi phạm trực tiếp nhất?",
+    "displayQuestion": "Kẻ tấn công chặn gói tin chuyển khoản ngân hàng đang gửi đi và thay đổi số tiền từ 1.000.000đ thành 10.000.000đ. Thuộc tính nào trong tam giác CIA bị vi phạm trực tiếp nhất?",
+    "originalAnswer": "Tính toàn vẹn (Integrity)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính toàn vẹn (Integrity)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Tính bí mật (Confidentiality)",
+        "isCorrect": false,
+        "distractorRationale": "Bí mật liên quan đến việc đọc/truy nhập trái phép; tình huống nhấn mạnh hành động SỬA ĐỔI giá trị giao dịch."
+      },
+      {
+        "id": "C",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "Sẵn dùng chỉ bị vi phạm khi người dùng hợp pháp không thể truy nhập hệ thống/dữ liệu khi cần."
+      },
+      {
+        "id": "D",
+        "text": "Tính không chối bỏ (Non-repudiation)",
+        "isCorrect": false,
+        "distractorRationale": "Không chối bỏ ngăn người gửi phủ nhận đã thực hiện giao dịch; không phải thuộc tính trực tiếp bị phá khi số tiền bị sửa đổi giữa đường."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 30, tính toàn vẹn (Integrity) đảm bảo thông tin chỉ được sửa đổi bởi người có thẩm quyền, giữ tính hợp lệ (validity) và chính xác (accuracy). Việc tự ý sửa số tiền giao dịch phá vỡ trực tiếp tính toàn vẹn.",
+      "keyTakeaway": "Tư duy theo động từ: Đọc/Lộ → Bí mật (C); Sửa/Giả mạo → Toàn vẹn (I); Chặn/Sập → Sẵn dùng (A)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 30"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1006,
+    "originalQuestion": "Trong slide bài giảng, giải pháp kênh mã hóa VPN được nêu làm ví dụ minh họa trực tiếp cho việc đảm bảo thuộc tính nào của ATTT?",
+    "displayQuestion": "Giải pháp kênh mã hóa VPN được slide dùng minh họa trực tiếp cho thuộc tính nào?",
+    "originalAnswer": "Tính bí mật (Confidentiality)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 1,
+    "sectionId": "b1-s2",
+    "sequenceOrder": 6,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính bí mật (Confidentiality)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Tính toàn vẹn (Integrity)",
+        "isCorrect": false,
+        "distractorRationale": "Ví dụ kênh mã hóa VPN nằm trực tiếp dưới mục Tính bí mật, không nằm dưới Tính toàn vẹn."
+      },
+      {
+        "id": "C",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "VPN không phải ví dụ chính để minh họa Uptime/Downtime hay sẵn dùng."
+      },
+      {
+        "id": "D",
+        "text": "Tính không thể chối bỏ (Non-repudiation)",
+        "isCorrect": false,
+        "distractorRationale": "Không thể chối bỏ không thuộc 3 thuộc tính chính được trình bày tại Mục 1.2."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 29 nêu rõ: 'Tính bí mật có thể được đảm bảo bằng kênh mã hóa VPN' nhằm ngăn người không có thẩm quyền đọc trộm nội dung trên đường truyền.",
+      "keyTakeaway": "Kênh mã hóa VPN che giấu nội dung dữ liệu khi truyền → phục vụ trực tiếp Confidentiality."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 28-29"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1007,
+    "originalQuestion": "Để đạt mức an toàn thông tin tuyệt đối, tổ chức có thể triệt tiêu hoàn toàn mọi mối đe dọa (threat) tồn tại trên Internet.",
+    "displayQuestion": "Để đạt mức an toàn thông tin tuyệt đối, tổ chức có thể triệt tiêu hoàn toàn mọi mối đe dọa (threat) tồn tại trên Internet.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-risk-chain",
+    "conceptName": "Threat – Weakness – Vulnerability – Risk",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai vế đều sai so với nguyên tắc trên slide: không thể triệt tiêu hết threat và không tồn tại HTTT an toàn tuyệt đối."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 khẳng định không thể triệt tiêu hết các mối đe dọa (threat), nhưng có thể giảm thiểu lỗ hổng (vulnerability) để hạ nguy cơ. Slide tr. 56 cũng nhấn mạnh không tồn tại HTTT an toàn tuyệt đối.",
+      "keyTakeaway": "Ta KHÔNG kiểm soát được kẻ tấn công ngoài kia (Threat), chỉ vá được lỗi bên trong mình (Vulnerability)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 26",
+      "bai_1_tong_quan_ve_attt.pdf - tr. 56"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1008,
+    "originalQuestion": "Khái niệm 'tiềm năng một mối đe dọa có thể khai thác một lỗ hổng để tấn công hoặc gây nguy hiểm cho hệ thống' định nghĩa cho thuật ngữ nào?",
+    "displayQuestion": "Tiềm năng một mối đe dọa khai thác lỗ hổng để gây hại là định nghĩa của thuật ngữ nào?",
+    "originalAnswer": "Nguy cơ / Rủi ro (Risk)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-risk-chain",
+    "conceptName": "Threat – Weakness – Vulnerability – Risk",
+    "tier": 1,
+    "sectionId": "b1-s1",
+    "sequenceOrder": 4,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mối đe dọa (Threat)",
+        "isCorrect": false,
+        "distractorRationale": "Threat là hành động có thể gây hư hại tài nguyên, chưa bao gồm xác suất/tiềm năng ghép với lỗ hổng."
+      },
+      {
+        "id": "B",
+        "text": "Điểm yếu (Weakness)",
+        "isCorrect": false,
+        "distractorRationale": "Weakness là khiếm khuyết hoặc lỗi tồn tại sẵn trong phần cứng/phần mềm."
+      },
+      {
+        "id": "C",
+        "text": "Lỗ hổng (Vulnerability)",
+        "isCorrect": false,
+        "distractorRationale": "Vulnerability là điểm yếu cụ thể cho phép mối đe dọa khai thác để gây tác hại."
+      },
+      {
+        "id": "D",
+        "text": "Nguy cơ / Rủi ro (Risk)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 26 định nghĩa nguyên văn: Nguy cơ (risk) là tiềm năng một mối đe dọa có thể khai thác một lỗ hổng để tấn công hoặc gây nguy hiểm cho hệ thống. Nguy cơ xuất hiện khi có cả mối đe dọa và lỗ hổng.",
+      "keyTakeaway": "Từ khóa nhận diện Risk: 'tiềm năng / khả năng' khi kết hợp Threat + Vulnerability."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 26"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1009,
+    "originalQuestion": "Trong hệ thống web bán hàng, một lỗi lập trình ở form đăng nhập cho phép kẻ tấn công chèn câu lệnh SQL Injection để trích xuất toàn bộ bảng tài khoản. Xét theo chuỗi 4 khái niệm ATTT, đặc điểm 'cho phép mối đe dọa khai thác để gây hại' đó được gọi chính xác là gì?",
+    "displayQuestion": "Trong hệ thống web bán hàng, một lỗi lập trình ở form đăng nhập cho phép kẻ tấn công chèn câu lệnh SQL Injection để trích xuất toàn bộ bảng tài khoản. Xét theo chuỗi 4 khái niệm ATTT, đặc điểm 'cho phép mối đe dọa khai thác để gây hại' đó được gọi chính xác là gì?",
+    "originalAnswer": "Lỗ hổng (Vulnerability)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-risk-chain",
+    "conceptName": "Threat – Weakness – Vulnerability – Risk",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mối đe dọa (Threat)",
+        "isCorrect": false,
+        "distractorRationale": "Threat là tin tặc hoặc hành động tấn công từ ngoài, không phải lỗi nằm trong form đăng nhập."
+      },
+      {
+        "id": "B",
+        "text": "Nguy cơ / Rủi ro (Risk)",
+        "isCorrect": false,
+        "distractorRationale": "Risk nói về khả năng/tiềm năng sự cố xảy ra khi ghép kẻ tấn công và lỗ hổng."
+      },
+      {
+        "id": "C",
+        "text": "Lỗ hổng (Vulnerability)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Điểm yếu (Weakness)",
+        "isCorrect": false,
+        "distractorRationale": "Weakness là tập lớn chỉ khiếm khuyết nội tại nói chung; tình huống nhấn mạnh lỗi cụ thể CHO PHÉP Threat khai thác nên chính xác hơn là Vulnerability."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 25, lỗ hổng (vulnerability) là bất kỳ điểm yếu nào trong hệ thống CHO PHÉP mối đe dọa có thể gây tác hại. Nó cụ thể hơn khái niệm điểm yếu (weakness) nói chung.",
+      "keyTakeaway": "Tư duy phân biệt: lỗi bên trong nói chung = Weakness; lỗi đã xác định cho phép Threat khai thác gây hại = Vulnerability."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 25"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1010,
+    "originalQuestion": "Một website thương mại điện tử hoạt động trong tháng 30 ngày (720 giờ). Trong tháng đó, hệ thống bị ngừng dịch vụ (Downtime) tổng cộng 7,2 giờ và hoạt động bình thường (Uptime) 712,8 giờ. Tỷ lệ phục vụ (A) của website là bao nhiêu?",
+    "displayQuestion": "Một website thương mại điện tử hoạt động trong tháng 30 ngày (720 giờ). Trong tháng đó, hệ thống bị ngừng dịch vụ (Downtime) tổng cộng 7,2 giờ và hoạt động bình thường (Uptime) 712,8 giờ. Tỷ lệ phục vụ (A) của website là bao nhiêu?",
+    "originalAnswer": "99% (0,99)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "99% (0,99)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "99,9% (0,999)",
+        "isCorrect": false,
+        "distractorRationale": "Để đạt 99,9% trong 720 giờ, Downtime tối đa chỉ được phép là 0,72 giờ."
+      },
+      {
+        "id": "C",
+        "text": "98,9% (0,989)",
+        "isCorrect": false,
+        "distractorRationale": "Tính nhầm Uptime / (Uptime + Downtime) hoặc lấy 712,8 / 720 sai bậc."
+      },
+      {
+        "id": "D",
+        "text": "1% (0,01)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tỷ lệ Downtime / Tổng thời gian (7,2 / 720), không phải tỷ lệ phục vụ A."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Áp dụng công thức tr. 31: A = Uptime / (Uptime + Downtime) = 712,8 / (712,8 + 7,2) = 712,8 / 720 = 0,99 = 99%.",
+      "keyTakeaway": "Tử luôn là Uptime, mẫu là tổng (Uptime + Downtime) — tuyệt đối không chia Uptime cho Downtime."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1011,
+    "originalQuestion": "Trong đánh giá tính sẵn dùng (Availability), phát biểu nào phân biệt đúng ba chỉ số MTBF, MTTR và RTO?",
+    "displayQuestion": "Trong đánh giá tính sẵn dùng (Availability), phát biểu nào phân biệt đúng ba chỉ số MTBF, MTTR và RTO?",
+    "originalAnswer": "MTBF là khoảng cách giữa các sự cố; MTTR là thời gian sửa lỗi thực tế; RTO là ngưỡng khôi phục mục tiêu.",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "MTBF là thời gian sửa lỗi thực tế; MTTR là khoảng cách giữa các sự cố; RTO là ngưỡng khôi phục mục tiêu.",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược định nghĩa của MTBF và MTTR."
+      },
+      {
+        "id": "B",
+        "text": "MTBF là khoảng cách giữa các sự cố; MTTR là thời gian sửa lỗi thực tế; RTO là ngưỡng khôi phục mục tiêu.",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "MTBF là khoảng cách giữa các sự cố; MTTR là ngưỡng khôi phục mục tiêu; RTO là thời gian sửa lỗi thực tế.",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược định nghĩa của MTTR (đo thực tế) và RTO (mục tiêu nghiệp vụ)."
+      },
+      {
+        "id": "D",
+        "text": "MTBF là ngưỡng khôi phục mục tiêu; MTTR là thời gian sửa lỗi thực tế; RTO là khoảng cách giữa các sự cố.",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược định nghĩa của MTBF và RTO."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "MTBF (Mean Time Between Failures) đo thời gian trung bình giữa các lần sự cố; MTTR (Mean Time To Repair) đo thời gian trung bình thực tế để khắc phục; còn RTO (Recovery Time Objective) là mục tiêu thời gian tối đa cần khôi phục sau sự cố.",
+      "keyTakeaway": "MTBF: giữa 2 lỗi (càng lớn càng tốt) — MTTR: sửa thực tế (càng nhỏ càng tốt) — RTO: mục tiêu tối đa."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1012,
+    "originalQuestion": "Trong sơ đồ Complete Network Security thuộc thành phần An ninh mạng, mảng nào đảm nhiệm quản lý nhật ký (Log Management), xâu chuỗi sự kiện (Event Correlation), phát cảnh báo (Alarms) và điều phối ứng cứu sự cố?",
+    "displayQuestion": "Trong sơ đồ Complete Network Security thuộc thành phần An ninh mạng, mảng nào đảm nhiệm quản lý nhật ký (Log Management), xâu chuỗi sự kiện (Event Correlation), phát cảnh báo (Alarms) và điều phối ứng cứu sự cố?",
+    "originalAnswer": "SIEM",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Asset Discovery",
+        "isCorrect": false,
+        "distractorRationale": "Asset Discovery phụ trách quét chủ động/thụ động và kiểm kê tài sản (Asset Inventory)."
+      },
+      {
+        "id": "B",
+        "text": "Behavioral Monitoring",
+        "isCorrect": false,
+        "distractorRationale": "Behavioral Monitoring phân tích Netflow, giám sát sẵn dùng dịch vụ và bắt gói tin (Full Packet Capture)."
+      },
+      {
+        "id": "C",
+        "text": "SIEM",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Intrusion Detection",
+        "isCorrect": false,
+        "distractorRationale": "Intrusion Detection gồm Network IDS, Host IDS và File Integrity Monitoring (FIM)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ Complete Network Security ở tr. 37, SIEM gồm đúng 4 chức năng: Log Management, Event Correlation, Incident Response và Reporting & Alarms — đóng vai trò phòng chỉ huy trung tâm.",
+      "keyTakeaway": "Thấy Log Management + Event Correlation + Alarms → chắc chắn là SIEM."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 37"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1013,
+    "originalQuestion": "Trong chu trình PDCA của Hệ thống quản lý ATTT (ISMS), bước nào thực hiện nhiệm vụ 'Giám sát và rà soát ISMS (Monitor and review the ISMS)'?",
+    "displayQuestion": "Trong chu trình PDCA của ISMS, bước nào thực hiện nhiệm vụ giám sát và rà soát hệ thống?",
+    "originalAnswer": "Check",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "tier": 1,
+    "sectionId": "b1-s3",
+    "sequenceOrder": 9,
+    "options": [
+      {
+        "id": "A",
+        "text": "Plan",
+        "isCorrect": false,
+        "distractorRationale": "Plan là 'Establish the documented ISMS' (thiết lập tài liệu, kế hoạch)."
+      },
+      {
+        "id": "B",
+        "text": "Do",
+        "isCorrect": false,
+        "distractorRationale": "Do là 'Implement and operate the ISMS' (triển khai và vận hành thực tế)."
+      },
+      {
+        "id": "C",
+        "text": "Check",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Act",
+        "isCorrect": false,
+        "distractorRationale": "Act là 'Maintain and improve the effectiveness of the ISMS' (duy trì và cải tiến)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 41 mô tả rõ 4 pha: Plan (Establish), Do (Implement & operate), Check (Monitor & review) và Act (Maintain & improve).",
+      "keyTakeaway": "Cặp từ khóa tiếng Anh của PDCA: Plan=Establish, Do=Implement, Check=Monitor & Review, Act=Maintain & Improve."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 41"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1014,
+    "originalQuestion": "Trong chu trình PDCA của ISMS, bước Act có nhiệm vụ chính là bắt đầu triển khai và đưa ISMS vào vận hành lần đầu tiên.",
+    "displayQuestion": "Trong chu trình PDCA của ISMS, bước Act có nhiệm vụ chính là bắt đầu triển khai và đưa ISMS vào vận hành lần đầu tiên.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Đừng dịch máy móc 'Act = thực thi'; việc triển khai và vận hành (Implement and operate) là nhiệm vụ của bước Do."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo tr. 41, triển khai và vận hành ISMS là bước DO. Bước ACT thực hiện sau bước Check với mục tiêu duy trì và cải tiến hiệu quả của ISMS (Maintain and improve the effectiveness of the ISMS).",
+      "keyTakeaway": "Bẫy kinh điển: Act ≠ Thực thi lần đầu. Thực thi = Do; Cải tiến sau kiểm tra = Act."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 41"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1015,
+    "originalQuestion": "Chính sách an toàn thông tin (Information Security Policy) bao gồm ba mức chính nào sau đây?",
+    "displayQuestion": "Chính sách an toàn thông tin bao gồm ba mức chính nào sau đây?",
+    "originalAnswer": "Vật lý (Physical), Tổ chức (Organizational) và Logic (Logical)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "tier": 1,
+    "sectionId": "b1-s3",
+    "sequenceOrder": 10,
+    "options": [
+      {
+        "id": "A",
+        "text": "Vật lý (Physical), Tổ chức (Organizational) và Logic (Logical)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bí mật (Confidentiality), Toàn vẹn (Integrity) và Sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là 3 thuộc tính cốt lõi trong tam giác CIA, không phải 3 mức của chính sách ATTT."
+      },
+      {
+        "id": "C",
+        "text": "An toàn (Security), Chi phí (Cost) và Tính hữu dụng (Usability)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là 3 yếu tố cần cân bằng khi thiết kế an toàn hệ thống thông tin."
+      },
+      {
+        "id": "D",
+        "text": "Phòng ngừa (Prevention), Phát hiện (Detection) và Khôi phục (Recovery)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các nhóm chức năng kiểm soát an ninh, không phải 3 mức chính sách trong slide."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 42–43, Chính sách ATTT đứng trên 3 trụ cột: mức vật lý (Physical), mức tổ chức (Organizational) và mức logic (Logical — ví dụ xác thực sinh trắc học Biometric thay mật khẩu truyền thống).",
+      "keyTakeaway": "Tư duy kiểm soát 3 trụ cột: Cửa khóa/camera (Physical) + Con người/quy định (Organizational) + Tài khoản/mã hóa/Biometric (Logical)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 42-44"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1016,
+    "originalQuestion": "Trong 7 vùng cơ sở hạ tầng CNTT, nguy cơ 'người dùng giả mạo trong mạng WLAN và tính bí mật dữ liệu trên WLAN bị đe dọa' thuộc vùng nào?",
+    "displayQuestion": "Trong 7 vùng cơ sở hạ tầng CNTT, nguy cơ 'người dùng giả mạo trong mạng WLAN và tính bí mật dữ liệu trên WLAN bị đe dọa' thuộc vùng nào?",
+    "originalAnswer": "Vùng mạng LAN (LAN domain)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Vùng WAN (WAN domain)",
+        "isCorrect": false,
+        "distractorRationale": "WAN là mạng diện rộng / Internet công cộng mở (cleartext, DoS/DDoS, email mã độc)."
+      },
+      {
+        "id": "B",
+        "text": "Vùng mạng LAN (LAN domain)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Vùng truy nhập từ xa (Remote Access domain)",
+        "isCorrect": false,
+        "distractorRationale": "Remote Access tập trung vào brute force user/password và hệ thống đăng nhập từ xa."
+      },
+      {
+        "id": "D",
+        "text": "Vùng máy trạm (Workstation domain)",
+        "isCorrect": false,
+        "distractorRationale": "Workstation chỉ các rủi ro tại máy tính cá nhân như lỗ hổng HĐH/ứng dụng máy trạm, virus, USB."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "WLAN (Wireless LAN) là mạng cục bộ không dây nội bộ. Slide tr. 50 xếp rõ cả nguy cơ người dùng giả mạo trong WLAN lẫn lộ bí mật dữ liệu WLAN vào vùng mạng LAN.",
+      "keyTakeaway": "Đừng thấy không dây mà chọn nhầm WAN/Remote Access: WLAN vẫn là LAN nội bộ."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 50"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1017,
+    "originalQuestion": "Mối đe dọa 'thăm dò và rà quét trái phép các cổng dịch vụ' cùng 'lỗ hổng an ninh trong bộ định tuyến (router) và tường lửa (firewall)' đặc trưng cho vùng hạ tầng nào?",
+    "displayQuestion": "Mối đe dọa 'thăm dò và rà quét trái phép các cổng dịch vụ' cùng 'lỗ hổng an ninh trong bộ định tuyến (router) và tường lửa (firewall)' đặc trưng cho vùng hạ tầng nào?",
+    "originalAnswer": "Vùng LAN-to-WAN (LAN-to-WAN domain)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Vùng LAN-to-WAN (LAN-to-WAN domain)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Vùng WAN (WAN domain)",
+        "isCorrect": false,
+        "distractorRationale": "WAN đề cập dữ liệu truyền rõ trên mạng công cộng mở, DoS/DDoS và email đính kèm mã độc."
+      },
+      {
+        "id": "C",
+        "text": "Vùng hệ thống/ứng dụng (Systems/Applications domain)",
+        "isCorrect": false,
+        "distractorRationale": "Vùng này gắn với trung tâm dữ liệu/phòng máy/tủ cáp, máy chủ sẵn dùng cao và môi trường ảo Cloud."
+      },
+      {
+        "id": "D",
+        "text": "Vùng người dùng (User domain)",
+        "isCorrect": false,
+        "distractorRationale": "User domain nói về thiếu ý thức, vi phạm chính sách, nhân viên bất mãn."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 51 định vị rõ rà quét cổng dịch vụ, lỗ hổng router/firewall/thiết bị mạng và người dùng LAN tải file không rõ nguồn gốc từ ngoài vào thuộc vùng biên LAN-to-WAN.",
+      "keyTakeaway": "Tư duy vị trí: Router và Firewall đứng ở cổng biên nối nội bộ ra Internet → LAN-to-WAN."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 51"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1018,
+    "originalQuestion": "Cặp ghép nào sau đây đúng giữa mối đe dọa và vùng hạ tầng CNTT tương ứng?",
+    "displayQuestion": "Cặp ghép nào sau đây đúng giữa mối đe dọa và vùng hạ tầng CNTT tương ứng?",
+    "originalAnswer": "Tấn công vét cạn (brute force) mật khẩu — Vùng Remote Access",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tấn công DoS/DDoS và truyền dữ liệu dạng rõ — Vùng LAN",
+        "isCorrect": false,
+        "distractorRationale": "Tấn công DoS/DDoS và truyền dữ liệu dạng rõ (plaintext) đặc trưng cho vùng WAN."
+      },
+      {
+        "id": "B",
+        "text": "Rủi ro bảo mật trong môi trường đám mây — Vùng Workstation",
+        "isCorrect": false,
+        "distractorRationale": "Rủi ro môi trường ảo đám mây (Cloud) thuộc vùng System/Application, không phải Workstation."
+      },
+      {
+        "id": "C",
+        "text": "Nhân viên bất mãn tống tiền, phá hoại dữ liệu — Vùng LAN-to-WAN",
+        "isCorrect": false,
+        "distractorRationale": "Nhân viên bất mãn phá hoại dữ liệu thuộc vùng User, không phải LAN-to-WAN."
+      },
+      {
+        "id": "D",
+        "text": "Tấn công vét cạn (brute force) mật khẩu — Vùng Remote Access",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 53 liệt kê tấn công brute force vào tên người dùng và mật khẩu thuộc vùng Remote Access, bên cạnh rủi ro đánh cắp thông tin từ xa và rò rỉ do vi phạm phân loại dữ liệu.",
+      "keyTakeaway": "Dấu vân tay từng vùng: WAN = plaintext/DoS/email mã độc, Remote Access = brute force login, Systems/Apps = phòng máy/tủ cáp/Cloud, User = nhân viên bất mãn."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 47",
+      "bai_1_tong_quan_ve_attt.pdf - tr. 52-54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1019,
+    "originalQuestion": "Vì không tồn tại hệ thống thông tin an toàn tuyệt đối (hệ thống an toàn tuyệt đối thường đóng kín và ít giá trị sử dụng), khi thiết kế bảo mật tổ chức cần cân bằng giữa 3 yếu tố nào?",
+    "displayQuestion": "Khi thiết kế bảo mật hệ thống thông tin, tổ chức cần cân bằng giữa ba yếu tố nào?",
+    "originalAnswer": "An toàn (Security), Tính hữu dụng (Usability) và Chi phí (Cost)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 1,
+    "sectionId": "b1-s5a",
+    "sequenceOrder": 13,
+    "options": [
+      {
+        "id": "A",
+        "text": "An toàn (Security), Tính hữu dụng (Usability) và Chi phí (Cost)",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bí mật (Confidentiality), Toàn vẹn (Integrity) và Sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "CIA là 3 thuộc tính an ninh mục tiêu, không phải tam giác đánh đổi nguồn lực và tiện dụng."
+      },
+      {
+        "id": "C",
+        "text": "Vật lý (Physical), Tổ chức (Organizational) và Logic (Logical)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là 3 trụ cột/mức của chính sách an toàn thông tin."
+      },
+      {
+        "id": "D",
+        "text": "Phần cứng (Hardware), Phần mềm (Software) và Quy trình (Procedures)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các thành phần cấu tạo CBIS (chưa đủ 5 thành phần)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 56–57, tăng Security quá mức thường làm tăng Cost và giảm Usability. Doanh nghiệp phải tìm điểm cân bằng phù hợp giá trị tài sản giữa Security – Usability – Cost.",
+      "keyTakeaway": "Tăng an toàn luôn kéo theo đánh đổi chi phí (Cost) và sự tiện dụng (Usability)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 56-57"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1020,
+    "originalQuestion": "Trong mô hình Defense in Depth gồm 7 lớp, lớp ngoài cùng và lớp trong cùng lần lượt là gì?",
+    "displayQuestion": "Trong mô hình Defense in Depth gồm 7 lớp, lớp ngoài cùng và lớp trong cùng lần lượt là gì?",
+    "originalAnswer": "Ngoài cùng: Policies & Awareness — Trong cùng: Data Asset",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ngoài cùng: Physical Security — Trong cùng: Host / Device",
+        "isCorrect": false,
+        "distractorRationale": "Physical chỉ là một lớp bảo vệ vật lý bên trong lớp Policies, Procedures & Awareness; Device là lõi của mô hình 5 lớp."
+      },
+      {
+        "id": "B",
+        "text": "Ngoài cùng: Perimeter Network — Trong cùng: Application Layer",
+        "isCorrect": false,
+        "distractorRationale": "Perimeter chỉ là lớp biên mạng, còn Application nằm ngay ngoài lớp Data."
+      },
+      {
+        "id": "C",
+        "text": "Ngoài cùng: Plant Security — Trong cùng: DCS / SCADA Core",
+        "isCorrect": false,
+        "distractorRationale": "Plant Security và DCS/SCADA thuộc kiến trúc phòng vệ OT công nghiệp (riêng hệ quy chiếu với mô hình IT 7 lớp)."
+      },
+      {
+        "id": "D",
+        "text": "Ngoài cùng: Policies & Awareness — Trong cùng: Data Asset",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Sơ đồ Defense in Depth Layers (7 lớp) tại tr. 59 đi từ ngoài vào trong: Policies, Procedures, Awareness → Physical → Perimeter → Internal Network → Host → Application → Data.",
+      "keyTakeaway": "Tài sản quý nhất ở tâm (Data), còn chính sách–quy trình–nhận thức bao ngoài cùng (Policies, Procedures, Awareness). Nhầm sang Physical/Device là mô hình 5 lớp."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 58-60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1021,
+    "originalQuestion": "DCS và SCADA là tên của hai mô hình bảo mật ngang hàng với Layered Security Model trong cùng một hệ quy chiếu.",
+    "displayQuestion": "DCS và SCADA là tên của hai mô hình bảo mật ngang hàng với Layered Security Model trong cùng một hệ quy chiếu.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Không cùng hệ quy chiếu: Layered Security Model là mô hình khái niệm bảo mật phân lớp cho IT, còn DCS/SCADA là hệ thống điều khiển công nghiệp cần được bảo vệ."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 60, DCS (Distributed Control System) và SCADA (Supervisory Control and Data Acquisition) là các hệ thống điều khiển công nghiệp (OT) nằm ở LÕI mục tiêu cần bảo vệ. Kiến trúc bảo vệ chúng vẫn vận dụng triết lý Defense in Depth thông qua 3 nhóm: Plant Security, Network Security và System Integrity.",
+      "keyTakeaway": "Tách rõ hệ quy chiếu: Layered 5 lớp & Defense in Depth 7 lớp = mô hình khái niệm IT; DCS/SCADA = hệ thống mục tiêu OT ở lõi."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 58-60"
+    ],
+    "academicNote": "Slide ghi gì: Tr. 58–60 đặt liên tiếp sơ đồ Layered Security Model (5 lớp), Defense in Depth Layers (7 lớp) và sơ đồ bảo vệ DCS/SCADA mà không ghi rõ sự khác biệt cấp độ, khiến người học dễ nhầm cả ba là mô hình bảo mật ngang hàng. Bản chất chuẩn: Layered 5 lớp và DiD 7 lớp là mô hình khái niệm IT (Cấp 1), còn DCS/SCADA là hệ thống điều khiển công nghiệp OT cần được bảo vệ (Cấp 2 — mục tiêu ở lõi).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 1022,
+    "originalQuestion": "Trong kiến trúc phòng vệ áp dụng cho hệ thống công nghiệp DCS/SCADA, nhóm biện pháp nào bao gồm System Hardening, User Account Management, Patch Management và Malware detection/Whitelisting?",
+    "displayQuestion": "Trong kiến trúc phòng vệ áp dụng cho hệ thống công nghiệp DCS/SCADA, nhóm biện pháp nào bao gồm System Hardening, User Account Management, Patch Management và Malware detection/Whitelisting?",
+    "originalAnswer": "System Integrity (Toàn vẹn hệ thống)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "Plant Security (An ninh nhà máy)",
+        "isCorrect": false,
+        "distractorRationale": "Plant Security là lớp ngoài cùng gồm Physical Security và Policies & Procedures (quản lý an ninh, hướng dẫn vận hành, BCM & DR)."
+      },
+      {
+        "id": "B",
+        "text": "Network Security (An ninh mạng công nghiệp)",
+        "isCorrect": false,
+        "distractorRationale": "Network Security là lớp giữa gồm Security cells & DMZ (phân vùng mạng) và Firewalls & VPN."
+      },
+      {
+        "id": "C",
+        "text": "System Integrity (Toàn vẹn hệ thống)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Perimeter Security (An ninh biên mạng IT)",
+        "isCorrect": false,
+        "distractorRationale": "Perimeter là tên lớp trong mô hình Defense in Depth 7 lớp cho IT, không phải nhóm biện pháp bảo vệ DCS/SCADA."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide tr. 60 chia 3 nhóm biện pháp bảo vệ lõi DCS/SCADA từ ngoài vào trong: Plant Security → Network Security → System Integrity. Nhóm sát lõi System Integrity gồm đúng 4 mảng: System Hardening, User Account Management, Patch Management và Malware detection & prevention (Anti-Virus & Whitelisting).",
+      "keyTakeaway": "Tư duy theo từ khóa OT: BCM/DR = Plant Security, Security cells/DMZ = Network Security, Hardening/Patch/Whitelisting = System Integrity."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1023,
+    "originalQuestion": "Trong tam giác CIA, thuộc tính nào đảm bảo chỉ người có thẩm quyền mới được sửa đổi thông tin?",
+    "displayQuestion": "Trong tam giác CIA, thuộc tính nào đảm bảo chỉ người có thẩm quyền mới được sửa đổi thông tin?",
+    "originalAnswer": "Tính toàn vẹn (Integrity)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 1,
+    "sectionId": "b1-s2",
+    "sequenceOrder": 5,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính bí mật (Confidentiality)",
+        "isCorrect": false,
+        "distractorRationale": "Tính bí mật chỉ ngăn đọc hoặc tiết lộ trái phép, không mô tả quyền sửa đổi thông tin."
+      },
+      {
+        "id": "B",
+        "text": "Tính toàn vẹn (Integrity)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": false,
+        "distractorRationale": "Tính sẵn dùng đảm bảo người dùng hợp pháp truy nhập được bất cứ khi nào có yêu cầu."
+      },
+      {
+        "id": "D",
+        "text": "Tính không chối bỏ (Non-repudiation)",
+        "isCorrect": false,
+        "distractorRationale": "Tính không chối bỏ không nằm trong 3 thuộc tính cơ bản của tam giác CIA."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 30, tính toàn vẹn (Integrity) đảm bảo chỉ người có thẩm quyền mới được sửa đổi thông tin, giữ tính hợp lệ (validity) và tính chính xác (accuracy).",
+      "keyTakeaway": "C = quyền truy nhập/xem; I = quyền sửa đổi/đúng đắn; A = truy cập được lúc cần."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 30"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1024,
+    "originalQuestion": "Công thức tính tỷ lệ phục vụ hay độ sẵn dùng (Availability) của hệ thống là gì?",
+    "displayQuestion": "Công thức tính tỷ lệ phục vụ hay độ sẵn dùng (Availability) của hệ thống là gì?",
+    "originalAnswer": "Uptime / (Uptime + Downtime)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 1,
+    "sectionId": "b1-s2",
+    "sequenceOrder": 7,
+    "options": [
+      {
+        "id": "A",
+        "text": "Downtime / (Uptime + Downtime)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tỷ lệ thời gian ngừng hoạt động, ngược với tỷ lệ phục vụ."
+      },
+      {
+        "id": "B",
+        "text": "Uptime / Downtime",
+        "isCorrect": false,
+        "distractorRationale": "Thiếu Uptime ở mẫu số khiến kết quả có thể lớn hơn 1, sai bản chất tỷ lệ phần trăm."
+      },
+      {
+        "id": "C",
+        "text": "Uptime / (Uptime + Downtime)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "(Uptime - Downtime) / Uptime",
+        "isCorrect": false,
+        "distractorRationale": "Công thức này không phản ánh đúng tỷ trọng thời gian chạy trên tổng thời gian quan sát."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 31, độ sẵn dùng A được tính bằng thời gian cung cấp dịch vụ (Uptime) chia cho tổng thời gian gồm cả Uptime và Downtime, nên kết quả luôn nhỏ hơn hoặc bằng 1.",
+      "keyTakeaway": "Tử số là Uptime, mẫu số là Uptime + Downtime."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1025,
+    "originalQuestion": "Trong 4 thành phần ATTT, thành phần nào tập trung bảo vệ tại thiết bị như HĐH, ứng dụng và chống mã độc?",
+    "displayQuestion": "Trong 4 thành phần ATTT, thành phần nào tập trung bảo vệ tại thiết bị như HĐH, ứng dụng và chống mã độc?",
+    "originalAnswer": "An toàn máy tính và dữ liệu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "tier": 1,
+    "sectionId": "b1-s3",
+    "sequenceOrder": 8,
+    "options": [
+      {
+        "id": "A",
+        "text": "An ninh mạng và đường truyền",
+        "isCorrect": false,
+        "distractorRationale": "An ninh mạng bảo vệ đường truyền và biên mạng bằng Firewall, VPN, IDS/IPS, SIEM."
+      },
+      {
+        "id": "B",
+        "text": "Quản lý an toàn thông tin",
+        "isCorrect": false,
+        "distractorRationale": "Quản lý ATTT phụ trách rủi ro, tiêu chuẩn, quy trình PDCA và đào tạo người dùng."
+      },
+      {
+        "id": "C",
+        "text": "Chính sách an toàn thông tin",
+        "isCorrect": false,
+        "distractorRationale": "Chính sách ATTT đặt ra quy định và kiểm soát theo 3 mức Vật lý, Tổ chức, Logic."
+      },
+      {
+        "id": "D",
+        "text": "An toàn máy tính và dữ liệu",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 34–35, An toàn máy tính và dữ liệu bảo vệ ngay tại thiết bị: an toàn HĐH, ứng dụng/dịch vụ, điều khiển truy cập, mã hóa dữ liệu, chống mã độc và sao lưu dự phòng.",
+      "keyTakeaway": "Bảo vệ tại thiết bị (HĐH, app, mã độc, backup) = An toàn máy tính và dữ liệu."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 34-35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1026,
+    "originalQuestion": "Cơ sở hạ tầng CNTT được bài giảng phân chia thành bao nhiêu vùng bảo mật?",
+    "displayQuestion": "Cơ sở hạ tầng CNTT được bài giảng phân chia thành bao nhiêu vùng bảo mật?",
+    "originalAnswer": "7 vùng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "tier": 1,
+    "sectionId": "b1-s4",
+    "sequenceOrder": 11,
+    "options": [
+      {
+        "id": "A",
+        "text": "5 vùng",
+        "isCorrect": false,
+        "distractorRationale": "5 là số lớp của Layered Security Model hoặc số mảng của Complete Network Security, không phải số vùng hạ tầng."
+      },
+      {
+        "id": "B",
+        "text": "7 vùng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "6 vùng",
+        "isCorrect": false,
+        "distractorRationale": "Danh sách đầy đủ còn vùng Systems/Applications bên cạnh User, Workstation, LAN, LAN-to-WAN, WAN và Remote Access."
+      },
+      {
+        "id": "D",
+        "text": "9 vùng",
+        "isCorrect": false,
+        "distractorRationale": "Slide chỉ chia cơ sở hạ tầng CNTT thành đúng 7 vùng bảo mật."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide tr. 45–54 chia cơ sở hạ tầng CNTT thành đúng 7 vùng: User, Workstation, LAN, LAN-to-WAN, WAN, Remote Access và Systems/Applications.",
+      "keyTakeaway": "Nhớ nhanh 7 vùng: 3 nội bộ (User–Workstation–LAN) + 3 biên/từ xa (LAN-to-WAN–WAN–Remote Access) + 1 lõi (Systems/Apps)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 45-54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1027,
+    "originalQuestion": "Trong 7 vùng hạ tầng CNTT, nguy cơ nhân viên bất mãn phá hoại dữ liệu thuộc vùng nào?",
+    "displayQuestion": "Trong 7 vùng hạ tầng CNTT, nguy cơ nhân viên bất mãn phá hoại dữ liệu thuộc vùng nào?",
+    "originalAnswer": "Vùng người dùng (User)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "tier": 1,
+    "sectionId": "b1-s4",
+    "sequenceOrder": 12,
+    "options": [
+      {
+        "id": "A",
+        "text": "Vùng máy trạm (Workstation)",
+        "isCorrect": false,
+        "distractorRationale": "Workstation gắn với lỗ hổng HĐH/ứng dụng máy trạm, virus và cắm USB lên máy."
+      },
+      {
+        "id": "B",
+        "text": "Vùng mạng nội bộ (LAN)",
+        "isCorrect": false,
+        "distractorRationale": "LAN gắn với truy nhập vật lý LAN, giả mạo và lộ bí mật trên mạng WLAN."
+      },
+      {
+        "id": "C",
+        "text": "Vùng hệ thống (Systems)",
+        "isCorrect": false,
+        "distractorRationale": "Systems/Applications gắn với phòng máy, tủ cáp, máy chủ sẵn dùng cao và Cloud."
+      },
+      {
+        "id": "D",
+        "text": "Vùng người dùng (User)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide tr. 47 xếp hành vi thiếu ý thức, vi phạm chính sách và nhân viên bất mãn phá hoại, tống tiền hoặc chiếm đoạt dữ liệu vào vùng người dùng (User domain).",
+      "keyTakeaway": "Mối đe dọa xuất phát từ ý thức hoặc động cơ con người → User domain."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 47"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1028,
+    "originalQuestion": "Trong Layered Security Model gồm 5 lớp, lớp nằm ở lõi trong cùng là gì?",
+    "displayQuestion": "Trong Layered Security Model gồm 5 lớp, lớp nằm ở lõi trong cùng là gì?",
+    "originalAnswer": "Thiết bị (Device)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 1,
+    "sectionId": "b1-s5a",
+    "sequenceOrder": 14,
+    "options": [
+      {
+        "id": "A",
+        "text": "Dữ liệu (Data)",
+        "isCorrect": false,
+        "distractorRationale": "Data là lớp lõi trong cùng của mô hình Defense in Depth 7 lớp, không phải mô hình 5 lớp."
+      },
+      {
+        "id": "B",
+        "text": "Máy chủ (Host)",
+        "isCorrect": false,
+        "distractorRationale": "Host là một lớp trong mô hình Defense in Depth 7 lớp, nằm giữa Internal Network và Application."
+      },
+      {
+        "id": "C",
+        "text": "Thiết bị (Device)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Ứng dụng (Application)",
+        "isCorrect": false,
+        "distractorRationale": "Trong mô hình 5 lớp, Application chỉ đứng áp cuối, ngay bên ngoài lõi Device."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 58, Layered Security Model gồm 5 lớp từ ngoài vào trong: Physical → Network → Computer → Application → Device (nằm ở lõi).",
+      "keyTakeaway": "Mẹo phân biệt lõi: mô hình 5 lớp dừng ở Device; mô hình 7 lớp đi sâu tới Data."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 58"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1029,
+    "originalQuestion": "Hệ thống DCS và SCADA là hai hệ thống điều khiển công nghiệp (OT) cần bảo vệ ưu tiên tính sẵn dùng.",
+    "displayQuestion": "Hệ thống DCS và SCADA là hai hệ thống điều khiển công nghiệp (OT) cần bảo vệ ưu tiên tính sẵn dùng.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 1,
+    "sectionId": "b1-s5b",
+    "sequenceOrder": 15,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "DCS và SCADA thực sự là hệ thống điều khiển công nghiệp (OT) ở lõi bảo vệ, đặt nặng vận hành liên tục và an toàn."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 60 đặt DCS (Distributed Control System) và SCADA (Supervisory Control and Data Acquisition) làm hệ thống mục tiêu OT ở lõi cần được bảo vệ, trong đó ưu tiên sống còn là Sẵn dùng liên tục (Availability) và An toàn vận hành (Integrity/Safety).",
+      "keyTakeaway": "OT (DCS/SCADA) đặt Sẵn dùng liên tục và An toàn vận hành lên hàng đầu."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1030,
+    "originalQuestion": "Kiến trúc phòng vệ cho lõi DCS/SCADA gồm ba nhóm biện pháp nào theo thứ tự ngoài vào trong?",
+    "displayQuestion": "Kiến trúc phòng vệ cho lõi DCS/SCADA gồm ba nhóm biện pháp nào theo thứ tự ngoài vào trong?",
+    "originalAnswer": "Plant Security, Network Security, System Integrity",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 1,
+    "sectionId": "b1-s5b",
+    "sequenceOrder": 16,
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical Security, Network Security, Data Integrity",
+        "isCorrect": false,
+        "distractorRationale": "Physical Security chỉ là một phần trong Plant Security; lõi sát DCS/SCADA gọi là System Integrity."
+      },
+      {
+        "id": "B",
+        "text": "Plant Security, Network Security, System Integrity",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Policies & Awareness, Perimeter, Application Layer",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các lớp của mô hình Defense in Depth 7 lớp cho IT, không phải kiến trúc bảo vệ DCS/SCADA."
+      },
+      {
+        "id": "D",
+        "text": "Physical Security, Host Security, Application Layer",
+        "isCorrect": false,
+        "distractorRationale": "Cụm từ này pha trộn giữa mô hình 5 lớp và 7 lớp IT, không đúng 3 nhóm biện pháp bảo vệ OT."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 60, 3 nhóm biện pháp bảo vệ lõi DCS/SCADA từ ngoài vào trong lần lượt là Plant Security (An ninh nhà máy) → Network Security (An ninh mạng công nghiệp) → System Integrity (Toàn vẹn hệ thống).",
+      "keyTakeaway": "Trình tự bảo vệ OT: Nhà máy (Plant) → Mạng (Network) → Toàn vẹn hệ thống (System Integrity)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1031,
+    "originalQuestion": "Báo cáo vận hành cho thấy trung bình năm qua đội kỹ thuật mất 45 phút để sửa lỗi máy chủ, trong khi hợp đồng dịch vụ yêu cầu khôi phục tối đa trong 30 phút. Hai chỉ số tương ứng lần lượt là gì?",
+    "displayQuestion": "Báo cáo vận hành cho thấy trung bình năm qua đội kỹ thuật mất 45 phút để sửa lỗi máy chủ, trong khi hợp đồng dịch vụ yêu cầu khôi phục tối đa trong 30 phút. Hai chỉ số tương ứng lần lượt là gì?",
+    "originalAnswer": "MTTR = 45 phút; RTO = 30 phút",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "RTO = 45 phút; MTTR = 30 phút",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược: 45 phút là số đo thực tế trong quá khứ (MTTR), còn 30 phút là cam kết mục tiêu (RTO)."
+      },
+      {
+        "id": "B",
+        "text": "MTBF = 45 phút; RTO = 30 phút",
+        "isCorrect": false,
+        "distractorRationale": "MTBF là khoảng cách giữa hai lần hỏng, không phải thời gian kỹ thuật viên khắc phục sự cố."
+      },
+      {
+        "id": "C",
+        "text": "MTTR = 45 phút; MTBF = 30 phút",
+        "isCorrect": false,
+        "distractorRationale": "30 phút là ngưỡng khôi phục tối đa theo hợp đồng (RTO), không phải khoảng cách giữa các sự cố (MTBF)."
+      },
+      {
+        "id": "D",
+        "text": "MTTR = 45 phút; RTO = 30 phút",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 31, MTTR là thời gian trung bình thực tế để sửa chữa (45 phút), còn RTO là thời hạn mục tiêu tối đa cho phép để khôi phục dịch vụ sau sự cố (30 phút).",
+      "keyTakeaway": "Phân biệt nhanh MTTR vs RTO: quá khứ thực tế = MTTR; cam kết mục tiêu = RTO."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1032,
+    "originalQuestion": "Doanh nghiệp vừa bật tính năng chống mã độc và vá lỗi HĐH trên máy chủ, đồng thời triển khai Firewall và IDS ở đường truyền ra Internet. Hai nhóm hoạt động này tương ứng lần lượt với cặp thành phần nào của ATTT?",
+    "displayQuestion": "Doanh nghiệp vừa bật tính năng chống mã độc và vá lỗi HĐH trên máy chủ, đồng thời triển khai Firewall và IDS ở đường truyền ra Internet. Hai nhóm hoạt động này tương ứng lần lượt với cặp thành phần nào của ATTT?",
+    "originalAnswer": "An toàn máy tính & dữ liệu — An ninh mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "tier": 2,
+    "options": [
+      {
+        "id": "A",
+        "text": "An toàn máy tính & dữ liệu — An ninh mạng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "An ninh mạng — An toàn máy tính & dữ liệu",
+        "isCorrect": false,
+        "distractorRationale": "Thứ tự bị đảo ngược: chống mã độc/HĐH diễn ra tại thiết bị (An toàn máy tính), còn Firewall/IDS bảo vệ biên và đường truyền (An ninh mạng)."
+      },
+      {
+        "id": "C",
+        "text": "Quản lý ATTT — Chính sách ATTT",
+        "isCorrect": false,
+        "distractorRationale": "Quản lý và Chính sách ATTT thiên về rủi ro, tiêu chuẩn, PDCA, đào tạo và quy định 3 mức, không phải biện pháp kỹ thuật nêu trên."
+      },
+      {
+        "id": "D",
+        "text": "Chính sách ATTT — An toàn máy tính & dữ liệu",
+        "isCorrect": false,
+        "distractorRationale": "Chống mã độc/vá HĐH không thuộc nhóm Chính sách, còn Firewall/IDS thuộc An ninh mạng."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide tr. 34–39 tách rõ hai thành phần kỹ thuật: An toàn máy tính & dữ liệu bảo vệ ngay tại thiết bị (HĐH, ứng dụng, chống mã độc, backup), còn An ninh mạng bảo vệ đường truyền và biên mạng (Firewall, VPN, IPS/IDS, giám sát mạng).",
+      "keyTakeaway": "Tách vị trí triển khai: tại máy/thiết bị = An toàn máy tính & dữ liệu; đường truyền/biên mạng = An ninh mạng."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 34-39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1033,
+    "originalQuestion": "Khi đối chiếu hai mô hình khái niệm bảo mật IT trong bài, điểm nâng cấp cốt lõi của Defense in Depth Layers (7 lớp) so với Layered Security Model (5 lớp) là gì?",
+    "displayQuestion": "Khi đối chiếu hai mô hình khái niệm bảo mật IT trong bài, điểm nâng cấp cốt lõi của Defense in Depth Layers (7 lớp) so với Layered Security Model (5 lớp) là gì?",
+    "originalAnswer": "Thêm lớp quản trị con người bao ngoài, tách mạng biên/nội bộ và đặt Data ở lõi.",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Gộp chung mạng biên với mạng nội bộ và thay lớp dữ liệu ở lõi bằng thiết bị vật lý.",
+        "isCorrect": false,
+        "distractorRationale": "Ngược hoàn toàn: mô hình 5 lớp mới gộp chung Network và dừng ở Device, không phải mô hình 7 lớp."
+      },
+      {
+        "id": "B",
+        "text": "Thêm lớp quản trị con người bao ngoài, tách mạng biên/nội bộ và đặt Data ở lõi.",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Loại bỏ lớp an ninh vật lý để tập trung hoàn toàn vào kiểm soát ứng dụng và máy chủ.",
+        "isCorrect": false,
+        "distractorRationale": "Mô hình 7 lớp vẫn giữ nguyên lớp Physical ngay bên trong Policies, Procedures & Awareness."
+      },
+      {
+        "id": "D",
+        "text": "Bổ sung trực tiếp hai lớp điều khiển công nghiệp DCS và SCADA vào trung tâm mô hình.",
+        "isCorrect": false,
+        "distractorRationale": "DCS và SCADA là hệ thống mục tiêu OT ở kiến trúc triển khai riêng, không nằm trong mô hình IT 7 lớp."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "So sánh tr. 58 và tr. 59 cho thấy Defense in Depth Layers bổ sung lớp Policies, Procedures, Awareness bao ngoài cùng, tách Network thành Perimeter và Internal Network, đồng thời đặt đúng tài sản Data ở lõi thay cho Device.",
+      "keyTakeaway": "3 nâng cấp của mô hình 7 lớp: thêm Policies/Awareness + tách Perimeter/Internal + đổi lõi thành Data."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 58-59"
+    ],
+    "academicNote": "Slide ghi gì: Tr. 58–59 trình bày tách biệt sơ đồ 5 lớp (kết thúc ở lõi Device) và sơ đồ 7 lớp (bắt đầu từ Policies, Procedures, Awareness và kết thúc ở lõi Data) nhưng không đặt bảng so sánh trực tiếp. Bản chất chuẩn: Trong quản trị ATTT doanh nghiệp, mô hình 7 lớp đầy đủ hơn vì tài sản cốt lõi cuối cùng cần bảo vệ là dữ liệu (Data), đồng thời nhấn mạnh yếu tố quản trị con người bao ngoài và phân vùng mạng biên với mạng nội bộ.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 1034,
+    "originalQuestion": "Một ngân hàng vừa vận hành tường lửa ngăn tấn công DDoS vừa sao lưu ngoại vi (offsite backup) để không mất dữ liệu khi lũ lụt. Nhận định nào đúng nhất khi xét hai lĩnh vực chính của ATTT?",
+    "displayQuestion": "Một ngân hàng vừa vận hành tường lửa ngăn tấn công DDoS vừa sao lưu ngoại vi (offsite backup) để không mất dữ liệu khi lũ lụt. Nhận định nào đúng nhất khi xét hai lĩnh vực chính của ATTT?",
+    "originalAnswer": "Tường lửa thiên về IT Security, sao lưu thiên về IA; thực tế hai mảng có giao thoa.",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-definition",
+    "conceptName": "Khái niệm ATTT & Lĩnh vực",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Cả DDoS lẫn sao lưu ngoại vi đều chỉ thuộc phạm vi riêng của IT Security.",
+        "isCorrect": false,
+        "distractorRationale": "Theo slide, dự phòng ngoại vi chống mất mát do thiên tai là ví dụ đặc trưng của Information Assurance (IA)."
+      },
+      {
+        "id": "B",
+        "text": "Cả DDoS lẫn sao lưu ngoại vi đều chỉ thuộc phạm vi riêng của Information Assurance.",
+        "isCorrect": false,
+        "distractorRationale": "Theo cách chia của slide, bảo vệ hệ thống trước tấn công mạng như DDoS nhấn mạnh vào IT Security."
+      },
+      {
+        "id": "C",
+        "text": "Tường lửa thiên về IT Security, sao lưu thiên về IA; thực tế hai mảng có giao thoa.",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tường lửa thiên về IA, sao lưu thiên về IT Security; hai mảng hoàn toàn tách biệt.",
+        "isCorrect": false,
+        "distractorRationale": "Vừa tráo ngược hai khái niệm vừa sai bản chất thực tế khi cho rằng chúng tách biệt tuyệt đối."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 20, IT Security nhấn mạnh chống tấn công mạng (tường lửa chặn DDoS), còn Information Assurance (IA) nhấn mạnh giữ không mất thông tin khi sự cố/thiên tai (offsite backup). Trong vận hành thực tế, hai mảng này bổ trợ và giao thoa chặt chẽ để bảo vệ cùng một hệ thống.",
+      "keyTakeaway": "Tấn công mạng → IT Security; thiên tai/offsite backup → IA; thực tế IA thường bao quát rộng và giao thoa với IT Security."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 20"
+    ],
+    "academicNote": "Slide ghi gì: Tr. 20 chia ATTT thành 2 nhánh ngang hàng khá tách bạch là IT Security (chống tấn công mạng) và Information Assurance (giữ thông tin không mất khi sự cố, VD offsite backup). Bản chất chuẩn: Theo chuẩn quốc tế (NIST/DoD), Information Assurance (IA) là khung rộng hơn bao trùm cả an ninh CNTT, quản lý rủi ro, sẵn dùng và khôi phục dữ liệu — hai khái niệm có giao thoa lớn thay vì tách biệt tuyệt đối.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 1035,
+    "originalQuestion": "Mã độc ransomware mã hóa toàn bộ ổ cứng máy chủ và xóa bản sao lưu nội bộ khiến nhân viên không thể mở tệp làm việc. Xét theo tam giác CIA, thuộc tính nào bị phá vỡ trực tiếp nhất?",
+    "displayQuestion": "Mã độc ransomware mã hóa toàn bộ ổ cứng máy chủ và xóa bản sao lưu nội bộ khiến nhân viên không thể mở tệp làm việc. Xét theo tam giác CIA, thuộc tính nào bị phá vỡ trực tiếp nhất?",
+    "originalAnswer": "Tính sẵn dùng (Availability)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính bí mật (Confidentiality)",
+        "isCorrect": false,
+        "distractorRationale": "Tình huống không mô tả việc đọc trộm hay phát tán dữ liệu ra ngoài (dù ransomware hiện đại đôi khi có kèm đánh cắp dữ liệu)."
+      },
+      {
+        "id": "B",
+        "text": "Tính toàn vẹn (Integrity)",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa đè lên tệp có ảnh hưởng thứ cấp đến toàn vẹn, nhưng hệ quả trực tiếp được nhấn mạnh ở đây là nhân viên không thể truy cập tệp làm việc."
+      },
+      {
+        "id": "C",
+        "text": "Tính không chối bỏ (Non-repudiation)",
+        "isCorrect": false,
+        "distractorRationale": "Không chối bỏ không nằm trong 3 thuộc tính của tam giác CIA và không phải thiệt hại chính khi ổ cứng bị khóa."
+      },
+      {
+        "id": "D",
+        "text": "Tính sẵn dùng (Availability)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 31, tính sẵn dùng đảm bảo người dùng hợp pháp truy nhập được thông tin bất cứ khi nào có yêu cầu. Khi ransomware khóa tệp và xóa backup khiến nhân viên không mở được dữ liệu làm việc, Availability bị phá vỡ trực tiếp nhất.",
+      "keyTakeaway": "Tập trung vào hệ quả trực tiếp nêu trong đề: không truy cập/mở được tệp lúc cần → Availability."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 28-31"
+    ],
+    "academicNote": "Slide ghi gì: Tr. 28–31 minh họa từng thuộc tính CIA theo ranh giới đơn giản (không truy cập được là mất Availability, bị thay đổi trái phép là mất Integrity, bị lộ là mất Confidentiality). Bản chất chuẩn: Một cuộc tấn công ransomware thực tế thường tác động đa thuộc tính — mất Availability là hệ quả trực tiếp nhất, nhưng đồng thời có thể kèm mất Integrity (tệp bị mã hóa đè) và Confidentiality (nếu kẻ tấn công tống tiền kép, đánh cắp trước khi mã hóa).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 1036,
+    "originalQuestion": "Phát biểu nào sau đây KHÔNG ĐÚNG khi gắn mối đe dọa với vùng hạ tầng CNTT tương ứng?",
+    "displayQuestion": "Phát biểu nào sau đây KHÔNG ĐÚNG khi gắn mối đe dọa với vùng hạ tầng CNTT tương ứng?",
+    "originalAnswer": "Người dùng giả mạo và lộ bí mật mạng WLAN thuộc về vùng Remote Access.",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-domains",
+    "conceptName": "7 Vùng hạ tầng CNTT",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Thăm dò và rà quét cổng dịch vụ là đe dọa đặc trưng của vùng LAN-to-WAN.",
+        "isCorrect": false,
+        "distractorRationale": "Phát biểu này đúng theo slide: quét cổng dịch vụ và lỗ hổng router/firewall thuộc vùng biên LAN-to-WAN."
+      },
+      {
+        "id": "B",
+        "text": "Người dùng giả mạo và lộ bí mật mạng WLAN thuộc về vùng Remote Access.",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Truy nhập trái phép phòng máy và rủi ro môi trường Cloud thuộc vùng Systems/Applications.",
+        "isCorrect": false,
+        "distractorRationale": "Phát biểu này đúng theo slide: trung tâm dữ liệu, tủ cáp và môi trường ảo Cloud thuộc Systems/Applications."
+      },
+      {
+        "id": "D",
+        "text": "Tấn công DoS/DDoS và email đính kèm mã độc là đe dọa thuộc vùng WAN.",
+        "isCorrect": false,
+        "distractorRationale": "Phát biểu này đúng theo slide: dữ liệu rõ, nghe trộm, DoS/DDoS và email mã độc đều xếp ở vùng WAN."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 50, WLAN (Wireless LAN) là mạng cục bộ không dây nội bộ nên nguy cơ người dùng giả mạo và lộ bí mật trên WLAN thuộc vùng LAN, không phải Remote Access (vùng này tập trung vào brute force tài khoản đăng nhập từ xa).",
+      "keyTakeaway": "Cảnh giác bẫy phủ định: thấy không dây WLAN phải quy về LAN, không phải Remote Access hay WAN."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 50-54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1037,
+    "originalQuestion": "Một dịch vụ đặt mục tiêu tỷ lệ phục vụ tối thiểu 99,5% trong tháng 30 ngày (720 giờ). Tổng thời gian ngừng dịch vụ (Downtime) tối đa cho phép trong tháng là bao nhiêu?",
+    "displayQuestion": "Một dịch vụ đặt mục tiêu tỷ lệ phục vụ tối thiểu 99,5% trong tháng 30 ngày (720 giờ). Tổng thời gian ngừng dịch vụ (Downtime) tối đa cho phép trong tháng là bao nhiêu?",
+    "originalAnswer": "3,60 giờ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-cia-availability",
+    "conceptName": "Tam giác CIA & Availability",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "0,72 giờ",
+        "isCorrect": false,
+        "distractorRationale": "0,72 giờ tương ứng mức 99,9% (0,1% × 720 giờ), không phải 99,5%."
+      },
+      {
+        "id": "B",
+        "text": "1,80 giờ",
+        "isCorrect": false,
+        "distractorRationale": "1,80 giờ tương ứng mức 99,75% (bị chia đôi nhầm từ 3,60 giờ)."
+      },
+      {
+        "id": "C",
+        "text": "3,60 giờ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "7,20 giờ",
+        "isCorrect": false,
+        "distractorRationale": "7,20 giờ tương ứng mức 99% (1% × 720 giờ), gấp đôi hạn mức cho phép."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Từ công thức tr. 31: A = Uptime / (Uptime + Downtime) = 1 - Downtime / Tổng TG. Suy ra Downtime tối đa = (1 - 0,995) × 720 = 0,005 × 720 = 3,60 giờ.",
+      "keyTakeaway": "Tính nhanh Downtime tối đa = (1 - A) × Tổng thời gian quan sát."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1038,
+    "originalQuestion": "Trong sơ đồ Complete Network Security gồm 5 mảng, thành phần nào sau đây KHÔNG thuộc mảng Intrusion Detection?",
+    "displayQuestion": "Trong sơ đồ Complete Network Security gồm 5 mảng, thành phần nào sau đây KHÔNG thuộc mảng Intrusion Detection?",
+    "originalAnswer": "Full Packet Capture",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-components",
+    "conceptName": "4 Thành phần ATTT & PDCA",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Network IDS (NIDS)",
+        "isCorrect": false,
+        "distractorRationale": "NIDS nằm trực tiếp trong mảng Intrusion Detection của sơ đồ Complete Network Security."
+      },
+      {
+        "id": "B",
+        "text": "Host IDS (HIDS)",
+        "isCorrect": false,
+        "distractorRationale": "HIDS nằm trực tiếp trong mảng Intrusion Detection cùng với NIDS và FIM."
+      },
+      {
+        "id": "C",
+        "text": "File Integrity Monitoring (FIM)",
+        "isCorrect": false,
+        "distractorRationale": "FIM được sơ đồ Complete Network Security xếp vào mảng Intrusion Detection."
+      },
+      {
+        "id": "D",
+        "text": "Full Packet Capture",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ Complete Network Security (tr. 37), mảng Intrusion Detection gồm NIDS, HIDS và FIM (File Integrity Monitoring). Còn Full Packet Capture thuộc mảng Behavioral Monitoring (cùng Netflow Analysis và Service Availability).",
+      "keyTakeaway": "Tách rõ 2 mảng dễ nhầm: NIDS/HIDS/FIM = Intrusion Detection; Netflow/Full Packet Capture = Behavioral Monitoring."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 37"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1039,
+    "originalQuestion": "Vì không thể ngăn tin tặc trên Internet liên tục quét tìm lỗi, hành động nào khả thi và đúng nguyên tắc nhất để tổ chức giảm thiểu rủi ro (Risk)?",
+    "displayQuestion": "Vì không thể ngăn tin tặc trên Internet liên tục quét tìm lỗi, hành động nào khả thi và đúng nguyên tắc nhất để tổ chức giảm thiểu rủi ro (Risk)?",
+    "originalAnswer": "Chủ động phát hiện và vá các lỗ hổng tồn tại bên trong hệ thống.",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-risk-chain",
+    "conceptName": "Threat – Weakness – Vulnerability – Risk",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ động phát hiện và vá các lỗ hổng tồn tại bên trong hệ thống.",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Nỗ lực triệt tiêu hoàn toàn mọi mối đe dọa từ môi trường Internet.",
+        "isCorrect": false,
+        "distractorRationale": "Trái với nguyên tắc trên slide: tổ chức không thể triệt tiêu hết các mối đe dọa (Threat) bên ngoài."
+      },
+      {
+        "id": "C",
+        "text": "Ngắt kết nối hoàn toàn hệ thống để đạt an toàn tuyệt đối lâu dài.",
+        "isCorrect": false,
+        "distractorRationale": "Đóng kín hoàn toàn phá vỡ tính hữu dụng (Usability) và đi ngược nguyên tắc cân bằng Security – Usability – Cost."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ tăng cấu hình phần cứng nhằm giảm số lượng tin tặc bên ngoài.",
+        "isCorrect": false,
+        "distractorRationale": "Tăng phần cứng không loại bỏ được lỗ hổng phần mềm/cấu hình và không làm giảm số lượng Threat bên ngoài."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo quy tắc vàng ở tr. 26, Risk phát sinh khi Threat gặp Vulnerability. Không thể triệt tiêu hết Threat bên ngoài, nhưng có thể chủ động giảm thiểu Vulnerability bên trong để kéo Risk xuống mức chấp nhận được.",
+      "keyTakeaway": "Muốn hạ Risk hiệu quả: tập trung kiểm soát thứ nằm trong tay mình (Vulnerability)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 26",
+      "bai_1_tong_quan_ve_attt.pdf - tr. 56-57"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 1040,
+    "originalQuestion": "Trong bảo vệ hệ thống công nghiệp DCS/SCADA, kết hợp phân vùng DMZ để cô lập sự cố với danh sách trắng ứng dụng (Whitelisting) vẫn là cách vận dụng triết lý phòng vệ nhiều lớp.",
+    "displayQuestion": "Trong bảo vệ hệ thống công nghiệp DCS/SCADA, kết hợp phân vùng DMZ để cô lập sự cố với danh sách trắng ứng dụng (Whitelisting) vẫn là cách vận dụng triết lý phòng vệ nhiều lớp.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "slide-1",
+    "topicName": "Bài 1: Tổng quan về ATTT",
+    "conceptId": "b1-models",
+    "conceptName": "Nguyên tắc & 3 Mô hình phòng vệ",
+    "tier": 3,
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Cả phân vùng DMZ (Network Security) lẫn Whitelisting (System Integrity) đều là các lớp độc lập bảo vệ lõi DCS/SCADA theo đúng triết lý Defense in Depth."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide tr. 60, kiến trúc bảo vệ lõi DCS/SCADA đặt 3 vòng bảo vệ nối tiếp nhau từ ngoài vào trong (Plant Security → Network Security với Security cells & DMZ → System Integrity với Anti-Virus & Whitelisting). Đây chính là sự vận dụng trực tiếp triết lý gốc Defense in Depth vào môi trường OT.",
+      "keyTakeaway": "DMZ cô lập ở tầng mạng + Whitelisting chặn tại máy sát lõi = Defense in Depth triển khai cho OT."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 56",
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  }
+]
