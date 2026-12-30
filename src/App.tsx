@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Question, QuestionTier, QuizMode, QuizSessionState, UserProgressStore } from './types/quiz';
 import questionsRaw from './data/questions.json';
 import slideQuestionsRaw from './data/slide-questions.json';
@@ -596,6 +597,7 @@ export const App: React.FC = () => {
           </p>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 };
