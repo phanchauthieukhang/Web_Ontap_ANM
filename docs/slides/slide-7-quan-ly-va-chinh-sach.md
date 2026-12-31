@@ -345,6 +345,38 @@ flowchart LR
     I01 --> PL
 ```
 
+#### Sự khác biệt & Cách phân biệt các chuẩn ISO/IEC 27000
+
+Để không học vẹt rời rạc từng mã số, bạn chỉ cần xếp cả họ `ISO/IEC 27000` vào **4 nhóm vai trò rõ rệt**:
+- **Nhóm Khung gốc & Chứng nhận (ngôn ngữ bắt buộc *"shall"* / *What*):**
+  - **`27000`:** *Từ điển & bản đồ tổng quan* cho toàn họ chuẩn — **không** dùng để chứng nhận.
+  - **`27001`:** *Xương sống yêu cầu ISMS* (điều khoản bắt buộc *"shall"*) — là **chuẩn duy nhất trong lõi `27000–27015` dùng để cấp chứng nhận ISMS**.
+- **Nhóm Hướng dẫn triển khai & Vận hành (ngôn ngữ khuyến nghị *"should"* / *How* — không tự chứng nhận):**
+  - **`27002`:** Cẩm nang giải thích chi tiết **từng biện pháp kiểm soát** (`127` điều cũ; `93` biện pháp bản `2022`).
+  - **`27003`:** Sổ tay **triển khai dự án** để xây dựng và vận hành cả hệ thống ISMS.
+  - **`27004`:** Khung **đo lường, giám sát và chỉ số** hiệu quả ISMS.
+  - **`27005`:** Phương pháp luận **quản lý rủi ro ISMS** (hỗ trợ `27001`, không ép 1 phương pháp duy nhất).
+- **Nhóm Kiểm toán & Cấp chứng chỉ:**
+  - **`27006`:** Quy định bắt buộc dành cho **tổ chức kiểm toán & cấp chứng nhận** (*luật chơi cho trọng tài*).
+  - **`27007`:** Hướng dẫn kiểm toán **hệ thống quản lý ISMS** (chính sách, quy trình, lãnh đạo).
+  - **`27008`:** Hướng dẫn kiểm toán / đánh giá kỹ thuật **các kiểm soát an ninh** (cấu hình, mã nguồn, mạng…).
+- **Nhóm Tích hợp, Quản trị & Mở rộng chuyên ngành:**
+  - **`27013`:** Tích hợp triển khai đồng thời `ISO/IEC 20000-1` (ITSM) và `ISO/IEC 27001`.
+  - **`27014`:** Khung **quản trị ATTT cấp lãnh đạo / HĐQT (*Governance*)** — định hướng chiến lược, khác với vận hành ISMS hằng ngày.
+  - **`27015`:** Hướng dẫn ngành tài chính & bảo hiểm *(có trên slide; thực tế đã bị rút bỏ)*.
+  - *Mở rộng hiện đại ngoài slide:* **`27017`** (kiểm soát bảo mật **điện toán đám mây**), **`27018`** (bảo vệ **PII trên đám mây công cộng**), **`27701`** (Hệ thống quản lý thông tin quyền riêng tư **PIMS** — chuẩn mở rộng có thể chứng nhận gắn với `27001/27002`).
+
+| Cặp / Nhóm chuẩn dễ nhầm | Điểm khác biệt cốt lõi | Chứng nhận được không? |
+|---|---|---|
+| **`27001` vs `27002`** | `27001` đặt ra **yêu cầu bắt buộc (*What / shall*)** cho cả ISMS; `27002` chỉ là **cẩm nang hướng dẫn (*How / should*)** cho từng kiểm soát an ninh. | `27001`: **Có** • `27002`: **Không**. |
+| **`27002` vs `27003`** | `27002` đi sâu **từng kiểm soát cụ thể** (mật khẩu, tường lửa, sao lưu…); `27003` hướng dẫn **lộ trình dự án dựng cả ISMS** (phạm vi, chính sách, vai trò, PDCA). | Cả hai: **Không**. |
+| **`27006` vs `27007` vs `27008`** | `27006` = quy tắc cho **đơn vị cấp chứng chỉ**; `27007` = cách kiểm toán **hệ thống quản lý**; `27008` = cách đánh giá kỹ thuật **từng kiểm soát**. | Không cấp cho DN (riêng `27006` dành cho tổ chức chứng nhận). |
+| **`27001` vs `27014`** | `27001` = **Quản lý (*Management*)** để xây & vận hành ISMS; `27014` = **Quản trị (*Governance*)** để HĐQT/lãnh đạo định hướng, giám sát & chịu trách nhiệm chiến lược. | `27001`: **Có** • `27014`: **Không**. |
+| **`27001` vs `27701`** *(mở rộng)* | `27001` bảo vệ **an toàn thông tin nói chung (CIA)**; `27701` mở rộng thêm lớp **bảo vệ dữ liệu cá nhân / quyền riêng tư (PIMS)**. | Cả hai: **Có** (`27701` là phần mở rộng). |
+
+**Ví dụ ẩn dụ — "Xây một tòa nhà ISMS":**
+`27000` là **cuốn từ điển** thuật ngữ xây dựng • `27001` là **tiêu chuẩn bắt buộc để được nghiệm thu cấp giấy phép** • `27003` là **sổ tay quản lý tiến độ dự án** dựng cả tòa nhà • `27002` là **catalogue chọn từng loại khóa cửa, camera, cửa chống cháy** • `27005` là **phương pháp khảo sát nguy cơ cháy nổ/đột nhập** • `27004` là **bộ đồng hồ đo** xem hệ thống an ninh hoạt động hiệu quả chưa • `27006` là **luật dành cho cơ quan cấp phép** (chứ không phải cho chủ nhà) • `27007` là **hướng dẫn thanh tra hồ sơ quản lý** tòa nhà • `27008` là **hướng dẫn kỹ sư kiểm tra thử từng ổ khóa, từng cánh cửa**.
+
 > **Lưu ý 2 tầng — 4 điểm quan trọng của bộ chuẩn ISO/IEC 27000 (`tr. 2, 12–14`):**
 > 1. **Nhan đề tiếng Anh ở slide 46:** Slide ghi *"Bộ chuẩn ISO 27000 là bộ chuẩn về quản lý ATTT (Code of Practice for Information Security Management)"*. Thực chất cụm tiếng Anh đó là **nhan đề của riêng `ISO/IEC 17799 / 27002`**, còn toàn bộ họ `27000` là *Information Security Management Systems (ISMS) family of standards*.
 > 2. **Lệch năm nội bộ giữa slide 6 và bảng slide 54–55:** Slide 6 ghi `27002:2005` và `27003:2010`, trong khi bảng ở slide 54–55 ghi `27002` năm `2007` (năm chính thức đổi số hiệu từ `17799:2005`) và ghi `27003` đang ở trạng thái *Planned — Expected in 2010*. (Chứng tỏ slide bài giảng được biên soạn từ tài liệu gốc giai đoạn 2009–2010.)
@@ -471,10 +503,84 @@ flowchart TB
 | **Thông tư** | `TT 23/2011/TT-BTTTT` (`11/08/2011`) | Quản lý, vận hành, sử dụng và bảo đảm ATTT trên **Mạng truyền số liệu chuyên dùng** của cơ quan Đảng, Nhà nước. |
 | **Nghị định** | `NĐ 72/2013/NĐ-CP` | Quản lý, cung cấp, sử dụng **dịch vụ Internet và thông tin trên mạng**; quy định chia sẻ thông tin trên **mạng xã hội**. |
 
+#### Cập nhật hệ thống pháp luật ATTT Việt Nam hiện hành (mốc 2025–2026)
+
+*Các bảng dưới đây phục vụ tra cứu thực tiễn hiện hành — **khi làm bài thi trắc nghiệm theo giáo trình cũ, vẫn bám đúng số hiệu ở Bảng 3 phía trên.***
+
+#### Bảng 4: Đối chiếu 1–1 Văn bản trên Slide cũ (`2006–2018`) → Văn bản hiện hành thay thế / hợp nhất
+
+| Văn bản trên slide cũ (`2006–2018`) | Văn bản hiện hành thay thế / hợp nhất | Điểm mới cốt lõi |
+|---|---|---|
+| `Luật ATTT mạng 86/2015/QH13` & `Luật An ninh mạng 24/2018/QH14` | **Luật An ninh mạng `116/2025/QH15`** *(thông qua `10/12/2025`, hiệu lực `01/07/2026`)* | Kế thừa và **hợp nhất** hai luật cũ về **một đầu mối quản lý nhà nước thống nhất**. |
+| `Luật CNTT 67/2006/QH11` | **Luật Công nghiệp công nghệ số `71/2025/QH15`** *(hiệu lực `01/01/2026`)* & **Luật Chuyển đổi số `148/2025/QH15`** *(hiệu lực `01/07/2026`)* | `71/2025` bãi bỏ một phần quy định công nghiệp/dịch vụ CNTT cũ; `148/2025` thay thế toàn bộ Luật CNTT 2006. |
+| `NĐ 90/2008/NĐ-CP` & `NĐ 77/2012/NĐ-CP` *(chống thư rác)* | **`NĐ 91/2020/NĐ-CP`** *(hiệu lực `01/10/2020`)* | Chống **tin nhắn rác, thư điện tử rác, cuộc gọi rác**; bắt buộc tên định danh (*Brandname*) & Danh sách không quảng cáo đầu số **`5656`**. |
+| `QĐ 59/2008/QĐ-BTTTT` *(chữ ký số)* | **Luật Giao dịch điện tử `20/2023/QH15`** *(hiệu lực `01/07/2024`)* & **`NĐ 23/2025/NĐ-CP`** *(hiệu lực `10/04/2025`)* | Chuẩn hóa giá trị pháp lý chữ ký điện tử/chữ ký số, chứng thư số (tối đa `03` năm với chứng thư công cộng theo phân cấp) và **dịch vụ tin cậy**. |
+| `TT 23/2011/TT-BTTTT` *(Mạng TSLCD)* | **`QĐ 08/2023/QĐ-TTg`** *(`05/04/2023`)* & **`TT 19/2023/TT-BTTTT`** | Quản lý Mạng truyền số liệu chuyên dùng của cơ quan Đảng, Nhà nước từ TW đến cấp xã, gắn bảo đảm ATTT theo cấp độ. |
+| `NĐ 72/2013/NĐ-CP` *(Internet & MXH)* | **`NĐ 147/2024/NĐ-CP`** *(hiệu lực `25/12/2024`)* | Thay thế `NĐ 72/2013` & `NĐ 27/2018`; bổ sung **xác thực tài khoản MXH bằng SĐT di động tại VN**, quản lý game online & dịch vụ xuyên biên giới. |
+
+#### Bảng 5: Các văn bản trụ cột MỚI bổ sung (không có trên slide cũ)
+
+| Văn bản | Mốc hiệu lực | Nội dung trọng tâm |
+|---|---|---|
+| **Luật Bảo vệ dữ liệu cá nhân `91/2025/QH15`** *(nâng tầm từ **`NĐ 13/2023/NĐ-CP`**)* | Thông qua `26/06/2025`; hiệu lực **`01/01/2026`** | Hành lang pháp lý cao nhất về bảo vệ dữ liệu cá nhân (quyền chủ thể dữ liệu, nghĩa vụ bên kiểm soát/xử lý dữ liệu). |
+| **Luật Dữ liệu `60/2024/QH15`** | Thông qua `30/11/2024`; hiệu lực **`01/07/2025`** | Đạo luật đầu tiên quy định toàn diện về dữ liệu số, **Trung tâm Dữ liệu Quốc gia**, quản trị và bảo vệ dữ liệu. |
+| **`NĐ 85/2016/NĐ-CP`** | Ban hành **`01/07/2016`** | Bảo đảm an toàn hệ thống thông tin theo **5 cấp độ** (bắt buộc với cơ quan nhà nước & hệ thống thông tin quan trọng). |
+| **`NĐ 53/2022/NĐ-CP`** | Hiệu lực **`01/10/2022`** | Quy định chi tiết Luật An ninh mạng: thẩm định, giám sát, ứng phó sự cố & yêu cầu **lưu trữ dữ liệu tại Việt Nam** với doanh nghiệp xuyên biên giới thuộc diện điều chỉnh. |
+
+#### Cách phân biệt các điều luật & Mẹo nhớ năm ban hành (Gom cụm trùng năm)
+
+```mermaid
+flowchart LR
+    subgraph US["Mỹ & Quốc tế (Slide — Đi thi)"]
+        direction LR
+        U86["1986 (×2)<br/>CFAA • ECPA"] --> U96["1996 (×3)<br/>NIIPA • HIPAA • Espionage"] --> U99["1999 (×2)<br/>GLBA • SAFE Act"] --> U01["2001 (×2)<br/>PATRIOT • CoE Cybercrime"]
+    end
+
+    subgraph VNS["VN trên Slide (Đi thi)"]
+        direction LR
+        V08["2008 (×2)<br/>NĐ 90 • QĐ 59"] --> V11["2011 (×2)<br/>CT 897 • TT 23"] --> V15["2015<br/>Luật ATTT mạng 86"] --> V18["2018<br/>Luật ANM 24"]
+    end
+
+    subgraph VNN["VN Hiện hành (Thực tế)"]
+        direction LR
+        N23["2023 (×3)<br/>GDĐT 20 • NĐ 13 • QĐ 08"] --> N24["2024 (×2)<br/>Dữ liệu 60 • NĐ 147"] --> N25["2025 (×5)<br/>NĐ 23 • 71 • 91 • 116 • 148"]
+    end
+```
+
+#### Bảng 6: Gom cụm theo năm ban hành (mẹo nhớ 1 lần ăn cả chùm)
+
+| Nhóm | Năm ban hành | Các văn bản cùng năm | Mẹo neo nhanh *(ghi phụ ngày HL với VN hiện hành)* |
+|---|---|---|---|
+| **Mỹ & QT (Slide)** | **`1966` • `1974` • `1987`** | `FOIA` (`1966`) • `Federal Privacy Act` (`1974`) • `Computer Security Act` (`1987`) | 3 mốc lẻ sớm nhất: tự do thông tin → riêng tư liên bang → an toàn máy tính. |
+| **Mỹ (Slide)** | **`1986` *(cụm ×2)*** | `CFAA` (tội phạm máy tính) & `ECPA` (riêng tư giao tiếp điện tử) | *"Cặp 86 = 1 tội phạm + 1 nghe lén/giao tiếp điện tử"*. |
+| **Mỹ (Slide)** | **`1996` *(cụm ×3)*** | `NIIPA` (sửa CFAA, 20 năm tù), `HIPAA` (y tế, 250k USD / 10 năm tù), `Economic Espionage Act` (bí mật kinh tế) | *"Bộ ba 96"*: 1 phạt nặng máy tính + 1 y tế + 1 gián điệp kinh tế. |
+| **Mỹ (Slide)** | **`1999` *(cụm ×2)*** | `GLBA` (tài chính/ngân hàng/bảo hiểm/CK) & `SAFE Act` (mã hóa) | *"Cặp 99"*: Tiền (GLBA) & Mã hóa (SAFE). |
+| **Mỹ & EU (Slide)** | **`2001` *(cụm ×2)*** | `USA PATRIOT Act` (chống khủng bố Mỹ) & `CoE Convention on Cybercrime` (châu Âu) | *"Cặp 2001 = hậu 11/9 + Hiệp ước tội phạm mạng châu Âu"*. |
+| **QT (Slide)** | **`1986–1994`** *(giai đoạn)* | `TRIPS` (WTO — sở hữu trí tuệ thương mại) | Nhớ riêng khoảng đàm phán 8 năm; `U.S. Copyright Law` & `DMCA` slide không gắn 1 năm cố định (`DMCA` thực tế `1998`). |
+| **VN (Slide)** | **`2006` • `2010` • `2012` • `2013`** | `Luật CNTT 67/2006` • `QĐ 63/2010` • `NĐ 77/2012` (sửa `90`) • `NĐ 72/2013` (Internet/MXH) | 4 mốc lẻ: nền CNTT (`06`) → quy hoạch (`10`) → vá thư rác (`12`) → Internet/MXH (`13`). |
+| **VN (Slide)** | **`2008` *(cụm ×2)*** | `NĐ 90/2008` (chống thư rác) & `QĐ 59/2008` (chữ ký số) | *"Cặp 2008"*: `90` = Rác, `59` = Chữ ký số. |
+| **VN (Slide)** | **`2011` *(cụm ×2)*** | `CT 897/2011` (tăng cường ATTT số) & `TT 23/2011` (mạng TSLCD Đảng, NN) | *"Cặp 2011"*: Chỉ thị `897` + Thông tư `23`. |
+| **VN (Slide)** | **`2015` & `2018`** *(trụ cột)* | `86/2015/QH13` (ATTT mạng) & `24/2018/QH14` (An ninh mạng) | *"86–2015 trước (kỹ thuật) → 24–2018 sau (ANQG)"*. |
+| **VN (Hiện hành)** | **`2016` • `2020` • `2022`** | `NĐ 85/2016` (5 cấp độ) • `NĐ 91/2020` (rác, HL `10/2020`) • `NĐ 53/2022` (lưu trữ VN, HL `10/2022`) | 3 nghị định bản lề trước làn sóng luật 2023–2025. |
+| **VN (Hiện hành)** | **`2023` *(cụm ×3)*** | `Luật GDĐT 20/2023` (HL `07/2024`), `NĐ 13/2023` (BVDLCN cũ), `QĐ 08 & TT 19/2023` (TSLCD) | Bộ 3 chuyển tiếp: chữ ký số + dữ liệu cá nhân + mạng chuyên dùng. |
+| **VN (Hiện hành)** | **`2024` *(cụm ×2)*** | `Luật Dữ liệu 60/2024` (HL `07/2025`) & `NĐ 147/2024` (Internet/MXH, HL `12/2024`) | Cặp dữ liệu quốc gia + xác thực MXH bằng SĐT. |
+| **VN (Hiện hành)** | **`2025` *(siêu năm ×5)*** | `NĐ 23/2025` (HL `04/2025`), `Luật CN số 71/2025` (HL `01/2026`), `Luật BVDLCN 91/2025` (HL `01/2026`), `Luật ANM 116/2025` (HL `07/2026`), `Luật CĐS 148/2025` (HL `07/2026`) | *"Siêu năm 2025"*: gom hợp nhất `86+24 → 116`, nâng `NĐ 13 → Luật 91`, thay `CNTT 2006 → 71+148`. |
+
+#### Bảng 7: Phân biệt trực diện 6 nhóm điều luật dễ nhầm nhất
+
+| Nhóm dễ nhầm | Phân biệt rạch ròi từng văn bản (Từ khóa ăn điểm) |
+|---|---|
+| **1. Tội phạm máy tính Mỹ** | `CFAA (1986)` = gốc tội phạm lạm dụng máy tính • `Computer Security Act (1987)` = nguyên tắc an toàn hệ thống • `NIIPA (1996)` = sửa đổi `CFAA`, **đến 20 năm tù** • `USA PATRIOT (2001)` = mở rộng quyền **chống khủng bố**. |
+| **2. Quyền riêng tư Mỹ** | `Federal Privacy (1974)` = khung riêng tư liên bang đầu tiên • `ECPA (1986)` = **giao tiếp điện tử** • `HIPAA (1996)` = **dữ liệu y tế** • `GLBA (1999)` = **ngân hàng, bảo hiểm, chứng khoán** (*slide dịch "hãng an ninh"*). |
+| **3. Hai mức phạt cùng năm `1996`** | `NIIPA (1996)` = **20 năm tù** (tội phạm máy tính) **≠** `HIPAA (1996)` = **250.000 USD hoặc 10 năm tù** (rò rỉ dữ liệu y tế). |
+| **4. Thông tin / Gián điệp / Mã hóa Mỹ** | `FOIA (1966)` = **công dân truy nhập thông tin** không hại ANQG • `Economic Espionage (1996)` = chống đánh cắp **bí mật kinh tế & công nghệ** • `SAFE Act (1999)` = quyền sử dụng **mã hóa**. |
+| **5. Luật trụ cột Việt Nam** | *Đi thi (slide):* `86/2015/QH13` = **ATTT mạng** (kỹ thuật HTTT, mật mã dân sự) **≠** `24/2018/QH14` = **An ninh mạng** (ANQG, trật tự xã hội). *Thực tế:* hợp nhất thành **`116/2025/QH15`** (HL `01/07/2026`). |
+| **6. Văn bản dưới luật VN trên slide** | `NĐ 90/2008` & `77/2012` = **thư rác** (`77` sửa `90`) • `QĐ 59/2008` = **chữ ký số** • `TT 23/2011` = **mạng TSLCD Đảng, NN** • `NĐ 72/2013` = **Internet & mạng xã hội**. |
+
 > **Lưu ý 2 tầng — 3 điểm quan trọng về pháp luật quốc tế & Việt Nam (`tr. 17–18, sl. 65, 67–69`):**
 > 1. **Lỗi dịch *"securities firms"* ở slide 65:** Slide ghi `GLBA 1999` điều chỉnh *"ngân hàng, bảo hiểm và các hãng an ninh"*. Bản chất chuẩn: **"securities firms"** nghĩa là **công ty chứng khoán** (tài chính), không phải hãng bảo vệ/an ninh mạng.
 > 2. **Vị trí của `DMCA` ở slide 67:** Slide xếp `DMCA` vào mục *"Các tổ chức luật quốc tế"*. Bản chất chuẩn: **DMCA (1998)** thực chất là **đạo luật liên bang của Hoa Kỳ** (nội luật hóa hiệp ước bản quyền WIPO), không phải tổ chức hay điều ước quốc tế — dù có sức ảnh hưởng rộng toàn cầu.
-> 3. **Cập nhật pháp luật Việt Nam & phân biệt 2 luật trụ cột:** Nhiều nghị định cũ giai đoạn `2008–2013` hiện đã được thay thế (chống thư rác → `NĐ 91/2020/NĐ-CP`; Internet & MXH → `NĐ 147/2024/NĐ-CP`; thêm `NĐ 13/2023/NĐ-CP` về bảo vệ dữ liệu cá nhân). Riêng 2 luật trụ cột: **Luật ATTT mạng `86/2015`** thiên về bảo vệ kỹ thuật hệ thống thông tin & mật mã dân sự, còn **Luật An ninh mạng `24/2018`** thiên về an ninh quốc gia & trật tự xã hội trên không gian mạng. *(Đi thi vẫn bám số hiệu và năm của slide.)*
+> 3. **Cập nhật pháp luật Việt Nam (mốc 2025–2026) & tách bạch đi thi vs thực tế:** Slide giữ danh mục `2006–2018` (`86/2015` thiên về bảo vệ kỹ thuật hệ thống & mật mã dân sự; `24/2018` thiên về an ninh quốc gia & trật tự xã hội). Thực tế đến `2026`, khung pháp lý đã được hợp nhất & nâng cấp mạnh với **Luật An ninh mạng `116/2025/QH15`**, **Luật BVDLCN `91/2025/QH15`** (từ `NĐ 13/2023`), **Luật Dữ liệu `60/2024/QH15`**, **Luật CN công nghệ số `71/2025/QH15`**, **Luật Chuyển đổi số `148/2025/QH15`**, **Luật Giao dịch điện tử `20/2023/QH15` + `NĐ 23/2025`**, cùng **`NĐ 147/2024`**, **`NĐ 91/2020`**, **`QĐ 08/2023`**, **`NĐ 85/2016`** và **`NĐ 53/2022`** (chi tiết ở Bảng 4–5 trên). *(Đi thi vẫn bám số hiệu và năm của slide.)*
 
 ---
 

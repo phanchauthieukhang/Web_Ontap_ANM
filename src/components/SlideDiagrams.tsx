@@ -4831,6 +4831,461 @@ const LawPolicyEthicsDiagram: React.FC = () => (
   </svg>
 );
 
+type LawTab = 'us' | 'vn-slide' | 'vn-now';
+
+interface LawItem {
+  code: string;
+  desc: string;
+  note?: string;
+}
+
+interface LawCluster {
+  id: string;
+  year: string;
+  clusterTag?: string;
+  accent: 'sky' | 'amber' | 'rose' | 'emerald' | 'purple';
+  items: LawItem[];
+}
+
+const LAW_TIMELINE_DATA: Record<
+  LawTab,
+  {
+    subtitle: string;
+    badge: string;
+    footer: string;
+    rows: LawCluster[][];
+  }
+> = {
+  us: {
+    subtitle: 'Trục năm ban hành — gom 4 cụm trùng năm (1986, 1996, 1999, 2001) • Đi thi bám đúng mốc trên slide',
+    badge: 'ĐI THI — SLIDE 63–67',
+    footer:
+      'Ghi chú không gắn 1 năm cố định trên slide: U.S. Copyright Law (bản quyền tài liệu số) • TRIPS (WTO đàm phán 1986–1994) • DMCA (slide xếp ở mục quốc tế; thực tế là luật liên bang Mỹ 1998).',
+    rows: [
+      [
+        {
+          id: 'us-1966',
+          year: '1966',
+          accent: 'sky',
+          items: [{ code: 'FOIA', desc: 'Tự do thông tin' }],
+        },
+        {
+          id: 'us-1974',
+          year: '1974',
+          accent: 'sky',
+          items: [{ code: 'Federal Privacy Act', desc: 'Riêng tư liên bang' }],
+        },
+        {
+          id: 'us-1986',
+          year: '1986',
+          clusterTag: 'Cụm ×2',
+          accent: 'amber',
+          items: [
+            { code: 'CFAA', desc: 'Tội phạm / lạm dụng máy tính' },
+            { code: 'ECPA', desc: 'Riêng tư giao tiếp điện tử' },
+          ],
+        },
+        {
+          id: 'us-1987',
+          year: '1987',
+          accent: 'sky',
+          items: [{ code: 'Computer Security Act', desc: 'Nguyên tắc an toàn HTTT' }],
+        },
+      ],
+      [
+        {
+          id: 'us-1996',
+          year: '1996',
+          clusterTag: 'Cụm ×3',
+          accent: 'rose',
+          items: [
+            { code: 'NIIPA', desc: 'Sửa CFAA • đến 20 năm tù' },
+            { code: 'HIPAA', desc: 'Y tế • 250k USD / 10 năm tù' },
+            { code: 'Economic Espionage', desc: 'Chống gián điệp kinh tế' },
+          ],
+        },
+        {
+          id: 'us-1999',
+          year: '1999',
+          clusterTag: 'Cụm ×2',
+          accent: 'emerald',
+          items: [
+            { code: 'GLBA', desc: 'Ngân hàng, bảo hiểm, CK*' },
+            { code: 'SAFE Act', desc: 'Mã hóa & tự do thông tin' },
+          ],
+        },
+        {
+          id: 'us-2001',
+          year: '2001',
+          clusterTag: 'Cụm ×2',
+          accent: 'purple',
+          items: [
+            { code: 'USA PATRIOT Act', desc: 'Chống khủng bố (Mỹ)' },
+            { code: 'CoE Cybercrime', desc: 'Hiệp ước châu Âu' },
+          ],
+        },
+      ],
+    ],
+  },
+  'vn-slide': {
+    subtitle: 'Trục năm ban hành — gom 2 cụm trùng năm (2008, 2011) & cặp luật trụ cột (2015, 2018) • Đi thi bám đúng bảng này',
+    badge: 'ĐI THI — SLIDE 68–69',
+    footer:
+      'Mẹo nhớ: 2006 (Luật CNTT) → 2008 (90 + 59) → 2010 (QĐ 63) → 2011 (897 + 23) → 2012 (77 sửa 90) → 2013 (NĐ 72) → 2015 (86 ATTT mạng) → 2018 (24 ANM).',
+    rows: [
+      [
+        {
+          id: 'vns-2006',
+          year: '2006',
+          accent: 'sky',
+          items: [{ code: 'Luật CNTT 67/QH11', desc: '12/07/2006' }],
+        },
+        {
+          id: 'vns-2008',
+          year: '2008',
+          clusterTag: 'Cụm ×2',
+          accent: 'amber',
+          items: [
+            { code: 'NĐ 90/2008', desc: 'Chống thư rác' },
+            { code: 'QĐ 59/2008', desc: 'Tiêu chuẩn chữ ký số' },
+          ],
+        },
+        {
+          id: 'vns-2010',
+          year: '2010',
+          accent: 'sky',
+          items: [{ code: 'QĐ 63/QĐ-TTg', desc: 'Quy hoạch ATTT số đến 2020' }],
+        },
+        {
+          id: 'vns-2011',
+          year: '2011',
+          clusterTag: 'Cụm ×2',
+          accent: 'emerald',
+          items: [
+            { code: 'CT 897/CT-TTg', desc: 'Tăng cường ATTT số' },
+            { code: 'TT 23/2011', desc: 'Mạng TSLCD Đảng, NN' },
+          ],
+        },
+      ],
+      [
+        {
+          id: 'vns-2012',
+          year: '2012',
+          accent: 'sky',
+          items: [{ code: 'NĐ 77/2012', desc: 'Sửa đổi NĐ 90 chống thư rác' }],
+        },
+        {
+          id: 'vns-2013',
+          year: '2013',
+          accent: 'sky',
+          items: [{ code: 'NĐ 72/2013', desc: 'Dịch vụ Internet & MXH' }],
+        },
+        {
+          id: 'vns-2015',
+          year: '2015',
+          clusterTag: 'Luật trụ cột',
+          accent: 'rose',
+          items: [{ code: 'Luật ATTT mạng 86/QH13', desc: '19/11/2015 • Kỹ thuật & mật mã' }],
+        },
+        {
+          id: 'vns-2018',
+          year: '2018',
+          clusterTag: 'Luật trụ cột',
+          accent: 'purple',
+          items: [{ code: 'Luật ANM 24/QH14', desc: '12/06/2018 • ANQG & không gian mạng' }],
+        },
+      ],
+    ],
+  },
+  'vn-now': {
+    subtitle: 'Trục chính = NĂM BAN HÀNH (ghi phụ ngày hiệu lực HL) • Không dùng nhóm này làm đáp án bẫy khi thi theo slide cũ',
+    badge: 'THỰC TẾ 2016–2026',
+    footer:
+      'Siêu năm 2025: 5 văn bản lớn ban hành cùng năm, tạo hành lang pháp lý thống nhất (hợp nhất 86/2015 & 24/2018 thành Luật ANM 116/2025, nâng NĐ 13 lên Luật 91/2025).',
+    rows: [
+      [
+        {
+          id: 'vnn-2016',
+          year: '2016',
+          accent: 'sky',
+          items: [{ code: 'NĐ 85/2016', desc: 'ATTT theo 5 cấp độ' }],
+        },
+        {
+          id: 'vnn-2020',
+          year: '2020',
+          accent: 'sky',
+          items: [{ code: 'NĐ 91/2020', desc: 'Rác • Brandname • 5656', note: 'HL: 10/2020' }],
+        },
+        {
+          id: 'vnn-2022',
+          year: '2022',
+          accent: 'sky',
+          items: [{ code: 'NĐ 53/2022', desc: 'Chi tiết Luật ANM / lưu trữ VN', note: 'HL: 10/2022' }],
+        },
+        {
+          id: 'vnn-2023',
+          year: '2023',
+          clusterTag: 'Cụm ×3',
+          accent: 'amber',
+          items: [
+            { code: 'Luật GDĐT 20/2023', desc: 'Chữ ký số', note: 'HL: 07/2024' },
+            { code: 'NĐ 13/2023', desc: 'Bảo vệ DLCN (cũ)' },
+            { code: 'QĐ 08 & TT 19/2023', desc: 'Mạng TSLCD mới' },
+          ],
+        },
+      ],
+      [
+        {
+          id: 'vnn-2024',
+          year: '2024',
+          clusterTag: 'Cụm ×2',
+          accent: 'emerald',
+          items: [
+            { code: 'Luật Dữ liệu 60/2024', desc: 'TT Dữ liệu QG', note: 'HL: 07/2025' },
+            { code: 'NĐ 147/2024', desc: 'Internet & xác thực MXH', note: 'HL: 12/2024' },
+          ],
+        },
+        {
+          id: 'vnn-2025',
+          year: '2025',
+          clusterTag: 'Siêu năm ×5',
+          accent: 'rose',
+          items: [
+            { code: 'NĐ 23/2025', desc: 'Chữ ký điện tử & dịch vụ tin cậy', note: 'HL: 04/2025' },
+            { code: 'Luật CN số 71/2025', desc: 'Công nghiệp công nghệ số', note: 'HL: 01/2026' },
+            { code: 'Luật BVDLCN 91/2025', desc: 'Nâng tầm từ NĐ 13/2023', note: 'HL: 01/2026' },
+            { code: 'Luật ANM 116/2025', desc: 'Hợp nhất 86/2015 + 24/2018', note: 'HL: 07/2026' },
+            { code: 'Luật CĐS 148/2025', desc: 'Thay thế Luật CNTT 2006', note: 'HL: 07/2026' },
+          ],
+        },
+      ],
+    ],
+  },
+};
+
+const CLUSTER_STYLE_MAP = {
+  sky: {
+    card: 'border-sky-300 bg-sky-50/80 dark:border-sky-700/80 dark:bg-sky-950/30',
+    badge: 'bg-sky-600 text-white dark:bg-sky-500',
+    tag: 'bg-sky-100 text-sky-800 dark:bg-sky-900/70 dark:text-sky-200',
+  },
+  amber: {
+    card: 'border-amber-400 bg-amber-50/85 dark:border-amber-600/80 dark:bg-amber-950/30',
+    badge: 'bg-amber-500 text-white dark:bg-amber-500',
+    tag: 'bg-amber-200/80 text-amber-900 dark:bg-amber-900/70 dark:text-amber-200',
+  },
+  rose: {
+    card: 'border-rose-400 bg-rose-50/85 dark:border-rose-600/80 dark:bg-rose-950/30',
+    badge: 'bg-rose-600 text-white dark:bg-rose-500',
+    tag: 'bg-rose-200/80 text-rose-900 dark:bg-rose-900/70 dark:text-rose-200',
+  },
+  emerald: {
+    card: 'border-emerald-400 bg-emerald-50/85 dark:border-emerald-600/80 dark:bg-emerald-950/30',
+    badge: 'bg-emerald-600 text-white dark:bg-emerald-500',
+    tag: 'bg-emerald-200/80 text-emerald-900 dark:bg-emerald-900/70 dark:text-emerald-200',
+  },
+  purple: {
+    card: 'border-purple-400 bg-purple-50/85 dark:border-purple-600/80 dark:bg-purple-950/30',
+    badge: 'bg-purple-600 text-white dark:bg-purple-500',
+    tag: 'bg-purple-200/80 text-purple-900 dark:bg-purple-900/70 dark:text-purple-200',
+  },
+};
+
+const LawTimelineDiagram: React.FC = () => {
+  const [tab, setTab] = useState<LawTab>('us');
+  const [hideYears, setHideYears] = useState(false);
+  const [revealedIds, setRevealedIds] = useState<Record<string, boolean>>({});
+
+  const data = LAW_TIMELINE_DATA[tab];
+
+  const handleSelectTab = (next: LawTab) => {
+    setTab(next);
+    setRevealedIds({});
+  };
+
+  const handleToggleHide = () => {
+    setHideYears((prev) => !prev);
+    setRevealedIds({});
+  };
+
+  const toggleReveal = (id: string) => {
+    if (!hideYears) return;
+    setRevealedIds((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
+  const tabs: { id: LawTab; label: string }[] = [
+    { id: 'us', label: 'Mỹ & QT (Slide)' },
+    { id: 'vn-slide', label: 'VN trên Slide (2006–2018)' },
+    { id: 'vn-now', label: 'VN Hiện hành (2016–2026)' },
+  ];
+
+  return (
+    <div
+      className="rounded-xl border border-slate-300 bg-slate-100/90 p-3 sm:p-4 dark:border-slate-700 dark:bg-slate-900/80 space-y-3"
+      role="region"
+      aria-label="Sơ đồ dòng thời gian tương tác các văn bản pháp luật ATTT theo năm ban hành"
+    >
+      {/* Hidden SVG ArrowDefs to keep unique prefix convention */}
+      <svg className="sr-only" aria-hidden="true">
+        <ArrowDefs prefix="b7g" />
+      </svg>
+
+      {/* Header + Controls */}
+      <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold tracking-wide text-slate-900 dark:text-white uppercase">
+            Dòng thời gian văn bản pháp luật ATTT theo năm ban hành
+          </p>
+          <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5">
+            {data.subtitle}
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={handleToggleHide}
+          className={`shrink-0 rounded-lg border px-3 py-1.5 text-[11px] font-bold transition ${
+            hideYears
+              ? 'border-amber-500 bg-amber-500 text-white hover:bg-amber-600'
+              : 'border-slate-300 bg-white text-slate-700 hover:border-amber-400 hover:text-amber-700 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-amber-500 dark:hover:text-amber-300'
+          }`}
+        >
+          {hideYears ? 'Hiện lại tất cả năm' : 'Ẩn năm để tự nhẩm'}
+        </button>
+      </div>
+
+      {/* Tabs */}
+      <div className="flex flex-wrap items-center gap-1.5">
+        {tabs.map((t) => {
+          const active = tab === t.id;
+          return (
+            <button
+              key={t.id}
+              type="button"
+              onClick={() => handleSelectTab(t.id)}
+              aria-pressed={active}
+              className={`rounded-lg px-3 py-1.5 text-[11px] font-semibold transition border ${
+                active
+                  ? 'border-sky-600 bg-sky-600 text-white shadow-sm dark:border-sky-500 dark:bg-sky-500'
+                  : 'border-slate-300 bg-white/90 text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-slate-800'
+              }`}
+            >
+              {t.label}
+            </button>
+          );
+        })}
+        <span className="ml-auto rounded-full bg-slate-200/90 px-2.5 py-0.5 text-[10px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+          {data.badge}
+        </span>
+      </div>
+
+      {hideYears && (
+        <p className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-1.5 text-[11px] font-medium text-amber-900 dark:border-amber-700/70 dark:bg-amber-950/40 dark:text-amber-200">
+          Đang ẩn năm ban hành — nhấn trực tiếp vào từng thẻ năm <span className="font-bold">????</span> để lật đáp án kiểm tra trí nhớ.
+        </p>
+      )}
+
+      {/* Timeline Rows */}
+      <div className="space-y-3">
+        {data.rows.map((row, rowIdx) => (
+          <div key={`${tab}-${rowIdx}`} className="relative">
+            {/* Horizontal connecting SVG rail behind cards on desktop */}
+            <svg
+              viewBox="0 0 800 8"
+              preserveAspectRatio="none"
+              className="hidden sm:block absolute left-2 right-2 top-[18px] h-2 w-[calc(100%-16px)] pointer-events-none"
+              aria-hidden="true"
+            >
+              <line
+                x1="0"
+                y1="4"
+                x2="788"
+                y2="4"
+                className="stroke-slate-300 dark:stroke-slate-600"
+                strokeWidth="2.5"
+                strokeDasharray="6 4"
+              />
+              <polygon points="788,0 800,4 788,8" className="fill-slate-400 dark:fill-slate-500" />
+            </svg>
+
+            <div
+              className={`relative grid gap-2.5 ${
+                row.length === 2
+                  ? 'grid-cols-1 md:grid-cols-[260px_1fr]'
+                  : row.length === 3
+                  ? 'grid-cols-1 sm:grid-cols-3'
+                  : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4'
+              }`}
+            >
+              {row.map((cluster) => {
+                const st = CLUSTER_STYLE_MAP[cluster.accent];
+                const isHidden = hideYears && !revealedIds[cluster.id];
+                const isWideCluster = tab === 'vn-now' && cluster.id === 'vnn-2025';
+                return (
+                  <div
+                    key={cluster.id}
+                    className={`rounded-xl border p-2.5 transition ${st.card}`}
+                  >
+                    <div className="flex items-center gap-1.5 mb-2">
+                      <button
+                        type="button"
+                        onClick={() => toggleReveal(cluster.id)}
+                        disabled={!hideYears}
+                        className={`rounded-md px-2 py-0.5 text-[11px] font-bold tracking-wide transition ${
+                          isHidden
+                            ? 'bg-amber-500 text-white hover:bg-amber-600 cursor-pointer ring-2 ring-amber-300 dark:ring-amber-700'
+                            : `${st.badge} ${hideYears ? 'cursor-pointer' : 'cursor-default'}`
+                        }`}
+                        title={hideYears ? 'Nhấn để ẩn/hiện năm' : undefined}
+                      >
+                        {isHidden ? '????' : cluster.year}
+                      </button>
+                      {cluster.clusterTag && (
+                        <span className={`rounded-full px-1.5 py-0.5 text-[9.5px] font-bold ${st.tag}`}>
+                          {cluster.clusterTag}
+                        </span>
+                      )}
+                    </div>
+
+                    <div
+                      className={`grid gap-1.5 ${
+                        isWideCluster ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'
+                      }`}
+                    >
+                      {cluster.items.map((item) => (
+                        <div
+                          key={item.code}
+                          className="rounded-lg border border-white/80 bg-white/90 px-2 py-1.5 shadow-sm dark:border-slate-700/70 dark:bg-slate-900/75"
+                        >
+                          <p className="text-[11px] font-bold text-slate-900 dark:text-white leading-tight">
+                            {item.code}
+                          </p>
+                          <p className="text-[10px] text-slate-600 dark:text-slate-300 leading-snug mt-0.5">
+                            {item.desc}
+                          </p>
+                          {item.note && (
+                            <p className="text-[9px] font-semibold text-sky-700 dark:text-sky-300 mt-0.5">
+                              {item.note}
+                            </p>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Footer note */}
+      <p className="rounded-lg border border-slate-200 bg-white/75 px-3 py-1.5 text-[10.5px] text-slate-600 dark:border-slate-700/80 dark:bg-slate-800/60 dark:text-slate-300">
+        {data.footer}
+      </p>
+    </div>
+  );
+};
+
 export const SlideDiagram: React.FC<SlideDiagramProps> = ({ diagramId, caption }) => {
   const renderDiagram = () => {
     switch (diagramId) {
@@ -4930,6 +5385,8 @@ export const SlideDiagram: React.FC<SlideDiagramProps> = ({ diagramId, caption }
         return <Iso27000PdcaDiagram />;
       case 'b7-law-policy-ethics':
         return <LawPolicyEthicsDiagram />;
+      case 'b7-law-timeline':
+        return <LawTimelineDiagram />;
       default:
         return null;
     }

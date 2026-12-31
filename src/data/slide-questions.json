@@ -13742,6 +13742,102 @@
     "reviewStatus": "academic_caution"
   },
   {
+    "id": 7045,
+    "originalQuestion": "Trong nhóm các đạo luật ATTT của Hoa Kỳ trên slide, đạo luật nào KHÔNG thuộc bộ ba cùng ban hành năm 1996?",
+    "displayQuestion": "Trong nhóm các đạo luật ATTT của Hoa Kỳ trên slide, đạo luật nào KHÔNG thuộc bộ ba cùng ban hành năm 1996?",
+    "originalAnswer": "Electronic Communications Privacy Act (ECPA)",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-intl-law",
+    "conceptName": "Phân biệt năm ban hành luật Mỹ",
+    "tier": 2,
+    "sectionId": "b7-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "National Information Infrastructure Protection Act",
+        "isCorrect": false,
+        "distractorRationale": "Đạo luật sửa đổi CFAA này được ban hành năm 1996, tăng khung phạt tội phạm máy tính đến 20 năm tù."
+      },
+      {
+        "id": "B",
+        "text": "Health Insurance Portability and Accountability Act",
+        "isCorrect": false,
+        "distractorRationale": "Đây là HIPAA, ban hành năm 1996 để bảo vệ tính bí mật và an toàn dữ liệu y tế người bệnh."
+      },
+      {
+        "id": "C",
+        "text": "Electronic Communications Privacy Act (ECPA)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Economic Espionage Act (Chống gián điệp kinh tế)",
+        "isCorrect": false,
+        "distractorRationale": "Đạo luật chống gián điệp kinh tế và bí mật công nghệ này cũng được ban hành vào năm 1996."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Bộ ba đạo luật Mỹ cùng ban hành năm 1996 trên slide gồm NIIPA, HIPAA và Economic Espionage Act. Riêng Electronic Communications Privacy Act (ECPA) ban hành năm 1986 (cùng năm với CFAA).",
+      "keyTakeaway": "Cụm 1986 = CFAA + ECPA; Cụm 1996 = NIIPA + HIPAA + Economic Espionage Act."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16–17 (sl. 64–66)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 7046,
+    "originalQuestion": "Trong hệ thống văn bản dưới luật của Việt Nam trên slide, phương án nào ghép ĐÚNG cả số hiệu, năm ban hành và phạm vi điều chỉnh?",
+    "displayQuestion": "Trong hệ thống văn bản dưới luật của Việt Nam trên slide, phương án nào ghép ĐÚNG cả số hiệu, năm ban hành và phạm vi điều chỉnh?",
+    "originalAnswer": "QĐ 59/2008: chữ ký số; TT 23/2011: mạng TSLCD; NĐ 72/2013: Internet",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "slide-7",
+    "topicName": "Bài 5: Quản lý, pháp luật và chính sách ATTT",
+    "conceptId": "b7-vn-law",
+    "conceptName": "Số hiệu & năm văn bản Việt Nam",
+    "tier": 3,
+    "sectionId": "b7-s8",
+    "options": [
+      {
+        "id": "A",
+        "text": "QĐ 59/2008: thư rác; TT 23/2011: Internet; NĐ 72/2013: chữ ký số",
+        "isCorrect": false,
+        "distractorRationale": "Ghép sai phạm vi cả ba văn bản; thư rác thuộc NĐ 90/2008 và NĐ 77/2012."
+      },
+      {
+        "id": "B",
+        "text": "NĐ 90/2008: chữ ký số; NĐ 77/2012: mạng TSLCD; TT 23/2011: thư rác",
+        "isCorrect": false,
+        "distractorRationale": "NĐ 90/2008 và NĐ 77/2012 đều về chống thư rác; TT 23/2011 quản lý mạng truyền số liệu chuyên dùng."
+      },
+      {
+        "id": "C",
+        "text": "NĐ 77/2012: Internet; QĐ 59/2008: mạng TSLCD; NĐ 72/2013: thư rác",
+        "isCorrect": false,
+        "distractorRationale": "NĐ 72/2013 mới điều chỉnh Internet & mạng xã hội, còn QĐ 59/2008 về chữ ký số."
+      },
+      {
+        "id": "D",
+        "text": "QĐ 59/2008: chữ ký số; TT 23/2011: mạng TSLCD; NĐ 72/2013: Internet",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo sl. 68–69 (tr. 17–18): QĐ 59/2008/QĐ-BTTTT ban hành chuẩn bắt buộc về chữ ký số; TT 23/2011/TT-BTTTT về mạng truyền số liệu chuyên dùng của cơ quan Đảng, Nhà nước; NĐ 72/2013/NĐ-CP về dịch vụ Internet, thông tin trên mạng và mạng xã hội.",
+      "keyTakeaway": "2008 (90 rác, 59 chữ ký số) • 2011 (TT 23 mạng TSLCD) • 2012 (77 sửa 90) • 2013 (72 Internet/MXH)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17–18 (sl. 68–69)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
     "id": 8001,
     "originalQuestion": "Một nhân viên cơ quan nhận email mạo danh từ địa chỉ cá nhân gửi vào hộp thư nội bộ, đính kèm tệp bảng tính chứa mã macro tự gửi tiếp tới toàn bộ danh bạ khi mở. Chuỗi phòng vệ phối hợp nào chặn hiệu quả nhất kịch bản xuyên suốt này?",
     "displayQuestion": "Một nhân viên cơ quan nhận email mạo danh từ địa chỉ cá nhân gửi vào hộp thư nội bộ, đính kèm tệp bảng tính chứa mã macro tự gửi tiếp tới toàn bộ danh bạ khi mở. Chuỗi phòng vệ phối hợp nào chặn hiệu quả nhất kịch bản xuyên suốt này?",
