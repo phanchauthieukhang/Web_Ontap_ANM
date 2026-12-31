@@ -1,0 +1,913 @@
+[
+  {
+    "id": 9201,
+    "originalQuestion": "Hình thức tấn công phi kỹ thuật nhắm vào tâm lý cả tin, ngây thơ, tò mò và lòng tham của con người gọi là gì?",
+    "displayQuestion": "Hình thức tấn công phi kỹ thuật nhắm vào tâm lý cả tin, ngây thơ, tò mò và lòng tham của con người gọi là gì?",
+    "originalAnswer": "Social Engineering",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Social Engineering",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Session Hijacking",
+        "isCorrect": false,
+        "distractorRationale": "Session Hijacking là kỹ thuật chiếm quyền phiên làm việc đang hoạt động của nạn nhân."
+      },
+      {
+        "id": "C",
+        "text": "Browser Hijacking",
+        "isCorrect": false,
+        "distractorRationale": "Browser Hijacking là kỹ thuật thay đổi thiết lập để chuyển hướng trình duyệt."
+      },
+      {
+        "id": "D",
+        "text": "Man-in-the-Middle",
+        "isCorrect": false,
+        "distractorRationale": "Man-in-the-Middle là kỹ thuật đứng giữa đọc, sửa và chuyển tiếp gói tin."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Social Engineering là tấn công phi kỹ thuật lợi dụng các điểm yếu tâm lý của con người.",
+      "keyTakeaway": "Tấn công vào tâm lý người dùng là Social Engineering."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 44"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9202,
+    "originalQuestion": "Trong 5 nhóm công cụ tấn công, công cụ Wardialer được dùng để thực hiện mục tiêu nào?",
+    "displayQuestion": "Trong 5 nhóm công cụ tấn công, công cụ Wardialer được dùng để thực hiện mục tiêu nào?",
+    "originalAnswer": "Quét dải số điện thoại tìm modem trực",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quét cổng TCP và UDP tìm dịch vụ mở",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chức năng của Port Scanner như Nmap, Netcat hoặc Umit."
+      },
+      {
+        "id": "B",
+        "text": "Quét dải số điện thoại tìm modem trực",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Ghi nhận thao tác gõ phím trên thiết bị",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chức năng của công cụ Keylogger phần cứng hoặc phần mềm."
+      },
+      {
+        "id": "D",
+        "text": "Bắt và đọc gói tin truyền qua mạng LAN",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chức năng của Sniffer như Wireshark hoặc Ettercap."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Wardialer là phần mềm quét số điện thoại nhằm dò tìm các đường dây modem còn hoạt động.",
+      "keyTakeaway": "Wardialer gắn với dò đường dây điện thoại modem."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 21"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9203,
+    "originalQuestion": "Trong phần công cụ tấn công của bài học, Paros và WebScarab được xếp chung nhóm với Acunetix để phục vụ mục đích nào?",
+    "displayQuestion": "Trong phần công cụ tấn công của bài học, Paros và WebScarab được xếp chung nhóm với Acunetix để phục vụ mục đích nào?",
+    "originalAnswer": "Quét lỗ hổng bảo mật trên website",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bắt gói tin lưu thông trên mạng LAN",
+        "isCorrect": false,
+        "distractorRationale": "Nhiệm vụ này thuộc về Sniffer như Wireshark và Ettercap."
+      },
+      {
+        "id": "B",
+        "text": "Bẻ mật khẩu qua các giao thức mạng",
+        "isCorrect": false,
+        "distractorRationale": "Nhiệm vụ này thuộc về cặp công cụ Hydra và Medusa."
+      },
+      {
+        "id": "C",
+        "text": "Quét lỗ hổng bảo mật trên website",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Dựng đường hầm mã hóa giấu địa chỉ",
+        "isCorrect": false,
+        "distractorRationale": "Nhiệm vụ này thuộc về các mô hình ẩn danh như VPN hoặc Tor."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Bài học xếp Acunetix, AppScan, Paros, WebScarab và Havij vào nhóm công cụ quét lỗ hổng website.",
+      "keyTakeaway": "Nhớ phân biệt cách xếp của slide với vai trò thực tế của từng công cụ."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 22"
+    ],
+    "academicNote": "Slide ghi: Paros và WebScarab thuộc nhóm quét lỗ hổng website. Bản chất chuẩn: cả hai là Intercepting Proxy (chặn, xem, sửa lưu lượng HTTP); Havij là công cụ khai thác SQL Injection.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9204,
+    "originalQuestion": "Theo số liệu của Symantec được trích dẫn trong bài học, thiệt hại trung bình mỗi năm do tấn công mạng gây ra với một công ty lớn là bao nhiêu?",
+    "displayQuestion": "Theo số liệu của Symantec được trích dẫn trong bài học, thiệt hại trung bình mỗi năm do tấn công mạng gây ra với một công ty lớn là bao nhiêu?",
+    "originalAnswer": "2,2 triệu USD/năm",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,1 triệu USD/năm",
+        "isCorrect": false,
+        "distractorRationale": "Con số này thấp hơn một nửa mức thiệt hại Symantec nêu trong bài."
+      },
+      {
+        "id": "B",
+        "text": "1,8 triệu USD/năm",
+        "isCorrect": false,
+        "distractorRationale": "Mức thống kê được dẫn chiếu trong bài là 2,2 triệu USD/năm."
+      },
+      {
+        "id": "C",
+        "text": "3,4 triệu USD/năm",
+        "isCorrect": false,
+        "distractorRationale": "Con số này cao hơn mức trung bình được trích dẫn từ Symantec."
+      },
+      {
+        "id": "D",
+        "text": "2,2 triệu USD/năm",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Bài học dẫn số liệu Symantec cho thấy công ty lớn thiệt hại trung bình 2,2 triệu USD mỗi năm.",
+      "keyTakeaway": "Mốc thiệt hại Symantec trong bài là 2,2 triệu USD/năm."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 13-15"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9205,
+    "originalQuestion": "Trong bảng thống kê lỗ hổng lịch sử ở đầu bài học, hệ điều hành nào ghi nhận con số cao nhất là 2.563 lỗ hổng?",
+    "displayQuestion": "Trong bảng thống kê lỗ hổng lịch sử ở đầu bài học, hệ điều hành nào ghi nhận con số cao nhất là 2.563 lỗ hổng?",
+    "originalAnswer": "Android",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "Android",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Linux kernel",
+        "isCorrect": false,
+        "distractorRationale": "Linux kernel ghi nhận 2.357 lỗ hổng trong bảng thống kê lịch sử đó."
+      },
+      {
+        "id": "C",
+        "text": "Mac OSX",
+        "isCorrect": false,
+        "distractorRationale": "Mac OSX ghi nhận 2.212 lỗ hổng trong cùng mốc thống kê."
+      },
+      {
+        "id": "D",
+        "text": "Windows 10",
+        "isCorrect": false,
+        "distractorRationale": "Windows 10 ghi nhận 1.111 lỗ hổng, thấp nhất trong 4 mục liệt kê."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Thống kê lịch sử nêu Android 2.563, Linux kernel 2.357, Mac OSX 2.212 và Windows 10 là 1.111.",
+      "keyTakeaway": "Mọi hệ điều hành lớn đều có lỗ hổng, không hệ nào miễn nhiễm tuyệt đối."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 8"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9206,
+    "originalQuestion": "Ở giai đoạn Truy cập hệ thống trong quy trình 5 giai đoạn, kẻ tấn công khai thác lỗ hổng an ninh ở bao nhiêu mức chính?",
+    "displayQuestion": "Ở giai đoạn Truy cập hệ thống trong quy trình 5 giai đoạn, kẻ tấn công khai thác lỗ hổng an ninh ở bao nhiêu mức chính?",
+    "originalAnswer": "3 mức gồm HĐH, ứng dụng và mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 mức gồm ứng dụng và hạ tầng mạng",
+        "isCorrect": false,
+        "distractorRationale": "Phương án này bỏ sót mức lỗ hổng ở hệ điều hành."
+      },
+      {
+        "id": "B",
+        "text": "3 mức gồm HĐH, ứng dụng và mạng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "4 mức gồm phần cứng, HĐH, web, mạng",
+        "isCorrect": false,
+        "distractorRationale": "Bài học chỉ liệt kê đúng 3 mức lỗ hổng tại giai đoạn đột nhập."
+      },
+      {
+        "id": "D",
+        "text": "5 mức tương ứng năm bước tấn công",
+        "isCorrect": false,
+        "distractorRationale": "Số 5 là số giai đoạn quy trình, không phải số mức lỗ hổng an ninh."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Giai đoạn 3 nêu việc đột nhập thông qua lỗ hổng an ninh ở 3 mức: hệ điều hành, ứng dụng và mạng.",
+      "keyTakeaway": "Đột nhập hệ thống xét lỗ hổng ở 3 mức: HĐH, ứng dụng và mạng."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 59"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9207,
+    "originalQuestion": "Năm nhóm tài sản cần bảo vệ của tổ chức gồm hạ tầng mạng/IT, tài sản trí tuệ, dữ liệu tài chính, dịch vụ sẵn sàng và nhóm nào nữa?",
+    "displayQuestion": "Năm nhóm tài sản cần bảo vệ của tổ chức gồm hạ tầng mạng/IT, tài sản trí tuệ, dữ liệu tài chính, dịch vụ sẵn sàng và nhóm nào nữa?",
+    "originalAnswer": "Danh tiếng tổ chức",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhân sự vận hành",
+        "isCorrect": false,
+        "distractorRationale": "Nhân sự không được tách thành một nhóm riêng trong bảng 5 nhóm tài sản này."
+      },
+      {
+        "id": "B",
+        "text": "Thiết bị di động",
+        "isCorrect": false,
+        "distractorRationale": "Thiết bị vận hành nằm chung trong nhóm Hạ tầng mạng và IT."
+      },
+      {
+        "id": "C",
+        "text": "Danh tiếng tổ chức",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Bản quyền phần mềm",
+        "isCorrect": false,
+        "distractorRationale": "Bản quyền là ví dụ nằm trong nhóm Tài sản trí tuệ."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Nhóm thứ năm là Danh tiếng, thể hiện niềm tin khách hàng có thể sụt giảm sau sự cố lộ dữ liệu.",
+      "keyTakeaway": "5 nhóm tài sản: Hạ tầng IT, Trí tuệ, Tài chính, Dịch vụ sẵn sàng, Danh tiếng."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 10"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9208,
+    "originalQuestion": "Bốn điểm yếu tâm lý con người mà tấn công Social Engineering khai thác gồm tính cả tin, ngây thơ, tò mò và yếu tố nào?",
+    "displayQuestion": "Bốn điểm yếu tâm lý con người mà tấn công Social Engineering khai thác gồm tính cả tin, ngây thơ, tò mò và yếu tố nào?",
+    "originalAnswer": "Lòng tham",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sự nóng vội",
+        "isCorrect": false,
+        "distractorRationale": "Đây không nằm trong 4 từ khóa tâm lý nêu ở định nghĩa của bài."
+      },
+      {
+        "id": "B",
+        "text": "Sự bất cẩn",
+        "isCorrect": false,
+        "distractorRationale": "Bài học nêu đích danh 4 điểm yếu tâm lý cố hữu khác."
+      },
+      {
+        "id": "C",
+        "text": "Sự sợ hãi",
+        "isCorrect": false,
+        "distractorRationale": "Sợ hãi là trạng thái phản ứng tình huống, không có trong danh sách 4 điểm yếu."
+      },
+      {
+        "id": "D",
+        "text": "Lòng tham",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Bốn điểm yếu tâm lý trong bài gồm: tính cả tin, ngây thơ, tò mò và lòng tham.",
+      "keyTakeaway": "Ghi nhớ bộ 4 tâm lý Social Engineering: cả tin, ngây thơ, tò mò, lòng tham."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 44"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9209,
+    "originalQuestion": "Ở giai đoạn Duy trì truy cập, kẻ tấn công thường cài nhóm thành phần nào để giữ quyền kiểm soát lâu dài trên máy đã chiếm?",
+    "displayQuestion": "Ở giai đoạn Duy trì truy cập, kẻ tấn công thường cài nhóm thành phần nào để giữ quyền kiểm soát lâu dài trên máy đã chiếm?",
+    "originalAnswer": "Backdoor, rootkit hoặc Trojan",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Backdoor, rootkit hoặc Trojan",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Nmap, Netcat hoặc Umit",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nhóm công cụ quét cổng thuộc giai đoạn dò quét hệ thống."
+      },
+      {
+        "id": "C",
+        "text": "Wireshark, Ettercap hoặc Sniffer",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nhóm công cụ bắt gói tin phục vụ nghe lén mạng."
+      },
+      {
+        "id": "D",
+        "text": "Hydra, Medusa hoặc Wardialer",
+        "isCorrect": false,
+        "distractorRationale": "Đây là công cụ phá mật khẩu và dò đường dây modem."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Giai đoạn 4 sử dụng backdoor, rootkit hoặc Trojan nhằm duy trì quyền truy cập và làm bàn đạp.",
+      "keyTakeaway": "Giữ quyền kiểm soát lâu dài ở giai đoạn 4 dùng backdoor, rootkit, Trojan."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9210,
+    "originalQuestion": "Giao thức xác thực HTTP Basic Authentication không dùng HTTPS tự động mã hóa mạnh thông tin đăng nhập trên đường truyền.",
+    "displayQuestion": "Giao thức xác thực HTTP Basic Authentication không dùng HTTPS tự động mã hóa mạnh thông tin đăng nhập trên đường truyền.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "HTTP Basic Auth không có HTTPS chỉ mã hóa Base64 rất dễ bị đọc trộm."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "HTTP Basic Auth không kèm HTTPS chỉ dùng Base64, kẻ nghe lén dễ dàng thu đọc thông tin.",
+      "keyTakeaway": "Base64 không phải mã hóa bảo mật; cần HTTPS để bảo vệ HTTP Basic Auth."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 34-35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9211,
+    "originalQuestion": "Nhận định nào sau đây là SAI về tệp Cookies trên trình duyệt người dùng?",
+    "displayQuestion": "Nhận định nào sau đây là SAI về tệp Cookies trên trình duyệt người dùng?",
+    "originalAnswer": "Cookies tự lây nhiễm virus sang tệp khác",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cookies là các tệp văn bản lưu trên máy",
+        "isCorrect": false,
+        "distractorRationale": "Nhận định này đúng vì Cookies bản chất là text files trên máy người dùng."
+      },
+      {
+        "id": "B",
+        "text": "Cookies có thể lưu thông tin thanh toán",
+        "isCorrect": false,
+        "distractorRationale": "Nhận định này đúng vì bài học lưu ý Cookies có thể chứa dữ liệu nhạy cảm."
+      },
+      {
+        "id": "C",
+        "text": "Cookies tự lây nhiễm virus sang tệp khác",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Cookies lưu tham số phiên của người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Nhận định này đúng với chức năng duy trì phiên của Cookies."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Cookies chỉ là tệp văn bản thụ động nên không có khả năng tự phát tán virus hay lây nhiễm tệp khác.",
+      "keyTakeaway": "Cookies tiềm ẩn rủi ro lộ thông tin phiên, không thể tự phát tán virus."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 27"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9212,
+    "originalQuestion": "Đặc điểm nào KHÔNG đúng với hàm băm (Hashing) khi dùng để lưu trữ mật khẩu người dùng?",
+    "displayQuestion": "Đặc điểm nào KHÔNG đúng với hàm băm (Hashing) khi dùng để lưu trữ mật khẩu người dùng?",
+    "originalAnswer": "Cho phép giải mã ngược lấy lại mật khẩu gốc",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Biến đổi mật khẩu thành chuỗi cố định độ dài",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tính chất đúng cơ bản của hàm băm mật mã."
+      },
+      {
+        "id": "B",
+        "text": "Tránh lưu trữ mật khẩu ở dạng văn bản rõ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mục đích an toàn khi lưu giá trị băm thay vì mật khẩu gốc."
+      },
+      {
+        "id": "C",
+        "text": "Cho phép so khớp giá trị băm khi đăng nhập",
+        "isCorrect": false,
+        "distractorRationale": "Hệ thống băm lại đầu vào rồi đối chiếu với giá trị băm đã lưu."
+      },
+      {
+        "id": "D",
+        "text": "Cho phép giải mã ngược lấy lại mật khẩu gốc",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Hàm băm là phép biến đổi một chiều nên không thể giải mã ngược để khôi phục mật khẩu ban đầu.",
+      "keyTakeaway": "Băm là một chiều; chỉ mã hóa hai chiều mới giải ngược bằng khóa."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 36"
+    ],
+    "academicNote": "Slide ghi: diễn đạt nôm na là mã hóa sử dụng hàm băm. Bản chất chuẩn: băm (hashing) đi một chiều khác với mã hóa (encryption) hai chiều, và thực tế cần trộn thêm Salt.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9213,
+    "originalQuestion": "Điểm khác nhau cốt lõi giữa tấn công Phishing và tấn công Pharming là gì?",
+    "displayQuestion": "Điểm khác nhau cốt lõi giữa tấn công Phishing và tấn công Pharming là gì?",
+    "originalAnswer": "Phishing dụ bấm link giả, Pharming đầu độc DNS",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phishing dụ bấm link giả, Pharming đầu độc DNS",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Phishing đầu độc DNS, Pharming dụ bấm link giả",
+        "isCorrect": false,
+        "distractorRationale": "Phương án này đảo ngược hoàn toàn cơ chế của hai kỹ thuật."
+      },
+      {
+        "id": "C",
+        "text": "Phishing sửa router, Pharming ghi phím gõ máy",
+        "isCorrect": false,
+        "distractorRationale": "Ghi phím gõ là Keylogger, không phải đặc trưng của Pharming."
+      },
+      {
+        "id": "D",
+        "text": "Phishing xóa nhật ký, Pharming quét cổng mạng",
+        "isCorrect": false,
+        "distractorRationale": "Xóa log và quét cổng là các bước kỹ thuật khác trong quy trình tấn công."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Phishing khai thác bất cẩn khi bấm link giả; Pharming tấn công DNS khiến gõ đúng địa chỉ vẫn sang web giả.",
+      "keyTakeaway": "Link sai đuôi là Phishing; gõ đúng tên miền nhưng sai IP là Pharming."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 46"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9214,
+    "originalQuestion": "Điểm khác biệt chính giữa bước Scanning và bước Enumeration trong sơ đồ 8 bước tấn công là gì?",
+    "displayQuestion": "Điểm khác biệt chính giữa bước Scanning và bước Enumeration trong sơ đồ 8 bước tấn công là gì?",
+    "originalAnswer": "Scanning tìm cổng mở, Enumeration lấy tên máy và tài khoản",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scanning lấy tài khoản, Enumeration quét số điện thoại",
+        "isCorrect": false,
+        "distractorRationale": "Phương án này gán sai đầu ra của cả hai bước."
+      },
+      {
+        "id": "B",
+        "text": "Scanning tìm cổng mở, Enumeration lấy tên máy và tài khoản",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Scanning tạo cổng hậu, Enumeration xóa bản ghi nhật ký",
+        "isCorrect": false,
+        "distractorRationale": "Tạo cổng hậu và xóa log thuộc Giai đoạn 3 của sơ đồ 8 bước."
+      },
+      {
+        "id": "D",
+        "text": "Scanning leo thang quyền, Enumeration bẻ khóa mật khẩu",
+        "isCorrect": false,
+        "distractorRationale": "Hai hành vi này thuộc Giai đoạn 2 đột nhập và nâng quyền."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Scanning xác định máy hoạt động, cổng và lỗ hổng; Enumeration kết nối dịch vụ để rút tên máy, IP và tài khoản.",
+      "keyTakeaway": "Scanning là dò cửa mở; Enumeration là điểm danh tên máy và tài khoản."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 56, 58"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9215,
+    "originalQuestion": "So với một VPN Tunnel đơn lẻ, ưu điểm nổi bật của mô hình Proxy Chaining khi che giấu dấu vết là gì?",
+    "displayQuestion": "So với một VPN Tunnel đơn lẻ, ưu điểm nổi bật của mô hình Proxy Chaining khi che giấu dấu vết là gì?",
+    "originalAnswer": "Lưu lượng đi nối tiếp nhiều proxy nên khó lần log",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tự động bọc nhiều lớp mã hóa giống mạng Tor",
+        "isCorrect": false,
+        "distractorRationale": "Cơ chế bọc nhiều lớp như vỏ hành là đặc trưng của mạng Tor."
+      },
+      {
+        "id": "B",
+        "text": "Che giấu hoàn toàn việc kết nối mạng khỏi ISP",
+        "isCorrect": false,
+        "distractorRationale": "ISP vẫn thấy kết nối tới proxy đầu tiên trong chuỗi."
+      },
+      {
+        "id": "C",
+        "text": "Lưu lượng đi nối tiếp nhiều proxy nên khó lần log",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Truy cập trực tiếp các dịch vụ ẩn đuôi onion",
+        "isCorrect": false,
+        "distractorRationale": "Truy cập dịch vụ ẩn onion là tính năng riêng của mạng Tor."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Proxy Chaining chuyển tiếp qua chuỗi nhiều máy chủ proxy khiến nhật ký nằm rải rác, khó truy ngược.",
+      "keyTakeaway": "Proxy Chaining gây khó khăn truy vết nhờ phân tán log qua nhiều nút."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 51-52"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9216,
+    "originalQuestion": "Mạng LAN nội bộ dùng dải 100.0.0.x với máy chủ 100.0.0.75. Gói tin từ Internet đi vào tường lửa biên có Source IP là 100.0.0.80 và Destination IP là 100.0.0.75 sẽ được xử lý thế nào?",
+    "displayQuestion": "Mạng LAN nội bộ dùng dải 100.0.0.x với máy chủ 100.0.0.75. Gói tin từ Internet đi vào tường lửa biên có Source IP là 100.0.0.80 và Destination IP là 100.0.0.75 sẽ được xử lý thế nào?",
+    "originalAnswer": "Chặn bỏ vì mang Source IP nội bộ từ ngoài vào",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cho qua vì đích là máy chủ nội bộ hợp lệ",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm tra chống IP Spoofing phải xét IP nguồn chứ không chỉ IP đích."
+      },
+      {
+        "id": "B",
+        "text": "Cho qua vì địa chỉ nguồn cùng dải tin cậy",
+        "isCorrect": false,
+        "distractorRationale": "IP nguồn nội bộ xuất hiện từ phía Internet là dấu hiệu giả mạo rõ ràng."
+      },
+      {
+        "id": "C",
+        "text": "Định tuyến lại qua Proxy Chaining nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Tường lửa biên không chuyển gói nghi giả mạo sang chuỗi proxy."
+      },
+      {
+        "id": "D",
+        "text": "Chặn bỏ vì mang Source IP nội bộ từ ngoài vào",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo nguyên tắc Ingress Filter, gói từ mạng ngoài đi vào mang Source IP thuộc chính dải LAN đều là giả mạo.",
+      "keyTakeaway": "Soi Source IP gói từ ngoài vào: trùng dải nội bộ thì chặn ngay."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 38-39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9217,
+    "originalQuestion": "Hai tài khoản A và B cùng chọn mật khẩu \"123456\" trên hệ thống có trộn thêm Salt ngẫu nhiên riêng cho từng tài khoản trước khi băm. Dữ liệu mật khẩu lưu trong CSDL có đặc điểm gì?",
+    "displayQuestion": "Hai tài khoản A và B cùng chọn mật khẩu \"123456\" trên hệ thống có trộn thêm Salt ngẫu nhiên riêng cho từng tài khoản trước khi băm. Dữ liệu mật khẩu lưu trong CSDL có đặc điểm gì?",
+    "originalAnswer": "Hai chuỗi băm khác nhau hoàn toàn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hai chuỗi băm khác nhau hoàn toàn",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Hai chuỗi băm giống hệt nhau hoàn toàn",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ xảy ra khi hệ thống không dùng Salt riêng cho từng tài khoản."
+      },
+      {
+        "id": "C",
+        "text": "Độ dài chuỗi băm giảm đi một nửa",
+        "isCorrect": false,
+        "distractorRationale": "Hàm băm luôn tạo đầu ra có độ dài cố định bất kể có thêm Salt."
+      },
+      {
+        "id": "D",
+        "text": "Lưu thêm bản mã hai chiều cạnh hash",
+        "isCorrect": false,
+        "distractorRationale": "Salt không biến hàm băm thành mã hóa hai chiều có thể giải ngược."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Vì mỗi tài khoản có chuỗi Salt riêng nên đầu vào hàm băm khác nhau, tạo ra hai chuỗi băm khác biệt.",
+      "keyTakeaway": "Salt riêng giúp hai mật khẩu giống nhau vẫn sinh hai giá trị băm khác nhau."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 32, 36"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9218,
+    "originalQuestion": "Một nhóm đối tượng điều hành chợ đen trực tuyến để giao dịch thuốc phiện, vũ khí và hàng cấm nhằm thu lợi nhuận lớn. Theo bảng hồ sơ tội phạm của bài học, nhóm này được xếp vào loại nào?",
+    "displayQuestion": "Một nhóm đối tượng điều hành chợ đen trực tuyến để giao dịch thuốc phiện, vũ khí và hàng cấm nhằm thu lợi nhuận lớn. Theo bảng hồ sơ tội phạm của bài học, nhóm này được xếp vào loại nào?",
+    "originalAnswer": "Khủng bố (Terrorist)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kẻ lừa đảo trực tuyến (Scammer)",
+        "isCorrect": false,
+        "distractorRationale": "Internet Scammer gửi email xin quyên tiền trục lợi chứ không buôn hàng cấm."
+      },
+      {
+        "id": "B",
+        "text": "Khủng bố (Terrorist)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Hacker mũ đen (Cracker)",
+        "isCorrect": false,
+        "distractorRationale": "Hồ sơ mũ đen gắn với hành vi xâm nhập kỹ thuật nhằm mục đích gây hại."
+      },
+      {
+        "id": "D",
+        "text": "Hacker mũ xám (Grey Hat)",
+        "isCorrect": false,
+        "distractorRationale": "Hồ sơ mũ xám tự ý xâm nhập báo lỗ hổng với động cơ bốc đồng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Trong bảng hồ sơ tội phạm của bài học, hồ sơ số 2 buôn bán hàng cấm trên chợ đen ghi đáp án Khủng bố.",
+      "keyTakeaway": "Làm đúng theo giáo trình nhưng luôn phân biệt rõ với phân loại quốc tế."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 17"
+    ],
+    "academicNote": "Slide ghi: Hồ sơ số 2 (chợ đen hàng cấm vì lợi ích kinh tế) là Khủng bố. Bản chất chuẩn: buôn hàng cấm vì tiền là Tội phạm mạng có tổ chức; khủng bố mạng có động cơ chính trị/ý thức hệ.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9219,
+    "originalQuestion": "Khi điều tra sự cố máy chủ web công ty X, quản trị viên phát hiện toàn bộ nhật ký đăng nhập bị xóa sạch và một tiến trình ẩn vẫn mở kết nối ra ngoài. Kẻ tấn công đang thực hiện giai đoạn nào?",
+    "displayQuestion": "Khi điều tra sự cố máy chủ web công ty X, quản trị viên phát hiện toàn bộ nhật ký đăng nhập bị xóa sạch và một tiến trình ẩn vẫn mở kết nối ra ngoài. Kẻ tấn công đang thực hiện giai đoạn nào?",
+    "originalAnswer": "Xóa dấu vết (Covering Tracks)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trinh sát hệ thống (FootPrinting)",
+        "isCorrect": false,
+        "distractorRationale": "Trinh sát là bước đầu thu thập thông tin nền trước khi xâm nhập."
+      },
+      {
+        "id": "B",
+        "text": "Quét lỗ hổng mạng (Scanning)",
+        "isCorrect": false,
+        "distractorRationale": "Scanning dùng để tìm máy sống, cổng mở và điểm yếu kỹ thuật."
+      },
+      {
+        "id": "C",
+        "text": "Xóa dấu vết (Covering Tracks)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Điểm danh mạng (Enumeration)",
+        "isCorrect": false,
+        "distractorRationale": "Enumeration rút ra tên máy tính, địa chỉ IP và danh sách tài khoản."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Xóa nhật ký hệ thống và ẩn giấu mã độc là hai cách làm của giai đoạn Xóa dấu vết (Covering Tracks).",
+      "keyTakeaway": "Xóa log kết hợp ẩn mã độc nhằm tránh bị phát hiện và giữ quyền vào lại."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 61"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9220,
+    "originalQuestion": "Nhân viên Minh dùng Wi-Fi công cộng truy cập hệ thống nội bộ qua giao thức HTTP và bị nghe lén đọc trộm mật khẩu mà không thấy cảnh báo. Giải pháp trực tiếp nhất để bảo vệ nội dung trên đường truyền là gì?",
+    "displayQuestion": "Nhân viên Minh dùng Wi-Fi công cộng truy cập hệ thống nội bộ qua giao thức HTTP và bị nghe lén đọc trộm mật khẩu mà không thấy cảnh báo. Giải pháp trực tiếp nhất để bảo vệ nội dung trên đường truyền là gì?",
+    "originalAnswer": "Mã hóa dữ liệu bằng HTTPS, SSH hoặc VPN",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-2",
+    "topicName": "Đề mẫu Bài 2.1: Khái quát kỹ thuật tấn công HTTT",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thay đổi đuôi tên miền trang đăng nhập",
+        "isCorrect": false,
+        "distractorRationale": "Đổi đuôi tên miền không mã hóa gói tin và còn gây nhầm lẫn kiểu Phishing."
+      },
+      {
+        "id": "B",
+        "text": "Xóa toàn bộ tệp Cookies sau khi sử dụng",
+        "isCorrect": false,
+        "distractorRationale": "Xóa Cookies sau khi dùng không ngăn kẻ xấu nghe lén lúc truyền mật khẩu."
+      },
+      {
+        "id": "C",
+        "text": "Quét cổng thiết bị phát Wi-Fi công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Quét cổng là thao tác dò tìm dịch vụ, không bảo vệ nội dung gói tin."
+      },
+      {
+        "id": "D",
+        "text": "Mã hóa dữ liệu bằng HTTPS, SSH hoặc VPN",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Để chống nghe lén gói tin văn bản rõ, cần mã hóa đường truyền bằng HTTPS, SSH hoặc VPN.",
+      "keyTakeaway": "Mã hóa đường truyền khiến gói tin bị bắt cũng không đọc được nội dung."
+    },
+    "sourceReferences": [
+      "bai_2_-_1._khai_quat_ky_thuat_tan_cong_he_thong_thong_tin.pdf - tr. 40-41"
+    ],
+    "reviewStatus": "verified"
+  }
+]

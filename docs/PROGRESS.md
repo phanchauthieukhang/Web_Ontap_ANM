@@ -2,11 +2,12 @@
 
 > **Tệp đọc ĐẦU TIÊN** mỗi khi mở hội thoại/agent mới. Cập nhật ngay sau mỗi lần chốt và hoàn tất 1 slide.
 
-**Cập nhật lần cuối:** 2026-12-30
+**Cập nhật lần cuối:** 2026-12-31
 **Trạng thái kiểm thử gần nhất:**
 - `npm run validate` → ✅ PASS (`70/70` câu ngân hàng cũ, 0 lỗi, 0 cảnh báo)
-- `npm run validate:slides -- --require-tier` → ✅ PASS (`323/323` câu Slide, `untiered=0`, 0 lỗi, 0 cảnh báo: `slide-1: 40`, `slide-2: 40`, `slide-3: 41`, `slide-4: 42`, `slide-5: 45`, `slide-6: 45`, `slide-7: 44`, `cross-slide: 26`; tổng toàn hệ thống `393` câu)
-- `npm test` → ✅ PASS (`3 test files, 42 tests passed`)
+- `npm run validate:slides -- --require-tier` → ✅ PASS (`323/323` câu Slide, `untiered=0`, 0 lỗi, 0 cảnh báo: `slide-1: 40`, `slide-2: 40`, `slide-3: 41`, `slide-4: 42`, `slide-5: 45`, `slide-6: 45`, `slide-7: 44`, `cross-slide: 26`)
+- `npm run validate:exam` → ✅ PASS (`210/210` câu Luyện đề Thi thật, 0 lỗi, 0 cảnh báo: `exam-file2: 70`, `exam-slide-1..7: 20/bài`, `caution: 43`; **tổng toàn hệ thống `603` câu** = `70 + 323 + 210`)
+- `npm test` → ✅ PASS (`4 test files, 47 tests passed`)
 - `npm run build` → ✅ PASS (`tsc && vite build`, 0 lỗi)
 
 ---
@@ -26,12 +27,23 @@
 
 **Ngân hàng 70 câu cũ (`src/data/questions.json`):** ✅ Đóng băng, giữ nguyên vẹn (`70` câu, ID `1–70`).
 
+### Phân khu 3 — Luyện đề Thi thật (`210` câu, `localStorage`: `anm_exam_style_progress_v1`)
+
+| `topicId` | Nhóm đề | Dải ID | Số câu | `academic_caution` | Trạng thái |
+|---|---|---|---:|---:|---|
+| `exam-file2` | Đề bổ sung — `File_Cau_hoi_2.docx` | `9001–9070` | 70 | 16 | ✅ Đã lên Web |
+| `exam-slide-1..7` | Đề mẫu phong cách thi thật 7 Slide (`20`/bài) | `9101–9120` .. `9701–9720` | 140 | 27 | ✅ Đã lên Web (`3/3/4/4/5/3/5`) |
+| **Tổng** | **8 nhóm (`src/data/exam-questions.json`)** | **`9001–9720`** | **210** | **43** | **✅ Hoàn tất (chỉ luyện chấm ngay, không bấm giờ)** |
+
 ---
 
 ## 2. Bước tiếp theo (Next Action)
 
-- Đã hoàn tất trọn vẹn **7/7 Slide** cùng hệ thống **câu hỏi phân bậc 4 tầng** (Wave 0–4): **`323` câu Slide** (`B1: 120`, `B2: 88`, `B3: 89`, `B4 cross-slide: 26`, `untiered: 0`) + **`70` câu ngân hàng cũ đóng băng** = **`393` câu toàn hệ thống**.
-- Sẵn sàng ôn tập theo bậc trên Web, rà soát thị giác Dark/Light mode, hoặc bổ sung/tinh chỉnh câu hỏi & nội dung theo yêu cầu của người học.
+- Đã hoàn tất trọn vẹn cả **3 phân khu học tập** với tổng cộng **`603` câu hỏi toàn hệ thống**:
+  - Phân khu 1 — Ngân hàng cũ đóng băng: **`70` câu** (`1–70`, `anm_quiz_user_progress_v1`).
+  - Phân khu 2 — Ôn tập theo 7 Slide phân bậc 4 tầng: **`323` câu** (`B1: 120`, `B2: 88`, `B3: 89`, `B4 cross-slide: 26`, `untiered: 0`, `anm_slide_user_progress_v1`).
+  - Phân khu 3 — Luyện đề Thi thật: **`210` câu** (`exam-file2: 70`, `exam-slide-1..7: 20/bài`, `caution: 43`, `anm_exam_style_progress_v1`).
+- Sẵn sàng ôn luyện toàn hệ thống trên Web, rà soát thị giác Dark/Light mode ở 3 phân khu, hoặc bổ sung/tinh chỉnh nội dung theo yêu cầu của người học.
 
 ---
 
@@ -60,3 +72,4 @@
   - **Wave 2 (`slide-5..7`):** `slide-5: 45` (`18/13/14`), `slide-6: 45` (`18/13/14`), `slide-7: 44` (`18/13/13`) — tổng `134` câu, giữ nguyên toàn bộ ID cũ `5001–7024`, phủ đủ 100% `sectionId` ở B1 (cộng dồn 7 slide: `297` câu, `61/61` mục).
   - **Wave 3 (`cross-slide`, `tier: 4`):** `26` câu (`8001–8026`, `26/26 single_choice`, `A=7/B=7/C=6/D=6`, `4 academic_caution`), phủ đủ 6 tuyến liên kết (`4–5` câu/tuyến), tần suất xuất hiện trong `relatedSlideIds`: `slide-1: 8`, `slide-2: 7`, `slide-3: 12`, `slide-4: 10`, `slide-5: 17`, `slide-6: 9`, `slide-7: 7`.
   - **Wave 4 (Nghiệm thu cuối):** Bổ sung kiểm thử toàn ngân hàng thực tế vào `tests/slides.test.ts` (`untiered === 0`, khung câu `[36, 46]` & định mức B1/B2/B3, `cross-slide` `20..28` câu và phủ mỗi slide `>= 5` lần); đồng bộ `PROGRESS.md`, `DATA_ACCESS.md`, `FEATURE_MAP.md`, `docs/intent/on-tap-theo-slide.md`; 4 cổng kiểm định (`validate`, `validate:slides -- --require-tier`, `test`, `build`) đều exit `0` với tổng **`393` câu** (`323` Slide + `70` cũ).
+- **2026-12-31 — Hoàn tất Phân khu 3 — Luyện đề Thi thật (`210` câu, đạt mốc `603` câu toàn hệ thống):** Đưa `ExamPracticePage.tsx`, `Header.tsx` (3 phân khu), kho độc lập `src/utils/exam-storage.ts` (`anm_exam_style_progress_v1`), nguồn tách `src/data/exam-questions/*.json` (9 tệp) + `scripts/merge-exam-questions.ts` + `scripts/validate-exam-questions.ts` → `src/data/exam-questions.json` (`exam-file2: 70` câu `9001–9070` giữ 100% đáp án gốc + lưu ý 2 tầng, `exam-slide-1..7: 20`/bài `9101–9720`, tổng `207 SC + 3 bool`, `caution: 43`); bổ sung kiểm thử toàn vẹn vào `tests/exam.test.ts`; cả 5 cổng kiểm định exit `0` với **0 lỗi, 0 cảnh báo**.

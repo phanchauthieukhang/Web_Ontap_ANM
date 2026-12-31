@@ -1,0 +1,1622 @@
+[
+  {
+    "id": 9001,
+    "originalQuestion": "Cơ chế bảo mật SSL hoạt động trên tầng nào?",
+    "displayQuestion": "Cơ chế bảo mật SSL hoạt động trên tầng nào?",
+    "originalAnswer": "Application, Session",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical, Data Link",
+        "isCorrect": false,
+        "distractorRationale": "Hai tầng thấp nhất đảm nhiệm truyền tín hiệu và khung dữ liệu vật lý, không xử lý phiên bảo mật SSL."
+      },
+      {
+        "id": "B",
+        "text": "Network, Data Link",
+        "isCorrect": false,
+        "distractorRationale": "Tầng Network gắn với giao thức bảo mật IPsec, không phải vị trí của SSL theo đề gốc."
+      },
+      {
+        "id": "C",
+        "text": "Application, Session",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Transport, Physical",
+        "isCorrect": false,
+        "distractorRationale": "Tầng Physical chỉ truyền bit thô nên không đi cùng cơ chế mã hóa phiên SSL."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo đáp án đề gốc, SSL được xếp ở nhóm tầng Application và Session để bảo vệ dữ liệu ứng dụng.",
+      "keyTakeaway": "Cần ghi nhớ đáp án đề gốc là Application, Session và phân biệt với vị trí kỹ thuật giữa Transport–Application."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 1"
+    ],
+    "academicNote": "Đề gốc ghi SSL hoạt động trên tầng Application, Session. Bản chất chuẩn: trong mô hình TCP/IP, SSL/TLS nằm giữa tầng Transport (TCP) và Application; trong mô hình OSI, chức năng này thường gắn với tầng Session và Presentation.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9002,
+    "originalQuestion": "Điểm khác nhau chính giữa IPS và IDS là gì?",
+    "displayQuestion": "Điểm khác nhau chính giữa IPS và IDS là gì?",
+    "originalAnswer": "IPS có khả năng chủ động ngăn chặn tấn công so với IDS",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPS có khả năng chủ động ngăn chặn tấn công so với IDS",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "IDS được triển khai nội tuyến để tự động ngắt kết nối mạng",
+        "isCorrect": false,
+        "distractorRationale": "Ngắt kết nối nội tuyến là đặc trưng của IPS; IDS thường chỉ giám sát thụ động và cảnh báo."
+      },
+      {
+        "id": "C",
+        "text": "IPS chỉ lưu nhật ký sự kiện mà không kiểm tra gói tin mạng",
+        "isCorrect": false,
+        "distractorRationale": "IPS bắt buộc phân tích lưu lượng theo thời gian thực để quyết định cho qua hay chặn."
+      },
+      {
+        "id": "D",
+        "text": "IDS dùng thuật toán mã hóa khóa công khai để bảo vệ phiên truyền",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa phiên truyền là chức năng của TLS/IPsec, không phải cơ chế phân biệt IDS và IPS."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "IDS tập trung phát hiện và gửi cảnh báo, còn IPS hoạt động nội tuyến để chủ động ngăn chặn lưu lượng độc hại.",
+      "keyTakeaway": "Phân biệt nhanh: IDS là Detect (phát hiện, cảnh báo), IPS là Prevent (chủ động chặn)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 2"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9003,
+    "originalQuestion": "Các dạng của virus là gì?",
+    "displayQuestion": "Các dạng của virus bao gồm những loại nào?",
+    "originalAnswer": "Stealth, cư trú bộ nhớ, macro, đa hình, file",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Firewall, proxy, gateway, honeypot, VPN",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các thành phần phòng thủ và hạ tầng mạng, không phải phân loại virus."
+      },
+      {
+        "id": "B",
+        "text": "Phishing, vishing, smishing, baiting, tailgating",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các hình thức tấn công phi kỹ thuật (Social Engineering), không phải dạng virus."
+      },
+      {
+        "id": "C",
+        "text": "Symmetric, asymmetric, hashing, signature, OTP",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các khái niệm mật mã và xác thực, không liên quan đến chủng loại virus."
+      },
+      {
+        "id": "D",
+        "text": "Stealth, cư trú bộ nhớ, macro, đa hình, file",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Các nhóm virus kinh điển được phân loại theo cơ chế ẩn giấu, cư trú và đối tượng lây nhiễm gồm stealth, cư trú bộ nhớ, macro, đa hình và file.",
+      "keyTakeaway": "Nhận diện nhanh các dạng virus phổ biến theo môi trường lây và cách lẩn tránh phần mềm diệt virus."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 3"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9004,
+    "originalQuestion": "An toàn thông tin (Information Security) là gì?",
+    "displayQuestion": "An toàn thông tin (Information Security) là gì?",
+    "originalAnswer": "Việc bảo vệ chống truy nhập, sử dụng, tiết lộ, sửa đổi, hoặc phá hủy thông tin một cách trái phép",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Việc nâng cấp dung lượng ổ cứng, tốc độ đường truyền và phần cứng máy chủ nhằm mở rộng quy mô xử lý dữ liệu",
+        "isCorrect": false,
+        "distractorRationale": "Đây là hoạt động tối ưu hiệu năng hạ tầng công nghệ thông tin, không phải định nghĩa an toàn thông tin."
+      },
+      {
+        "id": "B",
+        "text": "Việc bảo vệ chống truy nhập, sử dụng, tiết lộ, sửa đổi, hoặc phá hủy thông tin một cách trái phép",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Việc thu thập, lưu trữ, phân tích và báo cáo dữ liệu khách hàng nhằm hỗ trợ ban lãnh đạo ra quyết định kinh doanh",
+        "isCorrect": false,
+        "distractorRationale": "Mô tả này thuộc phạm vi quản trị dữ liệu và phân tích kinh doanh, không phải bảo mật thông tin."
+      },
+      {
+        "id": "D",
+        "text": "Việc thiết lập, vận hành và bảo trì các phần mềm văn phòng để đảm bảo nhân viên làm việc đúng tiến độ đề ra",
+        "isCorrect": false,
+        "distractorRationale": "Đây là công tác hỗ trợ vận hành CNTT thông thường, chưa bao quát mục tiêu bảo vệ CIA của thông tin."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Định nghĩa an toàn thông tin bao trùm bảo vệ tính bí mật, toàn vẹn và sẵn sàng trước mọi hành vi trái phép.",
+      "keyTakeaway": "Trọng tâm của ATTT là chống truy nhập, sử dụng, tiết lộ, sửa đổi hoặc phá hủy trái phép."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 4"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9005,
+    "originalQuestion": "Hai lĩnh vực chính của an toàn thông tin là gì?",
+    "displayQuestion": "Hai lĩnh vực chính của an toàn thông tin là gì?",
+    "originalAnswer": "An toàn công nghệ thông tin và Đảm bảo thông tin",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phân tích dữ liệu lớn và Trí tuệ nhân tạo ứng dụng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các chuyên ngành khoa học dữ liệu, không phải hai lĩnh vực chính của ATTT."
+      },
+      {
+        "id": "B",
+        "text": "Thiết kế giao diện người dùng và Tối ưu trải nghiệm",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mảng phát triển sản phẩm phần mềm, tách biệt với phân chia lĩnh vực ATTT."
+      },
+      {
+        "id": "C",
+        "text": "An toàn công nghệ thông tin và Đảm bảo thông tin",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Quản trị cơ sở dữ liệu và Vận hành hệ thống mạng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các chức năng vận hành hạ tầng CNTT, không phải hai trụ cột học thuật của ATTT."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "An toàn thông tin gồm hai lĩnh vực cốt lõi là bảo vệ kỹ thuật CNTT và đảm bảo thông tin ở cấp độ quản trị, chính sách.",
+      "keyTakeaway": "Ghi nhớ cặp lĩnh vực chính: An toàn CNTT (IT Security) và Đảm bảo thông tin (Information Assurance)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 5"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9006,
+    "originalQuestion": "Tấn công dựa trên từ điển là gì?",
+    "displayQuestion": "Tấn công dựa trên từ điển là gì?",
+    "originalAnswer": "Tấn công vào thói quen dùng các từ đơn giản có trong từ điển làm mật khẩu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tấn công làm ngập băng thông máy chủ bằng lượng lớn gói tin truy cập đồng thời",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mô tả của tấn công từ chối dịch vụ (DoS/DDoS), không liên quan đến đoán mật khẩu."
+      },
+      {
+        "id": "B",
+        "text": "Tấn công vào thói quen dùng các từ đơn giản có trong từ điển làm mật khẩu",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tấn công chèn lệnh truy vấn bất thường vào biểu mẫu đăng nhập của ứng dụng web",
+        "isCorrect": false,
+        "distractorRationale": "Đây là dạng tấn công tiêm lệnh cơ sở dữ liệu (SQL Injection), khác với tấn công từ điển."
+      },
+      {
+        "id": "D",
+        "text": "Tấn công giả mạo danh tính người gửi trong thư điện tử để đánh lừa người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là hành vi giả mạo/phishing, không phải cơ chế thử mật khẩu theo danh sách từ."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Tấn công từ điển khai thác việc người dùng chọn mật khẩu ngắn, dễ nhớ hoặc trùng các từ thông dụng trong danh sách có sẵn.",
+      "keyTakeaway": "Tấn công từ điển nhắm vào mật khẩu phổ biến; phòng ngừa bằng mật khẩu mạnh và xác thực đa yếu tố."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 6"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9007,
+    "originalQuestion": "Phần mềm độc hại nào có khả năng tự nhân bản?",
+    "displayQuestion": "Theo đề gốc, nhóm phần mềm độc hại có khả năng tự nhân bản là gì?",
+    "originalAnswer": "Virus, worm, zombie",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus, worm, zombie",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Keylogger, spyware, adware",
+        "isCorrect": false,
+        "distractorRationale": "Nhóm này chủ yếu theo dõi, thu thập dữ liệu hoặc hiển thị quảng cáo, không có đặc trưng tự nhân bản."
+      },
+      {
+        "id": "C",
+        "text": "Trojan, rootkit, backdoor",
+        "isCorrect": false,
+        "distractorRationale": "Các mã độc này thiên về ngụy trang, ẩn giấu và duy trì quyền truy cập hơn là tự nhân bản."
+      },
+      {
+        "id": "D",
+        "text": "Phishing, spam, scareware",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các hình thức lừa đảo hoặc phát tán nội dung gây phiền nhiễu, không phải nhóm mã độc tự nhân bản."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo đáp án đề gốc, bộ ba được lựa chọn là virus, worm và zombie.",
+      "keyTakeaway": "Nắm rõ đáp án đề gốc để làm bài, đồng thời nhớ về mặt bản chất chỉ virus và worm có cơ chế tự nhân bản."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 7"
+    ],
+    "academicNote": "Đề gốc liệt kê Virus, worm, zombie là phần mềm độc hại tự nhân bản. Bản chất chuẩn: Virus và Worm tự nhân bản (Virus cần tệp vật chủ, Worm tự lan truyền qua mạng), còn Zombie/Bot là máy tính bị chiếm quyền điều khiển từ xa và không tự nhân bản độc lập.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9008,
+    "originalQuestion": "Phương pháp xác thực an toàn nhất là gì?",
+    "displayQuestion": "Theo đề gốc, phương pháp xác thực được xem là an toàn nhất là gì?",
+    "originalAnswer": "Sử dụng vân tay",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sử dụng mã PIN 4 số",
+        "isCorrect": false,
+        "distractorRationale": "Mã PIN ngắn dễ bị đoán hoặc nhìn trộm nên độ an toàn thấp nhất trong các lựa chọn."
+      },
+      {
+        "id": "B",
+        "text": "Sử dụng mật khẩu chữ",
+        "isCorrect": false,
+        "distractorRationale": "Mật khẩu văn bản dễ bị lộ qua rò rỉ dữ liệu, lừa đảo hoặc dùng lại trên nhiều dịch vụ."
+      },
+      {
+        "id": "C",
+        "text": "Sử dụng câu hỏi bảo mật",
+        "isCorrect": false,
+        "distractorRationale": "Thông tin câu hỏi bảo mật thường dễ suy đoán hoặc tìm thấy trên mạng xã hội."
+      },
+      {
+        "id": "D",
+        "text": "Sử dụng vân tay",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Trong phạm vi đề gốc so sánh các phương thức đơn lẻ, sinh trắc học vân tay được chọn là khó giả mạo nhất.",
+      "keyTakeaway": "Trong đề gốc chọn vân tay; trong thực tế ưu tiên xác thực đa yếu tố (MFA) kết hợp khóa phần cứng."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 8"
+    ],
+    "academicNote": "Đề gốc chọn Sử dụng vân tay là phương pháp xác thực an toàn nhất. Bản chất chuẩn: sinh trắc học có đặc điểm không thể thu hồi hay thay đổi nếu bị lộ mẫu dữ liệu; thực tế bảo mật cao hơn đến từ xác thực đa yếu tố (MFA) và khóa phần cứng chuẩn FIDO2.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9009,
+    "originalQuestion": "Macro virus là virus lây nhiễm trong đâu?",
+    "displayQuestion": "Macro virus là loại virus lây nhiễm chủ yếu trong đâu?",
+    "originalAnswer": "Các file tài liệu của bộ chương trình MS Office",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Các file tài liệu của bộ chương trình MS Office",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Vùng khởi động chính của phân vùng ổ đĩa cứng",
+        "isCorrect": false,
+        "distractorRationale": "Đối tượng lây nhiễm này thuộc về Boot Sector virus, không phải Macro virus."
+      },
+      {
+        "id": "C",
+        "text": "Các thiết bị định tuyến và chuyển mạch ở lớp lõi",
+        "isCorrect": false,
+        "distractorRationale": "Thiết bị mạng chịu rủi ro từ firmware độc hại hoặc khai thác dịch vụ, không dùng macro tài liệu."
+      },
+      {
+        "id": "D",
+        "text": "Bảng ghi cấu hình địa chỉ tên miền trên máy chủ",
+        "isCorrect": false,
+        "distractorRationale": "Bản ghi DNS có thể bị đầu độc bộ nhớ đệm nhưng không phải môi trường thực thi macro."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Macro virus lợi dụng ngôn ngữ kịch bản tích hợp trong các tệp tài liệu văn phòng như Word hoặc Excel để thực thi khi mở tệp.",
+      "keyTakeaway": "Tắt thực thi macro mặc định với tài liệu tải từ nguồn không tin cậy để phòng ngừa Macro virus."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 9"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9010,
+    "originalQuestion": "Vulnerability scanner cho phép tin tặc làm gì?",
+    "displayQuestion": "Vulnerability scanner cho phép người dùng hoặc tin tặc thực hiện điều gì?",
+    "originalAnswer": "Thu thập thông tin về các điểm yếu/lỗ hổng đã biết của hệ thống máy tính hoặc mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tự động khôi phục dữ liệu đã bị mã hóa đòi tiền chuộc mà không cần có khóa giải mã riêng",
+        "isCorrect": false,
+        "distractorRationale": "Công cụ quét lỗ hổng không có chức năng phá mã hay khôi phục dữ liệu bị ransomware mã hóa."
+      },
+      {
+        "id": "B",
+        "text": "Tự động cập nhật bản vá bảo mật cho toàn bộ ứng dụng văn phòng và thiết bị đầu cuối từ xa",
+        "isCorrect": false,
+        "distractorRationale": "Việc triển khai bản vá thuộc hệ thống quản lý bản vá (Patch Management), không phải scanner."
+      },
+      {
+        "id": "C",
+        "text": "Thu thập thông tin về các điểm yếu/lỗ hổng đã biết của hệ thống máy tính hoặc mạng",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tự động thay đổi cấu hình định tuyến và cấp phát địa chỉ IP động cho mọi thiết bị trong mạng",
+        "isCorrect": false,
+        "distractorRationale": "Cấp phát địa chỉ IP là nhiệm vụ của máy chủ DHCP và quản trị mạng, khác với rà quét lỗ hổng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Công cụ rà quét lỗ hổng đối chiếu cấu hình và phiên bản dịch vụ với cơ sở dữ liệu điểm yếu đã biết để liệt kê rủi ro.",
+      "keyTakeaway": "Vulnerability scanner dùng cho mục đích phát hiện sớm điểm yếu ở cả góc độ phòng thủ lẫn trinh sát."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 10"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9011,
+    "originalQuestion": "Tấn công bằng mã độc bao gồm các dạng nào?",
+    "displayQuestion": "Theo đề gốc, đặc điểm của tấn công bằng mã độc là gì?",
+    "originalAnswer": "Lợi dụng các lỗ hổng an ninh để chèn và thực hiện mã độc trên hệ thống nạn nhân",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sử dụng thiết bị phát sóng vô tuyến để gây nhiễu tín hiệu mạng không dây cục bộ",
+        "isCorrect": false,
+        "distractorRationale": "Gây nhiễu sóng là tấn công vật lý làm gián đoạn kênh truyền, không phải chèn mã độc."
+      },
+      {
+        "id": "B",
+        "text": "Lợi dụng các lỗ hổng an ninh để chèn và thực hiện mã độc trên hệ thống nạn nhân",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Gửi hàng loạt yêu cầu giả lập nhằm tiêu hao tài nguyên băng thông của máy chủ đích",
+        "isCorrect": false,
+        "distractorRationale": "Mô tả này ứng với tấn công ngập lưu lượng DoS/DDoS, khác với cơ chế thực thi mã độc."
+      },
+      {
+        "id": "D",
+        "text": "Đánh cắp trực tiếp thiết bị lưu trữ vật lý tại phòng máy chủ khi không có người trực",
+        "isCorrect": false,
+        "distractorRationale": "Đây là rủi ro an ninh vật lý, không thuộc nhóm tấn công chèn và thực thi phần mềm độc hại."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Câu trả lời của đề gốc nêu đúng bản chất chung của tấn công mã độc là khai thác điểm yếu để đưa mã độc vào thực thi.",
+      "keyTakeaway": "Tấn công mã độc gắn với việc đưa và chạy chương trình độc hại trái phép trên máy nạn nhân."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 11"
+    ],
+    "academicNote": "Đề gốc đặt câu hỏi dạng liệt kê \"Tấn công bằng mã độc bao gồm các dạng\" nhưng đáp án gốc lại mô tả cơ chế tổng quát của tấn công mã độc. Bản chất chuẩn: nếu phân loại theo dạng, cần liệt kê như Virus, Worm, Trojan, Ransomware, Spyware hoặc Rootkit.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9012,
+    "originalQuestion": "Lỗ hổng an ninh trong một hệ thống là gì?",
+    "displayQuestion": "Lỗ hổng an ninh trong một hệ thống là gì?",
+    "originalAnswer": "Bất kỳ điểm yếu nào trong hệ thống cho phép mối đe dọa gây tác hại",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tất cả tài sản phần cứng và phần mềm có giá trị quan trọng đối với hoạt động tổ chức",
+        "isCorrect": false,
+        "distractorRationale": "Đây là khái niệm tài sản thông tin (Asset), không phải lỗ hổng an ninh."
+      },
+      {
+        "id": "B",
+        "text": "Các quy định pháp lý và tiêu chuẩn kỹ thuật do tổ chức ban hành để quản lý bảo mật",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chính sách và biện pháp kiểm soát hành chính nhằm giảm thiểu rủi ro."
+      },
+      {
+        "id": "C",
+        "text": "Mọi thiết bị giám sát mạng được lắp đặt để ghi nhận lưu lượng bất thường theo thời gian",
+        "isCorrect": false,
+        "distractorRationale": "Thiết bị giám sát là công cụ phòng thủ, không phải điểm yếu nội tại của hệ thống."
+      },
+      {
+        "id": "D",
+        "text": "Bất kỳ điểm yếu nào trong hệ thống cho phép mối đe dọa gây tác hại",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Lỗ hổng (Vulnerability) là điểm yếu kỹ thuật, cấu hình hoặc quy trình tạo điều kiện cho mối đe dọa tác động lên tài sản.",
+      "keyTakeaway": "Phân biệt bộ ba quản trị rủi ro: Tài sản (Asset), Mối đe dọa (Threat) và Lỗ hổng (Vulnerability)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 12"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9013,
+    "originalQuestion": "Giao thức SSL dùng để làm gì?",
+    "displayQuestion": "Giao thức SSL được dùng chủ yếu để làm gì?",
+    "originalAnswer": "Cung cấp bảo mật cho Web",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phân giải tên miền thành IP",
+        "isCorrect": false,
+        "distractorRationale": "Phân giải tên miền sang địa chỉ IP là chức năng của giao thức DNS."
+      },
+      {
+        "id": "B",
+        "text": "Cấp phát địa chỉ IP tự động",
+        "isCorrect": false,
+        "distractorRationale": "Cấp phát cấu hình mạng tự động là nhiệm vụ của giao thức DHCP."
+      },
+      {
+        "id": "C",
+        "text": "Cung cấp bảo mật cho Web",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Đồng bộ hóa thời gian mạng",
+        "isCorrect": false,
+        "distractorRationale": "Đồng bộ đồng hồ hệ thống qua mạng do giao thức NTP đảm nhận."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "SSL (nay được thay thế bằng TLS) mã hóa và xác thực kênh truyền, tiêu biểu nhất là bảo mật giao tiếp web qua HTTPS.",
+      "keyTakeaway": "SSL/TLS là nền tảng tạo nên kết nối web an toàn (HTTPS)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 13"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9014,
+    "originalQuestion": "Tấn công DoS cho phép tin tặc làm gì?",
+    "displayQuestion": "Tấn công DoS cho phép tin tặc thực hiện điều gì?",
+    "originalAnswer": "Gây ngắt quãng dịch vụ cung cấp cho người dùng bình thường",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gây ngắt quãng dịch vụ cung cấp cho người dùng bình thường",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Tự động sửa đổi chữ ký số trên tài liệu điện tử hợp lệ",
+        "isCorrect": false,
+        "distractorRationale": "Thay đổi chữ ký số liên quan tới khóa bí mật và tính toàn vẹn, không phải mục tiêu của DoS."
+      },
+      {
+        "id": "C",
+        "text": "Nâng cấp thuật toán mã hóa dữ liệu trên máy chủ mục tiêu",
+        "isCorrect": false,
+        "distractorRationale": "DoS làm suy giảm tính sẵn sàng chứ không nâng cấp cơ chế bảo mật máy chủ."
+      },
+      {
+        "id": "D",
+        "text": "Thiết lập đường hầm riêng ảo để bảo vệ dữ liệu nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chức năng của VPN phục vụ bảo mật truyền thông, trái ngược với mục đích phá hoại."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Tấn công từ chối dịch vụ (DoS) làm cạn kiệt tài nguyên hệ thống hoặc kênh truyền, ảnh hưởng trực tiếp tới tính sẵn sàng.",
+      "keyTakeaway": "DoS/DDoS chủ yếu phá vỡ chữ A (Availability — Tính sẵn sàng) trong mô hình CIA."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 14"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9015,
+    "originalQuestion": "Phát biểu nào đúng với tường lửa?",
+    "displayQuestion": "Theo đề gốc, phát biểu nào đúng với tường lửa?",
+    "originalAnswer": "Tường lửa không thể ngăn chặn các tấn công hướng dữ liệu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tường lửa tự động vá toàn bộ lỗ hổng hệ điều hành máy trạm",
+        "isCorrect": false,
+        "distractorRationale": "Tường lửa kiểm soát lưu lượng mạng, không thay thế việc cập nhật bản vá trên máy trạm."
+      },
+      {
+        "id": "B",
+        "text": "Tường lửa không thể ngăn chặn các tấn công hướng dữ liệu",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tường lửa loại bỏ hoàn toàn nguy cơ lộ mật khẩu do lừa đảo",
+        "isCorrect": false,
+        "distractorRationale": "Hành vi lừa đảo nhắm vào con người nằm ngoài phạm vi chặn hoàn toàn của tường lửa mạng."
+      },
+      {
+        "id": "D",
+        "text": "Tường lửa thay thế hoàn toàn nhu cầu sao lưu dữ liệu định kỳ",
+        "isCorrect": false,
+        "distractorRationale": "Sao lưu phục vụ khôi phục sau sự cố, khác với nhiệm vụ kiểm soát truy cập của tường lửa."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo đề gốc, tường lửa truyền thống chỉ kiểm tra tiêu đề gói tin theo luật mạng nên hạn chế trước mã độc hay tấn công ẩn trong nội dung dữ liệu.",
+      "keyTakeaway": "Tường lửa truyền thống không giải quyết mọi rủi ro ở tầng ứng dụng hay yếu tố con người."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 15"
+    ],
+    "academicNote": "Đề gốc ghi Tường lửa không thể ngăn chặn các tấn công hướng dữ liệu. Bản chất chuẩn: điều này đúng với tường lửa lọc gói truyền thống (packet filtering chỉ soi header/IP/port); ngược lại, tường lửa thế hệ mới (NGFW) và WAF có khả năng kiểm tra sâu gói tin (DPI) để giảm thiểu nhiều tấn công ở tầng dữ liệu ứng dụng.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9016,
+    "originalQuestion": "Tấn công Phishing là dạng tấn công vào đối tượng nào?",
+    "displayQuestion": "Tấn công Phishing là dạng tấn công nhắm vào đối tượng nào?",
+    "originalAnswer": "Người quản trị và người dùng thông thường",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ hệ thống cơ sở dữ liệu nội bộ công ty",
+        "isCorrect": false,
+        "distractorRationale": "Phishing không trực tiếp khai thác lỗ hổng phần mềm cơ sở dữ liệu mà nhắm vào con người."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ các thiết bị tường lửa và máy chủ DNS",
+        "isCorrect": false,
+        "distractorRationale": "Thiết bị mạng bị ảnh hưởng bởi lỗi cấu hình hoặc tấn công kỹ thuật, không phải Phishing."
+      },
+      {
+        "id": "C",
+        "text": "Người quản trị và người dùng thông thường",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chỉ nhóm giao thức truyền thông tầng mạng",
+        "isCorrect": false,
+        "distractorRationale": "Giao thức tầng mạng không có yếu tố tâm lý để bị lừa đảo qua thông điệp giả mạo."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Phishing khai thác tâm lý và sơ suất của con người, bất kể là người dùng cuối hay quản trị viên hệ thống.",
+      "keyTakeaway": "Mục tiêu cốt lõi của Phishing luôn là yếu tố con người trong tổ chức."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 16"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9017,
+    "originalQuestion": "Chính sách bảo mật là gì?",
+    "displayQuestion": "Chính sách bảo mật là gì?",
+    "originalAnswer": "Phương thức xác định các hành vi \"phù hợp\" của các đối tượng tương tác với hệ thống",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thiết bị phần cứng chuyên dụng dùng để lọc các gói tin bất thường giữa hai phân đoạn mạng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mô tả của tường lửa hoặc thiết bị kiểm soát mạng, không phải chính sách bảo mật."
+      },
+      {
+        "id": "B",
+        "text": "Tập hợp các khóa mật mã được sinh ngẫu nhiên nhằm phục vụ ký số trên tài liệu hành chính",
+        "isCorrect": false,
+        "distractorRationale": "Khóa mật mã là thành phần kỹ thuật, còn chính sách mang tính quy định và quản trị."
+      },
+      {
+        "id": "C",
+        "text": "Báo cáo tổng kết số lượng cuộc tấn công mạng đã ghi nhận trong một quý hoạt động cụ thể",
+        "isCorrect": false,
+        "distractorRationale": "Đây là báo cáo sự cố và thống kê, không phải văn bản định chuẩn hành vi."
+      },
+      {
+        "id": "D",
+        "text": "Phương thức xác định các hành vi \"phù hợp\" của các đối tượng tương tác với hệ thống",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Chính sách bảo mật đặt ra ranh giới rõ ràng giữa hành vi được phép và không được phép đối với con người và quy trình.",
+      "keyTakeaway": "Chính sách bảo mật là nền tảng quản trị định hướng mọi biện pháp kỹ thuật phía sau."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 17"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9018,
+    "originalQuestion": "Chương trình nguy hiểm gây mất file, phân mảnh ổ đĩa, gây hại vào ngày/tháng đặc biệt là gì?",
+    "displayQuestion": "Theo đề gốc, chương trình nguy hiểm gây mất file, phân mảnh ổ đĩa, kích hoạt hại vào ngày/tháng đặc biệt là?",
+    "originalAnswer": "Worm, Virus",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Worm, Virus",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Firewall, IDS",
+        "isCorrect": false,
+        "distractorRationale": "Đây là công cụ phòng thủ mạng, không phải chương trình gây hại dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Proxy, Gateway",
+        "isCorrect": false,
+        "distractorRationale": "Đây là thành phần trung gian chuyển tiếp lưu lượng hợp pháp trong kiến trúc mạng."
+      },
+      {
+        "id": "D",
+        "text": "SSH, SFTP",
+        "isCorrect": false,
+        "distractorRationale": "Đây là giao thức quản trị và truyền tệp an toàn qua kênh mã hóa."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Đề gốc chọn nhóm Worm, Virus làm đáp án cho mô tả chương trình phá hoại tệp tin và ổ đĩa.",
+      "keyTakeaway": "Chú ý sự khác biệt giữa đáp án đề gốc (Worm, Virus) và khái niệm chuẩn của bom logic (Logic Bomb)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 18"
+    ],
+    "academicNote": "Đề gốc chọn Worm, Virus cho hành vi gây hại vào ngày/tháng đặc biệt. Bản chất chuẩn: mã độc ngủ chờ điều kiện thời gian/sự kiện để kích hoạt phá hoại là đặc trưng kinh điển của Logic Bomb (bom logic), dù kỹ thuật này có thể được tích hợp bên trong Virus hoặc Worm.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9019,
+    "originalQuestion": "Trojan Horse là gì?",
+    "displayQuestion": "Trojan Horse là gì?",
+    "originalAnswer": "Gây hại như mã giả mạo hoặc thay thế mã hợp pháp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tự nhân bản liên tục qua mạng mà không cần phần mềm chủ",
+        "isCorrect": false,
+        "distractorRationale": "Tự lan truyền độc lập qua mạng là đặc tính của Worm, không phải Trojan."
+      },
+      {
+        "id": "B",
+        "text": "Gây hại như mã giả mạo hoặc thay thế mã hợp pháp",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Giám sát lưu lượng mạng để tự động chặn địa chỉ IP lạ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là vai trò của thiết bị phòng thủ IPS hoặc tường lửa."
+      },
+      {
+        "id": "D",
+        "text": "Mã hóa giao tiếp trình duyệt để bảo vệ phiên thanh toán",
+        "isCorrect": false,
+        "distractorRationale": "Đây là công dụng của giao thức SSL/TLS hợp pháp."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Trojan Horse ngụy trang như phần mềm hữu ích hoặc hợp pháp để lừa người dùng cài đặt rồi thực hiện hành vi gây hại.",
+      "keyTakeaway": "Trojan đặc trưng bởi sự ngụy trang hợp pháp và không tự nhân bản như Virus hay Worm."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 19"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9020,
+    "originalQuestion": "FTP sử dụng cổng nào?",
+    "displayQuestion": "Giao thức FTP sử dụng cổng mặc định nào?",
+    "originalAnswer": "21",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "21",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "22",
+        "isCorrect": false,
+        "distractorRationale": "Cổng 22 là cổng mặc định của SSH và SFTP."
+      },
+      {
+        "id": "C",
+        "text": "23",
+        "isCorrect": false,
+        "distractorRationale": "Cổng 23 là cổng mặc định của giao thức Telnet."
+      },
+      {
+        "id": "D",
+        "text": "25",
+        "isCorrect": false,
+        "distractorRationale": "Cổng 25 là cổng mặc định của giao thức gửi thư SMTP."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "FTP sử dụng cổng TCP 21 cho kênh điều khiển kết nối (và cổng 20 cho dữ liệu ở chế độ chủ động).",
+      "keyTakeaway": "Nhớ nhanh các cổng quen thuộc: FTP 21, SSH 22, Telnet 23, SMTP 25."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 20"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9021,
+    "originalQuestion": "Quỳnh muốn đảm bảo ứng dụng mới chưa bị cài Trojan, cô có thể làm gì?",
+    "displayQuestion": "Quỳnh muốn đảm bảo ứng dụng mới chưa bị cài Trojan, theo đề gốc cô có thể làm gì?",
+    "originalAnswer": "So sánh chữ ký MD5 của tập tin với chữ ký công bố trên các phương tiện truyền thông phân tán",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm tra dung lượng và ngày tạo tập tin rồi đối chiếu với nhận xét của người dùng trên diễn đàn",
+        "isCorrect": false,
+        "distractorRationale": "Dung lượng và ngày tạo có thể bị làm giả dễ dàng, không chứng minh tính toàn vẹn của tệp."
+      },
+      {
+        "id": "B",
+        "text": "Kiểm tra tên nhà phát hành hiển thị trên cửa sổ cài đặt khi vừa khởi chạy tệp trên máy tính",
+        "isCorrect": false,
+        "distractorRationale": "Siêu dữ liệu hiển thị không đáng tin cậy nếu không kiểm chứng chữ ký số hoặc mã băm."
+      },
+      {
+        "id": "C",
+        "text": "Tải tệp thông qua giao thức HTTP thường rồi đối chiếu kích thước hiển thị với trang tải về",
+        "isCorrect": false,
+        "distractorRationale": "Giao thức không mã hóa và so khớp kích thước không đủ phát hiện tệp đã bị thay thế mã độc."
+      },
+      {
+        "id": "D",
+        "text": "So sánh chữ ký MD5 của tập tin với chữ ký công bố trên các phương tiện truyền thông phân tán",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Ý tưởng chính là kiểm tra mã băm của tập tin tải về so với giá trị gốc được công bố từ nguồn tin cậy để phát hiện sửa đổi.",
+      "keyTakeaway": "Luôn kiểm chứng tính toàn vẹn phần mềm tải về; thực tế ưu tiên SHA-256 hoặc chữ ký số thay cho MD5."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 21"
+    ],
+    "academicNote": "Đề gốc chọn so sánh mã MD5 để xác thực tập tin chưa bị chèn Trojan. Bản chất chuẩn: MD5 đã bị phát hiện lỗ hổng va chạm (collision) nên không còn bảo đảm an toàn trước kẻ tấn công có chủ đích; thực tế nên đối chiếu mã băm SHA-256 hoặc xác minh chữ ký số chính thức.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9022,
+    "originalQuestion": "Để tấn công bằng Trojan, kẻ tấn công chỉ cần làm gì?",
+    "displayQuestion": "Theo đề gốc, để tấn công bằng Trojan, kẻ tấn công chỉ cần làm gì?",
+    "originalAnswer": "Tạo một file chạy (.exe, .com) vận hành trên máy nạn nhân là đủ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm soát toàn bộ máy chủ quản lý tên miền DNS của tổ chức nạn nhân",
+        "isCorrect": false,
+        "distractorRationale": "Trojan không bắt buộc kẻ tấn công chiếm quyền máy chủ DNS của tổ chức."
+      },
+      {
+        "id": "B",
+        "text": "Sửa đổi trực tiếp vùng khởi động BIOS trên bo mạch chủ của nạn nhân",
+        "isCorrect": false,
+        "distractorRationale": "Can thiệp BIOS/firmware là đặc thù bootkit hiếm gặp, không phải điều kiện cơ bản của Trojan."
+      },
+      {
+        "id": "C",
+        "text": "Tạo một file chạy (.exe, .com) vận hành trên máy nạn nhân là đủ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Đánh cắp khóa riêng chữ ký số trên máy chủ xác thực của nhà cung cấp",
+        "isCorrect": false,
+        "distractorRationale": "Đánh cắp khóa CA làm tăng khả năng qua mặt xác minh nhưng không phải yêu cầu tối thiểu."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Đề gốc nhấn mạnh điều kiện cốt lõi là tệp thực thi độc hại phải được chạy trên hệ thống của nạn nhân.",
+      "keyTakeaway": "Không tải và mở tệp thực thi không rõ nguồn gốc vì đó là đường vào phổ biến nhất của Trojan."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 22"
+    ],
+    "academicNote": "Đề gốc giản lược rằng chỉ cần tạo tệp chạy (.exe, .com) vận hành trên máy nạn nhân là đủ. Bản chất chuẩn: tấn công Trojan thực tế còn cần khâu phát tán/lừa đảo xã hội để nạn nhân thực thi, đồng thời phải vượt qua cơ chế phòng vệ (antivirus/EDR, phân quyền tối thiểu) và có hạ tầng điều khiển phù hợp.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9023,
+    "originalQuestion": "Kẻ tấn công lấy trộm mật khẩu đã mã hóa một chiều, loại tấn công để tìm mật khẩu là gì?",
+    "displayQuestion": "Khi kẻ tấn công lấy trộm tệp mật khẩu được băm một chiều, theo đề gốc loại tấn công thường dùng để dò mật khẩu là gì?",
+    "originalAnswer": "Tấn công Dictionary",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tấn công Ping Flood",
+        "isCorrect": false,
+        "distractorRationale": "Ping Flood là tấn công làm ngập lưu lượng ICMP gây DoS, không dùng để dò mật khẩu."
+      },
+      {
+        "id": "B",
+        "text": "Tấn công Dictionary",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tấn công ARP Spoofing",
+        "isCorrect": false,
+        "distractorRationale": "ARP Spoofing giả mạo ánh xạ địa chỉ trong mạng LAN, không giải dò chuỗi băm."
+      },
+      {
+        "id": "D",
+        "text": "Tấn công SYN Flood",
+        "isCorrect": false,
+        "distractorRationale": "SYN Flood nhắm làm cạn bảng kết nối TCP, không phục vụ khôi phục mật khẩu."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Khi đã nắm giá trị băm, kẻ tấn công có thể băm các từ phổ biến trong từ điển rồi đối chiếu ngoại tuyến để tìm mật khẩu khớp.",
+      "keyTakeaway": "Tấn công từ điển ngoại tuyến nguy hiểm hơn nhiều nếu mật khẩu yếu hoặc không có muối (salt)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 23"
+    ],
+    "academicNote": "Đề gốc dùng cụm \"mật khẩu đã mã hóa một chiều\" và chọn riêng \"Tấn công Dictionary\". Bản chất chuẩn: mật khẩu được bảo vệ bằng hàm băm (hashing), không phải mã hóa hai chiều (encryption); ngoài tấn công từ điển, kẻ tấn công còn có thể dùng brute-force hoặc bảng tra cứu trước (rainbow table) nếu thiếu salt.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9024,
+    "originalQuestion": "Cổng HTTPS sử dụng là cổng nào?",
+    "displayQuestion": "Giao thức HTTPS sử dụng cổng mặc định nào?",
+    "originalAnswer": "443",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "80",
+        "isCorrect": false,
+        "distractorRationale": "Cổng 80 là cổng mặc định của HTTP không mã hóa."
+      },
+      {
+        "id": "B",
+        "text": "22",
+        "isCorrect": false,
+        "distractorRationale": "Cổng 22 dùng cho kết nối quản trị từ xa SSH."
+      },
+      {
+        "id": "C",
+        "text": "443",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "445",
+        "isCorrect": false,
+        "distractorRationale": "Cổng 445 dùng cho dịch vụ chia sẻ tệp SMB trên Windows."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "HTTPS hoạt động trên nền TLS/SSL với cổng TCP mặc định là 443 để mã hóa lưu lượng web.",
+      "keyTakeaway": "Ghi nhớ cặp cổng web cơ bản: HTTP là 80, HTTPS là 443."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 24"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9025,
+    "originalQuestion": "Công cụ footprinting nào không bị phát hiện?",
+    "displayQuestion": "Công cụ thu thập thông tin thụ động (footprinting) nào không gửi truy vấn trực tiếp tới mục tiêu?",
+    "originalAnswer": "Whois search",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whois search",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Port scanning",
+        "isCorrect": false,
+        "distractorRationale": "Quét cổng gửi gói tin trực tiếp tới máy chủ đích nên dễ bị IDS/tường lửa ghi nhận."
+      },
+      {
+        "id": "C",
+        "text": "Active banner",
+        "isCorrect": false,
+        "distractorRationale": "Thu thập banner chủ động phải mở kết nối trực tiếp tới dịch vụ của mục tiêu."
+      },
+      {
+        "id": "D",
+        "text": "Packet flooding",
+        "isCorrect": false,
+        "distractorRationale": "Tạo ngập gói tin gây gián đoạn mạng và lập tức bị phát hiện."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Whois tra cứu thông tin đăng ký tên miền từ cơ sở dữ liệu công khai của bên thứ ba nên không chạm trực tiếp vào hệ thống đích.",
+      "keyTakeaway": "Thu thập thông tin thụ động (như Whois) ít để lại dấu vết trên máy chủ mục tiêu."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 25"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9026,
+    "originalQuestion": "Mô tả tốt nhất về hacker mũ trắng là gì?",
+    "displayQuestion": "Mô tả nào phù hợp nhất với hacker mũ trắng (White-hat hacker)?",
+    "originalAnswer": "Chuyên gia bảo mật",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kẻ tống tiền dữ liệu",
+        "isCorrect": false,
+        "distractorRationale": "Tấn công đòi tiền chuộc là hành vi tội phạm mạng điển hình của hacker mũ đen."
+      },
+      {
+        "id": "B",
+        "text": "Người bán mã độc lậu",
+        "isCorrect": false,
+        "distractorRationale": "Buôn bán công cụ tấn công trái phép vi phạm pháp luật và đạo đức nghề nghiệp."
+      },
+      {
+        "id": "C",
+        "text": "Người xâm nhập ẩn danh",
+        "isCorrect": false,
+        "distractorRationale": "Xâm nhập không phép không phải hoạt động hợp pháp của hacker mũ trắng."
+      },
+      {
+        "id": "D",
+        "text": "Chuyên gia bảo mật",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Hacker mũ trắng là chuyên gia an ninh được ủy quyền hợp pháp nhằm phát hiện và giúp tổ chức khắc phục lỗ hổng.",
+      "keyTakeaway": "Điểm mấu chốt phân biệt mũ trắng với mũ đen là sự cho phép hợp pháp và mục tiêu bảo vệ."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 26"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9027,
+    "originalQuestion": "Các bước tấn công Web Server theo trình tự là gì?",
+    "displayQuestion": "Các bước tấn công hệ thống Web Server theo đúng trình tự là gì?",
+    "originalAnswer": "Thăm dò, Scan, Giành quyền truy cập, Duy trì truy cập, Xóa vết",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xóa vết, Thăm dò, Scan, Duy trì truy cập, Giành quyền truy cập",
+        "isCorrect": false,
+        "distractorRationale": "Xóa vết luôn nằm ở bước cuối cùng sau khi đã hoàn tất xâm nhập, không thể đứng đầu."
+      },
+      {
+        "id": "B",
+        "text": "Thăm dò, Scan, Giành quyền truy cập, Duy trì truy cập, Xóa vết",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Giành quyền truy cập, Xóa vết, Scan, Thăm dò, Duy trì truy cập",
+        "isCorrect": false,
+        "distractorRationale": "Phải thu thập thông tin và rà quét trước khi thực hiện xâm nhập và duy trì quyền."
+      },
+      {
+        "id": "D",
+        "text": "Scan, Duy trì truy cập, Thăm dò, Xóa vết, Giành quyền truy cập",
+        "isCorrect": false,
+        "distractorRationale": "Không thể duy trì truy cập khi chưa thăm dò và giành quyền vào hệ thống."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Chuỗi tấn công kinh điển đi từ chuẩn bị thông tin (Thăm dò, Scan) tới xâm nhập (Giành quyền, Duy trì) và che giấu (Xóa vết).",
+      "keyTakeaway": "Ghi nhớ 5 bước theo trình tự: Thăm dò → Scan → Giành quyền → Duy trì → Xóa vết."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 27"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9028,
+    "originalQuestion": "Điều KHÔNG phải nguy cơ mà ATTT tìm cách ngăn chặn là gì?",
+    "displayQuestion": "Điều nào KHÔNG phải là nguy cơ mà an toàn thông tin tìm cách ngăn chặn?",
+    "originalAnswer": "Lưu trữ và sao lưu dữ liệu cho các cá nhân và tổ chức",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lưu trữ và sao lưu dữ liệu cho các cá nhân và tổ chức",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Truy cập trái phép vào hệ thống thông tin quan trọng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nguy cơ xâm phạm tính bí mật mà ATTT luôn tìm cách ngăn chặn."
+      },
+      {
+        "id": "C",
+        "text": "Chỉnh sửa hoặc giả mạo dữ liệu khi đang truyền tải",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nguy cơ xâm phạm tính toàn vẹn dữ liệu cần được bảo vệ."
+      },
+      {
+        "id": "D",
+        "text": "Phá hủy hoặc làm gián đoạn tính sẵn sàng của dịch vụ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nguy cơ gây mất tính sẵn sàng mà hệ thống bảo mật phải phòng chống."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Lưu trữ và sao lưu dữ liệu là biện pháp bảo vệ tích cực giúp duy trì tính sẵn sàng, không phải nguy cơ an ninh.",
+      "keyTakeaway": "Với câu hỏi phủ định, đọc kỹ từ khóa KHÔNG phải để loại trừ các nguy cơ thực sự."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 28"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9029,
+    "originalQuestion": "Một biện pháp phòng chống mất mát dữ liệu là gì?",
+    "displayQuestion": "Đâu là một biện pháp cơ bản phòng chống mất mát dữ liệu?",
+    "originalAnswer": "Sao lưu tạo dự phòng dữ liệu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã hóa luồng truyền bằng HTTPS",
+        "isCorrect": false,
+        "distractorRationale": "HTTPS bảo vệ bí mật trên đường truyền, không giúp khôi phục dữ liệu khi ổ đĩa hỏng hay bị xóa."
+      },
+      {
+        "id": "B",
+        "text": "Phân đoạn mạng nội bộ theo VLAN",
+        "isCorrect": false,
+        "distractorRationale": "Phân đoạn mạng hạn chế lan truyền tấn công nhưng không trực tiếp tạo bản dự phòng dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Sao lưu tạo dự phòng dữ liệu",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Đổi mật khẩu định kỳ 90 ngày",
+        "isCorrect": false,
+        "distractorRationale": "Quản lý mật khẩu bảo vệ quyền truy cập tài khoản, không thay thế việc sao lưu dữ liệu."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Sao lưu dự phòng giúp khôi phục lại dữ liệu quan trọng khi xảy ra hỏng thiết bị, thao tác nhầm hoặc tấn công mã độc.",
+      "keyTakeaway": "Sao lưu định kỳ và kiểm thử khôi phục là lớp bảo vệ thiết yếu trước mất mát dữ liệu."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 29"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9030,
+    "originalQuestion": "Nội dung cốt lõi của quản lý ATTT là gì?",
+    "displayQuestion": "Nội dung cốt lõi của công tác quản lý an toàn thông tin là gì?",
+    "originalAnswer": "Quản lý và đánh giá rủi ro",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kiểm thử xâm nhập mã nguồn định kỳ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là hoạt động kỹ thuật hỗ trợ, không bao trùm vai trò cốt lõi của quản lý ATTT."
+      },
+      {
+        "id": "B",
+        "text": "Cấu hình thiết bị lọc gói tin mạng",
+        "isCorrect": false,
+        "distractorRationale": "Cấu hình tường lửa là biện pháp kiểm soát kỹ thuật cụ thể, không phải trọng tâm quản trị."
+      },
+      {
+        "id": "C",
+        "text": "Giám sát băng thông đường truyền mạng",
+        "isCorrect": false,
+        "distractorRationale": "Theo dõi băng thông phục vụ vận hành và sẵn sàng, không thay thế quản trị rủi ro."
+      },
+      {
+        "id": "D",
+        "text": "Quản lý và đánh giá rủi ro",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Mọi biện pháp bảo vệ hiệu quả đều xuất phát từ việc nhận diện, đánh giá và xử lý rủi ro phù hợp với mức chấp nhận của tổ chức.",
+      "keyTakeaway": "Quản lý và đánh giá rủi ro là trung tâm của mọi khung quản trị ATTT."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 30"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9031,
+    "originalQuestion": "Hệ thống ATTT hiệu quả nhất khi nào?",
+    "displayQuestion": "Hệ thống an toàn thông tin đạt hiệu quả nhất khi nào?",
+    "originalAnswer": "Được bảo vệ ở mức an toàn phù hợp với chi phí và tính hữu dụng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đóng kín toàn bộ kết nối mạng khiến người dùng không thể truy cập làm việc",
+        "isCorrect": false,
+        "distractorRationale": "An toàn tuyệt đối nhưng mất hoàn toàn tính hữu dụng sẽ phá vỡ mục tiêu vận hành."
+      },
+      {
+        "id": "B",
+        "text": "Được bảo vệ ở mức an toàn phù hợp với chi phí và tính hữu dụng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Đầu tư không giới hạn ngân sách dù giá trị tài sản thông tin ở mức rất thấp",
+        "isCorrect": false,
+        "distractorRationale": "Chi phí bảo vệ vượt xa giá trị tài sản là không hiệu quả về mặt quản trị."
+      },
+      {
+        "id": "D",
+        "text": "Ưu tiên tối đa tốc độ truy cập và loại bỏ mọi bước kiểm tra xác thực",
+        "isCorrect": false,
+        "distractorRationale": "Bỏ qua kiểm soát khiến hệ thống dễ bị xâm phạm và tổn thất nặng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Bảo mật thực tiễn luôn là bài toán cân bằng ba yếu tố: mức độ an toàn, chi phí đầu tư và tính khả dụng cho nghiệp vụ.",
+      "keyTakeaway": "Không có an toàn tuyệt đối 100%; mục tiêu là mức bảo vệ tối ưu so với chi phí và tiện dụng."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9032,
+    "originalQuestion": "Tính toàn vẹn (Integrity) đảm bảo điều gì?",
+    "displayQuestion": "Tính toàn vẹn (Integrity) trong an toàn thông tin đảm bảo điều gì?",
+    "originalAnswer": "Dữ liệu không thể bị chỉnh sửa mà không bị phát hiện",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dữ liệu không thể bị chỉnh sửa mà không bị phát hiện",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Dữ liệu luôn chỉ hiển thị cho người có quyền xem",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mục tiêu của tính bí mật (Confidentiality), không phải tính toàn vẹn."
+      },
+      {
+        "id": "C",
+        "text": "Hệ thống luôn hoạt động liên tục không bị gián đoạn",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mục tiêu của tính sẵn sàng (Availability), khác với tính toàn vẹn."
+      },
+      {
+        "id": "D",
+        "text": "Người gửi không thể phủ nhận việc đã phát thông điệp",
+        "isCorrect": false,
+        "distractorRationale": "Đây là khái niệm tính không thể chối bỏ (Non-repudiation)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Tính toàn vẹn bảo đảm dữ liệu chính xác, đầy đủ và mọi sửa đổi trái phép đều có thể được phát hiện.",
+      "keyTakeaway": "Trong CIA: Confidentiality (Bí mật), Integrity (Toàn vẹn), Availability (Sẵn sàng)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 32"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9033,
+    "originalQuestion": "Tính không thể chối (Non-repudiation) đảm bảo điều gì?",
+    "displayQuestion": "Tính không thể chối (Non-repudiation) đảm bảo điều gì?",
+    "originalAnswer": "Một bên giao dịch không thể phủ nhận đã thực hiện giao dịch",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dữ liệu lưu trữ được nén tối ưu để tiết kiệm dung lượng",
+        "isCorrect": false,
+        "distractorRationale": "Nén dữ liệu phục vụ hiệu năng lưu trữ, không liên quan đến trách nhiệm giao dịch."
+      },
+      {
+        "id": "B",
+        "text": "Đường truyền mạng luôn đạt băng thông tối đa theo thiết kế",
+        "isCorrect": false,
+        "distractorRationale": "Băng thông là chỉ tiêu hiệu năng mạng, không phải thuộc tính chống chối bỏ."
+      },
+      {
+        "id": "C",
+        "text": "Người dùng có thể truy cập dịch vụ mà không cần xác thực",
+        "isCorrect": false,
+        "distractorRationale": "Bỏ qua xác thực làm mất hoàn toàn bằng chứng quy trách nhiệm trong giao dịch."
+      },
+      {
+        "id": "D",
+        "text": "Một bên giao dịch không thể phủ nhận đã thực hiện giao dịch",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Tính chống chối bỏ tạo ra bằng chứng gắn kết danh tính với hành động (như qua chữ ký số) để các bên không thể phủ nhận.",
+      "keyTakeaway": "Chữ ký số là cơ chế điển hình bảo đảm tính toàn vẹn và không thể chối bỏ."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 33"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9034,
+    "originalQuestion": "Cách bảo vệ máy tính và dữ liệu là gì?",
+    "displayQuestion": "Theo đề gốc, đâu là cách bảo vệ máy tính và dữ liệu?",
+    "originalAnswer": "Dùng nhiều phương thức đăng nhập (PIN, Password, Security Key...); sao lưu dữ liệu lên máy chủ Cloud",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ bật tường lửa mạng để lọc gói tin; lưu dữ liệu dự phòng ngay trên thư mục cài đặt hệ điều hành",
+        "isCorrect": false,
+        "distractorRationale": "Lưu bản sao cùng hệ điều hành sẽ mất đồng thời khi ổ đĩa lỗi hoặc dính mã độc mã hóa."
+      },
+      {
+        "id": "B",
+        "text": "Dùng một mật khẩu mạnh duy nhất cho mọi dịch vụ; định kỳ nén toàn bộ dữ liệu trên cùng phân vùng đĩa",
+        "isCorrect": false,
+        "distractorRationale": "Dùng lại mật khẩu tạo rủi ro lan rộng khi rò rỉ; nén trên cùng phân vùng không tạo dự phòng."
+      },
+      {
+        "id": "C",
+        "text": "Dùng nhiều phương thức đăng nhập (PIN, Password, Security Key...); sao lưu dữ liệu lên máy chủ Cloud",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chỉ ẩn phần mở rộng của tệp tin quan trọng; sao lưu dữ liệu vào cùng thư mục hệ thống trên máy trạm",
+        "isCorrect": false,
+        "distractorRationale": "Ẩn phần mở rộng không bảo mật tệp và lưu cùng máy trạm không chống được sự cố thiết bị."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Đáp án đề gốc kết hợp hai lớp bảo vệ quen thuộc: tăng cường xác thực đăng nhập và sao lưu dữ liệu dự phòng.",
+      "keyTakeaway": "Tăng cường bảo vệ máy tính bằng xác thực mạnh (ưu tiên MFA) kết hợp sao lưu nhiều bản an toàn."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 34"
+    ],
+    "academicNote": "Đề gốc nêu dùng nhiều phương thức đăng nhập và sao lưu dữ liệu lên máy chủ Cloud. Bản chất chuẩn: nên ưu tiên bật MFA thực thụ (thay vì nhiều phương thức rời rạc) và áp dụng sao lưu đa bản (như quy tắc 3-2-1 có bản ngoại tuyến/bất biến) kèm cập nhật bản vá, vì chỉ sao lưu Cloud vẫn rủi ro nếu bị đồng bộ mã độc hoặc chiếm tài khoản.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9035,
+    "originalQuestion": "Theo Luật An ninh mạng 2018, Tài khoản số dùng để làm gì?",
+    "displayQuestion": "Theo Luật An ninh mạng 2018, tài khoản số dùng để làm gì?",
+    "originalAnswer": "Chứng thực, xác thực, phân quyền sử dụng các ứng dụng, dịch vụ trên không gian mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quản lý toàn bộ phần cứng máy chủ và thay thế các giao thức định tuyến lõi mạng",
+        "isCorrect": false,
+        "distractorRationale": "Tài khoản số phục vụ định danh và quyền dùng dịch vụ, không thay thế hạ tầng phần cứng."
+      },
+      {
+        "id": "B",
+        "text": "Chứng thực, xác thực, phân quyền sử dụng các ứng dụng, dịch vụ trên không gian mạng",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Miễn trừ hoàn toàn mọi nghĩa vụ pháp lý đối với thông tin do cá nhân đăng tải",
+        "isCorrect": false,
+        "distractorRationale": "Luật An ninh mạng quy định rõ trách nhiệm pháp lý của chủ thể khi hoạt động trực tuyến."
+      },
+      {
+        "id": "D",
+        "text": "Tự động sao lưu mọi dữ liệu nội bộ doanh nghiệp sang máy chủ của đơn vị cung cấp",
+        "isCorrect": false,
+        "distractorRationale": "Sao lưu là tính năng lưu trữ dịch vụ, không phải định nghĩa chức năng tài khoản số."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo Luật An ninh mạng 2018, tài khoản số là thông tin dùng để chứng thực, xác thực và phân quyền truy cập dịch vụ trên không gian mạng.",
+      "keyTakeaway": "Ghi nhớ 3 chức năng pháp lý của tài khoản số: chứng thực, xác thực và phân quyền."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 35"
+    ],
+    "reviewStatus": "verified"
+  }
+]

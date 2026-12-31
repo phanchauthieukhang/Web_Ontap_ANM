@@ -4,10 +4,10 @@
 
 ## 1. Kiến trúc tổng quan & Điều phối (`src/App.tsx`)
 
-`App.tsx` quản lý state trung tâm và chuyển đổi giữa **2 phân khu học tập**:
-- `activeSpace: 'bank' | 'slides'` — chọn phân khu trên `Header.tsx`.
+`App.tsx` quản lý state trung tâm và chuyển đổi giữa **3 phân khu học tập**:
+- `activeSpace: 'bank' | 'slides' | 'exam'` — chọn phân khu trên `Header.tsx`.
 - `currentPage: 'home' | 'quiz' | 'result'` — điều hướng trang trong phân khu đang chọn.
-- `activeSessionSource: 'bank' | 'slides'` — quyết định nguồn câu hỏi, kho `localStorage` (`progressStore` vs `slideProgressStore`), và điểm quay về khi thoát Quiz/Result.
+- `activeSessionSource: 'bank' | 'slides' | 'exam'` — quyết định nguồn câu hỏi, kho `localStorage` (`progressStore` vs `slideProgressStore` vs `examProgressStore`), và điểm quay về khi thoát Quiz/Result.
 - `selectedSlideId: string | null` — bài Slide đang mở chi tiết (khi `activeSpace === 'slides'`).
 - `darkMode: boolean` — lưu tại `localStorage['theme']`, mặc định `true`.
 - `enableSpatial3D: boolean` — bật/tắt nền 3D `CyberCanvas3D` toàn màn hình.
@@ -42,11 +42,22 @@
 
 ---
 
-## 4. Các Component dùng chung cho cả 2 phân khu
+## 4. Phân khu 3 — Luyện đề Thi thật (`activeSpace === 'exam'`)
 
-| Component / Page | Tệp | Khác biệt khi chạy phiên Slide |
+| Tính năng | Tệp chính | Ghi chú quan trọng |
 |---|---|---|
-| Header & chuyển phân khu | `src/components/Header.tsx` | Hiển thị nav `Ngân hàng 70 câu` \| `Ôn tập theo Slide` |
+| Trang luyện đề tổng hợp (`210` câu), khối nổi bật `File_Cau_hoi_2` (`70` câu) & lưới 7 đề mẫu Slide (`20` câu/bài) | `src/pages/ExamPracticePage.tsx` | **Chỉ luyện chấm ngay từng câu (không bấm giờ)**; hỗ trợ chế độ `sequential`, `random`, `incorrect`, `bookmarked` |
+| Thanh chọn 3 phân khu | `src/components/Header.tsx` | Nav: `Ngân hàng 70 câu` (`emerald`) \| `Ôn tập theo Slide` (`sky`) \| `Luyện đề Thi thật` (`amber`) |
+| Lưu trữ tiến độ độc lập | `src/utils/exam-storage.ts` | Key `localStorage`: `'anm_exam_style_progress_v1'` (tách tuyệt đối khỏi phân khu 1 & 2) |
+| Ngân hàng câu hỏi Luyện đề Thi thật | `src/data/exam-questions/*.json` → `src/data/exam-questions.json` | `210` câu (`exam-file2`: `70` câu `9001–9070`, `exam-slide-1..7`: `20`/bài `9101–9720`, `caution: 43`); gộp bằng `npm run merge:exam` |
+
+---
+
+## 5. Các Component dùng chung cho cả 3 phân khu
+
+| Component / Page | Tệp | Khác biệt khi chạy phiên Slide / Exam |
+|---|---|---|
+| Header & chuyển phân khu | `src/components/Header.tsx` | Hiển thị nav 3 phân khu: `Ngân hàng 70 câu` \| `Ôn tập theo Slide` \| `Luyện đề Thi thật` |
 | Giao diện làm bài | `src/pages/QuizPage.tsx` | Nhận thêm `sessionTitle`, `exitLabel="Quay lại Slide"` |
 | Thẻ câu hỏi, Badge bậc & Phím tắt (`A–D`, `1–4`, `Shift+B`) | `src/components/QuestionCard.tsx` | Hiển thị badge bậc (`TIER_META`) khi làm phiên Slide phân bậc |
 | Giải thích đáp án đúng/sai | `src/components/ExplanationPanel.tsx` | Dùng chung (hiển thị `correctRationale`, `keyTakeaway`, `distractorRationale`) |
@@ -57,16 +68,19 @@
 
 ---
 
-## 5. Bảng tra cứu nhanh: "Muốn sửa X → Mở đúng tệp Y"
+## 6. Bảng tra cứu nhanh: "Muốn sửa X → Mở đúng tệp Y"
 
 | Nhu cầu | Tệp cần mở |
 |---|---|
 | Thêm/sửa lý thuyết hoặc bẫy thi 1 Slide | `src/data/slides.ts` + `docs/slides/slide-N-*.md` (+ mục lục `docs/on-tap-theo-slide.md`) |
 | Thêm/sửa sơ đồ SVG | `src/components/SlideDiagrams.tsx` |
 | Thêm/sửa câu hỏi Slide | `src/data/slide-questions/*.json` → `npm run merge:slides` + `scripts/validate-slide-questions.ts` |
+| Thêm/sửa câu hỏi Luyện đề Thi thật | `src/data/exam-questions/*.json` → `npm run merge:exam` + `scripts/validate-exam-questions.ts` |
 | Đổi logic lưu tiến độ / reset Slide | `src/utils/slide-storage.ts` |
+| Đổi logic lưu tiến độ / reset Luyện đề Thi thật | `src/utils/exam-storage.ts` |
 | Đổi giao diện trang Slide | `src/pages/SlideStudyPage.tsx` |
+| Đổi giao diện trang Luyện đề Thi thật | `src/pages/ExamPracticePage.tsx` |
 | Đổi điều hướng / topology 3D theo Slide | `src/App.tsx` |
 | Chỉnh định dạng hiển thị ký hiệu toán học | `src/components/MathText.tsx` + `tests/math-text.test.ts` |
-| Cập nhật kiểm thử tự động Slide | `tests/slides.test.ts` + `tests/math-text.test.ts` |
+| Cập nhật kiểm thử tự động Slide / Exam | `tests/slides.test.ts` + `tests/math-text.test.ts` + `tests/exam.test.ts` |
 | Kiểm tra tiến độ & ID tiếp theo | `docs/PROGRESS.md` |

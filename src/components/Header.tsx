@@ -1,5 +1,5 @@
 import React from 'react';
-import { Shield, Moon, Sun, RotateCcw, BookOpen, Search, Layers } from 'lucide-react';
+import { Shield, Moon, Sun, RotateCcw, BookOpen, Search, Layers, FileCheck2 } from 'lucide-react';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -8,8 +8,8 @@ interface HeaderProps {
   onOpenLibrary: () => void;
   onOpenCommandPalette: () => void;
   onGoHome: () => void;
-  activeSpace: 'bank' | 'slides';
-  onSwitchSpace: (space: 'bank' | 'slides') => void;
+  activeSpace: 'bank' | 'slides' | 'exam';
+  onSwitchSpace: (space: 'bank' | 'slides' | 'exam') => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -43,7 +43,7 @@ export const Header: React.FC<HeaderProps> = ({
               </span>
             </div>
             <span className="text-xs text-slate-500 dark:text-slate-400 font-medium hidden md:block">
-              Ngân hàng 70 câu & Ôn tập theo Slide
+              70 câu • 7 Slide • Luyện đề Thi thật
             </span>
           </div>
         </button>
@@ -74,6 +74,17 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Layers className="h-3.5 w-3.5 hidden sm:inline" />
             <span>Ôn tập theo Slide</span>
+          </button>
+          <button
+            onClick={() => onSwitchSpace('exam')}
+            className={`flex items-center gap-1.5 rounded-lg px-2.5 sm:px-3 py-1.5 text-xs font-semibold transition ${
+              activeSpace === 'exam'
+                ? 'bg-white text-slate-900 shadow-sm dark:bg-amber-600 dark:text-white'
+                : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
+            }`}
+          >
+            <FileCheck2 className="h-3.5 w-3.5 hidden sm:inline" />
+            <span>Luyện đề Thi thật</span>
           </button>
         </nav>
 

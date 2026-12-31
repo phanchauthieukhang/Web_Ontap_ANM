@@ -18,6 +18,9 @@
 | Mục lục 7 Slide Markdown | `docs/on-tap-theo-slide.md` | ✏️ Cập nhật bảng link | Điều hướng tới các tệp trong `docs/slides/` |
 | Bản chốt ý định ban đầu | `docs/intent/on-tap-theo-slide.md` | ✏️ Cập nhật bảng trạng thái | Chốt phạm vi & ngoài phạm vi |
 | Ý định & Đặc tả câu hỏi phân bậc | `docs/intent/chien-luoc-cau-hoi-trac-nghiem.md`, `docs/specs/chien-luoc-cau-hoi-trac-nghiem.md` | ✅ Đã chốt | Chuẩn 4 bậc (`tier: 1..4`), dải `8001–8999`, khung `36–46` câu/slide |
+| Câu hỏi Luyện đề Thi thật (nguồn tách) | `src/data/exam-questions/*.json` | ✏️ Biên soạn từng tệp | 9 tệp (`exam-file2-part1/2.json`, `exam-slide-1..7.json`); gộp bằng `npm run merge:exam` |
+| Câu hỏi Luyện đề Thi thật (đầu ra gộp) | `src/data/exam-questions.json` | 🤖 Tự sinh từ `merge:exam` | `210` câu, dải ID `9001–9720` (`exam-file2`: `70`, `exam-slide-1..7`: `20`/bài, `caution: 43`) |
+| Ý định & Đặc tả Luyện đề Thi thật | `docs/intent/luyen-de-thi-that.md`, `docs/specs/luyen-de-thi-that.md` | ✅ Đã hoàn tất | Phân khu 3 (chỉ luyện chấm ngay, không bấm giờ, 7 dạng `conceptId`) |
 | Tiến độ & Next Action | `docs/PROGRESS.md` | ✏️ Cập nhật mỗi bài | Tệp đọc đầu tiên mỗi phiên mới |
 
 *Lưu ý ngoài phạm vi:* Không sử dụng `../chude_an_toan_bao_mat_thong_tin.docx` hay các file `.docx` / `~$*` cũ khi biên soạn phần Slide.
@@ -37,6 +40,8 @@
 | `slide-6` (Bài 4) | `slide-6` | `6001 – 6999` *(đã hoàn tất `6001–6045`, 45 câu)* |
 | `slide-7` (Bài 5) | `slide-7` | `7001 – 7999` *(đã hoàn tất `7001–7044`, 44 câu)* |
 | `cross-slide` (Thi tổng hợp — Liên kết chéo 7 Slide, `tier: 4`) | `cross-slide` | `8001 – 8999` *(đã hoàn tất `8001–8026`, 26 câu)* |
+| `exam-file2` (Đề bổ sung — `File_Cau_hoi_2.docx`) | `exam-file2` | `9001 – 9070` *(đã hoàn tất, 70 câu)* |
+| `exam-slide-1..7` (Đề mẫu phong cách thi thật 7 Slide) | `exam-slide-1`..`exam-slide-7` | `9101 – 9720` *(đã hoàn tất, `9N01–9N20`, 20 câu/bài = 140 câu)* |
 
 ---
 
@@ -141,6 +146,7 @@ interface SlideModule {
 |---|---|---|
 | `'anm_quiz_user_progress_v1'` | `src/utils/storage.ts` | `loadProgressStore`, `saveProgressStore`, `recordQuestionAttempt`, `toggleBookmark`, `resetAllProgress` |
 | `'anm_slide_user_progress_v1'` | `src/utils/slide-storage.ts` | `loadSlideProgressStore`, `saveSlideProgressStore`, `recordSlideQuestionAttempt`, `toggleSlideBookmark`, `resetSlideProgress` |
+| `'anm_exam_style_progress_v1'` | `src/utils/exam-storage.ts` | `loadExamProgressStore`, `saveExamProgressStore`, `recordExamQuestionAttempt`, `toggleExamBookmark`, `resetExamProgress` |
 | `'theme'` | `src/App.tsx` | `'dark'` \| `'light'` (mặc định `'dark'`) |
 
 *Quy tắc câu sai:* Cả `storage.ts` và `slide-storage.ts` đều **giữ lại** câu từng trả lời sai trong `incorrectQuestionIds` (không tự xóa khi trả lời đúng 1 lần) và cập nhật `questionStats[id].lastAnsweredCorrectly`.
@@ -156,6 +162,8 @@ Các hàm xử lý phiên làm bài dùng chung trong `src/utils/quiz-engine.ts`
 | `npm run merge:slides` | Gộp 8 tệp `src/data/slide-questions/*.json` → `src/data/slide-questions.json` (`scripts/merge-slide-questions.ts`) | `323` câu, không trùng ID |
 | `npm run validate` | Kiểm định `src/data/questions.json` (`scripts/validate-questions.ts`) | `70/70`, 0 lỗi, 0 cảnh báo |
 | `npm run validate:slides` | Kiểm định `src/data/slide-questions.json` (`scripts/validate-slide-questions.ts`). Hỗ trợ cờ `--file=<đường-dẫn>` (kiểm 1 tệp lẻ) và `--require-tier` (bắt buộc 100% có `tier` hợp lệ, `sectionId`/`sequenceOrder` B1, `relatedSlideIds` B4) | `323/323`, `untiered=0`, 0 lỗi, 0 cảnh báo |
-| `npm test` | Chạy Vitest (`tests/quiz.test.ts`, `tests/slides.test.ts` & `tests/math-text.test.ts`) | Tất cả test files & assertions pass |
+| `npm run merge:exam` | Gộp 9 tệp `src/data/exam-questions/*.json` → `src/data/exam-questions.json` (`scripts/merge-exam-questions.ts`) | `210` câu, không trùng ID |
+| `npm run validate:exam` | Kiểm định `src/data/exam-questions.json` (`scripts/validate-exam-questions.ts`). Hỗ trợ cờ `--file=<đường-dẫn>` và `--allow-empty` | `210/210`, 0 lỗi, 0 cảnh báo |
+| `npm test` | Chạy Vitest (`tests/quiz.test.ts`, `tests/slides.test.ts`, `tests/math-text.test.ts` & `tests/exam.test.ts`) | Tất cả test files & assertions pass |
 | `npm run build` | `tsc && vite build` | Exit `0` (cảnh báo chunk > 500 kB sẵn có do `three.js` là bình thường) |
 | `npm run dev` | Chạy dev server cục bộ | `http://localhost:3000` |

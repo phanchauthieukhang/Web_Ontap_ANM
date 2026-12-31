@@ -1,0 +1,914 @@
+[
+  {
+    "id": 9401,
+    "originalQuestion": "Trong kịch bản mạo danh kỹ thuật viên phòng máy chủ, thuật ngữ \"HVAC\" là viết tắt của cụm từ nào?",
+    "displayQuestion": "Trong kịch bản mạo danh kỹ thuật viên phòng máy chủ, thuật ngữ \"HVAC\" là viết tắt của cụm từ nào?",
+    "originalAnswer": "Heating, Ventilation, and Air Conditioning",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heating, Ventilation, and Air Conditioning",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Hardware Verification and Access Control",
+        "isCorrect": false,
+        "distractorRationale": "Không phải nghĩa của HVAC; đây là cụm từ giả ghép về kiểm chứng phần cứng và kiểm soát truy cập."
+      },
+      {
+        "id": "C",
+        "text": "Host Vulnerability and Audit Configuration",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm sang thuật ngữ quản lý lỗ hổng máy chủ và kiểm toán cấu hình, không liên quan điều hòa phòng máy."
+      },
+      {
+        "id": "D",
+        "text": "High Voltage and Automated Cooling",
+        "isCorrect": false,
+        "distractorRationale": "Không đúng tên viết tắt chuẩn quốc tế của hệ thống sưởi, thông gió và điều hòa không khí."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "HVAC viết tắt của Heating, Ventilation, and Air Conditioning (sưởi, thông gió và điều hòa không khí) — thuật ngữ chuyên môn kẻ mạo danh dùng để tạo uy tín giả khi tiếp cận phòng máy chủ.",
+      "keyTakeaway": "Kẻ tấn công Social Engineering thường dùng thuật ngữ chuyên môn như HVAC để đánh vào tâm lý nể sợ và xin quyền vào khu vực hạn chế."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 22"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9402,
+    "originalQuestion": "Trong an toàn thông tin, \"Social Engineering\" được định nghĩa ngắn gọn là gì?",
+    "displayQuestion": "Trong an toàn thông tin, \"Social Engineering\" được định nghĩa ngắn gọn là gì?",
+    "originalAnswer": "Nghệ thuật thuyết phục con người tiết lộ thông tin bí mật",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kỹ thuật khai thác lỗ hổng phần mềm trên máy chủ web công khai",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tấn công kỹ thuật vào ứng dụng web, không phải thao túng tâm lý con người."
+      },
+      {
+        "id": "B",
+        "text": "Nghệ thuật thuyết phục con người tiết lộ thông tin bí mật",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Phương pháp mã hóa dữ liệu nhạy cảm trên đường truyền mạng nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là biện pháp bảo mật bằng mật mã học, hoàn toàn trái ngược với hành vi tấn công."
+      },
+      {
+        "id": "D",
+        "text": "Quy trình phân quyền truy cập tài khoản theo nguyên tắc tối thiểu",
+        "isCorrect": false,
+        "distractorRationale": "Đây là biện pháp quản trị phòng chống tấn công, không phải định nghĩa của Social Engineering."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo bài học, Social Engineering là nghệ thuật thuyết phục mọi người tiết lộ thông tin bí mật dựa trên những thứ nạn nhân chưa nhận thức rõ tầm quan trọng và bất cẩn khi bảo vệ.",
+      "keyTakeaway": "Trọng tâm của Social Engineering là khai thác mắt xích con người thay vì lỗ hổng mã lệnh."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 5"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9403,
+    "originalQuestion": "Trong nhánh Human-based Social Engineering, thuật ngữ \"Eavesdropping\" được hiểu là gì?",
+    "displayQuestion": "Trong nhánh Human-based Social Engineering, thuật ngữ \"Eavesdropping\" được hiểu là gì?",
+    "originalAnswer": "Nghe lén hoặc đọc trộm trái phép hội thoại và tin nhắn",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lục tìm hóa đơn và giấy tờ bị vứt trong thùng rác công ty",
+        "isCorrect": false,
+        "distractorRationale": "Đây là kỹ thuật Dumpster Diving, không phải Eavesdropping."
+      },
+      {
+        "id": "B",
+        "text": "Nhìn trộm qua vai hoặc dùng ống nhòm khi người khác gõ phím",
+        "isCorrect": false,
+        "distractorRationale": "Đây là kỹ thuật Shoulder Surfing (nhìn lén trực quan)."
+      },
+      {
+        "id": "C",
+        "text": "Nghe lén hoặc đọc trộm trái phép hội thoại và tin nhắn",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Bám sát lưng nhân viên có thẻ để lẻn qua cửa kiểm soát",
+        "isCorrect": false,
+        "distractorRationale": "Đây là kỹ thuật Tailgating trong xâm nhập vật lý."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Eavesdropping là hành vi nghe lén hoặc đọc trộm trái phép các cuộc trao đổi dưới dạng âm thanh, video hoặc văn bản để thu thập thông tin nhạy cảm.",
+      "keyTakeaway": "Eavesdropping thuộc nhóm thu thập thụ động; khác với Shoulder Surfing ở chỗ tập trung vào hội thoại và nội dung trao đổi."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 23"
+    ],
+    "academicNote": "Slide ghi gì: Xếp Eavesdropping trong nhánh Human-based và mở rộng sang đường dây điện thoại, email, tin nhắn tức thời. Bản chất chuẩn: Khi thi theo slide vẫn xếp Eavesdropping vào Human-based, nhưng cần hiểu đây là kỹ thuật thụ động và khi áp dụng trên kênh truyền số đã giao thoa với nghe lén mạng (Sniffing/Wiretapping).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9404,
+    "originalQuestion": "Theo thống kê về ăn cắp danh tính trong bài học, có bao nhiêu phần trăm nạn nhân tự nhận biết mình đã bị mất cắp danh tính?",
+    "displayQuestion": "Theo thống kê về ăn cắp danh tính trong bài học, có bao nhiêu phần trăm nạn nhân tự nhận biết mình đã bị mất cắp danh tính?",
+    "originalAnswer": "13%",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "4,8%",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tỷ lệ phần trăm nạn nhân bị lừa đảo Identity trong thống kê, không phải tỷ lệ tự nhận biết."
+      },
+      {
+        "id": "B",
+        "text": "60%",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tỷ lệ các cuộc tấn công xảy ra phía sau tường lửa, không thuộc thống kê tự phát hiện mất danh tính."
+      },
+      {
+        "id": "C",
+        "text": "75%",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tỷ lệ các cuộc lừa đảo nhắm vào tài khoản thẻ tín dụng."
+      },
+      {
+        "id": "D",
+        "text": "13%",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Thống kê nguồn spendonlife.com trên slide chỉ ra rằng chỉ có 13% nạn nhân nhận biết được mình đã bị đánh cắp danh tính.",
+      "keyTakeaway": "Tỷ lệ tự phát hiện rất thấp (13%), vì vậy người dùng phải chủ động rà soát sao kê thẻ tín dụng định kỳ."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 49"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9405,
+    "originalQuestion": "Theo thống kê về ăn cắp danh tính (Identity Theft) trong bài học, số lượng người trưởng thành là nạn nhân đạt khoảng bao nhiêu?",
+    "displayQuestion": "Theo thống kê về ăn cắp danh tính (Identity Theft) trong bài học, số lượng người trưởng thành là nạn nhân đạt khoảng bao nhiêu?",
+    "originalAnswer": "11,1 triệu người",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "11,1 triệu người",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "4,8 triệu người",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm từ con số tỷ lệ 4,8% số lượng nạn nhân bị lừa đảo Identity trong cùng trang thống kê."
+      },
+      {
+        "id": "C",
+        "text": "13,0 triệu người",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm từ con số 13% nạn nhân tự biết mình bị mất cắp danh tính."
+      },
+      {
+        "id": "D",
+        "text": "54,0 triệu người",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm từ tổng thiệt hại gian lận 54 tỷ USD sang số lượng nạn nhân."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide dẫn 5 con số thống kê ăn cắp danh tính, trong đó có 11,1 triệu người trưởng thành là nạn nhân và tổng thiệt hại lên tới 54 tỷ USD.",
+      "keyTakeaway": "Cặp số dễ nhớ: 11,1 triệu người trưởng thành bị hại và 54 tỷ USD thiệt hại gian lận."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 49"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9406,
+    "originalQuestion": "Trong case study ăn cắp danh tính Steven Charles, nạn nhân thật đã phải nhận sao kê nợ thẻ tín dụng với số tiền bao nhiêu?",
+    "displayQuestion": "Trong case study ăn cắp danh tính Steven Charles, nạn nhân thật đã phải nhận sao kê nợ thẻ tín dụng với số tiền bao nhiêu?",
+    "originalAnswer": "40.000 USD",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "11.100 USD",
+        "isCorrect": false,
+        "distractorRationale": "Con số gây nhiễu từ thống kê 11,1 triệu nạn nhân trên trang trước."
+      },
+      {
+        "id": "B",
+        "text": "40.000 USD",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "54.000 USD",
+        "isCorrect": false,
+        "distractorRationale": "Con số gây nhiễu từ tổng thiệt hại gian lận 54 tỷ USD."
+      },
+      {
+        "id": "D",
+        "text": "75.000 USD",
+        "isCorrect": false,
+        "distractorRationale": "Con số gây nhiễu từ tỷ lệ 75% vụ lừa đảo nhắm vào thẻ tín dụng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Sau khi lấy bằng lái xe thật tại DMV gắn ảnh kẻ gian, đối tượng mở thẻ tín dụng dưới tên Steven Charles và gây ra khoản nợ 40.000 USD.",
+      "keyTakeaway": "Chuỗi hóa đơn phụ → bằng lái thật tại DMV → thẻ tín dụng ngân hàng khiến Steven Charles gánh nợ 40.000 USD."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 56"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9407,
+    "originalQuestion": "Ba nhóm đích nhắm cốt lõi mà kẻ tấn công Social Engineering thuyết phục nạn nhân tiết lộ gồm những gì?",
+    "displayQuestion": "Ba nhóm đích nhắm cốt lõi mà kẻ tấn công Social Engineering thuyết phục nạn nhân tiết lộ gồm những gì?",
+    "originalAnswer": "Thông tin bí mật, chi tiết ủy quyền, chi tiết truy cập",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã nguồn mở, sơ đồ văn phòng, danh bạ công khai",
+        "isCorrect": false,
+        "distractorRationale": "Các dữ liệu công khai hoặc chỉ một phần nội bộ không phản ánh đủ 3 đích nhắm cốt lõi theo định nghĩa."
+      },
+      {
+        "id": "B",
+        "text": "Cấu hình tường lửa, khóa công khai, nhật ký máy chủ",
+        "isCorrect": false,
+        "distractorRationale": "Khóa công khai vốn được chia sẻ công khai, không phải nhóm đích nhắm bí mật của Social Engineering."
+      },
+      {
+        "id": "C",
+        "text": "Thông tin bí mật, chi tiết ủy quyền, chi tiết truy cập",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Hóa đơn tiện ích, thẻ ngân hàng, địa chỉ thư điện tử",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các mảnh dữ liệu phục vụ ăn cắp danh tính cá nhân, không phải 3 đích tổng quát trong khái niệm SE."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide định nghĩa Social Engineering nhằm thu thập 3 nhóm cốt lõi: thông tin bí mật (confidential information), chi tiết việc ủy quyền (authorization details) và chi tiết truy cập (access details).",
+      "keyTakeaway": "Mọi kịch bản Social Engineering đều quy về 3 đích: bí mật, ủy quyền và truy cập."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 5"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9408,
+    "originalQuestion": "Bốn nhóm dữ liệu nhạy cảm có thể bị thu thập trực tiếp từ nhân viên văn phòng trong tổ chức gồm những gì?",
+    "displayQuestion": "Bốn nhóm dữ liệu nhạy cảm có thể bị thu thập trực tiếp từ nhân viên văn phòng trong tổ chức gồm những gì?",
+    "originalAnswer": "Chính sách bảo mật, tài liệu nhạy cảm, cấu trúc mạng, mật khẩu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lịch nghỉ lễ, thực đơn nội bộ, sơ đồ ghế ngồi, mật khẩu",
+        "isCorrect": false,
+        "distractorRationale": "Lịch nghỉ lễ, thực đơn hay sơ đồ ghế ngồi không thuộc nhóm 4 dữ liệu nhạy cảm cốt lõi của bài."
+      },
+      {
+        "id": "B",
+        "text": "Địa chỉ IP công khai, tên miền chính, chứng chỉ SSL, khóa công khai",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các thông tin mạng công khai thu thập từ ngoài, không phải nhóm 4 dữ liệu nhạy cảm từ nhân viên."
+      },
+      {
+        "id": "C",
+        "text": "Hồ sơ tuyển dụng, bảng lương chung, quy chế thưởng, hóa đơn điện",
+        "isCorrect": false,
+        "distractorRationale": "Không khớp danh mục 4 nhóm dữ liệu văn phòng bị đánh cắp do giả mạo nhân viên hợp pháp."
+      },
+      {
+        "id": "D",
+        "text": "Chính sách bảo mật, tài liệu nhạy cảm, cấu trúc mạng, mật khẩu",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Dù có tường lửa, IDS và diệt virus tốt, kẻ giả làm nhân viên hợp pháp vẫn lấy được từ nhân viên văn phòng 4 nhóm dữ liệu: chính sách bảo mật, tài liệu nhạy cảm, cấu trúc mạng văn phòng và mật khẩu.",
+      "keyTakeaway": "Tường lửa không chặn được nhân viên tự nguyện chia sẻ 4 nhóm dữ liệu nhạy cảm văn phòng."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 15"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9409,
+    "originalQuestion": "Trong thử nghiệm xâm nhập Social Engineering, ba phương thức chính dùng để triển khai kịch bản giả lập gồm những phương thức nào?",
+    "displayQuestion": "Trong thử nghiệm xâm nhập Social Engineering, ba phương thức chính dùng để triển khai kịch bản giả lập gồm những phương thức nào?",
+    "originalAnswer": "Email, điện thoại và tiếp cận trực tiếp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Email, điện thoại và tiếp cận trực tiếp",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Tin nhắn SMS, mạng xã hội và quét cổng mạng",
+        "isCorrect": false,
+        "distractorRationale": "Quét cổng mạng là kỹ thuật kiểm thử hạ tầng kỹ thuật, không phải phương thức Social Engineering."
+      },
+      {
+        "id": "C",
+        "text": "Tấn công web, kiểm tra hộp đen và nghe lén cáp",
+        "isCorrect": false,
+        "distractorRationale": "Không khớp 3 kênh thực thi thử nghiệm xâm nhập SE được trình bày trong giáo trình."
+      },
+      {
+        "id": "D",
+        "text": "Phân tích gói tin, khai thác bộ nhớ và thư giấy",
+        "isCorrect": false,
+        "distractorRationale": "Phân tích gói tin và khai thác bộ nhớ thuộc kiểm thử kỹ thuật hệ thống, không phải SE PenTest."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Bài học chia việc triển khai thử nghiệm xâm nhập Social Engineering thành 3 phương thức: sử dụng email (theo dõi bằng ReadNotify), sử dụng điện thoại (7 kịch bản) và tiếp cận trực tiếp (In Person, 5 kịch bản).",
+      "keyTakeaway": "Ba kênh thực thi SE PenTest là Email, Điện thoại và Trực tiếp — luôn cần sự ủy quyền quản lý trước khi chạy."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 70-72"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9410,
+    "originalQuestion": "Yếu tố nào sau đây KHÔNG nằm trong bốn yếu tố làm doanh nghiệp dễ bị tấn công Social Engineering?",
+    "displayQuestion": "Yếu tố nào sau đây KHÔNG nằm trong bốn yếu tố làm doanh nghiệp dễ bị tấn công Social Engineering?",
+    "originalAnswer": "Cơ cấu nhân sự tập trung tại một văn phòng duy nhất",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thiếu đào tạo nhận thức an ninh thông tin cho nhân viên",
+        "isCorrect": false,
+        "distractorRationale": "Đây là một trong 4 yếu tố chính khiến doanh nghiệp dễ bị khai thác bởi SE."
+      },
+      {
+        "id": "B",
+        "text": "Cơ cấu nhân sự tập trung tại một văn phòng duy nhất",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Thiếu chính sách an ninh rõ ràng và nhất quán",
+        "isCorrect": false,
+        "distractorRationale": "Đây là yếu tố quản trị nằm trong 4 nguyên nhân cốt lõi nêu trên slide."
+      },
+      {
+        "id": "D",
+        "text": "Thông tin nội bộ dễ dàng bị tiếp cận và truy cập",
+        "isCorrect": false,
+        "distractorRationale": "Đây là một trong 4 yếu tố làm gia tăng rủi ro SE tại doanh nghiệp."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide nêu yếu tố thứ tư là cơ cấu có nhiều đơn vị tổ chức phân tán (khiến nhân viên khó biết mặt và xác minh lẫn nhau), chứ không phải tập trung tại một văn phòng duy nhất.",
+      "keyTakeaway": "Tổ chức càng nhiều đơn vị, chi nhánh phân tán thì càng khó xác minh người gọi và dễ bị mạo danh."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 7"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9411,
+    "originalQuestion": "Điều nào sau đây KHÔNG phải là dấu hiệu nhận biết sớm một cuộc tấn công Social Engineering?",
+    "displayQuestion": "Điều nào sau đây KHÔNG phải là dấu hiệu nhận biết sớm một cuộc tấn công Social Engineering?",
+    "originalAnswer": "Chủ động gửi số tổng đài nội bộ để đối chiếu lại",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đưa ra yêu cầu phi chính thức ngoài quy trình chuẩn",
+        "isCorrect": false,
+        "distractorRationale": "Đây là một trong 6 dấu hiệu nhận biết sớm tấn công SE trên slide."
+      },
+      {
+        "id": "B",
+        "text": "Bất ngờ khen tặng hoặc ca ngợi để hạ thấp cảnh giác",
+        "isCorrect": false,
+        "distractorRationale": "Đây là dấu hiệu đánh vào cái tôi nhằm làm nạn nhân mất tập trung xác minh."
+      },
+      {
+        "id": "C",
+        "text": "Chủ động gửi số tổng đài nội bộ để đối chiếu lại",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tỏ ra khó chịu khi nạn nhân đặt câu hỏi xác minh",
+        "isCorrect": false,
+        "distractorRationale": "Đây là dấu hiệu đặc trưng nhằm cản trở quá trình kiểm chứng danh tính."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Kẻ tấn công SE thường KHÔNG cung cấp số gọi lại để tránh bị xác minh ngược qua kênh chính thức; do đó hành động chủ động cung cấp số tổng đài nội bộ để đối chiếu không phải dấu hiệu nghi vấn.",
+      "keyTakeaway": "6 dấu hiệu SE gồm: không cho số gọi lại, phi chính thức, viện thẩm quyền đe dọa, khẩn cấp, khen tặng bất ngờ, khó chịu khi bị hỏi."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 9"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9412,
+    "originalQuestion": "Nhận định nào sau đây là SAI về phòng chống mối đe dọa nội bộ và quản lý thay đổi (Change Management)?",
+    "displayQuestion": "Nhận định nào sau đây là SAI về phòng chống mối đe dọa nội bộ và quản lý thay đổi (Change Management)?",
+    "originalAnswer": "Quy trình thay đổi tự phát bảo mật hơn văn bản hóa",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không có giải pháp đơn lẻ nào chặn hết mối đe dọa nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Phát biểu đúng; cần phối hợp đồng bộ 6 biện pháp để giảm thiểu Insider Threat."
+      },
+      {
+        "id": "B",
+        "text": "Cần áp dụng tối thiểu đặc quyền và luân phiên nhiệm vụ",
+        "isCorrect": false,
+        "distractorRationale": "Phát biểu đúng; đây là hai trụ cột quan trọng trong 6 lớp phòng chống nội bộ."
+      },
+      {
+        "id": "C",
+        "text": "Ghi nhật ký và kiểm toán giúp giám sát hành vi truy cập",
+        "isCorrect": false,
+        "distractorRationale": "Phát biểu đúng theo bản chất chuẩn của Logging and Auditing."
+      },
+      {
+        "id": "D",
+        "text": "Quy trình thay đổi tự phát bảo mật hơn văn bản hóa",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo nguyên tắc Change Management, một quy trình quản lý thay đổi được văn bản hóa (documented) bảo mật hơn nhiều so với quy trình xử lý tự phát (ad-hoc).",
+      "keyTakeaway": "Mọi thay đổi hệ thống phải được ghi nhận bằng văn bản để ngăn kẻ mạo danh chen yêu cầu ngoài luồng."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 37, 62"
+    ],
+    "academicNote": "Slide ghi gì: Ở tr. 37 ghi \"Đăng nhập và kiểm toán\" và ở tr. 62 ghi \"Thay đổi công tác quản lý\". Bản chất chuẩn: Cụm \"Đăng nhập và kiểm toán\" là lỗi dịch máy của \"Logging and Auditing\" (Ghi nhật ký hệ thống và kiểm toán); còn \"Change Management\" khẳng định quy trình có văn bản hóa bảo mật hơn tự phát (ad-hoc).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9413,
+    "originalQuestion": "Điểm khác biệt cốt lõi nhất giữa kỹ thuật Tailgating và Piggybacking trong xâm nhập vật lý là gì?",
+    "displayQuestion": "Điểm khác biệt cốt lõi nhất giữa kỹ thuật Tailgating và Piggybacking trong xâm nhập vật lý là gì?",
+    "originalAnswer": "Sự đồng thuận của người có thẩm quyền khi mở cửa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sự đồng thuận của người có thẩm quyền khi mở cửa",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Thời điểm xảy ra vào giờ hành chính hay ngoài giờ",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều có thể diễn ra bất kỳ thời điểm nào có người ra vào cửa kiểm soát."
+      },
+      {
+        "id": "C",
+        "text": "Việc có sử dụng email lừa đảo đi kèm hay không",
+        "isCorrect": false,
+        "distractorRationale": "Hai kỹ thuật đều thuộc nhóm xâm nhập vật lý trực tiếp tại cửa ra vào, không phân biệt bằng email."
+      },
+      {
+        "id": "D",
+        "text": "Mục tiêu nhắm vào phòng kế toán hay phòng máy chủ",
+        "isCorrect": false,
+        "distractorRationale": "Vị trí phòng mục tiêu không phải ranh giới phân biệt định nghĩa giữa Tailgating và Piggybacking."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Trong Tailgating, kẻ xâm nhập bám đuôi lẻn vào mà người có thẩm quyền không biết hoặc không đồng ý; còn trong Piggybacking, người có thẩm quyền chủ động giữ cửa giúp do bị thuyết phục.",
+      "keyTakeaway": "Không đồng thuận = Tailgating; có đồng thuận / giữ cửa giúp = Piggybacking."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 25-26"
+    ],
+    "academicNote": "Slide ghi gì: Mô tả Tailgating là kẻ giả mạo đeo thẻ ID giả đi qua cửa an ninh cùng người có thẩm quyền; Piggybacking là người có thẩm quyền chủ động giữ cửa mở sau khi nghe \"quên thẻ ID ở nhà\". Bản chất chuẩn: Theo CEH quốc tế, tiêu chí phân biệt cốt lõi là yếu tố đồng thuận (consent) của người mở cửa.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9414,
+    "originalQuestion": "Điểm khác nhau chính giữa Hoax Letters và Chain Letters trong nhánh Computer-based Social Engineering là gì?",
+    "displayQuestion": "Điểm khác nhau chính giữa Hoax Letters và Chain Letters trong nhánh Computer-based Social Engineering là gì?",
+    "originalAnswer": "Hoax cảnh báo virus giả; Chain dụ quà ép chuyển tiếp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoax gửi qua tin nhắn SMS; Chain gửi qua cửa sổ web",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều chủ yếu là dạng email lừa đảo trong nhánh Computer-based."
+      },
+      {
+        "id": "B",
+        "text": "Hoax cảnh báo virus giả; Chain dụ quà ép chuyển tiếp",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Hoax chỉ nhắm ngân hàng; Chain chỉ nhắm phòng CNTT",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều phát tán diện rộng cho người dùng phổ thông, không giới hạn riêng hai nhóm này."
+      },
+      {
+        "id": "D",
+        "text": "Hoax dùng mã độc Trojan; Chain dùng mã độc tống tiền",
+        "isCorrect": false,
+        "distractorRationale": "Hoax gây hoang mang giả và Chain thu thập địa chỉ hoặc làm nghẽn băng thông, không định nghĩa bằng Trojan hay Ransomware."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Hoax Letters là email cảnh báo giả về virus/Trojan để gây hoang mang hoặc khiến nạn nhân tự xóa tệp; Chain Letters hứa tặng quà miễn phí nếu người nhận chuyển tiếp cho nhiều người khác.",
+      "keyTakeaway": "Hoax = cảnh báo giả gây sợ; Chain = quà tặng miễn phí kèm điều kiện chuyển tiếp hàng loạt."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 29"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9415,
+    "originalQuestion": "Điểm phân biệt rõ nhất giữa hai nhánh Human-based và Computer-based trong kỹ thuật Social Engineering là gì?",
+    "displayQuestion": "Điểm phân biệt rõ nhất giữa hai nhánh Human-based và Computer-based trong kỹ thuật Social Engineering là gì?",
+    "originalAnswer": "Tương tác trực tiếp con người so với trợ giúp máy tính",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mức độ hợp pháp theo quy định của từng doanh nghiệp",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều là hành vi tấn công trái phép nếu thực hiện ngoài phạm vi kiểm thử được ủy quyền."
+      },
+      {
+        "id": "B",
+        "text": "Khả năng chỉ áp dụng đối với tổ chức có quy mô nhỏ",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai nhánh đều có thể tấn công doanh nghiệp nhỏ lẫn tập đoàn lớn."
+      },
+      {
+        "id": "C",
+        "text": "Tương tác trực tiếp con người so với trợ giúp máy tính",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Mục đích lấy mật khẩu so với mục đích gây quá tải mạng",
+        "isCorrect": false,
+        "distractorRationale": "Cả hai đều hướng đến thu thập thông tin nhạy cảm, tài khoản và dữ liệu truy cập."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Human-based thu thập thông tin qua tương tác trực tiếp với con người (tin tưởng, sợ hãi, muốn giúp đỡ), còn Computer-based thực hiện với sự trợ giúp của máy tính, phần mềm và mạng (Phishing, Pop-up, Spam...).",
+      "keyTakeaway": "Human-based = tiếp xúc trực tiếp đánh vào tâm lý; Computer-based = dùng email, web, chat và SMS để nhân rộng quy mô."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 17"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9416,
+    "originalQuestion": "Theo tỷ lệ thống kê tấn công nội bộ trong bài học, nếu một tổ chức ghi nhận 50 cuộc tấn công độc lập thì ước tính có bao nhiêu cuộc xảy ra phía sau tường lửa?",
+    "displayQuestion": "Theo tỷ lệ thống kê tấn công nội bộ trong bài học, nếu một tổ chức ghi nhận 50 cuộc tấn công độc lập thì ước tính có bao nhiêu cuộc xảy ra phía sau tường lửa?",
+    "originalAnswer": "30 cuộc",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 cuộc",
+        "isCorrect": false,
+        "distractorRationale": "Tương ứng 30% tổng số vụ, thấp hơn một nửa so với tỷ lệ 60% nêu trên slide."
+      },
+      {
+        "id": "B",
+        "text": "20 cuộc",
+        "isCorrect": false,
+        "distractorRationale": "Tương ứng 40% (số cuộc từ bên ngoài tường lửa), không phải phía sau tường lửa."
+      },
+      {
+        "id": "C",
+        "text": "38 cuộc",
+        "isCorrect": false,
+        "distractorRationale": "Xấp xỉ 75% (tỷ lệ lừa đảo nhắm vào thẻ tín dụng), không phải tỷ lệ tấn công nội bộ."
+      },
+      {
+        "id": "D",
+        "text": "30 cuộc",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide nêu rõ 60% các cuộc tấn công xảy ra phía sau tường lửa. Với 50 cuộc tấn công độc lập: 50 × 60% = 30 cuộc.",
+      "keyTakeaway": "Mối đe dọa nội bộ chiếm tới 60% nên tường lửa biên không thể là lớp phòng thủ duy nhất."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9417,
+    "originalQuestion": "Dựa trên tỷ lệ thống kê ăn cắp danh tính trong bài học, cứ 100 nạn nhân bị mất cắp danh tính thì có khoảng bao nhiêu người chưa tự hay biết mình là nạn nhân?",
+    "displayQuestion": "Dựa trên tỷ lệ thống kê ăn cắp danh tính trong bài học, cứ 100 nạn nhân bị mất cắp danh tính thì có khoảng bao nhiêu người chưa tự hay biết mình là nạn nhân?",
+    "originalAnswer": "87 người",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "87 người",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "13 người",
+        "isCorrect": false,
+        "distractorRationale": "Đây là số người đã tự nhận biết (13%), ngược với câu hỏi về số người chưa hay biết."
+      },
+      {
+        "id": "C",
+        "text": "25 người",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm từ phần bù của 75% vụ lừa đảo nhắm vào tài khoản thẻ tín dụng."
+      },
+      {
+        "id": "D",
+        "text": "75 người",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tỷ lệ tấn công nhắm vào thẻ tín dụng, không phải số nạn nhân chưa tự phát hiện."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Vì chỉ 13% nạn nhân tự biết mình bị đánh cắp danh tính nên phần còn lại là 100% − 13% = 87% (tương đương 87 người trong 100 nạn nhân).",
+      "keyTakeaway": "Tỷ lệ 87% nạn nhân không hay biết lý giải vì sao thiệt hại danh tính thường chỉ lộ ra khi nhận sao kê nợ lớn."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 49"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9418,
+    "originalQuestion": "Nhân viên nhận email giả danh ngân hàng có chữ liên kết www.hsbc.com/user/verification.aspx, nhưng khi di chuột qua lại hiện địa chỉ IP 108.214.65.147. Hành động đúng đầu tiên là gì?",
+    "displayQuestion": "Nhân viên nhận email giả danh ngân hàng có chữ liên kết www.hsbc.com/user/verification.aspx, nhưng khi di chuột qua lại hiện địa chỉ IP 108.214.65.147. Hành động đúng đầu tiên là gì?",
+    "originalAnswer": "Không bấm liên kết và báo cáo trang lừa đảo",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bấm liên kết để kiểm tra chứng chỉ trang web",
+        "isCorrect": false,
+        "distractorRationale": "Mở trực tiếp liên kết nghi lừa đảo có thể kích hoạt tải mã độc hoặc dẫn vào biểu mẫu đánh cắp thông tin."
+      },
+      {
+        "id": "B",
+        "text": "Không bấm liên kết và báo cáo trang lừa đảo",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chuyển tiếp email cho đồng nghiệp hỏi xác minh",
+        "isCorrect": false,
+        "distractorRationale": "Chuyển tiếp làm tăng nguy cơ người khác bấm nhầm vào liên kết độc hại."
+      },
+      {
+        "id": "D",
+        "text": "Đăng nhập thử bằng mật khẩu cũ để xem phản hồi",
+        "isCorrect": false,
+        "distractorRationale": "Nhập cả mật khẩu cũ vẫn làm lộ thói quen đặt mật khẩu và xác nhận tài khoản tồn tại cho kẻ gian."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Sự sai lệch giữa chữ hiển thị (tên miền ngân hàng) và đích trỏ thực tế (địa chỉ IP lạ) là dấu hiệu rõ ràng của email Phishing. Cần tuyệt đối không bấm liên kết và gửi kiểm tra/báo cáo qua kênh chính thức hoặc PhishTank.",
+      "keyTakeaway": "Luôn di chuột kiểm tra đích URL thực tế trước khi nhấp vào liên kết trong email yêu cầu xác minh tài khoản."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 63-65"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9419,
+    "originalQuestion": "Sau khi doanh nghiệp bật xác thực hai thành phần (2FA) cho cổng VPN và Modem Pool, nhân viên có thể yên tâm đọc mã OTP cho người tự xưng kỹ thuật viên qua điện thoại vì chỉ riêng mã OTP không đủ để xâm nhập mạng.",
+    "displayQuestion": "Sau khi doanh nghiệp bật xác thực hai thành phần (2FA) cho cổng VPN và Modem Pool, nhân viên có thể yên tâm đọc mã OTP cho người tự xưng kỹ thuật viên qua điện thoại vì chỉ riêng mã OTP không đủ để xâm nhập mạng.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Nếu kẻ tấn công đã có mật khẩu tĩnh qua Phishing hoặc mạo danh, việc nạn nhân đọc thêm OTP theo thời gian thực sẽ giúp chúng vượt trọn vẹn lớp 2FA."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "2FA chặn rất tốt kịch bản chỉ bị lộ mật khẩu tĩnh, nhưng không thể tự bảo vệ nếu nạn nhân đọc trực tiếp mã OTP theo thời gian thực cho kẻ lừa đảo đang đồng thời đăng nhập.",
+      "keyTakeaway": "Không có biện pháp kỹ thuật đơn lẻ nào bất bại trước Social Engineering; 2FA luôn phải đi kèm nguyên tắc tuyệt đối không cung cấp OTP cho người khác."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 8, 62"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9420,
+    "originalQuestion": "Một người tự xưng là nhân viên đang đi công tác gọi gấp lên bàn trợ giúp (Help Desk) yêu cầu đặt lại mật khẩu truy cập. Theo bảng đối ứng phòng chống của bài học, biện pháp xác thực trực tiếp phù hợp nhất là gì?",
+    "displayQuestion": "Một người tự xưng là nhân viên đang đi công tác gọi gấp lên bàn trợ giúp (Help Desk) yêu cầu đặt lại mật khẩu truy cập. Theo bảng đối ứng phòng chống của bài học, biện pháp xác thực trực tiếp phù hợp nhất là gì?",
+    "originalAnswer": "Yêu cầu mã PIN đã cấp cho nhân viên đó",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-4",
+    "topicName": "Đề mẫu Bài 3: Social Engineering",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yêu cầu đọc tên trưởng phòng để tạo lòng tin",
+        "isCorrect": false,
+        "distractorRationale": "Tên trưởng phòng rất dễ tìm trên mạng xã hội hoặc website công ty, không đủ giá trị xác thực."
+      },
+      {
+        "id": "B",
+        "text": "Hỏi ngày sinh và địa chỉ nhà trên mạng xã hội",
+        "isCorrect": false,
+        "distractorRationale": "Các thông tin cá nhân này dễ bị rò rỉ trên LinkedIn hoặc Facebook nên kẻ gian dễ giả mạo."
+      },
+      {
+        "id": "C",
+        "text": "Yêu cầu mã PIN đã cấp cho nhân viên đó",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tạm thời đặt lại mật khẩu vì sợ lỡ tiến độ",
+        "isCorrect": false,
+        "distractorRationale": "Áp lực khẩn cấp chính là đòn tâm lý kinh điển của tấn công mạo danh Help Desk."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Trong bảng đối ứng phòng chống mạo danh cuộc gọi trợ giúp, tổ chức cần gán một mã PIN cho từng nhân viên được Help Desk hỗ trợ và không tiết lộ mật khẩu qua điện thoại khi chưa xác minh.",
+      "keyTakeaway": "Không reset mật khẩu theo cảm xúc khẩn cấp; luôn xác minh bằng mã PIN được cấp trước cho người dùng."
+    },
+    "sourceReferences": [
+      "bai_3._social_engineering.pdf - tr. 38"
+    ],
+    "academicNote": "Slide ghi gì: \"Gán một mã PIN cho mỗi nhân viên bàn hỗ trợ giúp đỡ\". Bản chất chuẩn: Bản gốc CEH là \"Assign a PIN to each employee that the help desk supports\" — tức cấp mã PIN xác thực cho từng nhân viên (người dùng) mà bàn hỗ trợ phục vụ, không phải cấp PIN riêng cho người trực tổng đài.",
+    "reviewStatus": "academic_caution"
+  }
+]

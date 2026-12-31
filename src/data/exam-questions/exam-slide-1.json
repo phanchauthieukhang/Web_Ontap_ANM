@@ -1,0 +1,926 @@
+[
+  {
+    "id": 9101,
+    "originalQuestion": "Trong hệ thống điều khiển công nghiệp (OT), \"SCADA\" là viết tắt của cụm từ nào?",
+    "displayQuestion": "Trong hệ thống điều khiển công nghiệp (OT), \"SCADA\" là viết tắt của cụm từ nào?",
+    "originalAnswer": "Supervisory Control and Data Acquisition",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Supervisory Control and Data Acquisition",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "System Control and Device Administration",
+        "isCorrect": false,
+        "distractorRationale": "Không phải tên đầy đủ của SCADA; cụm này tự ghép sai nghĩa điều khiển giám sát và thu thập dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Security Control and Digital Assessment",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm sang thuật ngữ đánh giá an ninh số, không phải hệ thống điều khiển giám sát công nghiệp."
+      },
+      {
+        "id": "D",
+        "text": "Service Configuration and Data Analysis",
+        "isCorrect": false,
+        "distractorRationale": "Không phản ánh chức năng giám sát điều khiển và thu thập dữ liệu thời gian thực của SCADA."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "SCADA là viết tắt của Supervisory Control and Data Acquisition — hệ thống điều khiển giám sát và thu thập dữ liệu trong môi trường công nghiệp (OT).",
+      "keyTakeaway": "Ghi nhớ cặp OT trọng tâm: DCS = Distributed Control System; SCADA = Supervisory Control and Data Acquisition."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9102,
+    "originalQuestion": "Trong hệ thống thông tin dựa trên máy tính (CBIS), thành phần \"Procedures\" được hiểu là?",
+    "displayQuestion": "Trong hệ thống thông tin dựa trên máy tính (CBIS), thành phần \"Procedures\" được hiểu là?",
+    "originalAnswer": "Tập hợp quy tắc kết hợp các thành phần còn lại để xử lý dữ liệu",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tập hợp dữ liệu thô được lưu trữ có tổ chức trong máy chủ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mô tả của Databases (cơ sở dữ liệu), không phải Procedures."
+      },
+      {
+        "id": "B",
+        "text": "Tập hợp quy tắc kết hợp các thành phần còn lại để xử lý dữ liệu",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Hệ thống thiết bị vật lý dùng để thu thập và biểu diễn dữ liệu",
+        "isCorrect": false,
+        "distractorRationale": "Đây là vai trò của Hardware (phần cứng) trong CBIS."
+      },
+      {
+        "id": "D",
+        "text": "Các chương trình chạy trên máy tính để phân loại và tính toán",
+        "isCorrect": false,
+        "distractorRationale": "Đây là định nghĩa của Software (phần mềm), không phải Procedures."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Procedures (quy trình) là tập hợp các lệnh và quy tắc kết hợp Hardware, Software, Databases và Networks để xử lý dữ liệu và tạo ra kết quả mong muốn.",
+      "keyTakeaway": "Trong CBIS, Procedures đóng vai trò sợi dây quy tắc điều phối 4 thành phần kỹ thuật còn lại."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 23"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9103,
+    "originalQuestion": "Trong sơ đồ an ninh mạng toàn diện (Complete Network Security), thuật ngữ \"FIM\" là viết tắt của?",
+    "displayQuestion": "Trong sơ đồ an ninh mạng toàn diện (Complete Network Security), thuật ngữ \"FIM\" là viết tắt của?",
+    "originalAnswer": "File Integrity Monitoring",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Firewall Inspection Module",
+        "isCorrect": false,
+        "distractorRationale": "Không phải tên đầy đủ của FIM trong mảng Intrusion Detection."
+      },
+      {
+        "id": "B",
+        "text": "Forward Intrusion Management",
+        "isCorrect": false,
+        "distractorRationale": "Cụm từ không tồn tại trong sơ đồ Complete Network Security."
+      },
+      {
+        "id": "C",
+        "text": "File Integrity Monitoring",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Fast Incident Mitigation",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm sang quy trình ứng cứu sự cố (Incident Response) thuộc mảng SIEM."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "FIM là viết tắt của File Integrity Monitoring (giám sát tính toàn vẹn tệp tin), nằm trong mảng Intrusion Detection cùng với NIDS và HIDS.",
+      "keyTakeaway": "Mảng Intrusion Detection gồm 3 thành phần: NIDS, HIDS và FIM (File Integrity Monitoring)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 37"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9104,
+    "originalQuestion": "Bài giảng liệt kê có bao nhiêu lý do chính khiến tổ chức cần đảm bảo an toàn thông tin?",
+    "displayQuestion": "Bài giảng liệt kê có bao nhiêu lý do chính khiến tổ chức cần đảm bảo an toàn thông tin?",
+    "originalAnswer": "7 lý do",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 lý do",
+        "isCorrect": false,
+        "distractorRationale": "4 là số thành phần của ATTT hoặc số pha trong chu trình PDCA."
+      },
+      {
+        "id": "B",
+        "text": "5 lý do",
+        "isCorrect": false,
+        "distractorRationale": "5 là số nhóm nguy cơ chính hoặc số thành phần CBIS, chưa đủ số lý do cần đảm bảo ATTT."
+      },
+      {
+        "id": "C",
+        "text": "6 lý do",
+        "isCorrect": false,
+        "distractorRationale": "Bị thiếu 1 lý do so với danh sách đầy đủ gồm bảo vệ dữ liệu, ngăn truy cập trái phép, toàn vẹn, ổn định, uy tín, giảm thiệt hại và tuân thủ pháp luật."
+      },
+      {
+        "id": "D",
+        "text": "7 lý do",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Bài giảng nêu 7 lý do chính cần đảm bảo ATTT: bảo vệ dữ liệu quan trọng, ngăn truy cập trái phép, đảm bảo toàn vẹn, duy trì hoạt động ổn định, tăng uy tín/tin cậy, giảm thiệt hại kinh tế và tuân thủ pháp luật.",
+      "keyTakeaway": "Nhớ mốc số Bài 1: 7 lý do cần ATTT và 7 vùng hạ tầng CNTT."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 9"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9105,
+    "originalQuestion": "Theo định nghĩa an toàn thông tin, dữ liệu cần được bảo vệ chống lại bao nhiêu hành vi trái phép cơ bản?",
+    "displayQuestion": "Theo định nghĩa an toàn thông tin, dữ liệu cần được bảo vệ chống lại bao nhiêu hành vi trái phép cơ bản?",
+    "originalAnswer": "5 hành vi",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 hành vi",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "3 hành vi",
+        "isCorrect": false,
+        "distractorRationale": "3 là số thuộc tính trong tam giác CIA, còn định nghĩa ATTT nêu đầy đủ 5 hành vi."
+      },
+      {
+        "id": "C",
+        "text": "4 hành vi",
+        "isCorrect": false,
+        "distractorRationale": "Thiếu 1 hành vi trong chuỗi truy nhập, sử dụng, tiết lộ, sửa đổi, phá hủy."
+      },
+      {
+        "id": "D",
+        "text": "7 hành vi",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm với số lý do cần đảm bảo ATTT hoặc số vùng hạ tầng CNTT."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Định nghĩa Information Security nêu rõ 5 hành vi trái phép cần phòng chống: truy nhập, sử dụng, tiết lộ, sửa đổi và phá hủy thông tin.",
+      "keyTakeaway": "Thuộc bộ 5 hành vi: Truy nhập – Sử dụng – Tiết lộ – Sửa đổi – Phá hủy."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 19"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9106,
+    "originalQuestion": "Hai mô hình khái niệm bảo mật IT gồm Layered Security Model và Defense in Depth Layers lần lượt có bao nhiêu lớp?",
+    "displayQuestion": "Hai mô hình khái niệm bảo mật IT gồm Layered Security Model và Defense in Depth Layers lần lượt có bao nhiêu lớp?",
+    "originalAnswer": "5 lớp và 7 lớp",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 lớp và 5 lớp",
+        "isCorrect": false,
+        "distractorRationale": "Bị đảo ngược thứ tự giữa hai mô hình."
+      },
+      {
+        "id": "B",
+        "text": "5 lớp và 7 lớp",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "3 lớp và 5 lớp",
+        "isCorrect": false,
+        "distractorRationale": "3 là số nhóm biện pháp bảo vệ OT (DCS/SCADA), không phải số lớp của Layered Security Model."
+      },
+      {
+        "id": "D",
+        "text": "4 lớp và 7 lớp",
+        "isCorrect": false,
+        "distractorRationale": "Layered Security Model gồm 5 lớp (Physical, Network, Computer, Application, Device), không phải 4 lớp."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Layered Security Model có 5 lớp từ ngoài vào trong (Physical → Device), còn Defense in Depth Layers có 7 lớp (Policies, Procedures, Awareness → Data).",
+      "keyTakeaway": "Nhớ đúng thứ tự: Layered = 5 lớp (lõi Device); Defense in Depth = 7 lớp (lõi Data)."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 58-59"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9107,
+    "originalQuestion": "Ba thao tác xử lý dữ liệu nằm bên trong khối Processing của mô hình Hệ thống thông tin (IS) là gì?",
+    "displayQuestion": "Ba thao tác xử lý dữ liệu nằm bên trong khối Processing của mô hình Hệ thống thông tin (IS) là gì?",
+    "originalAnswer": "Classify, Arrange và Calculate",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Input, Output và Feedback",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các khâu nằm bên ngoài khối Processing trong luồng vận hành của mô hình IS."
+      },
+      {
+        "id": "B",
+        "text": "Hardware, Software và Databases",
+        "isCorrect": false,
+        "distractorRationale": "Đây là 3 trong 5 thành phần cấu tạo CBIS, không phải thao tác xử lý dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Classify, Arrange và Calculate",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Collect, Store và Transmit",
+        "isCorrect": false,
+        "distractorRationale": "Không phải bộ 3 từ khóa tiếng Anh mô tả khối Processing trong sơ đồ IS của bài giảng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Trong sơ đồ IS, khối Processing thực hiện 3 thao tác cơ bản đối với dữ liệu đầu vào: Classify (phân loại), Arrange (sắp xếp) và Calculate (tính toán).",
+      "keyTakeaway": "Khối Processing của IS = Classify • Arrange • Calculate."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 22"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9108,
+    "originalQuestion": "Trong sơ đồ Complete Network Security, mảng Behavioral Monitoring bao gồm những thành phần nào?",
+    "displayQuestion": "Trong sơ đồ Complete Network Security, mảng Behavioral Monitoring bao gồm những thành phần nào?",
+    "originalAnswer": "Netflow Analysis, Full Packet Capture, Service Availability",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Network IDS, Host IDS, File Integrity Monitoring",
+        "isCorrect": false,
+        "distractorRationale": "Ba thành phần này thuộc mảng Intrusion Detection (phát hiện xâm nhập)."
+      },
+      {
+        "id": "B",
+        "text": "Log Management, Event Correlation, Incident Response",
+        "isCorrect": false,
+        "distractorRationale": "Ba thành phần này thuộc mảng SIEM, không phải Behavioral Monitoring."
+      },
+      {
+        "id": "C",
+        "text": "Active Scanning, Passive Scanning, Asset Inventory",
+        "isCorrect": false,
+        "distractorRationale": "Ba thành phần này thuộc mảng Asset Discovery (khám phá và kiểm kê tài sản)."
+      },
+      {
+        "id": "D",
+        "text": "Netflow Analysis, Full Packet Capture, Service Availability",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo sơ đồ Complete Network Security, Behavioral Monitoring gồm đúng 3 thành phần: Netflow Analysis, Full Packet Capture và Service Availability.",
+      "keyTakeaway": "Phân nhóm nhanh: Behavioral Monitoring = Netflow + Full Packet Capture + Service Availability."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 37"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9109,
+    "originalQuestion": "Nhóm biện pháp \"Plant Security\" (An ninh nhà máy) bảo vệ hệ thống DCS/SCADA bao gồm những nội dung nào?",
+    "displayQuestion": "Nhóm biện pháp \"Plant Security\" (An ninh nhà máy) bảo vệ hệ thống DCS/SCADA bao gồm những nội dung nào?",
+    "originalAnswer": "An ninh vật lý, chính sách vận hành và BCM & DR",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "An ninh vật lý, chính sách vận hành và BCM & DR",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Phân vùng Security cells, DMZ và tường lửa kèm VPN",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các thành phần thuộc nhóm Network Security ở lớp giữa."
+      },
+      {
+        "id": "C",
+        "text": "Gia cố hệ thống, quản lý bản vá và Whitelisting",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các biện pháp thuộc nhóm System Integrity nằm sát lõi OT."
+      },
+      {
+        "id": "D",
+        "text": "Quét lỗ hổng mạng, phân tích Netflow và SIEM",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các mảng thuộc sơ đồ Complete Network Security trong môi trường IT."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Plant Security là vòng ngoài cùng bảo vệ hệ thống công nghiệp DCS/SCADA, gồm Physical Security và Policies & Procedures (đặc biệt là BCM & DR).",
+      "keyTakeaway": "Gắn từ khóa OT: BCM & DR và an ninh vật lý nhà máy → Plant Security."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9110,
+    "originalQuestion": "Thành phần nào sau đây KHÔNG thuộc môi trường bên ngoài (Environment) của mô hình Hệ thống thông tin (IS)?",
+    "displayQuestion": "Thành phần nào sau đây KHÔNG thuộc môi trường bên ngoài (Environment) của mô hình Hệ thống thông tin (IS)?",
+    "originalAnswer": "Feedback (Phản hồi)",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suppliers (Nhà cung cấp)",
+        "isCorrect": false,
+        "distractorRationale": "Suppliers là tác nhân bên ngoài thuộc Environment, tương tác hai chiều với Organization."
+      },
+      {
+        "id": "B",
+        "text": "Feedback (Phản hồi)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Regulatory Agencies (Cơ quan quản lý)",
+        "isCorrect": false,
+        "distractorRationale": "Regulatory Agencies nằm trong khối Environment bên ngoài tổ chức."
+      },
+      {
+        "id": "D",
+        "text": "Stockholders (Cổ đông)",
+        "isCorrect": false,
+        "distractorRationale": "Stockholders là một trong 5 tác nhân bên ngoài thuộc Environment của sơ đồ IS."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Feedback là vòng phản hồi nội bộ nối từ Output về Input bên trong khối Information System. Bốn tác nhân Suppliers, Customers, Regulatory Agencies, Stockholders (cùng Competitors) mới thuộc Environment.",
+      "keyTakeaway": "Tách rõ trong–ngoài ở sơ đồ IS: 5 tác nhân ngoài là Environment; Input–Processing–Output–Feedback nằm bên trong."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 22"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9111,
+    "originalQuestion": "Mục nào sau đây KHÔNG phải là một trong 5 mảng chức năng của sơ đồ Complete Network Security?",
+    "displayQuestion": "Mục nào sau đây KHÔNG phải là một trong 5 mảng chức năng của sơ đồ Complete Network Security?",
+    "originalAnswer": "Patch Management",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Asset Discovery",
+        "isCorrect": false,
+        "distractorRationale": "Asset Discovery là mảng số 1 trong sơ đồ Complete Network Security."
+      },
+      {
+        "id": "B",
+        "text": "Vulnerability Assessment",
+        "isCorrect": false,
+        "distractorRationale": "Vulnerability Assessment là mảng số 2 trong sơ đồ Complete Network Security."
+      },
+      {
+        "id": "C",
+        "text": "Patch Management",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "SIEM",
+        "isCorrect": false,
+        "distractorRationale": "SIEM là mảng số 5 đóng vai trò quản lý nhật ký, xâu chuỗi sự kiện và cảnh báo."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Patch Management nằm trong nhóm System Integrity của kiến trúc bảo vệ hệ thống DCS/SCADA, không phải 1 trong 5 mảng của Complete Network Security (Asset Discovery, Vulnerability Assessment, Intrusion Detection, Behavioral Monitoring, SIEM).",
+      "keyTakeaway": "5 mảng Complete Network Security không có Patch Management; vá lỗi có kiểm soát nằm ở System Integrity của OT."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 37",
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9112,
+    "originalQuestion": "Nhận định nào sau đây là SAI khi nói về các mô hình phòng vệ theo lớp trong Bài 1?",
+    "displayQuestion": "Nhận định nào sau đây là SAI khi nói về các mô hình phòng vệ theo lớp trong Bài 1?",
+    "originalAnswer": "Layered Security Model đặt tài sản Data ở lõi trong cùng",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Defense in Depth 7 lớp có Policies & Awareness ở ngoài cùng",
+        "isCorrect": false,
+        "distractorRationale": "Nhận định này đúng: Policies, Procedures, Awareness là lớp bao ngoài cùng của mô hình 7 lớp."
+      },
+      {
+        "id": "B",
+        "text": "Defense in Depth 7 lớp tách riêng Perimeter và Internal Network",
+        "isCorrect": false,
+        "distractorRationale": "Nhận định này đúng: đây là điểm nâng cấp rõ so với lớp Network gộp chung của mô hình 5 lớp."
+      },
+      {
+        "id": "C",
+        "text": "Hệ thống DCS và SCADA là mục tiêu OT cần bảo vệ ở lõi",
+        "isCorrect": false,
+        "distractorRationale": "Nhận định này đúng: DCS/SCADA là hệ thống điều khiển công nghiệp, không phải tên mô hình bảo mật IT."
+      },
+      {
+        "id": "D",
+        "text": "Layered Security Model đặt tài sản Data ở lõi trong cùng",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Layered Security Model (5 lớp) dừng ở lõi Device (Thiết bị), còn Defense in Depth Layers (7 lớp) mới đặt tài sản Data (Dữ liệu) ở lõi trong cùng.",
+      "keyTakeaway": "Tách rõ lõi: 5 lớp (Layered) = Device; 7 lớp (Defense in Depth) = Data; OT = DCS/SCADA."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 58-60"
+    ],
+    "academicNote": "Slide ghi gì: Đặt liên tiếp Layered Security Model (5 lớp, lõi Device), Defense in Depth Layers (7 lớp, lõi Data) và sơ đồ bảo vệ DCS/SCADA mà thiếu bảng đối chiếu hệ quy chiếu. Bản chất chuẩn: Mô hình 5 lớp và 7 lớp cùng thuộc nhóm mô hình khái niệm IT (lõi của mô hình 7 lớp phản ánh đúng hơn mục tiêu bảo vệ Data), trong khi DCS/SCADA là hệ thống công nghiệp OT cần được bảo vệ bằng 3 nhóm biện pháp vận dụng triết lý Defense in Depth.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9113,
+    "originalQuestion": "Điểm khác nhau cốt lõi giữa Weakness (điểm yếu) và Vulnerability (lỗ hổng) là gì?",
+    "displayQuestion": "Điểm khác nhau cốt lõi giữa Weakness (điểm yếu) và Vulnerability (lỗ hổng) là gì?",
+    "originalAnswer": "Vulnerability là điểm yếu có thể bị khai thác gây hại",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vulnerability là điểm yếu có thể bị khai thác gây hại",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Weakness luôn nguy hiểm hơn và chứa Vulnerability bên ngoài",
+        "isCorrect": false,
+        "distractorRationale": "Ngược quan hệ tập hợp: Weakness là tập lớn, còn Vulnerability là tập con có thể bị khai thác."
+      },
+      {
+        "id": "C",
+        "text": "Vulnerability chỉ xuất hiện từ tác nhân tin tặc bên ngoài",
+        "isCorrect": false,
+        "distractorRationale": "Tác nhân bên ngoài là Threat, còn Vulnerability là điểm yếu nằm bên trong hệ thống."
+      },
+      {
+        "id": "D",
+        "text": "Weakness chỉ xuất hiện sau khi rủi ro thực sự xảy ra",
+        "isCorrect": false,
+        "distractorRationale": "Weakness tồn tại sẵn trong phần cứng/phần mềm trước cả khi bị phát hiện hay khai thác."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Weakness là tập lớn các khiếm khuyết tồn tại sẵn trong hệ thống; Vulnerability là tập con các điểm yếu cụ thể cho phép mối đe dọa (Threat) khai thác để gây tác hại.",
+      "keyTakeaway": "Tập hợp chuẩn: Vulnerability ⊂ Weakness; Risk = khả năng Threat khai thác Vulnerability."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 25-26"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9114,
+    "originalQuestion": "Điểm khác nhau chính về xu hướng tối ưu giữa MTBF và MTTR trong đo lường tính sẵn dùng là gì?",
+    "displayQuestion": "Điểm khác nhau chính về xu hướng tối ưu giữa MTBF và MTTR trong đo lường tính sẵn dùng là gì?",
+    "originalAnswer": "MTBF càng lớn càng tốt, còn MTTR càng nhỏ càng tốt",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "MTBF càng nhỏ càng tốt, còn MTTR càng lớn càng tốt",
+        "isCorrect": false,
+        "distractorRationale": "Đảo ngược hoàn toàn ý nghĩa độ tin cậy và tốc độ khôi phục."
+      },
+      {
+        "id": "B",
+        "text": "MTBF càng lớn càng tốt, còn MTTR càng nhỏ càng tốt",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Cả MTBF và MTTR đều cần giữ càng lớn càng tốt",
+        "isCorrect": false,
+        "distractorRationale": "MTTR lớn nghĩa là thời gian sửa chữa kéo dài, làm giảm tính sẵn dùng."
+      },
+      {
+        "id": "D",
+        "text": "Cả MTBF và MTTR đều là mục tiêu cam kết hợp đồng",
+        "isCorrect": false,
+        "distractorRationale": "RTO mới là mục tiêu cam kết nghiệp vụ; MTBF và MTTR là chỉ số đo lường thực tế."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "MTBF (khoảng thời gian trung bình giữa các sự cố) càng lớn chứng tỏ hệ thống càng ít hỏng. MTTR (thời gian trung bình thực tế để sửa chữa) càng nhỏ chứng tỏ khôi phục càng nhanh.",
+      "keyTakeaway": "Tối ưu độ sẵn dùng: Uptime ↑, MTBF ↑ và Downtime ↓, MTTR ↓."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9115,
+    "originalQuestion": "Điểm khác nhau về trọng tâm giữa IT Security và Information Assurance (IA) theo bài giảng là gì?",
+    "displayQuestion": "Điểm khác nhau về trọng tâm giữa IT Security và Information Assurance (IA) theo bài giảng là gì?",
+    "originalAnswer": "IT Security chống tấn công mạng; IA giữ thông tin khi sự cố",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "IT Security chỉ lo sao lưu; IA chỉ lo thiết lập tường lửa",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược vai trò đặc trưng của hai lĩnh vực theo bài giảng."
+      },
+      {
+        "id": "B",
+        "text": "IT Security chỉ quản trị nhân sự; IA chỉ bảo vệ phần cứng",
+        "isCorrect": false,
+        "distractorRationale": "Không đúng trọng tâm phân biệt hai lĩnh vực chính của ATTT trong slide."
+      },
+      {
+        "id": "C",
+        "text": "IT Security chống tấn công mạng; IA giữ thông tin khi sự cố",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "IT Security dùng cho OT công nghiệp; IA chỉ dùng cho Web",
+        "isCorrect": false,
+        "distractorRationale": "Không phải tiêu chí phân biệt IT Security và Information Assurance."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo bài giảng, IT Security (Computer Security) nhấn mạnh bảo vệ hệ thống CNTT trước tấn công mạng, còn Information Assurance đảm bảo thông tin không bị mất khi gặp sự cố như thiên tai hay hỏng hóc (ví dụ dự phòng ngoại vi).",
+      "keyTakeaway": "Tấn công mạng → IT Security; chống mất mát do sự cố/thiên tai → Information Assurance."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 20"
+    ],
+    "academicNote": "Slide ghi gì: Tách ATTT thành 2 lĩnh vực ngang hàng khá rõ rệt là IT Security (chống tấn công mạng) và Information Assurance (đảm bảo thông tin không mất khi gặp sự cố, ví dụ offsite backup). Bản chất chuẩn: Trong chuẩn quốc tế (NIST/DoD), Information Assurance là khung rộng hơn bao trùm cả an ninh CNTT, quản lý rủi ro và tính liên tục, do đó hai mảng giao thoa mạnh thay vì tách rời hoàn toàn.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9116,
+    "originalQuestion": "Một máy chủ vận hành trong tổng thời gian 200 giờ, trong đó có 4 giờ ngừng hoạt động (Downtime). Độ sẵn dùng (A) của máy chủ đạt bao nhiêu?",
+    "displayQuestion": "Một máy chủ vận hành trong tổng thời gian 200 giờ, trong đó có 4 giờ ngừng hoạt động (Downtime). Độ sẵn dùng (A) của máy chủ đạt bao nhiêu?",
+    "originalAnswer": "98%",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "96%",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm 4 giờ thành 4% thay vì chia cho tổng 200 giờ (4 / 200 = 2%)."
+      },
+      {
+        "id": "B",
+        "text": "98,5%",
+        "isCorrect": false,
+        "distractorRationale": "Tính sai tỷ lệ thời gian ngừng hoạt động (4 / 200 = 0,02 chứ không phải 0,015)."
+      },
+      {
+        "id": "C",
+        "text": "2%",
+        "isCorrect": false,
+        "distractorRationale": "2% là tỷ lệ Downtime / Tổng thời gian, ngược với độ sẵn dùng A."
+      },
+      {
+        "id": "D",
+        "text": "98%",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Uptime = 200 − 4 = 196 giờ. Áp dụng công thức A = Uptime / (Uptime + Downtime) = 196 / 200 = 0,98 = 98%.",
+      "keyTakeaway": "Tính nhanh: A = 1 − (Downtime / Tổng thời gian) = 1 − (4 / 200) = 98%."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9117,
+    "originalQuestion": "Trong 100 giờ theo dõi, một dịch vụ hoạt động 95 giờ và xảy ra 5 sự cố với tổng thời gian sửa là 5 giờ. Độ sẵn dùng (A) và chỉ số MTTR lần lượt là?",
+    "displayQuestion": "Trong 100 giờ theo dõi, một dịch vụ hoạt động 95 giờ và xảy ra 5 sự cố với tổng thời gian sửa là 5 giờ. Độ sẵn dùng (A) và chỉ số MTTR lần lượt là?",
+    "originalAnswer": "95% và 1 giờ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "95% và 1 giờ",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "95% và 5 giờ",
+        "isCorrect": false,
+        "distractorRationale": "5 giờ là tổng thời gian ngừng dịch vụ, chưa chia cho 5 sự cố để ra giá trị trung bình MTTR."
+      },
+      {
+        "id": "C",
+        "text": "95% và 19 giờ",
+        "isCorrect": false,
+        "distractorRationale": "19 giờ là 95 / 5 (thời gian chạy trung bình mỗi chu kỳ), nhầm sang MTBF."
+      },
+      {
+        "id": "D",
+        "text": "90% và 1 giờ",
+        "isCorrect": false,
+        "distractorRationale": "Tính sai độ sẵn dùng: 95 / (95 + 5) = 95%, không phải 90%."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Độ sẵn dùng A = 95 / (95 + 5) = 0,95 = 95%. Thời gian sửa chữa trung bình mỗi sự cố MTTR = Tổng thời gian sửa / Số sự cố = 5 / 5 = 1 giờ.",
+      "keyTakeaway": "Cẩn thận phân biệt: MTTR lấy tổng Downtime chia số lần hỏng; độ sẵn dùng A lấy Uptime chia tổng thời gian."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9118,
+    "originalQuestion": "Nam nhận được email từ bên ngoài Internet đính kèm tệp chứa sâu máy tính gửi tới hộp thư công ty. Theo 7 vùng hạ tầng CNTT, nguy cơ này đặc trưng cho vùng nào?",
+    "displayQuestion": "Nam nhận được email từ bên ngoài Internet đính kèm tệp chứa sâu máy tính gửi tới hộp thư công ty. Theo 7 vùng hạ tầng CNTT, nguy cơ này đặc trưng cho vùng nào?",
+    "originalAnswer": "Vùng WAN",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vùng User",
+        "isCorrect": false,
+        "distractorRationale": "User nhấn mạnh ý thức, vi phạm chính sách, USB cá nhân hoặc nhân viên bất mãn."
+      },
+      {
+        "id": "B",
+        "text": "Vùng WAN",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Vùng Remote Access",
+        "isCorrect": false,
+        "distractorRationale": "Remote Access tập trung vào tấn công brute force mật khẩu, đăng nhập từ xa và vi phạm phân loại dữ liệu."
+      },
+      {
+        "id": "D",
+        "text": "Vùng Systems/Applications",
+        "isCorrect": false,
+        "distractorRationale": "Vùng này gắn với trung tâm dữ liệu, tủ cáp, máy chủ sẵn dùng cao và môi trường Cloud."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Trong phân loại 7 vùng hạ tầng CNTT, nguy cơ email đính kèm virus, sâu hoặc mã độc từ môi trường công cộng mở bên ngoài được xếp trực tiếp vào vùng WAN (cùng với dữ liệu dạng rõ, nghe trộm và DoS/DDoS).",
+      "keyTakeaway": "Từ khóa nhận diện vùng WAN: Internet công cộng, plaintext, DoS/DDoS và email đính kèm mã độc."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 52"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9119,
+    "originalQuestion": "Trong buổi làm việc ngoài văn phòng, một nhân viên đã vi phạm quy định phân loại dữ liệu khi gửi tệp mật qua kênh kết nối từ xa khiến thông tin bị rò rỉ. Rủi ro này thuộc vùng nào?",
+    "displayQuestion": "Trong buổi làm việc ngoài văn phòng, một nhân viên đã vi phạm quy định phân loại dữ liệu khi gửi tệp mật qua kênh kết nối từ xa khiến thông tin bị rò rỉ. Rủi ro này thuộc vùng nào?",
+    "originalAnswer": "Vùng Remote Access",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vùng mạng LAN",
+        "isCorrect": false,
+        "distractorRationale": "LAN tập trung vào truy nhập vật lý nội bộ, giả mạo và lộ bí mật mạng không dây WLAN."
+      },
+      {
+        "id": "B",
+        "text": "Vùng biên LAN-to-WAN",
+        "isCorrect": false,
+        "distractorRationale": "LAN-to-WAN nói về rà quét cổng dịch vụ và lỗ hổng router/firewall tại biên mạng."
+      },
+      {
+        "id": "C",
+        "text": "Vùng Remote Access",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Vùng Workstation",
+        "isCorrect": false,
+        "distractorRationale": "Workstation gắn với lỗ hổng HĐH/ứng dụng máy trạm, virus và cắm USB cá nhân."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo danh mục 7 vùng hạ tầng CNTT, rò rỉ thông tin do vi phạm phân loại dữ liệu khi truy cập từ xa là một trong những đe dọa đặc trưng của vùng Remote Access (cạnh tấn công brute force mật khẩu và đánh cắp từ xa).",
+      "keyTakeaway": "Nhớ đủ 3 nguy cơ vùng Remote Access: brute force đăng nhập, đánh cắp từ xa, và rò rỉ do vi phạm phân loại dữ liệu."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 53"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9120,
+    "originalQuestion": "Một nhà máy điện triển khai Security cells, DMZ và VPN để cô lập khu vực điều hành với dây chuyền tổ máy. Giải pháp này thuộc nhóm biện pháp nào khi bảo vệ hệ thống OT?",
+    "displayQuestion": "Một nhà máy điện triển khai Security cells, DMZ và VPN để cô lập khu vực điều hành với dây chuyền tổ máy. Giải pháp này thuộc nhóm biện pháp nào khi bảo vệ hệ thống OT?",
+    "originalAnswer": "Network Security (An ninh mạng công nghiệp)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-1",
+    "topicName": "Đề mẫu Bài 1: Tổng quan về ATTT",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plant Security (An ninh nhà máy)",
+        "isCorrect": false,
+        "distractorRationale": "Plant Security gồm an ninh vật lý, chính sách vận hành và kế hoạch BCM & DR."
+      },
+      {
+        "id": "B",
+        "text": "System Integrity (Toàn vẹn hệ thống)",
+        "isCorrect": false,
+        "distractorRationale": "System Integrity gồm gia cố hệ thống, quản lý tài khoản, vá lỗi có kiểm soát và Whitelisting."
+      },
+      {
+        "id": "C",
+        "text": "Information Assurance (Đảm bảo thông tin)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là lĩnh vực tổng quát chống mất mát thông tin do sự cố, không phải tên nhóm lớp trong kiến trúc OT."
+      },
+      {
+        "id": "D",
+        "text": "Network Security (An ninh mạng công nghiệp)",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Trong kiến trúc 3 lớp bảo vệ lõi DCS/SCADA, nhóm ở giữa là Network Security gồm Security cells & DMZ (phân vùng cô lập sự cố) cùng Firewalls & VPN làm cổng kết nối duy nhất.",
+      "keyTakeaway": "Tư duy OT nhanh: Security cells & DMZ / Firewall & VPN → Network Security."
+    },
+    "sourceReferences": [
+      "bai_1_tong_quan_ve_attt.pdf - tr. 60"
+    ],
+    "academicNote": "Slide ghi gì: Trình bày DMZ, Security cells và Firewall/VPN trong sơ đồ bảo vệ DCS/SCADA ngay sau hai mô hình IT mà không phân biệt tường minh giữa IT và OT. Bản chất chuẩn: Ở môi trường OT, lớp Network Security nhấn mạnh cô lập chặt sự cố để đảm bảo vận hành liên tục và an toàn vật lý cho DCS/SCADA, khác mục tiêu trọng tâm bảo vệ dữ liệu nghiệp vụ ở lớp Perimeter của mô hình Defense in Depth 7 lớp cho IT.",
+    "reviewStatus": "academic_caution"
+  }
+]

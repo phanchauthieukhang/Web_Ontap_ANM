@@ -1,0 +1,1618 @@
+[
+  {
+    "id": 9036,
+    "originalQuestion": "Xử lý người vi phạm Luật An ninh mạng",
+    "displayQuestion": "Theo Luật An ninh mạng 2018, người có hành vi vi phạm quy định của Luật này sẽ bị xử lý như thế nào?",
+    "originalAnswer": "Tùy tính chất, mức độ mà bị xử lý kỷ luật, xử phạt hành chính hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ bị xử phạt vi phạm hành chính bằng tiền theo nghị định chuyên ngành; không áp dụng trách nhiệm hình sự nếu vi phạm trên môi trường mạng",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì vi phạm nghiêm trọng trên không gian mạng vẫn bị truy cứu trách nhiệm hình sự theo Bộ luật Hình sự và có thể phải bồi thường thiệt hại."
+      },
+      {
+        "id": "B",
+        "text": "Tùy tính chất, mức độ mà bị xử lý kỷ luật, xử phạt hành chính hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Luôn bị truy cứu trách nhiệm hình sự đối với mọi hành vi vi phạm quy định của Luật mà không xét đến tính chất, mức độ hay hậu quả gây ra",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì pháp luật phân tầng chế tài theo tính chất và mức độ vi phạm, không mặc định truy cứu hình sự cho mọi hành vi."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ bị nhắc nhở nội bộ hoặc buộc gỡ bỏ nội dung vi phạm trên không gian mạng; trách nhiệm bồi thường chỉ áp dụng khi các bên tự thỏa thuận",
+        "isCorrect": false,
+        "distractorRationale": "Sai vì nhắc nhở hay gỡ bỏ nội dung không thay thế chế tài hành chính, kỷ luật, hình sự hay nghĩa vụ bồi thường theo pháp luật."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo Điều 9 Luật An ninh mạng 2018, người nào có hành vi vi phạm quy định của Luật này thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử lý vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.",
+      "keyTakeaway": "Chế tài vi phạm Luật ANM gồm 3 mức (kỷ luật, hành chính, hình sự) cộng nghĩa vụ bồi thường khi gây thiệt hại."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 36"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9037,
+    "originalQuestion": "Cơ quan phổ biến kiến thức, nâng cao nhận thức về an ninh mạng ở địa phương",
+    "displayQuestion": "Theo Luật An ninh mạng 2018, cơ quan nào có trách nhiệm phổ biến kiến thức, nâng cao nhận thức về an ninh mạng ở địa phương?",
+    "originalAnswer": "Ủy ban nhân dân cấp tỉnh",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bộ Thông tin và Truyền thông",
+        "isCorrect": false,
+        "distractorRationale": "Đây là cơ quan chuyên ngành cấp trung ương, không phải chủ thể điều phối trực tiếp ở từng địa phương theo quy định nêu trên."
+      },
+      {
+        "id": "B",
+        "text": "Bộ Công an phối hợp Bộ Quốc phòng",
+        "isCorrect": false,
+        "distractorRationale": "Hai bộ này thực hiện quản lý nhà nước và tác chiến/bảo vệ an ninh mạng cấp trung ương, không phải cơ quan phổ biến cấp địa phương trong đáp án."
+      },
+      {
+        "id": "C",
+        "text": "Ủy ban Mặt trận Tổ quốc cấp xã",
+        "isCorrect": false,
+        "distractorRationale": "Mặt trận Tổ quốc là tổ chức chính trị - xã hội vận động quần chúng, không phải cơ quan hành chính nhà nước được giao trách nhiệm này trong Luật."
+      },
+      {
+        "id": "D",
+        "text": "Ủy ban nhân dân cấp tỉnh",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Luật An ninh mạng 2018 giao các bộ, ngành, cơ quan, tổ chức và Ủy ban nhân dân cấp tỉnh xây dựng, triển khai hoạt động phổ biến kiến thức và nâng cao nhận thức về an ninh mạng cho cán bộ, người lao động và nhân dân ở địa phương.",
+      "keyTakeaway": "Gắn từ khóa 'phổ biến kiến thức ở địa phương' với Ủy ban nhân dân cấp tỉnh."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 37"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9038,
+    "originalQuestion": "Ai thẩm định hệ thống thông tin quan trọng về an ninh quốc gia (trừ quân sự, cơ yếu)",
+    "displayQuestion": "Cơ quan nào thẩm định an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia (trừ lĩnh vực quân sự, cơ yếu)?",
+    "originalAnswer": "Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng",
+        "isCorrect": false,
+        "distractorRationale": "Bộ Quốc phòng phụ trách thẩm định đối với hệ thống thông tin quân sự, không phụ trách khối dân sự ngoài quân sự và cơ yếu."
+      },
+      {
+        "id": "C",
+        "text": "Cơ quan chuyên môn về an toàn thông tin thuộc Ban Cơ yếu Chính phủ",
+        "isCorrect": false,
+        "distractorRationale": "Ban Cơ yếu Chính phủ phụ trách lĩnh vực cơ yếu, mật mã phục vụ cơ quan Đảng và Nhà nước."
+      },
+      {
+        "id": "D",
+        "text": "Ủy ban nhân dân cấp tỉnh nơi đặt trung tâm dữ liệu của hệ thống",
+        "isCorrect": false,
+        "distractorRationale": "UBND cấp tỉnh không có thẩm quyền thẩm định an ninh mạng cho hệ thống thông tin quan trọng về an ninh quốc gia."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo Luật An ninh mạng 2018, Bộ Công an (thông qua lực lượng chuyên trách bảo vệ an ninh mạng) chịu trách nhiệm thẩm định an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia, trừ hệ thống quân sự do Bộ Quốc phòng và hệ thống cơ yếu do Ban Cơ yếu Chính phủ phụ trách.",
+      "keyTakeaway": "Phân vai thẩm định: Dân sự (trừ quân sự, cơ yếu) → Bộ Công an; Quân sự → Bộ Quốc phòng; Cơ yếu → Ban Cơ yếu Chính phủ."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 38"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9039,
+    "originalQuestion": "Không gian mạng quốc gia là",
+    "displayQuestion": "Theo Luật An ninh mạng 2018, \"không gian mạng quốc gia\" được định nghĩa là gì?",
+    "originalAnswer": "Không gian mạng do Chính phủ xác lập, quản lý và kiểm soát",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hệ thống máy tính nội bộ của tất cả các doanh nghiệp trong nước",
+        "isCorrect": false,
+        "distractorRationale": "Quá hẹp vì bỏ qua hạ tầng công cộng, cơ quan nhà nước và phần không gian mạng do Chính phủ xác lập, kiểm soát."
+      },
+      {
+        "id": "B",
+        "text": "Toàn bộ mạng Internet toàn cầu do các tổ chức quốc tế vận hành",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mô tả Internet toàn cầu, không giới hạn trong phạm vi chủ quyền và quyền quản lý của Chính phủ Việt Nam."
+      },
+      {
+        "id": "C",
+        "text": "Không gian mạng do Chính phủ xác lập, quản lý và kiểm soát",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Mạng lưới cáp quang và thiết bị viễn thông thuộc sở hữu tư nhân",
+        "isCorrect": false,
+        "distractorRationale": "Cáp quang và thiết bị chỉ là một phần hạ tầng vật lý, không phải định nghĩa đầy đủ của không gian mạng quốc gia."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo Điều 2 Luật An ninh mạng 2018, không gian mạng quốc gia là không gian mạng do Chính phủ xác lập, quản lý và kiểm soát.",
+      "keyTakeaway": "Cụm từ khóa nhận diện định nghĩa: 'Chính phủ xác lập, quản lý và kiểm soát'."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 39"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9040,
+    "originalQuestion": "\"An ninh mạng\" là",
+    "displayQuestion": "Theo Luật An ninh mạng 2018, \"an ninh mạng\" được hiểu là gì?",
+    "originalAnswer": "Sự bảo đảm hoạt động trên không gian mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoạt động chỉ tập trung bảo vệ bí mật, toàn vẹn và sẵn sàng của dữ liệu lưu trữ trên máy chủ nội bộ trước sự truy nhập và phá hoại trái phép của người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Cách mô tả này gần với bảo mật dữ liệu/ATTT kỹ thuật hẹp, chưa phản ánh đầy đủ mục tiêu an ninh quốc gia và trật tự an toàn xã hội của Luật An ninh mạng."
+      },
+      {
+        "id": "B",
+        "text": "Sự bảo đảm hoạt động trên không gian mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Quá trình triển khai phần mềm diệt virus, tường lửa và hệ thống phát hiện xâm nhập nhằm ngăn chặn mọi loại mã độc tấn công vào hạ tầng viễn thông của doanh nghiệp",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các biện pháp kỹ thuật cụ thể, không phải định nghĩa pháp lý bao quát của khái niệm an ninh mạng."
+      },
+      {
+        "id": "D",
+        "text": "Chính sách hạn chế người dân và doanh nghiệp truy cập các dịch vụ xuyên biên giới nhằm giảm thiểu lưu lượng dữ liệu truyền qua cổng kết nối Internet quốc tế",
+        "isCorrect": false,
+        "distractorRationale": "Luật không định nghĩa an ninh mạng là hạn chế truy cập dịch vụ xuyên biên giới để giảm lưu lượng mạng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo Điều 2 Luật An ninh mạng 2018, an ninh mạng là sự bảo đảm hoạt động trên không gian mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân.",
+      "keyTakeaway": "An ninh mạng theo Luật nhấn mạnh 3 đích bảo vệ: (1) an ninh quốc gia, (2) trật tự an toàn xã hội, (3) quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 40"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9041,
+    "originalQuestion": "Danh tính số là",
+    "displayQuestion": "Theo đề gốc, \"danh tính số\" được mô tả là gì?",
+    "originalAnswer": "Tất cả thông tin bạn nhập, đăng và chia sẻ khi truy cập internet",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã địa chỉ IP tĩnh được nhà mạng cấp cho mỗi thiết bị kết nối",
+        "isCorrect": false,
+        "distractorRationale": "Địa chỉ IP chỉ định danh điểm kết nối mạng ở một thời điểm, không đại diện cho toàn bộ thông tin cá nhân trên mạng."
+      },
+      {
+        "id": "B",
+        "text": "Mật khẩu đăng nhập duy nhất dùng để mở khóa máy tính cá nhân",
+        "isCorrect": false,
+        "distractorRationale": "Mật khẩu là thông tin xác thực bí mật, không bao gồm các thông tin công khai hoặc nội dung bạn đăng tải."
+      },
+      {
+        "id": "C",
+        "text": "Chữ ký viết tay được chụp ảnh và chèn vào tài liệu văn phòng",
+        "isCorrect": false,
+        "distractorRationale": "Ảnh chụp chữ ký viết tay không phải chữ ký số hay danh tính số trên môi trường Internet."
+      },
+      {
+        "id": "D",
+        "text": "Tất cả thông tin bạn nhập, đăng và chia sẻ khi truy cập internet",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo đáp án của File_Cau_hoi_2.docx, danh tính số được diễn đạt là tất cả thông tin người dùng nhập, đăng và chia sẻ khi truy cập Internet.",
+      "keyTakeaway": "Trong đề gốc, 'danh tính số' chỉ nhắc đến thông tin nhập/đăng/chia sẻ; còn 'dấu chân số' (câu 42) mở rộng thêm cả hành vi và hoạt động."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 41"
+    ],
+    "academicNote": "Đề gốc ghi: \"Danh tính số\" là tất cả thông tin bạn nhập, đăng và chia sẻ khi truy cập Internet. Bản chất chuẩn: Danh tính số (Digital Identity) thường được hiểu hẹp hơn là tập hợp các thuộc tính định danh và thông tin xác thực (tài khoản, họ tên, mã định danh điện tử, chứng thư số...) giúp hệ thống nhận diện một cá nhân/tổ chức; còn mọi thông tin người dùng chủ động đăng tải, chia sẻ thiên về \"dấu chân số chủ động\" (Active Digital Footprint).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9042,
+    "originalQuestion": "Dấu chân số là",
+    "displayQuestion": "\"Dấu chân số\" (Digital Footprint) được hiểu là gì?",
+    "originalAnswer": "Tất cả hành vi, hoạt động và thông tin bạn nhập, đăng và chia sẻ khi truy cập Internet",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tất cả hành vi, hoạt động và thông tin bạn nhập, đăng và chia sẻ khi truy cập Internet",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Chỉ những tệp tin hình ảnh và video do người dùng chủ động tải lên trang cá nhân công khai",
+        "isCorrect": false,
+        "distractorRationale": "Quá hẹp vì bỏ qua văn bản, bình luận, lượt tương tác và lịch sử hoạt động trực tuyến."
+      },
+      {
+        "id": "C",
+        "text": "Dữ liệu sinh trắc học dấu vân tay được lưu trong chip bảo mật của điện thoại thông minh",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm lẫn nghĩa đen của 'dấu chân' với dữ liệu sinh trắc học vân tay dùng để mở khóa thiết bị."
+      },
+      {
+        "id": "D",
+        "text": "Toàn bộ nhật ký sao lưu ngoại vi của máy chủ hệ thống được mã hóa theo định kỳ hằng tuần",
+        "isCorrect": false,
+        "distractorRationale": "Nhật ký sao lưu máy chủ là dữ liệu quản trị hệ thống, không phải vết tích cá nhân trên Internet."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Dấu chân số bao quát toàn bộ dấu vết người dùng để lại trên môi trường mạng, gồm cả hành vi, hoạt động duyệt web và các thông tin nhập, đăng, chia sẻ khi truy cập Internet.",
+      "keyTakeaway": "Dấu chân số gồm 2 nhóm: chủ động (bạn đăng/chia sẻ) và thụ động (hành vi, lịch sử, cookie, IP được ghi lại)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9043,
+    "originalQuestion": "\"SSL\" viết tắt của",
+    "displayQuestion": "Cụm từ viết tắt \"SSL\" trong bảo mật mạng là gì?",
+    "originalAnswer": "Secure Socket Layer",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "System Security Link",
+        "isCorrect": false,
+        "distractorRationale": "Cụm từ giả lập không phải tên giao thức mã hóa SSL."
+      },
+      {
+        "id": "B",
+        "text": "Safe Session Layer",
+        "isCorrect": false,
+        "distractorRationale": "Không phải tên đầy đủ của SSL; SSL dùng từ 'Secure' và 'Socket'."
+      },
+      {
+        "id": "C",
+        "text": "Secure Socket Layer",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Simple Socket Login",
+        "isCorrect": false,
+        "distractorRationale": "SSL là giao thức tầng bảo mật kết nối, không phải cơ chế đăng nhập đơn giản."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "SSL là viết tắt của Secure Socket Layer (tài liệu chuẩn RFC thường viết số nhiều là Secure Sockets Layer), giao thức mật mã giúp bảo mật kênh truyền trên mạng, đặc biệt là HTTP/HTTPS.",
+      "keyTakeaway": "SSL = Secure Socket(s) Layer; trong thực tế hiện nay các phiên bản SSL đã lỗi thời và được thay thế bởi TLS."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 43"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9044,
+    "originalQuestion": "Tấn công \"Man-in-the-middle\" là",
+    "displayQuestion": "Tấn công \"Man-in-the-middle\" (MitM) được định nghĩa là gì?",
+    "originalAnswer": "Cuộc tấn công can thiệp vào việc truyền thông giữa hai bên",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cuộc tấn công can thiệp vào việc truyền thông giữa hai bên",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Cuộc tấn công gửi thư giả mạo để đánh lừa người dùng nhập mật khẩu",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mô tả của tấn công Phishing (lừa đảo), không phải chen giữa kênh truyền."
+      },
+      {
+        "id": "C",
+        "text": "Cuộc tấn công làm quá tải máy chủ bằng lượng yêu cầu kết nối lớn",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tấn công từ chối dịch vụ (DoS/DDoS), nhắm vào tính sẵn sàng."
+      },
+      {
+        "id": "D",
+        "text": "Cuộc tấn công thử hàng loạt mật khẩu lấy từ tệp từ điển phổ biến",
+        "isCorrect": false,
+        "distractorRationale": "Đây là tấn công từ điển (Dictionary attack) nhằm dò mật khẩu."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Trong tấn công Man-in-the-middle (tấn công xen giữa), kẻ tấn công bí mật đứng giữa kênh liên lạc của hai bên để nghe lén, chặn bắt hoặc chỉnh sửa dữ liệu đang truyền mà hai bên vẫn tưởng đang giao tiếp trực tiếp với nhau.",
+      "keyTakeaway": "MitM = kẻ tấn công 'đứng giữa' hai bên giao tiếp để nghe lén hoặc sửa đổi dữ liệu."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 44"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9045,
+    "originalQuestion": "Mục đích của phân đoạn mạng",
+    "displayQuestion": "Mục đích chính của việc phân đoạn mạng (Network Segmentation) là gì?",
+    "originalAnswer": "Chia mạng thành các phần nhỏ hơn để cải thiện hiệu suất và bảo mật",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gộp mọi thiết bị vào một mạng phẳng duy nhất để giảm chi phí cấu hình định tuyến",
+        "isCorrect": false,
+        "distractorRationale": "Đây là điều ngược lại với phân đoạn mạng và làm tăng nguy cơ lây lan tấn công ngang (lateral movement)."
+      },
+      {
+        "id": "B",
+        "text": "Chia mạng thành các phần nhỏ hơn để cải thiện hiệu suất và bảo mật",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Loại bỏ hoàn toàn nhu cầu sử dụng tường lửa và kiểm soát truy cập nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Phân đoạn mạng phải kết hợp tường lửa/ACL để kiểm soát lưu lượng giữa các phân vùng, không thay thế chúng."
+      },
+      {
+        "id": "D",
+        "text": "Tự động mã hóa toàn bộ nội dung tệp tin lưu trữ trên ổ cứng người dùng cuối",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa ổ cứng là biện pháp bảo vệ dữ liệu lưu trữ (at rest), không phải mục đích của phân đoạn mạng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Phân đoạn mạng chia một mạng lớn thành các mạng con/VLAN độc lập để giảm lưu lượng quảng bá (tăng hiệu suất) và cô lập vùng mạng khi xảy ra sự cố, hạn chế kẻ tấn công di chuyển ngang (tăng bảo mật).",
+      "keyTakeaway": "Phân đoạn mạng đem lại lợi ích kép: cải thiện hiệu suất + cô lập rủi ro bảo mật."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 45"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9046,
+    "originalQuestion": "\"Tường lửa\" trong mạng là",
+    "displayQuestion": "\"Tường lửa\" (Firewall) trong hệ thống mạng là gì?",
+    "originalAnswer": "Thiết bị ngăn chặn truy cập trái phép vào mạng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thiết bị sao lưu dữ liệu tự động sang máy chủ ngoại vi",
+        "isCorrect": false,
+        "distractorRationale": "Đây là thiết bị/hệ thống backup, giúp phục hồi dữ liệu chứ không lọc truy cập mạng."
+      },
+      {
+        "id": "B",
+        "text": "Phần mềm nén dữ liệu để tăng tốc độ truyền tải qua Internet",
+        "isCorrect": false,
+        "distractorRationale": "Công cụ nén tối ưu dung lượng, không có chức năng kiểm soát an ninh luồng truy cập."
+      },
+      {
+        "id": "C",
+        "text": "Giao thức cấp phát địa chỉ IP động cho các máy khách",
+        "isCorrect": false,
+        "distractorRationale": "Đây là vai trò của DHCP, không phải của tường lửa."
+      },
+      {
+        "id": "D",
+        "text": "Thiết bị ngăn chặn truy cập trái phép vào mạng",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Tường lửa (có thể dạng phần cứng hoặc phần mềm) đóng vai trò rào chắn lọc lưu lượng vào/ra giữa các vùng mạng dựa trên tập luật chính sách nhằm ngăn chặn truy cập trái phép vào mạng.",
+      "keyTakeaway": "Tường lửa kiểm soát và lọc lưu lượng theo quy tắc để ngăn truy cập trái phép vào/ra mạng."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 46"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9047,
+    "originalQuestion": "Tấn công làm quá tải mạng bằng lưu lượng truy cập",
+    "displayQuestion": "Theo đề gốc, hình thức tấn công làm quá tải mạng bằng lưu lượng truy cập là gì?",
+    "originalAnswer": "DDoS",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "DoS",
+        "isCorrect": false,
+        "distractorRationale": "DoS cũng gây quá tải nhưng xuất phát từ một nguồn đơn lẻ; đề gốc chọn DDoS là dạng tấn công phân tán phổ biến hơn gây quá tải mạng."
+      },
+      {
+        "id": "B",
+        "text": "MitM",
+        "isCorrect": false,
+        "distractorRationale": "Man-in-the-middle là tấn công xen giữa kênh truyền để nghe lén hoặc sửa đổi dữ liệu, không phải làm quá tải lưu lượng."
+      },
+      {
+        "id": "C",
+        "text": "DDoS",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "CSRF",
+        "isCorrect": false,
+        "distractorRationale": "Cross-Site Request Forgery lừa trình duyệt gửi yêu cầu trái phép dựa trên phiên đăng nhập sẵn có, không phải làm nghẽn mạng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "DDoS (Distributed Denial of Service) sử dụng lượng lớn lưu lượng truy cập từ nhiều nguồn phân tán (như mạng botnet) để làm quá tải băng thông hoặc tài nguyên hệ thống, khiến dịch vụ ngừng hoạt động.",
+      "keyTakeaway": "Tấn công làm quá tải lưu lượng trên diện rộng thường gặp là DDoS; phân biệt với DoS (một nguồn) và MitM (nghe lén xen giữa)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 47"
+    ],
+    "academicNote": "Đề gốc ghi: câu hỏi chỉ nêu \"tấn công làm quá tải mạng bằng lưu lượng truy cập\" và chọn đáp án DDoS. Bản chất chuẩn: cả DoS và DDoS đều có thể làm quá tải mạng bằng lưu lượng; điểm khác biệt chính là DoS xuất phát từ một nguồn đơn lẻ, còn DDoS (Distributed DoS) huy động đồng thời nhiều nguồn phân tán (thường qua botnet) nên khó chặn và có quy mô lớn hơn nhiều.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9048,
+    "originalQuestion": "Luật An ninh mạng có hiệu lực từ ngày",
+    "displayQuestion": "Luật An ninh mạng năm 2018 có hiệu lực thi hành từ ngày nào?",
+    "originalAnswer": "01/01/2019",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "12/06/2018",
+        "isCorrect": false,
+        "distractorRationale": "Đây là ngày Quốc hội biểu quyết thông qua Luật An ninh mạng, không phải ngày có hiệu lực thi hành."
+      },
+      {
+        "id": "B",
+        "text": "01/01/2019",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "01/07/2019",
+        "isCorrect": false,
+        "distractorRationale": "Mốc sai lệch 6 tháng so với quy định hiệu lực tại điều khoản thi hành của Luật."
+      },
+      {
+        "id": "D",
+        "text": "01/07/2016",
+        "isCorrect": false,
+        "distractorRationale": "Đây là ngày có hiệu lực của Luật An toàn thông tin mạng 2015, không phải Luật An ninh mạng 2018."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Luật An ninh mạng số 24/2018/QH14 được Quốc hội thông qua ngày 12/06/2018 và chính thức có hiệu lực thi hành từ ngày 01/01/2019.",
+      "keyTakeaway": "Cặp mốc dễ nhầm: thông qua 12/06/2018 — hiệu lực 01/01/2019 (khác với Luật ATTTM 2015 có hiệu lực 01/07/2016)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 48"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9049,
+    "originalQuestion": "Luật An ninh mạng được Quốc hội thông qua ngày",
+    "displayQuestion": "Luật An ninh mạng năm 2018 được Quốc hội nước CHXHCN Việt Nam thông qua vào ngày nào?",
+    "originalAnswer": "12/06/2018",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "12/06/2018",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "01/01/2019",
+        "isCorrect": false,
+        "distractorRationale": "Đây là ngày Luật An ninh mạng 2018 bắt đầu có hiệu lực thi hành, không phải ngày thông qua."
+      },
+      {
+        "id": "C",
+        "text": "19/11/2015",
+        "isCorrect": false,
+        "distractorRationale": "Đây là ngày Quốc hội thông qua Luật An toàn thông tin mạng, dễ bị nhầm với Luật An ninh mạng."
+      },
+      {
+        "id": "D",
+        "text": "17/04/2023",
+        "isCorrect": false,
+        "distractorRationale": "Đây là ngày ban hành Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Luật An ninh mạng số 24/2018/QH14 được Quốc hội khóa XIV thông qua ngày 12/06/2018 tại kỳ họp thứ 5, và có hiệu lực từ ngày 01/01/2019.",
+      "keyTakeaway": "Nhớ 2 mốc song hành của Luật ANM 2018: thông qua 12/06/2018, hiệu lực 01/01/2019."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 49"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9050,
+    "originalQuestion": "Web gồm các trang không được đánh dấu, chỉ mục, không tìm kiếm được bằng công cụ thông thường",
+    "displayQuestion": "Phần web gồm các trang không được đánh chỉ mục và không tìm kiếm được bằng công cụ thông thường (như Google) gọi là gì?",
+    "originalAnswer": "Deep web",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surface web",
+        "isCorrect": false,
+        "distractorRationale": "Surface web là phần web bề nổi đã được công cụ tìm kiếm thông thường lập chỉ mục và truy cập công khai."
+      },
+      {
+        "id": "B",
+        "text": "Dark web",
+        "isCorrect": false,
+        "distractorRationale": "Dark web là một tập con rất nhỏ của Deep web, đòi hỏi phần mềm chuyên biệt (như Tor) để truy cập ẩn danh."
+      },
+      {
+        "id": "C",
+        "text": "Intranet web",
+        "isCorrect": false,
+        "distractorRationale": "Intranet chỉ là mạng nội bộ của một tổ chức, không phải tên gọi bao quát cho toàn bộ các trang web không lập chỉ mục."
+      },
+      {
+        "id": "D",
+        "text": "Deep web",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Deep web bao gồm toàn bộ nội dung trên web không được công cụ tìm kiếm lập chỉ mục (ví dụ hộp thư email, tài khoản ngân hàng, cơ sở dữ liệu sau trang đăng nhập, tài liệu trả phí).",
+      "keyTakeaway": "Phân tầng web: Surface web (lập chỉ mục) → Deep web (không lập chỉ mục, đa phần hợp pháp) → Dark web (tập con cần mạng ẩn danh như Tor)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 50"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9051,
+    "originalQuestion": "Xử phạt hành vi gửi/phát tán thư rác, tin nhắn rác, phần mềm độc hại",
+    "displayQuestion": "Theo đề gốc, mức xử phạt hành vi gửi hoặc phát tán thư rác, tin nhắn rác, phần mềm độc hại là bao nhiêu?",
+    "originalAnswer": "Phạt hơn 20 triệu đồng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ cảnh cáo, nhắc nhở bằng văn bản",
+        "isCorrect": false,
+        "distractorRationale": "Hành vi phát tán thư rác, tin nhắn rác và phần mềm độc hại bị xử phạt tiền nghiêm khắc chứ không chỉ cảnh cáo."
+      },
+      {
+        "id": "B",
+        "text": "Phạt tiền từ 1 - 2 triệu đồng",
+        "isCorrect": false,
+        "distractorRationale": "Mức phạt này quá thấp so với khung xử phạt theo Nghị định 15/2020/NĐ-CP đối với hành vi phát tán mã độc và thư rác."
+      },
+      {
+        "id": "C",
+        "text": "Phạt hơn 20 triệu đồng",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Phạt tiền từ 5 - 10 triệu đồng",
+        "isCorrect": false,
+        "distractorRationale": "Mức 5–10 triệu đồng tương ứng mức phạt cá nhân ở một số hành vi nhẹ hơn như chia sẻ thông tin sai sự thật trên MXH (Điều 101), không phải phát tán mã độc."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo đáp án đề gốc, hành vi gửi/phát tán thư rác, tin nhắn rác, phần mềm độc hại chịu mức phạt hơn 20 triệu đồng. Đối chiếu thực tế với khoản 6 Điều 94 Nghị định 15/2020/NĐ-CP, mức phạt là 60–80 triệu đồng đối với tổ chức (và 30–40 triệu đồng đối với cá nhân), đều cao hơn 20 triệu đồng.",
+      "keyTakeaway": "Mức phạt phát tán thư rác/mã độc cao vượt mốc 20 triệu đồng; khi áp dụng thực tế phải tách rõ cá nhân (1/2) vs tổ chức."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 51"
+    ],
+    "academicNote": "Đề gốc ghi chung chung \"Phạt hơn 20 triệu đồng\" mà không phân biệt chủ thể vi phạm hay khung phạt cụ thể. Bản chất chuẩn theo Nghị định 15/2020/NĐ-CP (khoản 6 Điều 94 & nguyên tắc Điều 4): hành vi gửi hoặc phát tán thư điện tử rác, tin nhắn rác, phần mềm độc hại bị phạt tiền từ 60–80 triệu đồng đối với tổ chức và bằng 1/2 (tức 30–40 triệu đồng) đối với cá nhân.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9052,
+    "originalQuestion": "Xử phạt hành vi lợi dụng mạng xã hội để đưa thông tin giả mạo, sai sự thật, xuyên tạc, vu khống, xúc phạm",
+    "displayQuestion": "Theo đề gốc, hành vi lợi dụng mạng xã hội để cung cấp, chia sẻ thông tin giả mạo, sai sự thật, xuyên tạc, vu khống, xúc phạm bị phạt tiền mức nào?",
+    "originalAnswer": "Phạt tiền từ 10 - 20 triệu đồng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phạt tiền từ 10 - 20 triệu đồng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Phạt tiền từ 20 - 30 triệu đồng",
+        "isCorrect": false,
+        "distractorRationale": "Mức này vượt khung quy định tại khoản 1 Điều 101 Nghị định 15/2020/NĐ-CP đối với hành vi nêu trên."
+      },
+      {
+        "id": "C",
+        "text": "Phạt tiền từ 60 - 80 triệu đồng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là khung phạt tổ chức của hành vi phát tán thư rác, tin nhắn rác, phần mềm độc hại tại Điều 94, không phải Điều 101."
+      },
+      {
+        "id": "D",
+        "text": "Phạt tiền từ 1 - 5 triệu đồng",
+        "isCorrect": false,
+        "distractorRationale": "Mức phạt này thấp hơn cả khung phạt áp dụng cho cá nhân theo khoản 1 Điều 101 (từ 5–10 triệu đồng)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo đề gốc, mức phạt được dẫn là từ 10–20 triệu đồng. Đây chính là khung phạt tại khoản 1 Điều 101 Nghị định 15/2020/NĐ-CP áp dụng cho tổ chức (cá nhân bị phạt 1/2, tức 5–10 triệu đồng).",
+      "keyTakeaway": "Ghi nhớ khung 10–20 triệu đồng trong Điều 101 NĐ 15/2020/NĐ-CP — và luôn nhớ nguyên tắc 'cá nhân = 1/2 tổ chức'."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 52"
+    ],
+    "academicNote": "Đề gốc ghi \"Phạt tiền từ 10 - 20 triệu đồng\" mà không nêu rõ chủ thể áp dụng. Bản chất chuẩn theo Điều 4 và khoản 1 Điều 101 Nghị định 15/2020/NĐ-CP: mức phạt 10–20 triệu đồng áp dụng đối với tổ chức; nếu chủ thể vi phạm là cá nhân thì mức phạt bằng 1/2 (tức từ 5–10 triệu đồng).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9053,
+    "originalQuestion": "Phát biểu đúng",
+    "displayQuestion": "Phát biểu nào sau đây là ĐÚNG về phần mềm quét virus?",
+    "originalAnswer": "Tại một thời điểm, phần mềm quét virus chỉ diệt được một số loại virus nhất định",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một phần mềm quét virus có thể tiêu diệt tuyệt đối mọi loại mã độc chưa từng xuất hiện",
+        "isCorrect": false,
+        "distractorRationale": "Không phần mềm nào đảm bảo diệt 100% mã độc, nhất là mã độc zero-day chưa có chữ ký hoặc mẫu hành vi."
+      },
+      {
+        "id": "B",
+        "text": "Tại một thời điểm, phần mềm quét virus chỉ diệt được một số loại virus nhất định",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Chỉ cần cài phần mềm quét virus một lần thì không bao giờ cần cập nhật cơ sở dữ liệu mẫu",
+        "isCorrect": false,
+        "distractorRationale": "Mã độc liên tục biến thể mới nên phần mềm quét virus phải cập nhật mẫu nhận diện thường xuyên mới hiệu quả."
+      },
+      {
+        "id": "D",
+        "text": "Khi đã bật phần mềm quét virus, người dùng có thể mở tệp đính kèm lạ mà không còn rủi ro",
+        "isCorrect": false,
+        "distractorRationale": "Phần mềm diệt virus là một lớp phòng thủ, không thay thế được cảnh giác của người dùng trước mã độc mới hoặc lừa đảo."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Do mã độc mới và biến thể đa hình xuất hiện liên tục, tại bất kỳ thời điểm nào phần mềm quét virus cũng chỉ nhận diện và xử lý được tập các loại virus nằm trong khả năng mẫu/thuật toán phát hiện hiện có của nó.",
+      "keyTakeaway": "Không có công cụ diệt virus 'vạn năng 100%' — cần cập nhật thường xuyên và kết hợp phòng thủ nhiều lớp."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 53"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9054,
+    "originalQuestion": "Luật An ninh mạng 2018 gồm",
+    "displayQuestion": "Luật An ninh mạng năm 2018 (số 24/2018/QH14) bao gồm bao nhiêu chương và điều?",
+    "originalAnswer": "07 chương, 43 điều",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "08 chương, 54 điều",
+        "isCorrect": false,
+        "distractorRationale": "Đây là cấu trúc của Luật An toàn thông tin mạng 2015 (8 chương, 54 điều), rất dễ nhầm với Luật An ninh mạng 2018."
+      },
+      {
+        "id": "B",
+        "text": "06 chương, 39 điều",
+        "isCorrect": false,
+        "distractorRationale": "Không khớp số chương và số điều của Luật số 24/2018/QH14."
+      },
+      {
+        "id": "C",
+        "text": "07 chương, 43 điều",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "09 chương, 51 điều",
+        "isCorrect": false,
+        "distractorRationale": "Con số không chính xác đối với bố cục Luật An ninh mạng 2018."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Luật An ninh mạng 2018 (số 24/2018/QH14) được bố cục thành 07 chương và 43 điều.",
+      "keyTakeaway": "Tách bạch 2 luật: Luật ATTTM 2015 (8 chương, 54 điều) vs Luật ANM 2018 (7 chương, 43 điều)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 54"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9055,
+    "originalQuestion": "Biện pháp an toàn khi thực thi chương trình ứng dụng",
+    "displayQuestion": "Đâu là biện pháp an toàn đúng đắn khi thực thi các chương trình ứng dụng trên máy tính?",
+    "originalAnswer": "Luôn thực thi với quyền tối thiểu cần thiết",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luôn chạy mọi ứng dụng bằng quyền quản trị tối cao",
+        "isCorrect": false,
+        "distractorRationale": "Chạy quyền Admin/root làm mã độc nếu xâm nhập sẽ chiếm toàn quyền kiểm soát hệ thống ngay lập tức."
+      },
+      {
+        "id": "B",
+        "text": "Tắt hoàn toàn cơ chế kiểm soát tài khoản người dùng",
+        "isCorrect": false,
+        "distractorRationale": "Tắt UAC hoặc cơ chế kiểm soát quyền loại bỏ lớp cảnh báo quan trọng khi chương trình đòi nâng quyền."
+      },
+      {
+        "id": "C",
+        "text": "Chia sẻ chung một tài khoản quản trị cho tất cả nhân viên",
+        "isCorrect": false,
+        "distractorRationale": "Vi phạm nguyên tắc trách nhiệm cá nhân (accountability) và mở rộng phạm vi rủi ro khi lộ mật khẩu."
+      },
+      {
+        "id": "D",
+        "text": "Luôn thực thi với quyền tối thiểu cần thiết",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Nguyên tắc đặc quyền tối thiểu (Principle of Least Privilege) yêu cầu mỗi người dùng hoặc chương trình chỉ được cấp đúng quyền cần thiết để hoàn thành tác vụ, nhờ đó thu hẹp thiệt hại nếu bị khai thác.",
+      "keyTakeaway": "Least Privilege = luôn cấp và thực thi với quyền tối thiểu cần thiết."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 55"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9056,
+    "originalQuestion": "Kiểm soát truy cập gồm các khâu",
+    "displayQuestion": "Theo đề gốc, kiểm soát truy cập (Access Control) gồm hai khâu cốt lõi nào?",
+    "originalAnswer": "Xác thực và trao quyền",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xác thực và trao quyền",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Mã hóa và sao lưu dữ liệu",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa và sao lưu là biện pháp bảo vệ tính bí mật và sẵn sàng của dữ liệu, không phải hai khâu kiểm soát truy cập."
+      },
+      {
+        "id": "C",
+        "text": "Phân mảnh và nén tệp tin",
+        "isCorrect": false,
+        "distractorRationale": "Đây là thao tác xử lý lưu trữ dữ liệu, không liên quan đến kiểm soát quyền truy cập."
+      },
+      {
+        "id": "D",
+        "text": "Quét cổng và dò lỗ hổng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là kỹ thuật thu thập thông tin/đánh giá an ninh mạng, không phải khâu kiểm soát truy cập."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Kiểm soát truy cập trả lời hai câu hỏi cốt lõi theo thứ tự: 'Bạn có đúng là người bạn khai báo không?' (Xác thực - Authentication) và 'Bạn được phép làm gì?' (Trao quyền/Ủy quyền - Authorization).",
+      "keyTakeaway": "Trong mô hình đầy đủ (AAA), kiểm soát truy cập còn gắn với định danh (Identification) và ghi vết/kiểm toán (Accounting)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 56"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9057,
+    "originalQuestion": "Yếu tố làm tăng khả năng xuất hiện lỗ hổng",
+    "displayQuestion": "Yếu tố nào sau đây làm tăng khả năng xuất hiện lỗ hổng bảo mật trong phần mềm và hệ thống?",
+    "originalAnswer": "Tính phức tạp và nhiều tính năng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thiết kế tối giản và ít phụ thuộc",
+        "isCorrect": false,
+        "distractorRationale": "Thiết kế tối giản thu hẹp bề mặt tấn công (attack surface), giúp giảm chứ không tăng lỗ hổng."
+      },
+      {
+        "id": "B",
+        "text": "Tắt bỏ các dịch vụ mạng không dùng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là kỹ thuật làm cứng hệ thống (hardening) giúp loại bỏ điểm yếu tiềm ẩn."
+      },
+      {
+        "id": "C",
+        "text": "Tính phức tạp và nhiều tính năng",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Kiểm thử bảo mật định kỳ mã nguồn",
+        "isCorrect": false,
+        "distractorRationale": "Kiểm thử định kỳ giúp phát hiện và khắc phục sớm lỗ hổng thay vì làm tăng chúng."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Hệ thống càng phức tạp và tích hợp càng nhiều tính năng thì khối lượng mã nguồn, điểm tương tác và cấu hình càng lớn, kéo theo bề mặt tấn công mở rộng và khả năng phát sinh lỗi bảo mật tăng cao.",
+      "keyTakeaway": "Càng phức tạp, nhiều tính năng → bề mặt tấn công càng rộng → càng dễ phát sinh lỗ hổng."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 57"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9058,
+    "originalQuestion": "Lỗ hổng bảo mật là",
+    "displayQuestion": "\"Lỗ hổng bảo mật\" (Vulnerability) được định nghĩa là gì?",
+    "originalAnswer": "Một điểm yếu cho phép kẻ tấn công khai thác gây tổn hại hệ thống",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một công cụ mã hóa giúp bảo vệ dữ liệu truyền trên mạng công cộng",
+        "isCorrect": false,
+        "distractorRationale": "Công cụ mã hóa là biện pháp phòng thủ, không phải điểm yếu của hệ thống."
+      },
+      {
+        "id": "B",
+        "text": "Một điểm yếu cho phép kẻ tấn công khai thác gây tổn hại hệ thống",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Một bản sao lưu dự phòng dùng để phục hồi dữ liệu sau sự cố mạng",
+        "isCorrect": false,
+        "distractorRationale": "Bản sao lưu giúp đảm bảo tính sẵn sàng và phục hồi, không phải lỗ hổng."
+      },
+      {
+        "id": "D",
+        "text": "Một quy định nội bộ hướng dẫn nhân viên đặt mật khẩu có độ dài chuẩn",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chính sách an toàn thông tin nhằm giảm rủi ro, không phải lỗ hổng kỹ thuật hay quản lý."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Lỗ hổng bảo mật là điểm yếu tồn tại trong thiết kế, mã nguồn, cấu hình hoặc quy trình của hệ thống mà mối đe dọa hoặc kẻ tấn công có thể khai thác để gây thiệt hại.",
+      "keyTakeaway": "Tách rõ 3 khái niệm: Lỗ hổng (điểm yếu có sẵn) → Khai thác/Tấn công (hành vi lợi dụng) → Mối đe dọa (tác nhân gây hại)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 58"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9059,
+    "originalQuestion": "Nguyên tắc quan trọng khi thiết lập máy tính an toàn",
+    "displayQuestion": "Theo đề gốc, nguyên tắc quan trọng nào cần thực hiện khi thiết lập máy tính an toàn?",
+    "originalAnswer": "Cài đặt hệ điều hành mới nhất",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giữ nguyên hệ điều hành đời cũ đã hết hạn hỗ trợ",
+        "isCorrect": false,
+        "distractorRationale": "Hệ điều hành hết hỗ trợ (End-of-Life) không còn nhận bản vá bảo mật, dễ bị khai thác lỗ hổng đã công bố."
+      },
+      {
+        "id": "B",
+        "text": "Cài đặt thêm càng nhiều phần mềm bẻ khóa càng tốt",
+        "isCorrect": false,
+        "distractorRationale": "Phần mềm bẻ khóa thường đi kèm mã độc/backdoor và không được cập nhật vá lỗi chính hãng."
+      },
+      {
+        "id": "C",
+        "text": "Tắt hoàn toàn tường lửa hệ điều hành để tăng tốc",
+        "isCorrect": false,
+        "distractorRationale": "Tắt tường lửa khiến máy tính phơi bày các cổng dịch vụ trước truy cập trái phép từ mạng."
+      },
+      {
+        "id": "D",
+        "text": "Cài đặt hệ điều hành mới nhất",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo đề gốc, cài đặt hệ điều hành mới nhất giúp máy tính có sẵn các cơ chế bảo vệ hiện đại và không mắc các lỗi nghiêm trọng của phiên bản lỗi thời đã hết vòng đời hỗ trợ.",
+      "keyTakeaway": "Chọn HĐH mới được hỗ trợ là bước khởi đầu; thực chiến bắt buộc phải cập nhật bản vá liên tục và cấu hình an toàn."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 59"
+    ],
+    "academicNote": "Đề gốc ghi: \"Cài đặt hệ điều hành mới nhất\" là nguyên tắc quan trọng khi thiết lập máy tính an toàn. Bản chất chuẩn: cài phiên bản HĐH mới còn được nhà sản xuất hỗ trợ mới chỉ là điều kiện cần ban đầu — không đảm bảo an toàn lâu dài nếu không liên tục cập nhật bản vá bảo mật (patch management), gỡ/tắt dịch vụ thừa, bật tường lửa/EDR và cấu hình đặc quyền tối thiểu (hardening).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9060,
+    "originalQuestion": "Đâu không phải dữ liệu cá nhân cơ bản theo NĐ 13/2023/NĐ-CP",
+    "displayQuestion": "Theo Nghị định 13/2023/NĐ-CP, đâu KHÔNG phải là dữ liệu cá nhân cơ bản?",
+    "originalAnswer": "Quan điểm tôn giáo; Dữ liệu về vị trí của cá nhân",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quan điểm tôn giáo; Dữ liệu về vị trí của cá nhân",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Họ, chữ đệm và tên khai sinh; Ngày, tháng, năm sinh",
+        "isCorrect": false,
+        "distractorRationale": "Họ tên và ngày tháng năm sinh đều thuộc danh mục dữ liệu cá nhân cơ bản theo khoản 3 Điều 2 Nghị định 13/2023/NĐ-CP."
+      },
+      {
+        "id": "C",
+        "text": "Giới tính; Nơi sinh, nơi đăng ký khai sinh, quốc tịch",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các thông tin định danh cơ bản của cá nhân, thuộc nhóm dữ liệu cá nhân cơ bản theo khoản 3 Điều 2 Nghị định 13/2023/NĐ-CP."
+      },
+      {
+        "id": "D",
+        "text": "Số điện thoại; Số chứng minh nhân dân, căn cước công dân",
+        "isCorrect": false,
+        "distractorRationale": "Theo khoản 3 Điều 2 Nghị định 13/2023/NĐ-CP, số điện thoại và số CMND/CCCD nằm trong danh mục dữ liệu cá nhân cơ bản."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Cả \"quan điểm tôn giáo\" và \"dữ liệu về vị trí của cá nhân được xác định qua dịch vụ định vị\" đều được xếp vào nhóm dữ liệu cá nhân nhạy cảm (khoản 4 Điều 2 Nghị định 13/2023/NĐ-CP), không phải dữ liệu cá nhân cơ bản.",
+      "keyTakeaway": "Tôn giáo và vị trí định vị đều là dữ liệu cá nhân NHẠY CẢM (khoản 4 Điều 2), đòi hỏi biện pháp bảo vệ nghiêm ngặt hơn dữ liệu cơ bản (khoản 3 Điều 2)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 60"
+    ],
+    "academicNote": "Đề gốc ghi gộp hai ý vào cùng một đáp án đúng: \"Quan điểm tôn giáo; Dữ liệu về vị trí của cá nhân\". Bản chất chuẩn theo khoản 4 Điều 2 Nghị định 13/2023/NĐ-CP: cả hai ý đều là dữ liệu cá nhân nhạy cảm (điểm a: quan điểm chính trị, quan điểm tôn giáo; điểm i: dữ liệu về vị trí của cá nhân được xác định qua dịch vụ định vị), không thuộc dữ liệu cá nhân cơ bản (khoản 3 Điều 2). Trong đề thi trắc nghiệm nhiều lựa chọn gốc, câu này nhiều khả năng vốn là câu chọn nhiều đáp án đúng được gộp lại thành một chuỗi đáp án.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9061,
+    "originalQuestion": "Nhấp liên kết đáng ngờ, trình duyệt tự tải tệp, máy hoạt động bất thường: hành động đầu tiên",
+    "displayQuestion": "Sau khi lỡ nhấp vào một liên kết đáng ngờ, trình duyệt tự động tải về một tệp lạ và máy tính bắt đầu hoạt động bất thường. Hành động đầu tiên phù hợp nhất là gì?",
+    "originalAnswer": "Cô lập thiết bị khỏi mạng rồi kiểm tra/quét bảo mật",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gửi tệp lạ vừa tải cho đồng nghiệp mở thử để kiểm tra",
+        "isCorrect": false,
+        "distractorRationale": "Hành động này làm lây lan mã độc sang thiết bị khác trong tổ chức."
+      },
+      {
+        "id": "B",
+        "text": "Tiếp tục kết nối Internet để đăng nhập đổi mật khẩu trên máy đó",
+        "isCorrect": false,
+        "distractorRationale": "Nếu máy đã dính keylogger hoặc trojan, việc nhập mật khẩu mới trên chính máy đó sẽ làm lộ luôn mật khẩu mới."
+      },
+      {
+        "id": "C",
+        "text": "Cô lập thiết bị khỏi mạng rồi kiểm tra/quét bảo mật",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Khởi động lại máy tính nhiều lần rồi tiếp tục làm việc bình thường",
+        "isCorrect": false,
+        "distractorRationale": "Khởi động lại không gỡ bỏ được mã độc đã bám vào hệ thống và có thể kích hoạt mã độc chạy cùng Windows."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Khi nghi ngờ máy nhiễm mã độc, bước ưu tiên đầu tiên (ngăn chặn/khoanh vùng sự cố - Containment) là ngắt kết nối mạng (Wi-Fi/LAN) để cắt đường liên lạc điều khiển (C2) và ngăn lây lan, sau đó mới quét/kiểm tra bảo mật và đổi mật khẩu từ một thiết bị sạch khác.",
+      "keyTakeaway": "Nghi ngờ nhiễm mã độc: Cô lập khỏi mạng TRƯỚC → quét kiểm tra / báo IT → đổi mật khẩu từ thiết bị sạch."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 61"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9062,
+    "originalQuestion": "Ứng dụng dùng đăng nhập Google thật nhưng xin quyền đọc email và toàn bộ Drive: sai sót đánh giá",
+    "displayQuestion": "Một ứng dụng bên thứ ba dùng trang đăng nhập Google thật nhưng lại yêu cầu quyền đọc email và toàn bộ Google Drive. Nếu người dùng vẫn bấm đồng ý, sai sót đánh giá của họ là gì?",
+    "originalAnswer": "Cho rằng dùng OAuth đồng nghĩa mọi quyền ứng dụng yêu cầu đều hợp lý",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nghĩ rằng đăng nhập qua Google bắt buộc phải bật xác thực hai yếu tố trước",
+        "isCorrect": false,
+        "distractorRationale": "2FA giúp bảo vệ mật khẩu nhưng không ngăn được rủi ro nếu chính người dùng cấp quyền quá mức qua OAuth."
+      },
+      {
+        "id": "B",
+        "text": "Cho rằng dùng OAuth đồng nghĩa mọi quyền ứng dụng yêu cầu đều hợp lý",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Tin rằng Google luôn tự động xóa toàn bộ email nhạy cảm trước khi chia sẻ",
+        "isCorrect": false,
+        "distractorRationale": "Google không tự lọc bỏ dữ liệu nhạy cảm nếu người dùng đã ủy quyền đọc toàn bộ hộp thư hoặc Drive."
+      },
+      {
+        "id": "D",
+        "text": "Cho rằng mọi ứng dụng chỉ có thể đọc dữ liệu khi người dùng nhập lại mật khẩu",
+        "isCorrect": false,
+        "distractorRationale": "Sau khi cấp phép OAuth, ứng dụng dùng mã token để truy cập dữ liệu theo phạm vi (scope) mà không cần mật khẩu."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "OAuth là cơ chế ủy quyền hợp pháp giúp không phải chia sẻ mật khẩu, nhưng nó KHÔNG bảo đảm ứng dụng bên thứ ba đáng tin cậy hay các quyền (scopes) ứng dụng xin là cần thiết. Người dùng phải kiểm tra xem quyền được xin có vượt quá chức năng thực sự của ứng dụng hay không.",
+      "keyTakeaway": "Trang đăng nhập Google/OAuth thật không có nghĩa mọi quyền (scope) ứng dụng xin đều an toàn — phải rà kỹ quyền đọc email/Drive."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 62"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9063,
+    "originalQuestion": "SMS báo giao dịch lạ, gọi số để \"hủy\", bị yêu cầu đọc OTP",
+    "displayQuestion": "Nạn nhân nhận tin nhắn SMS báo có giao dịch lạ, gọi vào số điện thoại ghi trong tin nhắn để \"hủy\" và bị người nghe máy yêu cầu đọc mã OTP. Kịch bản này kết hợp hai kỹ thuật nào?",
+    "originalAnswer": "Smishing tạo điểm tiếp xúc ban đầu, vishing để tiếp tục lừa người dùng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smishing tạo điểm tiếp xúc ban đầu, vishing để tiếp tục lừa người dùng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Ransomware mã hóa dữ liệu ban đầu, DDoS để làm nghẽn đường dây ngân hàng",
+        "isCorrect": false,
+        "distractorRationale": "Tình huống không có dấu hiệu mã hóa tệp đòi tiền chuộc hay làm quá tải hệ thống bằng lưu lượng mạng."
+      },
+      {
+        "id": "C",
+        "text": "SQL Injection đánh cắp mật khẩu gốc, DNS Spoofing để đổi số tổng đài",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các kỹ thuật tấn công kỹ thuật vào ứng dụng web/hạ tầng DNS, không phải kịch bản SMS kết hợp gọi điện lừa đảo."
+      },
+      {
+        "id": "D",
+        "text": "Credential stuffing dò lại OTP, Tailgating để tiếp cận trực tiếp nạn nhân",
+        "isCorrect": false,
+        "distractorRationale": "Credential stuffing là thử lại mật khẩu bị lộ, còn Tailgating là bám đuôi xâm nhập vật lý."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Kịch bản sử dụng Smishing (SMS phishing — lừa đảo qua tin nhắn SMS) để gây hoang mang và dẫn dụ nạn nhân gọi điện, sau đó chuyển sang Vishing (Voice phishing — lừa đảo qua giọng nói/điện thoại) nhằm thao túng tâm lý lấy mã OTP.",
+      "keyTakeaway": "SMS lừa đảo = Smishing; Gọi điện thoại lừa đảo = Vishing; kết hợp đa kênh để dẫn dắt nạn nhân giao nộp OTP."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 63"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9064,
+    "originalQuestion": "Cơ sở pháp lý để rút lại sự đồng ý xử lý dữ liệu cá nhân",
+    "displayQuestion": "Theo Nghị định 13/2023/NĐ-CP, điều luật nào là cơ sở pháp lý quy định quyền rút lại sự đồng ý xử lý dữ liệu cá nhân của chủ thể dữ liệu?",
+    "originalAnswer": "Điều 9 Nghị định 13/2023/NĐ-CP",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "Điều 2 Nghị định 13/2023/NĐ-CP",
+        "isCorrect": false,
+        "distractorRationale": "Điều 2 quy định về giải thích từ ngữ (bao gồm phân loại dữ liệu cá nhân cơ bản và nhạy cảm)."
+      },
+      {
+        "id": "B",
+        "text": "Điều 11 Nghị định 13/2023/NĐ-CP",
+        "isCorrect": false,
+        "distractorRationale": "Điều 11 quy định hình thức và điều kiện có hiệu lực của sự đồng ý của chủ thể dữ liệu, không phải điều mục liệt kê quyền rút lại sự đồng ý."
+      },
+      {
+        "id": "C",
+        "text": "Điều 16 Nghị định 13/2023/NĐ-CP",
+        "isCorrect": false,
+        "distractorRationale": "Điều 16 quy định về việc xóa dữ liệu cá nhân, tách biệt với điều khoản quyền của chủ thể dữ liệu."
+      },
+      {
+        "id": "D",
+        "text": "Điều 9 Nghị định 13/2023/NĐ-CP",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Điều 9 Nghị định 13/2023/NĐ-CP quy định về quyền của chủ thể dữ liệu, trong đó khoản 4 nêu rõ: chủ thể dữ liệu được quyền rút lại sự đồng ý của mình, trừ trường hợp luật có quy định khác.",
+      "keyTakeaway": "Nhớ nhanh NĐ 13/2023/NĐ-CP: Điều 2 (phân loại dữ liệu) — Điều 9 (quyền chủ thể, gồm quyền rút lại sự đồng ý) — Điều 11 (điều kiện đồng ý)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 64"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9065,
+    "originalQuestion": "Ứng dụng chỉnh ảnh đòi tên, SĐT, vị trí liên tục, danh bạ, sức khỏe: vấn đề cần xem xét",
+    "displayQuestion": "Một ứng dụng chỉnh sửa ảnh thông thường lại đòi truy cập tên, số điện thoại, vị trí liên tục, danh bạ và dữ liệu sức khỏe. Vấn đề cốt lõi cần xem xét về bảo vệ dữ liệu cá nhân là gì?",
+    "originalAnswer": "Phạm vi dữ liệu xử lý có phù hợp với mục đích xử lý hay không",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dung lượng tệp cài đặt của ứng dụng có nhỏ hơn bộ nhớ trống hay không",
+        "isCorrect": false,
+        "distractorRationale": "Dung lượng cài đặt chỉ là vấn đề kỹ thuật lưu trữ, không liên quan đến rủi ro thu thập dữ liệu quá mức."
+      },
+      {
+        "id": "B",
+        "text": "Ứng dụng có hỗ trợ chế độ giao diện tối màu trên điện thoại hay không",
+        "isCorrect": false,
+        "distractorRationale": "Tùy chọn giao diện không phản ánh tính hợp pháp hay cần thiết của việc thu thập dữ liệu cá nhân."
+      },
+      {
+        "id": "C",
+        "text": "Phạm vi dữ liệu xử lý có phù hợp với mục đích xử lý hay không",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tốc độ xuất ảnh chất lượng cao có nhanh hơn ứng dụng mặc định hay không",
+        "isCorrect": false,
+        "distractorRationale": "Hiệu năng xử lý ảnh không biện minh cho việc thu thập vị trí liên tục, danh bạ hay dữ liệu sức khỏe."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo nguyên tắc tối thiểu hóa và giới hạn mục đích (data minimization / purpose limitation), tổ chức chỉ được thu thập và xử lý dữ liệu phù hợp, đúng phạm vi cần thiết cho mục đích đã thông báo. Một ứng dụng chỉnh ảnh không cần vị trí liên tục, danh bạ hay dữ liệu sức khỏe.",
+      "keyTakeaway": "Luôn đối chiếu: quyền và dữ liệu ứng dụng thu thập có tương xứng với chức năng/mục đích cốt lõi của nó hay không."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 65"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9066,
+    "originalQuestion": "Dùng chung mật khẩu, bị lộ ở một cửa hàng rồi bị thử trên email",
+    "displayQuestion": "Người dùng dùng chung một mật khẩu cho nhiều dịch vụ; sau khi dữ liệu ở một cửa hàng trực tuyến bị rò rỉ, kẻ tấn công lấy đúng cặp tài khoản - mật khẩu đó để thử đăng nhập vào email. Đây là kỹ thuật gì?",
+    "originalAnswer": "Credential stuffing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Password spraying",
+        "isCorrect": false,
+        "distractorRationale": "Password spraying thử một vài mật khẩu phổ biến trên nhiều tài khoản để tránh bị khóa, không phải dùng lại cặp tài khoản - mật khẩu bị rò rỉ."
+      },
+      {
+        "id": "B",
+        "text": "Credential stuffing",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Session hijacking",
+        "isCorrect": false,
+        "distractorRationale": "Session hijacking là đánh cắp mã phiên (cookie/token) sau khi người dùng đã đăng nhập, không phải thử mật khẩu lộ."
+      },
+      {
+        "id": "D",
+        "text": "Cross-site scripting",
+        "isCorrect": false,
+        "distractorRationale": "XSS là chèn mã kịch bản độc hại vào trang web để chạy trên trình duyệt nạn nhân."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Credential stuffing (nhồi thông tin đăng nhập) là kỹ thuật tự động dùng lại các cặp tên đăng nhập/email và mật khẩu đã bị rò rỉ từ một sự cố trước đó để thử đăng nhập hàng loạt vào các dịch vụ khác nhằm lợi dụng thói quen dùng chung mật khẩu.",
+      "keyTakeaway": "Tái sử dụng mật khẩu giữa các dịch vụ → mục tiêu trực tiếp của Credential stuffing (phòng chống: dùng mật khẩu duy nhất + trình quản lý mật khẩu + MFA)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 66"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9067,
+    "originalQuestion": "Cài \"phần mềm miễn phí\" rồi bị điều khiển từ xa qua \"cửa hậu\"",
+    "displayQuestion": "Người dùng tải và cài đặt một \"phần mềm miễn phí\" không rõ nguồn gốc, sau đó máy tính bị kẻ tấn công điều khiển từ xa qua một \"cửa hậu\" bí mật. Đây là loại mã độc nào?",
+    "originalAnswer": "Trojan/backdoor",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trojan/backdoor",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Adware/spyware",
+        "isCorrect": false,
+        "distractorRationale": "Adware chủ yếu hiển thị quảng cáo không mong muốn, còn spyware theo dõi ngầm; cả hai không đặc trưng bởi việc ngụy trang mở cửa hậu điều khiển máy từ xa."
+      },
+      {
+        "id": "C",
+        "text": "Ransomware/wiper",
+        "isCorrect": false,
+        "distractorRationale": "Ransomware mã hóa tệp đòi tiền chuộc, còn wiper phá hủy/xóa sạch dữ liệu chứ không nhằm duy trì cửa hậu điều khiển từ xa."
+      },
+      {
+        "id": "D",
+        "text": "Logic bomb/worm",
+        "isCorrect": false,
+        "distractorRationale": "Logic bomb chờ kích hoạt theo điều kiện định trước, còn worm tự nhân bản qua mạng; không phải mã độc mở cửa hậu điều khiển từ xa."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Phần mềm ngụy trang dưới vỏ bọc công cụ miễn phí hữu ích là Trojan; việc bí mật tạo đường truy cập để kẻ tấn công điều khiển từ xa bỏ qua cơ chế xác thực gọi là Backdoor (cửa hậu).",
+      "keyTakeaway": "Ngụy trang thành phần mềm hữu ích = Trojan; mở lối vào bí mật điều khiển từ xa = Backdoor."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 67"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9068,
+    "originalQuestion": "Tài liệu bị mã hóa, đòi tiền để lấy khóa giải mã",
+    "displayQuestion": "Toàn bộ tài liệu trên máy tính đột ngột bị mã hóa không thể mở được, kèm thông báo yêu cầu trả tiền chuộc để nhận khóa giải mã. Máy tính đã bị nhiễm loại mã độc nào?",
+    "originalAnswer": "Ransomware",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spyware",
+        "isCorrect": false,
+        "distractorRationale": "Spyware âm thầm theo dõi và đánh cắp thông tin chứ không công khai mã hóa tệp để đòi tiền chuộc."
+      },
+      {
+        "id": "B",
+        "text": "Rootkit",
+        "isCorrect": false,
+        "distractorRationale": "Rootkit dùng để che giấu sự tồn tại của mã độc và duy trì đặc quyền sâu trong hệ điều hành."
+      },
+      {
+        "id": "C",
+        "text": "Ransomware",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Keylogger",
+        "isCorrect": false,
+        "distractorRationale": "Keylogger chỉ ghi lại các phím gõ nhằm đánh cắp mật khẩu, nội dung nhập liệu."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Ransomware (mã độc tống tiền) mã hóa dữ liệu hoặc khóa quyền truy cập hệ thống của nạn nhân, sau đó yêu cầu trả tiền chuộc (thường bằng tiền mã hóa) để đổi lấy khóa giải mã.",
+      "keyTakeaway": "Mã hóa dữ liệu + đòi tiền chuộc = Ransomware (biện pháp phòng vệ quan trọng nhất: sao lưu ngoại tuyến/3-2-1)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 68"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9069,
+    "originalQuestion": "Website \"Đăng nhập bằng Google\" rồi xin quyền đọc email, danh bạ, Drive",
+    "displayQuestion": "Một website lạ hiển thị nút \"Đăng nhập bằng Google\", sau đó chuyển tới màn hình xin quyền đọc email, danh bạ và Google Drive. Đây là dạng tấn công nào?",
+    "originalAnswer": "Consent/OAuth phishing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brute force attack",
+        "isCorrect": false,
+        "distractorRationale": "Brute force thử liên tục các tổ hợp mật khẩu để dò ra mật khẩu đúng."
+      },
+      {
+        "id": "B",
+        "text": "ARP spoofing attack",
+        "isCorrect": false,
+        "distractorRationale": "ARP spoofing giả mạo ánh xạ IP-MAC trong mạng nội bộ để chặn bắt lưu lượng."
+      },
+      {
+        "id": "C",
+        "text": "Buffer overflow attack",
+        "isCorrect": false,
+        "distractorRationale": "Buffer overflow khai thác lỗi tràn bộ nhớ trong chương trình, không phải lừa cấp quyền ứng dụng."
+      },
+      {
+        "id": "D",
+        "text": "Consent/OAuth phishing",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Consent/OAuth phishing lợi dụng chính màn hình cấp phép OAuth thật để lừa người dùng bấm 'Cho phép', từ đó trao mã token truy cập hợp lệ vào email, danh bạ, Drive mà kẻ tấn công không cần biết mật khẩu.",
+      "keyTakeaway": "Xin quyền đọc email/danh bạ/Drive qua màn hình ủy quyền OAuth = Consent/OAuth phishing."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 69"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9070,
+    "originalQuestion": "Email giả nhắm trưởng phòng tài chính, nêu đúng tên đồng nghiệp, dự án, yêu cầu mở hóa đơn",
+    "displayQuestion": "Một email giả mạo được gửi riêng cho trưởng phòng tài chính, nêu chính xác tên đồng nghiệp và dự án đang triển khai rồi yêu cầu mở gấp tệp hóa đơn. Đây là kỹ thuật tấn công nào?",
+    "originalAnswer": "Spear phishing",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-file2",
+    "topicName": "Đề bổ sung — File_Cau_hoi_2 (70 câu)",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smishing (SMS)",
+        "isCorrect": false,
+        "distractorRationale": "Smishing là lừa đảo qua tin nhắn SMS, không phải email nhắm mục tiêu có cá nhân hóa."
+      },
+      {
+        "id": "B",
+        "text": "Spear phishing",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Vishing (Voice)",
+        "isCorrect": false,
+        "distractorRationale": "Vishing là lừa đảo qua cuộc gọi điện thoại/giọng nói, khác với email giả mạo."
+      },
+      {
+        "id": "D",
+        "text": "Mass phishing",
+        "isCorrect": false,
+        "distractorRationale": "Mass phishing phát tán hàng loạt cùng một nội dung chung chung, không nghiên cứu riêng tên đồng nghiệp và dự án của nạn nhân."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Spear phishing (lừa đảo có chủ đích) là dạng email lừa đảo được cá nhân hóa kỹ lưỡng nhắm vào một cá nhân hoặc vị trí cụ thể, sử dụng thông tin nội bộ như tên đồng nghiệp, dự án để tăng độ tin cậy và thúc ép mở tệp độc hại.",
+      "keyTakeaway": "Email giả cá nhân hóa nhắm đúng đối tượng/dự án = Spear phishing (khác với Mass phishing gửi đại trà)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - Câu 70"
+    ],
+    "reviewStatus": "verified"
+  }
+]

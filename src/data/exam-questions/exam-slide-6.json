@@ -1,0 +1,936 @@
+[
+  {
+    "id": 9601,
+    "originalQuestion": "Trong các cơ chế xác thực quyền hỗ trợ truy cập từ xa, \"SRP\" là viết tắt của cụm từ nào?",
+    "displayQuestion": "Trong các cơ chế xác thực quyền hỗ trợ truy cập từ xa, \"SRP\" là viết tắt của cụm từ nào?",
+    "originalAnswer": "Secure Remote Password",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Secure Remote Password",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Simple Routing Protocol",
+        "isCorrect": false,
+        "distractorRationale": "Không phải tên đầy đủ của cơ chế xác thực từ xa SRP trong bài giảng."
+      },
+      {
+        "id": "C",
+        "text": "Session Recovery Proxy",
+        "isCorrect": false,
+        "distractorRationale": "Cụm từ tự ghép về khôi phục phiên, không phải giao thức xác thực SRP."
+      },
+      {
+        "id": "D",
+        "text": "System Registry Policy",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ khái niệm chính sách cấu hình hệ thống, không liên quan đến xác thực mật khẩu từ xa."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Trong danh mục các phương pháp xác thực quyền, SRP viết tắt của Secure Remote Password — giao thức xác thực mật khẩu an toàn cho truy cập từ xa.",
+      "keyTakeaway": "Nhóm cơ chế xác thực quyền gồm: Password, Kerberos, SRP (Secure Remote Password), Hardware Token và chứng thư SSL/TLS."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 36"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9602,
+    "originalQuestion": "Chuẩn mã hóa dữ liệu \"DES\" là viết tắt của cụm từ tiếng Anh nào?",
+    "displayQuestion": "Chuẩn mã hóa dữ liệu \"DES\" là viết tắt của cụm từ tiếng Anh nào?",
+    "originalAnswer": "Data Encryption Standard",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital Encoding Scheme",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm sang lược đồ mã hóa ký hiệu (encoding), không phải chuẩn mã hóa mật mã học DES."
+      },
+      {
+        "id": "B",
+        "text": "Data Encryption Standard",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Direct Exchange Security",
+        "isCorrect": false,
+        "distractorRationale": "Không phải tên tiếng Anh của chuẩn mã khối đối xứng DES."
+      },
+      {
+        "id": "D",
+        "text": "Dynamic Encryption System",
+        "isCorrect": false,
+        "distractorRationale": "Ghép sai nghĩa tính từ và danh từ cuối của tên chuẩn DES."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "DES là viết tắt của Data Encryption Standard — chuẩn mã hóa dữ liệu dạng khối đối xứng 64 bit do IBM phát triển từ hệ mã Lucifer.",
+      "keyTakeaway": "DES = Data Encryption Standard (mã hóa khối đối xứng, khối 64 bit, 16 vòng Feistel)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 95"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9603,
+    "originalQuestion": "Theo bài giảng, nguyên lý được ghi là \"luật Kirchoff\" (Kerckhoffs) nhấn mạnh độ an toàn của hệ mật không dựa vào yếu tố nào?",
+    "displayQuestion": "Theo bài giảng, nguyên lý được ghi là \"luật Kirchoff\" (Kerckhoffs) nhấn mạnh độ an toàn của hệ mật không dựa vào yếu tố nào?",
+    "originalAnswer": "Sự phức tạp của thuật toán mã hóa",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-definition",
+    "conceptName": "Định nghĩa & Viết tắt",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kích thước không gian khóa bí mật",
+        "isCorrect": false,
+        "distractorRationale": "Không gian khóa đủ lớn là yếu tố then chốt giúp chống tấn công vét cạn khóa."
+      },
+      {
+        "id": "B",
+        "text": "Cơ chế phân phối khóa trên kênh truyền",
+        "isCorrect": false,
+        "distractorRationale": "Phân phối và bảo vệ khóa là một trong 3 tiêu chí đánh giá hệ mật, không phải ý bị phủ nhận bởi nguyên lý."
+      },
+      {
+        "id": "C",
+        "text": "Sự phức tạp của thuật toán mã hóa",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tính ngẫu nhiên khi lựa chọn khóa phiên",
+        "isCorrect": false,
+        "distractorRationale": "Tính bí mật và ngẫu nhiên của khóa chính là nền tảng an toàn mà nguyên lý bảo vệ."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Bài giảng nêu tinh thần của nguyên lý này là độ an toàn của các hệ mật mã không dựa vào sự phức tạp của thuật toán mã hóa sử dụng, mà đặt trọng tâm vào việc giữ bí mật khóa.",
+      "keyTakeaway": "Mọi cơ chế mã hóa/giải mã trừ khóa đều coi là công khai; an toàn nằm ở tính bí mật của khóa."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 41"
+    ],
+    "academicNote": "Slide ghi tên \"luật Kirchoff (1835–1903)\" và diễn đạt rằng độ an toàn không dựa vào \"sự phức tạp của thuật toán mã hóa sử dụng\". Bản chất chuẩn: tác giả đúng là nhà mật mã học Auguste Kerckhoffs (không phải Kirchhoff trong mạch điện), và nội dung cốt lõi là không dựa vào việc giữ bí mật thuật toán (security through obscurity) mà dựa hoàn toàn vào tính bí mật của khóa.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9604,
+    "originalQuestion": "Chuẩn mã dữ liệu DES được IBM phát triển từ hệ mã Lucifer và công bố vào năm nào?",
+    "displayQuestion": "Chuẩn mã dữ liệu DES được IBM phát triển từ hệ mã Lucifer và công bố vào năm nào?",
+    "originalAnswer": "1975",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "1971",
+        "isCorrect": false,
+        "distractorRationale": "Không phải năm công bố DES; mốc này trước cả khi NBS kêu gọi xây dựng chuẩn mã hóa quốc gia."
+      },
+      {
+        "id": "B",
+        "text": "1973",
+        "isCorrect": false,
+        "distractorRationale": "1973 (ngày 13/5/1973) là năm Ủy ban Quốc gia về Tiêu chuẩn Mỹ (NBS) kêu gọi đề xuất chuẩn, chưa phải năm IBM công bố DES."
+      },
+      {
+        "id": "C",
+        "text": "1978",
+        "isCorrect": false,
+        "distractorRationale": "1978 là mốc gắn với hệ mật khóa công khai RSA, không phải năm công bố DES."
+      },
+      {
+        "id": "D",
+        "text": "1975",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Sau lời kêu gọi ngày 13/5/1973 của NBS, IBM đã phát triển từ hệ mã Lucifer và công bố chuẩn DES vào năm 1975.",
+      "keyTakeaway": "Ghi nhớ các mốc năm trong Bài 4: 1973 (NBS kêu gọi), 1975 (công bố DES), 1978 (RSA)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 95"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9605,
+    "originalQuestion": "Trong khóa gốc 64 bit của DES, 8 bit kiểm tra lẻ (parity) bị loại bỏ ở bước PC-1 nằm tại những vị trí nào?",
+    "displayQuestion": "Trong khóa gốc 64 bit của DES, 8 bit kiểm tra lẻ (parity) bị loại bỏ ở bước PC-1 nằm tại những vị trí nào?",
+    "originalAnswer": "8, 16, 24, 32, 40, 48, 56, 64",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "8, 16, 24, 32, 40, 48, 56, 64",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "1, 9, 17, 25, 33, 41, 49, 57",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các bit đầu mỗi byte (vị trí chia 8 dư 1), đều được giữ lại trong 56 bit khóa thực dùng."
+      },
+      {
+        "id": "C",
+        "text": "4, 12, 20, 28, 36, 44, 52, 60",
+        "isCorrect": false,
+        "distractorRationale": "Đây là các bit giữa mỗi byte, không phải vị trí bit kiểm tra lẻ parity của khóa DES."
+      },
+      {
+        "id": "D",
+        "text": "7, 15, 23, 31, 39, 47, 55, 63",
+        "isCorrect": false,
+        "distractorRationale": "Lệch đi 1 vị trí so với bit cuối cùng của từng byte trong khóa 64 bit."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mỗi byte của khóa DES 64 bit dành bit cuối cùng (bội của 8: 8, 16, 24, 32, 40, 48, 56, 64) làm bit kiểm tra lẻ parity; bảng PC-1 bỏ 8 bit này để giữ 56 bit thực dùng.",
+      "keyTakeaway": "Khóa gốc DES 64 bit = 56 bit thực dùng + 8 bit parity ở vị trí bội số của 8."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 96",
+      "bai_4_cac_he_mat_ma.pdf - tr. 114"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9606,
+    "originalQuestion": "Trong phần giới thiệu các thuật toán mã hóa đối xứng của bài giảng, khóa của Triple-DES được nêu có độ dài bao nhiêu bit?",
+    "displayQuestion": "Trong phần giới thiệu các thuật toán mã hóa đối xứng của bài giảng, khóa của Triple-DES được nêu có độ dài bao nhiêu bit?",
+    "originalAnswer": "168 bit",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-numbers",
+    "conceptName": "Con số, Cổng & Mốc quy định",
+    "options": [
+      {
+        "id": "A",
+        "text": "128 bit",
+        "isCorrect": false,
+        "distractorRationale": "128 bit là độ dài khóa của IDEA được nêu trong bài giảng (và mức khóa khởi điểm của AES), không phải giá trị ghi cho Triple-DES."
+      },
+      {
+        "id": "B",
+        "text": "168 bit",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "256 bit",
+        "isCorrect": false,
+        "distractorRationale": "256 bit là độ dài khóa tối đa phổ biến của AES, không phải thông số Triple-DES."
+      },
+      {
+        "id": "D",
+        "text": "192 bit",
+        "isCorrect": false,
+        "distractorRationale": "192 bit là tổng bit nếu tính cả bit parity của 3 khóa DES (3×64), không phải số bit khóa thực ghi trong bài giảng."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Phần tổng quan thuật toán đối xứng của bài giảng liệt kê Triple-DES (cùng DESX/GDES/RDES) với độ dài khóa 168 bit (tương ứng 3 × 56 bit).",
+      "keyTakeaway": "Phân biệt 2 biến thể 3DES: 3 khóa độc lập (168 bit danh nghĩa) và 2 khóa (112 bit)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 31"
+    ],
+    "academicNote": "Trong cùng tài liệu, phần tổng quan đầu bài ghi Triple-DES dùng khóa 168 bit (3 × 56 bit), còn phần cuối về DES lại mô tả Triple-DES dùng 2 khóa 56 bit (112 bit). Bản chất chuẩn: cả hai đều là biến thể thật (2-key 3DES và 3-key 3DES); riêng bản 168 bit có độ an toàn thực tế khoảng 112 bit do tấn công meet-in-the-middle.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9607,
+    "originalQuestion": "Bộ 6 nhóm tài sản của hệ thống cần được bảo vệ theo bài giảng gồm đầy đủ các thành phần nào?",
+    "displayQuestion": "Bộ 6 nhóm tài sản của hệ thống cần được bảo vệ theo bài giảng gồm đầy đủ các thành phần nào?",
+    "originalAnswer": "Phần cứng, phần mềm, dữ liệu, truyền thông, môi trường làm việc, con người",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phần cứng, phần mềm, dữ liệu, tường lửa, môi trường làm việc, nhân sự",
+        "isCorrect": false,
+        "distractorRationale": "Tường lửa là một mức bảo vệ mạng chứ không phải nhóm tài sản \"truyền thông giữa các máy tính\"."
+      },
+      {
+        "id": "B",
+        "text": "Phần cứng, phần mềm, mã hóa, truyền thông, phòng máy, người quản trị",
+        "isCorrect": false,
+        "distractorRationale": "Mã hóa là cơ chế bảo vệ chứ không thay thế được nhóm tài sản dữ liệu."
+      },
+      {
+        "id": "C",
+        "text": "Phần cứng, phần mềm, dữ liệu, truyền thông, môi trường làm việc, con người",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Phần cứng, hệ điều hành, dữ liệu, truyền thông, môi trường, người vận hành",
+        "isCorrect": false,
+        "distractorRationale": "Thu hẹp sai phạm vi phần mềm thành chỉ hệ điều hành và con người thành chỉ người vận hành."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Bài giảng xác định đúng 6 nhóm tài sản cần bảo vệ của hệ thống gồm: phần cứng, phần mềm, dữ liệu, truyền thông giữa các máy tính, môi trường làm việc và con người.",
+      "keyTakeaway": "Không nhầm tài sản cần bảo vệ với công cụ bảo vệ (như tường lửa hay mã hóa)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 5"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9608,
+    "originalQuestion": "Bốn bước xử lý liên tiếp bên trong hàm f của DES diễn ra theo đúng trình tự nào?",
+    "displayQuestion": "Bốn bước xử lý liên tiếp bên trong hàm f của DES diễn ra theo đúng trình tự nào?",
+    "originalAnswer": "Mở rộng E, XOR khóa vòng, thay thế qua 8 S-box, hoán vị P",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoán vị P, mở rộng E, XOR khóa vòng, thay thế qua 8 S-box",
+        "isCorrect": false,
+        "distractorRationale": "Đưa bước hoán vị P (vốn ở cuối hàm f để khuếch tán đầu ra S-box) lên đầu là sai trình tự."
+      },
+      {
+        "id": "B",
+        "text": "Mở rộng E, thay thế qua 8 S-box, XOR khóa vòng, hoán vị P",
+        "isCorrect": false,
+        "distractorRationale": "Phải XOR với khóa vòng 48 bit trước rồi mới chia 8 mẩu 6 bit nạp vào 8 hộp S-box."
+      },
+      {
+        "id": "C",
+        "text": "XOR khóa vòng, mở rộng E, hoán vị P, thay thế qua 8 S-box",
+        "isCorrect": false,
+        "distractorRationale": "Không thể XOR trực tiếp Rᵢ₋₁ (32 bit) với khóa vòng (48 bit) khi chưa mở rộng E lên 48 bit."
+      },
+      {
+        "id": "D",
+        "text": "Mở rộng E, XOR khóa vòng, thay thế qua 8 S-box, hoán vị P",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Hàm f nhận 32 bit: mở rộng E lên 48 bit -> XOR với khóa vòng Kᵢ (48 bit) -> chia 8 mẩu 6 bit thay thế phi tuyến qua 8 hộp S-box (còn 32 bit) -> hoán vị P (32 bit).",
+      "keyTakeaway": "Mạch bit trong hàm f của DES: 32 -> E(48) -> XOR Kᵢ(48) -> S-box(32) -> P(32)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 103",
+      "bai_4_cac_he_mat_ma.pdf - tr. 113"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9609,
+    "originalQuestion": "Đâu là nhóm 5 ứng dụng phổ biến của mã hóa được bài giảng liệt kê ở cuối phần tổng quan?",
+    "displayQuestion": "Đâu là nhóm 5 ứng dụng phổ biến của mã hóa được bài giảng liệt kê ở cuối phần tổng quan?",
+    "originalAnswer": "Bảo mật email, xác thực, thương mại điện tử, VPN, mạng không dây",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-enumeration",
+    "conceptName": "Phân loại & Liệt kê",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bảo mật email, xác thực, thương mại điện tử, VPN, mạng không dây",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bảo mật email, chống phân mảnh đĩa, diệt virus, VPN, mạng không dây",
+        "isCorrect": false,
+        "distractorRationale": "Chống phân mảnh đĩa và diệt virus không thuộc 5 ứng dụng mã hóa nêu trong bài giảng."
+      },
+      {
+        "id": "C",
+        "text": "Sao lưu dữ liệu, xác thực, thương mại điện tử, DNS, mạng nội bộ",
+        "isCorrect": false,
+        "distractorRationale": "Sao lưu dữ liệu và DNS không nằm trong danh sách 5 ứng dụng mã hóa phổ biến của phần tổng quan."
+      },
+      {
+        "id": "D",
+        "text": "Nén tập tin, xác thực, thương mại điện tử, proxy, mạng không dây",
+        "isCorrect": false,
+        "distractorRationale": "Nén tập tin và proxy không phải các ứng dụng trọng tâm được liệt kê cùng nhóm mã hóa này."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Cuối Chương 1, bài giảng liệt kê đúng 5 ứng dụng phổ biến của mã hóa: Securing Email, Authentication System, Secure E-commerce, VPN và Wireless Encryption.",
+      "keyTakeaway": "5 ứng dụng mã hóa tiêu biểu: Email, Xác thực, Thương mại điện tử, VPN và Mạng không dây."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 43"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9610,
+    "originalQuestion": "Nhận định nào sau đây là SAI về hàm băm một chiều (Hash Function)?",
+    "displayQuestion": "Nhận định nào sau đây là SAI về hàm băm một chiều (Hash Function)?",
+    "originalAnswer": "Dùng khóa bí mật để giải ngược về tin gốc",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhận dữ liệu đầu vào có độ dài bất kỳ",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nhận định đúng: hàm băm xử lý thông điệp m có độ dài tùy ý."
+      },
+      {
+        "id": "B",
+        "text": "Dùng khóa bí mật để giải ngược về tin gốc",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Xuất ra chuỗi băm có độ dài cố định",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nhận định đúng: đầu ra h = H(m) luôn có kích thước cố định tùy thuật toán."
+      },
+      {
+        "id": "D",
+        "text": "Ứng dụng trong kiểm tra toàn vẹn và ký số",
+        "isCorrect": false,
+        "distractorRationale": "Đây là nhận định đúng: hàm băm tạo giá trị đại diện (digest) phục vụ toàn vẹn và chữ ký số."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Hàm băm một chiều không dùng khóa và không thể tính ngược lại thông điệp gốc m từ giá trị băm h.",
+      "keyTakeaway": "Hàm băm là phép biến đổi một chiều không khóa, không phải mã hóa hai chiều có giải mã."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 29",
+      "bai_4_cac_he_mat_ma.pdf - tr. 34"
+    ],
+    "academicNote": "Slide xếp hàm băm trong mục \"3 phương pháp chính cho việc mã hóa và giải mã\" khiến người học dễ nhầm là mã hóa có thể giải ngược. Bản chất chuẩn: hàm băm thuộc nhóm nguyên thủy mật mã một chiều không khóa, không có quá trình giải mã.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9611,
+    "originalQuestion": "Phương án nào KHÔNG thuộc 6 chiến lược an toàn hệ thống được trình bày trong bài giảng?",
+    "displayQuestion": "Phương án nào KHÔNG thuộc 6 chiến lược an toàn hệ thống được trình bày trong bài giảng?",
+    "originalAnswer": "Mã hóa dữ liệu hai chiều (Symmetric Coding)",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bảo vệ theo chiều sâu (Defense in Depth)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là một trong 6 chiến lược an toàn hệ thống nêu trong bài giảng."
+      },
+      {
+        "id": "B",
+        "text": "Giới hạn quyền hạn tối thiểu (Least Privilege)",
+        "isCorrect": false,
+        "distractorRationale": "Đây là chiến lược thuộc bộ 6 nguyên tắc thiết kế (slide ghi nhầm chính tả là Last Privilege)."
+      },
+      {
+        "id": "C",
+        "text": "Mã hóa dữ liệu hai chiều (Symmetric Coding)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Điểm nối yếu nhất và tính đa dạng bảo vệ",
+        "isCorrect": false,
+        "distractorRationale": "Cả Weakest Link và Tính đa dạng bảo vệ đều nằm trong 6 chiến lược an toàn hệ thống."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Mã hóa dữ liệu thuộc nhóm 6 mức bảo vệ triển khai trên mạng (cùng tường lửa, bảo vệ vật lý...), không phải một trong 6 chiến lược thiết kế an toàn hệ thống.",
+      "keyTakeaway": "Tách bạch 6 chiến lược tư duy thiết kế với 6 mức bảo vệ kỹ thuật triển khai trên mạng."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 13",
+      "bai_4_cac_he_mat_ma.pdf - tr. 16"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9612,
+    "originalQuestion": "Thuật toán nào sau đây KHÔNG thuộc nhóm mã hóa đối xứng (khóa bí mật) được nêu trong bài giảng?",
+    "displayQuestion": "Thuật toán nào sau đây KHÔNG thuộc nhóm mã hóa đối xứng (khóa bí mật) được nêu trong bài giảng?",
+    "originalAnswer": "RSA do ba tác giả tạo năm 1978",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-negative",
+    "conceptName": "Câu hỏi phủ định (SAI / KHÔNG)",
+    "options": [
+      {
+        "id": "A",
+        "text": "IDEA với độ dài khóa 128 bit",
+        "isCorrect": false,
+        "distractorRationale": "IDEA là thuật toán mã hóa đối xứng khóa 128 bit (nền tảng của PGP)."
+      },
+      {
+        "id": "B",
+        "text": "RC4 và RC5 thuộc họ thuật toán RC",
+        "isCorrect": false,
+        "distractorRationale": "RC2, RC4, RC5 đều thuộc nhóm thuật toán mã hóa đối xứng khóa bí mật."
+      },
+      {
+        "id": "C",
+        "text": "Triple-DES mở rộng từ chuẩn DES",
+        "isCorrect": false,
+        "distractorRationale": "DES và Triple-DES là các thuật toán mã hóa khối đối xứng tiêu biểu."
+      },
+      {
+        "id": "D",
+        "text": "RSA do ba tác giả tạo năm 1978",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "RSA (Rivest–Shamir–Adleman, 1978) là thuật toán mã hóa bất đối xứng dùng cặp khóa Public/Private, không thuộc nhóm khóa bí mật đối xứng.",
+      "keyTakeaway": "Đối xứng: DES, 3DES, RC2/RC4/RC5, IDEA, AES. Bất đối xứng: RSA."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 28",
+      "bai_4_cac_he_mat_ma.pdf - tr. 31"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9613,
+    "originalQuestion": "Điểm khác biệt cốt lõi giúp DES chống được kiểu tấn công giải hệ phương trình như mã khối Hill là gì?",
+    "displayQuestion": "Điểm khác biệt cốt lõi giúp DES chống được kiểu tấn công giải hệ phương trình như mã khối Hill là gì?",
+    "originalAnswer": "DES có thành phần thay thế phi tuyến là 8 hộp S-box",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "DES có thành phần thay thế phi tuyến là 8 hộp S-box",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "DES chỉ dùng phép dịch vòng đều giống mã Caesar",
+        "isCorrect": false,
+        "distractorRationale": "Dịch vòng đều rất yếu và vẫn dễ bị phá bằng vét cạn hoặc phân tích tuyến tính."
+      },
+      {
+        "id": "C",
+        "text": "DES giữ nguyên độ dài bản rõ qua bảng hoán vị IP",
+        "isCorrect": false,
+        "distractorRationale": "IP chỉ đổi chỗ cố định không dùng khóa nên không làm tăng độ khó mật mã."
+      },
+      {
+        "id": "D",
+        "text": "DES dùng phép nhân ma trận khóa có định thức bằng 1",
+        "isCorrect": false,
+        "distractorRationale": "Nhân ma trận là phép tuyến tính đặc trưng của mã Hill, không phải cơ chế của DES."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Mã Hill hoàn toàn tuyến tính nên dễ bị phá bằng KPA qua giải hệ phương trình. Trong DES, 8 hộp S-box là bộ phận phi tuyến duy nhất tạo Confusion, ngăn chặn cách giải hệ phương trình tuyến tính.",
+      "keyTakeaway": "8 hộp S-box = thành phần phi tuyến duy nhất (linh hồn tạo Confusion) của DES."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 76",
+      "bai_4_cac_he_mat_ma.pdf - tr. 106"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9614,
+    "originalQuestion": "Điểm khác nhau giữa mã hóa bảo mật bằng RSA và ký số thông điệp bằng RSA nằm ở cặp khóa nào được dùng?",
+    "displayQuestion": "Điểm khác nhau giữa mã hóa bảo mật bằng RSA và ký số thông điệp bằng RSA nằm ở cặp khóa nào được dùng?",
+    "originalAnswer": "Mã hóa dùng Public người nhận, ký số dùng Private người gửi",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cả hai đều dùng Public Key người gửi để mã hóa",
+        "isCorrect": false,
+        "distractorRationale": "Dùng Public Key người gửi khiến bất kỳ ai giữ Private Key người gửi (không phải người nhận) mới mở được và không chứng minh được người ký."
+      },
+      {
+        "id": "B",
+        "text": "Mã hóa dùng Public người nhận, ký số dùng Private người gửi",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Mã hóa dùng Private người nhận, ký số dùng Public người gửi",
+        "isCorrect": false,
+        "distractorRationale": "Đảo ngược hoàn toàn vai trò Public và Private ở cả hai thao tác."
+      },
+      {
+        "id": "D",
+        "text": "Mã hóa dùng khóa đối xứng, ký số dùng Public người nhận",
+        "isCorrect": false,
+        "distractorRationale": "RSA là thuật toán bất đối xứng và ký số phải dùng Private Key của chính người gửi."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Khi mã hóa bảo mật, người gửi khóa bằng Public Key của người nhận để chỉ người nhận mở được bằng Private Key. Khi ký số, người gửi ký giá trị băm bằng Private Key của chính mình để ai cũng kiểm chứng được bằng Public Key người gửi.",
+      "keyTakeaway": "Bảo mật = khóa người nhận (mã Public, giải Private). Ký số = khóa người gửi (ký Private, kiểm Public)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 28",
+      "bai_4_cac_he_mat_ma.pdf - tr. 35"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9615,
+    "originalQuestion": "So với tấn công chỉ biết bản mã (COA), kẻ tấn công có lợi thế gì vượt trội hơn ở kiểu biết bản rõ (KPA)?",
+    "displayQuestion": "So với tấn công chỉ biết bản mã (COA), kẻ tấn công có lợi thế gì vượt trội hơn ở kiểu biết bản rõ (KPA)?",
+    "originalAnswer": "Nắm sẵn các cặp bản rõ và bản mã tương ứng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-comparison",
+    "conceptName": "So sánh trực diện",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tự soạn bất kỳ bản rõ nào để ép máy xuất bản mã",
+        "isCorrect": false,
+        "distractorRationale": "Đây là đặc quyền chủ động của tấn công chọn bản rõ (CPA), mạnh hơn KPA."
+      },
+      {
+        "id": "B",
+        "text": "Can thiệp trực tiếp sửa đổi khóa trên máy nhận",
+        "isCorrect": false,
+        "distractorRationale": "KPA là phân tích thám mã từ dữ kiện thu thập được, không phải tấn công chiếm quyền máy nhận."
+      },
+      {
+        "id": "C",
+        "text": "Nắm sẵn các cặp bản rõ và bản mã tương ứng",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Chỉ thu được luồng bản mã nhưng tốc độ nhanh hơn",
+        "isCorrect": false,
+        "distractorRationale": "Chỉ thu được bản mã vẫn là điều kiện hạn chế nhất của COA, không phải KPA."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Trong KPA (Known-Plaintext Attack), kẻ tấn công biết trước một số cặp (bản rõ X, bản mã Y) tương ứng để suy tìm khóa K, thuận lợi hơn COA vốn chỉ có bản mã Y.",
+      "keyTakeaway": "Tăng dần lợi thế kẻ địch theo bài giảng: COA (chỉ Y) < KPA (có cặp X, Y) < CPA (tự chọn X lấy Y)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9616,
+    "originalQuestion": "Với mã dịch vòng Caesar (k = 3, quy ước A = 0, ..., Z = 25), bản rõ \"ANM\" sau khi mã hóa sẽ cho ra chuỗi nào?",
+    "displayQuestion": "Với mã dịch vòng Caesar (k = 3, quy ước A = 0, ..., Z = 25), bản rõ \"ANM\" sau khi mã hóa sẽ cho ra chuỗi nào?",
+    "originalAnswer": "DQP",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "DOQ",
+        "isCorrect": false,
+        "distractorRationale": "Dịch sai vị trí ký tự cuối M và ký tự giữa N."
+      },
+      {
+        "id": "B",
+        "text": "CRP",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm khóa dịch k = 2 cho ký tự A và N."
+      },
+      {
+        "id": "C",
+        "text": "DPQ",
+        "isCorrect": false,
+        "distractorRationale": "Tính đúng giá trị P và Q nhưng đảo thứ tự hai chữ cuối."
+      },
+      {
+        "id": "D",
+        "text": "DQP",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Áp dụng công thức (x + 3) mod 26: A(0) -> D(3), N(13) -> Q(16), M(12) -> P(15). Kết quả thu được bản mã là DQP.",
+      "keyTakeaway": "Mã Caesar dịch tiến đúng 3 chữ trong bảng 26 chữ cái tiếng Anh (mod 26)."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 51",
+      "bai_4_cac_he_mat_ma.pdf - tr. 55"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9617,
+    "originalQuestion": "Trong số học modulo Z_26, số nghịch đảo nhân của 7 (thỏa mãn (7 × a⁻¹) mod 26 = 1) là số nào?",
+    "displayQuestion": "Trong số học modulo Z_26, số nghịch đảo nhân của 7 (thỏa mãn (7 × a⁻¹) mod 26 = 1) là số nào?",
+    "originalAnswer": "15",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-calculation",
+    "conceptName": "Bài tập & Suy luận ngắn",
+    "options": [
+      {
+        "id": "A",
+        "text": "15",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "11",
+        "isCorrect": false,
+        "distractorRationale": "Thử trực tiếp: 7 × 11 = 77 = 2 × 26 + 25, dư 25 chứ không dư 1."
+      },
+      {
+        "id": "C",
+        "text": "19",
+        "isCorrect": false,
+        "distractorRationale": "Thử trực tiếp: 7 × 19 = 133 = 5 × 26 + 3, dư 3 chứ không dư 1."
+      },
+      {
+        "id": "D",
+        "text": "21",
+        "isCorrect": false,
+        "distractorRationale": "21 là nghịch đảo nhân của 5 trên Z_26 (5 × 21 = 105), còn 7 × 21 = 147 ≡ 17 (mod 26)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Vì gcd(7, 26) = 1 nên tồn tại duy nhất nghịch đảo nhân. Kiểm tra: 7 × 15 = 105 = 4 × 26 + 1, nên 105 mod 26 = 1.",
+      "keyTakeaway": "Mẹo làm nhanh trên CBT: nhân thử từng đáp án với số đã cho rồi chia lấy dư cho 26."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 50",
+      "bai_4_cac_he_mat_ma.pdf - tr. 71"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9618,
+    "originalQuestion": "Một doanh nghiệp đầu tư tường lửa đắt tiền và máy chủ dự phòng hiện đại, nhưng nhân viên kế toán lại đặt mật khẩu tài khoản quản trị là \"123456\". Tình huống này minh họa trực tiếp cho chiến lược nào?",
+    "displayQuestion": "Một doanh nghiệp đầu tư tường lửa đắt tiền và máy chủ dự phòng hiện đại, nhưng nhân viên kế toán lại đặt mật khẩu tài khoản quản trị là \"123456\". Tình huống này minh họa trực tiếp cho chiến lược nào?",
+    "originalAnswer": "Điểm nối yếu nhất (Weakest Link)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính đa dạng bảo vệ (Diversity)",
+        "isCorrect": false,
+        "distractorRationale": "Tính đa dạng nói về việc dùng nhiều công nghệ khác nhau để tránh lỗi dây chuyền đồng loạt."
+      },
+      {
+        "id": "B",
+        "text": "Điểm nối yếu nhất (Weakest Link)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Nút thắt lưu lượng (Choke Point)",
+        "isCorrect": false,
+        "distractorRationale": "Choke Point là việc gom toàn bộ lưu lượng qua một cửa khẩu hẹp duy nhất để giám sát."
+      },
+      {
+        "id": "D",
+        "text": "Quyền hạn tối thiểu (Least Privilege)",
+        "isCorrect": false,
+        "distractorRationale": "Least Privilege đề cập việc chỉ cấp đủ quyền cần thiết, không phải rủi ro mật khẩu quá yếu."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo nguyên tắc Điểm nối yếu nhất (Weakest Link), độ vững chắc của cả hệ thống bị quyết định bởi khâu yếu nhất chứ không phải khâu đắt tiền hay mạnh nhất.",
+      "keyTakeaway": "Tường lửa mạnh đến đâu cũng bị vô hiệu hóa nếu mắt xích con người/mật khẩu quá yếu."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 13",
+      "bai_4_cac_he_mat_ma.pdf - tr. 14"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9619,
+    "originalQuestion": "Nhóm kỹ thuật thiết kế hệ thống mã hóa dữ liệu thời gian thực bằng phép XOR với dòng khóa sinh từ bộ giả ngẫu nhiên PRNG dùng hạt giống 64 bit. Nhận định nào đánh giá đúng mức độ an toàn của thiết kế này?",
+    "displayQuestion": "Nhóm kỹ thuật thiết kế hệ thống mã hóa dữ liệu thời gian thực bằng phép XOR với dòng khóa sinh từ bộ giả ngẫu nhiên PRNG dùng hạt giống 64 bit. Nhận định nào đánh giá đúng mức độ an toàn của thiết kế này?",
+    "originalAnswer": "Không đạt OTP, an toàn chỉ ngang mã dòng thường",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đạt an toàn không điều kiện tương đương chuẩn OTP",
+        "isCorrect": false,
+        "distractorRationale": "OTP bắt buộc dùng số ngẫu nhiên thật từ TRNG và khóa dài bằng văn bản, không dùng PRNG."
+      },
+      {
+        "id": "B",
+        "text": "Chống được cả máy tính năng lực tính toán vô hạn",
+        "isCorrect": false,
+        "distractorRationale": "Hạt giống 64 bit có thể bị vét cạn nên không bao giờ chống được năng lực tính toán vô hạn."
+      },
+      {
+        "id": "C",
+        "text": "Không đạt OTP, an toàn chỉ ngang mã dòng thường",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Hoàn toàn miễn nhiễm với việc tái sử dụng khóa",
+        "isCorrect": false,
+        "distractorRationale": "Dùng lại dòng khóa XOR sẽ lập tức làm lộ quan hệ giữa hai bản rõ (P₁ ⊕ P₂)."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Thay nguồn ngẫu nhiên thật (TRNG) bằng bộ giả ngẫu nhiên PRNG khiến thiết kế mất hoàn toàn tính an toàn không điều kiện của One-Time Pad và tụt xuống cùng lắm ngang mã dòng thông thường như RC4.",
+      "keyTakeaway": "OTP chỉ an toàn tuyệt đối khi đủ cả 3 chốt: dài bằng bản rõ, dùng 1 lần, sinh từ TRNG."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 87",
+      "bai_4_cac_he_mat_ma.pdf - tr. 89"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9620,
+    "originalQuestion": "Một ngân hàng nâng cấp máy chủ sang Triple-DES (E–D–E hai khóa K₁, K₂) nhưng vẫn cần giao tiếp với cây ATM cũ chỉ hỗ trợ DES đơn dùng khóa K. Kỹ sư cần thiết lập cặp khóa thế nào để tương thích ngược?",
+    "displayQuestion": "Một ngân hàng nâng cấp máy chủ sang Triple-DES (E–D–E hai khóa K₁, K₂) nhưng vẫn cần giao tiếp với cây ATM cũ chỉ hỗ trợ DES đơn dùng khóa K. Kỹ sư cần thiết lập cặp khóa thế nào để tương thích ngược?",
+    "originalAnswer": "Thiết lập cả hai khóa trùng nhau là K₁ = K₂ = K",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-slide-6",
+    "topicName": "Đề mẫu Bài 4: Các hệ mật mã",
+    "conceptId": "exam-scenario",
+    "conceptName": "Tình huống thực tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đặt K₁ = K và chọn K₂ là phần bù đảo bit của K",
+        "isCorrect": false,
+        "distractorRationale": "Phần bù đảo bit không triệt tiêu bước E(K₁) với D(K₂) nên máy ATM cũ không giải mã được."
+      },
+      {
+        "id": "B",
+        "text": "Đặt K₁ là khóa toàn bit 0 và đặt K₂ = K",
+        "isCorrect": false,
+        "distractorRationale": "Khóa toàn bit 0 là khóa yếu của DES và cũng không tạo ra kết quả tương đương DES đơn dùng khóa K."
+      },
+      {
+        "id": "C",
+        "text": "Chạy ba lượt mã hóa liên tiếp với K₁ = K₂ = K",
+        "isCorrect": false,
+        "distractorRationale": "E–E–E với cùng khóa tạo thành 3 lớp mã hóa chồng lên nhau, phá vỡ khả năng tương thích ngược."
+      },
+      {
+        "id": "D",
+        "text": "Thiết lập cả hai khóa trùng nhau là K₁ = K₂ = K",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Với cấu trúc E–D–E, khi đặt K₁ = K₂ = K thì trạm 1 (mã hóa E(K)) và trạm 2 (giải mã D(K)) tự triệt tiêu lẫn nhau, chỉ còn trạm 3 E(K) xuất ra đúng bản mã DES đơn tương thích với ATM cũ.",
+      "keyTakeaway": "Chính vì mục tiêu tương thích ngược (K₁ = K₂ = K) nên Triple-DES dùng kiến trúc E–D–E thay vì E–E–E."
+    },
+    "sourceReferences": [
+      "bai_4_cac_he_mat_ma.pdf - tr. 121"
+    ],
+    "reviewStatus": "verified"
+  }
+]

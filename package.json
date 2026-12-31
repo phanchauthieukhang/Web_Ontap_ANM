@@ -10,7 +10,9 @@
     "test": "vitest run",
     "validate": "tsx scripts/validate-questions.ts",
     "validate:slides": "tsx scripts/validate-slide-questions.ts",
-    "merge:slides": "tsx scripts/merge-slide-questions.ts"
+    "merge:slides": "tsx scripts/merge-slide-questions.ts",
+    "validate:exam": "tsx scripts/validate-exam-questions.ts",
+    "merge:exam": "tsx scripts/merge-exam-questions.ts"
   },
   "keywords": [
     "anm",
