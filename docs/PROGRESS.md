@@ -6,8 +6,8 @@
 **Trạng thái kiểm thử gần nhất:**
 - `npm run validate` → ✅ PASS (`70/70` câu ngân hàng cũ, 0 lỗi, 0 cảnh báo)
 - `npm run validate:slides -- --require-tier` → ✅ PASS (`325/325` câu Slide, `untiered=0`, 0 lỗi, 0 cảnh báo: `slide-1: 40`, `slide-2: 40`, `slide-3: 41`, `slide-4: 42`, `slide-5: 45`, `slide-6: 45`, `slide-7: 46`, `cross-slide: 26`)
-- `npm run validate:exam` → ✅ PASS (`210/210` câu Luyện đề Thi thật, 0 lỗi, 0 cảnh báo: `exam-file2: 70`, `exam-slide-1..7: 20/bài`, `caution: 43`; **tổng toàn hệ thống `605` câu** = `70 + 325 + 210`)
-- `npm test` → ✅ PASS (`4 test files, 47 tests passed`)
+- `npm run validate:exam` → ✅ PASS (`234/234` câu Luyện đề Thi thật, 0 lỗi, 0 cảnh báo: `exam-file2: 70`, `exam-slide-1..7: 20/bài`, `exam-law: 24`, `caution: 51`; **tổng toàn hệ thống `629` câu** = `70 + 325 + 234`)
+- `npm test` → ✅ PASS (`4 test files, 48 tests passed`)
 - `npm run build` → ✅ PASS (`tsc && vite build`, 0 lỗi)
 
 ---
@@ -27,22 +27,23 @@
 
 **Ngân hàng 70 câu cũ (`src/data/questions.json`):** ✅ Đóng băng, giữ nguyên vẹn (`70` câu, ID `1–70`).
 
-### Phân khu 3 — Luyện đề Thi thật (`210` câu, `localStorage`: `anm_exam_style_progress_v1`)
+### Phân khu 3 — Luyện đề Thi thật (`234` câu, `localStorage`: `anm_exam_style_progress_v1`)
 
 | `topicId` | Nhóm đề | Dải ID | Số câu | `academic_caution` | Trạng thái |
 |---|---|---|---:|---:|---|
 | `exam-file2` | Đề bổ sung — `File_Cau_hoi_2.docx` | `9001–9070` | 70 | 16 | ✅ Đã lên Web |
 | `exam-slide-1..7` | Đề mẫu phong cách thi thật 7 Slide (`20`/bài) | `9101–9120` .. `9701–9720` | 140 | 27 | ✅ Đã lên Web (`3/3/4/4/5/3/5`) |
-| **Tổng** | **8 nhóm (`src/data/exam-questions.json`)** | **`9001–9720`** | **210** | **43** | **✅ Hoàn tất (chỉ luyện chấm ngay, không bấm giờ)** |
+| `exam-law` | Chuyên đề Pháp luật ATTT (Slide Bài 5 + Mốc thi `2018–2023`) | `9801–9824` | 24 | 8 | ✅ Đã lên Web (5 mảng `conceptId`) |
+| **Tổng** | **9 nhóm (`src/data/exam-questions.json`)** | **`9001–9824`** | **234** | **51** | **✅ Hoàn tất (chỉ luyện chấm ngay, không bấm giờ)** |
 
 ---
 
 ## 2. Bước tiếp theo (Next Action)
 
-- Đã hoàn tất trọn vẹn cả **3 phân khu học tập** với tổng cộng **`603` câu hỏi toàn hệ thống**:
+- Đã hoàn tất trọn vẹn cả **3 phân khu học tập** với tổng cộng **`629` câu hỏi toàn hệ thống**:
   - Phân khu 1 — Ngân hàng cũ đóng băng: **`70` câu** (`1–70`, `anm_quiz_user_progress_v1`).
-  - Phân khu 2 — Ôn tập theo 7 Slide phân bậc 4 tầng: **`323` câu** (`B1: 120`, `B2: 88`, `B3: 89`, `B4 cross-slide: 26`, `untiered: 0`, `anm_slide_user_progress_v1`).
-  - Phân khu 3 — Luyện đề Thi thật: **`210` câu** (`exam-file2: 70`, `exam-slide-1..7: 20/bài`, `caution: 43`, `anm_exam_style_progress_v1`).
+  - Phân khu 2 — Ôn tập theo 7 Slide phân bậc 4 tầng: **`325` câu** (`B1: 120`, `B2: 89`, `B3: 90`, `B4 cross-slide: 26`, `untiered: 0`, `anm_slide_user_progress_v1`).
+  - Phân khu 3 — Luyện đề Thi thật: **`234` câu** (`exam-file2: 70`, `exam-slide-1..7: 20/bài`, `exam-law: 24`, `caution: 51`, `anm_exam_style_progress_v1`).
 - Sẵn sàng ôn luyện toàn hệ thống trên Web, rà soát thị giác Dark/Light mode ở 3 phân khu, hoặc bổ sung/tinh chỉnh nội dung theo yêu cầu của người học.
 
 ---
@@ -75,3 +76,4 @@
 - **2026-12-31 — Hoàn tất Phân khu 3 — Luyện đề Thi thật (`210` câu, đạt mốc `603` câu toàn hệ thống):** Đưa `ExamPracticePage.tsx`, `Header.tsx` (3 phân khu), kho độc lập `src/utils/exam-storage.ts` (`anm_exam_style_progress_v1`), nguồn tách `src/data/exam-questions/*.json` (9 tệp) + `scripts/merge-exam-questions.ts` + `scripts/validate-exam-questions.ts` → `src/data/exam-questions.json` (`exam-file2: 70` câu `9001–9070` giữ 100% đáp án gốc + lưu ý 2 tầng, `exam-slide-1..7: 20`/bài `9101–9720`, tổng `207 SC + 3 bool`, `caution: 43`); bổ sung kiểm thử toàn vẹn vào `tests/exam.test.ts`; cả 5 cổng kiểm định exit `0` với **0 lỗi, 0 cảnh báo**.
 - **2026-12-31 — Bổ sung phân biệt hệ thống ISO/IEC 27000 & cập nhật pháp luật ATTT Việt Nam hiện hành (2025–2026) cho `slide-7`:** Thêm mục 4 trong `b7-s6` / Mục 7.6 (4 nhóm vai trò, bảng so sánh trực diện 5 cặp chuẩn dễ nhầm `27001/27002`, `27002/27003`, `27006/27007/27008`, `27001/27014`, `27001/27701`, ẩn dụ xây tòa nhà ISMS) và mục 3 trong `b7-s8` / Mục 7.8 (bảng đối chiếu 1–1 slide cũ → hiện hành `116/2025/QH15`, `71/2025/QH15`, `148/2025/QH15`, `91/2020`, `20/2023/QH15` + `23/2025`, `08/2023` + `19/2023`, `147/2024`; bảng 4 trụ cột mới `91/2025/QH15` từ `NĐ 13/2023`, `60/2024/QH15`, `NĐ 85/2016`, `NĐ 53/2022`) đồng bộ 100% giữa Markdown và Web.
 - **2026-12-31 — Nâng cấp Timeline tương tác, bảng gom cụm năm & 2 câu trắc nghiệm (`7045–7046`) cho Mục 7.8 (`slide-7`):** Thêm component tương tác `b7-law-timeline` (`SlideDiagrams.tsx`, 3 tab *Mỹ & QT / VN trên Slide / VN Hiện hành* + nút *Ẩn/Hiện năm* lật từng thẻ để tự nhẩm); bổ sung Mermaid gom cụm năm, Bảng 6 (gom cụm trùng năm) & Bảng 7 (phân biệt 6 nhóm điều luật dễ nhầm) đồng bộ Markdown và `slides.ts`; thêm `7045` (B2, bộ ba năm `1996` vs `ECPA 1986`) và `7046` (B3, ghép đúng số hiệu–năm văn bản dưới luật VN `59/2008`, `23/2011`, `72/2013`), nâng `slide-7` lên `46` câu (tổng Slide `325`, toàn hệ thống `605`).
+- **2026-12-31 — Bổ sung bộ 24 câu Chuyên đề Pháp luật ATTT (`exam-law`, ID `9801–9824`):** Thêm `src/data/exam-questions/exam-law.json` (22 `single_choice` + 2 `boolean`, phủ đủ 5 mảng `law-foundations`, `law-us-acts`, `law-intl-treaties`, `law-vn-slide`, `law-vn-exam-2018-2023`, `8 academic_caution` kèm đối chiếu 2 tầng); mở rộng `merge-exam-questions.ts` & `validate-exam-questions.ts`; thêm thẻ nổi bật trên `ExamPracticePage.tsx` và hỗ trợ `App.tsx`/`tests/exam.test.ts` (nâng Phân khu 3 lên `234` câu, toàn hệ thống **`629` câu**).

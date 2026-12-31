@@ -10,6 +10,7 @@ import {
   Activity,
   Sparkles,
   BookMarked,
+  Scale,
 } from 'lucide-react';
 
 interface ExamPracticePageProps {
@@ -71,6 +72,7 @@ export const ExamPracticePage: React.FC<ExamPracticePageProps> = ({
   };
 
   const file2Stats = getGroupStats('exam-file2');
+  const lawStats = getGroupStats('exam-law');
 
   return (
     <div className="space-y-8 pb-16">
@@ -85,12 +87,12 @@ export const ExamPracticePage: React.FC<ExamPracticePageProps> = ({
           <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
             Luyện đề{' '}
             <span className="bg-gradient-to-r from-amber-500 via-orange-400 to-rose-400 bg-clip-text text-transparent">
-              Thi thật (210 câu)
+              Thi thật ({overallStats.total} câu)
             </span>
           </h1>
 
           <p className="max-w-xl text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            Luyện phản xạ nhanh sát phong cách đề thi máy (định nghĩa/viết tắt, con số–cổng–mốc, liệt kê, phủ định, so sánh, bài tập ngắn & tình huống thực tế). Không bấm giờ, chọn đáp án là xem giải thích ngay. Kho tiến độ tách biệt hoàn toàn với 70 câu cũ và 323 câu Slide.
+            Luyện phản xạ nhanh sát phong cách đề thi máy (định nghĩa/viết tắt, con số–cổng–mốc, liệt kê, phủ định, so sánh, bài tập ngắn & tình huống thực tế). Không bấm giờ, chọn đáp án là xem giải thích ngay. Kho tiến độ tách biệt hoàn toàn với 70 câu cũ và 325 câu Slide.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -150,7 +152,7 @@ export const ExamPracticePage: React.FC<ExamPracticePageProps> = ({
                 </h2>
               </div>
               <span className="rounded-xl bg-amber-500/15 border border-amber-500/30 px-2.5 py-1 text-xs font-mono font-bold text-amber-800 dark:text-amber-300">
-                8 nhóm
+                9 nhóm
               </span>
             </div>
 
@@ -241,6 +243,67 @@ export const ExamPracticePage: React.FC<ExamPracticePageProps> = ({
           <div
             className="h-full rounded-full bg-amber-500 transition-all duration-500"
             style={{ width: `${file2Stats.pct}%` }}
+          />
+        </div>
+      </div>
+
+      {/* Featured Card 2: Specialized Law Deck (24 questions) */}
+      <div className="spatial-glass rounded-3xl border border-sky-500/45 bg-gradient-to-r from-sky-500/10 via-indigo-500/5 to-cyan-500/10 p-5 sm:p-6 space-y-4">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="space-y-1.5">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-lg bg-sky-500/20 border border-sky-500/40 px-2.5 py-0.5 text-[11px] font-mono font-bold text-sky-800 dark:text-sky-300">
+                <Scale className="h-3.5 w-3.5" />
+                CHUYÊN ĐỀ // Luật Slide Bài 5 + Mốc thi 2018–2023
+              </span>
+              <span className="text-[11px] font-mono text-slate-600 dark:text-slate-400">
+                {lawStats.answered}/{lawStats.total} câu đã làm • Đúng gần nhất {lawStats.mastered}
+              </span>
+            </div>
+            <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
+              Chuyên đề Pháp luật ATTT ({lawStats.total} câu)
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+              Bao phủ trọn 5 mảng: <strong>Luật–Chính sách–Đạo đức & 4 kiểu luật</strong>, <strong>5 nhóm Luật Mỹ & cụm năm</strong>, <strong>Hiệp ước quốc tế</strong>, <strong>Pháp luật VN trên slide (2006–2018)</strong> và <strong>Chi tiết Luật VN mốc thi 2018–2023</strong> (kèm lưu ý 2 tầng đối chiếu thực tế 2025–2026).
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 flex-shrink-0">
+            <button
+              onClick={() => onStartExamPractice('sequential', 'exam-law')}
+              disabled={lawStats.total === 0}
+              className="flex items-center gap-1.5 rounded-2xl bg-sky-500 hover:bg-sky-400 text-slate-950 px-4 py-2.5 text-xs sm:text-sm font-bold transition shadow-md shadow-sky-500/20 disabled:opacity-50"
+            >
+              <Play className="h-4 w-4 fill-current" />
+              Tuần tự
+            </button>
+            <button
+              onClick={() => onStartExamPractice('random', 'exam-law')}
+              disabled={lawStats.total === 0}
+              className="flex items-center gap-1.5 rounded-2xl border border-sky-400/60 bg-sky-500/15 text-sky-800 dark:text-sky-300 hover:bg-sky-500/25 px-4 py-2.5 text-xs sm:text-sm font-bold transition disabled:opacity-50"
+            >
+              <Shuffle className="h-4 w-4" />
+              Ngẫu nhiên
+            </button>
+            <button
+              onClick={() => onStartExamPractice('incorrect', 'exam-law')}
+              disabled={lawStats.incorrect === 0}
+              className={`flex items-center gap-1.5 rounded-2xl border px-4 py-2.5 text-xs sm:text-sm font-bold transition ${
+                lawStats.incorrect > 0
+                  ? 'border-rose-400/60 bg-rose-500/15 text-rose-700 dark:text-rose-300 hover:bg-rose-500/25'
+                  : 'border-slate-200/70 dark:border-white/10 text-slate-400 opacity-50 cursor-not-allowed'
+              }`}
+            >
+              <AlertCircle className="h-4 w-4" />
+              Sai ({lawStats.incorrect})
+            </button>
+          </div>
+        </div>
+
+        <div className="h-1.5 w-full rounded-full bg-slate-200/70 dark:bg-white/10 overflow-hidden">
+          <div
+            className="h-full rounded-full bg-sky-500 transition-all duration-500"
+            style={{ width: `${lawStats.pct}%` }}
           />
         </div>
       </div>

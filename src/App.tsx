@@ -460,7 +460,8 @@ export const App: React.FC = () => {
         currentQuizQuestion.topicId === 'slide-1' ||
         currentQuizQuestion.topicId === 'slide-7' ||
         currentQuizQuestion.topicId === 'exam-slide-1' ||
-        currentQuizQuestion.topicId === 'exam-slide-7'
+        currentQuizQuestion.topicId === 'exam-slide-7' ||
+        currentQuizQuestion.topicId === 'exam-law'
         ? 'governance'
         : currentQuizQuestion.topicId === 'topic-cryptography' ||
           currentQuizQuestion.topicId === 'slide-6' ||
@@ -531,6 +532,7 @@ export const App: React.FC = () => {
           )
         : [
             { id: 'exam-file2', title: 'Đề bổ sung — File_Cau_hoi_2 (70 câu)' },
+            { id: 'exam-law', title: 'Chuyên đề Pháp luật ATTT (24 câu)' },
             ...SLIDES.map((s) => ({
               id: `exam-${s.id}`,
               title: `${s.shortTitle}: ${s.title}`,
@@ -542,6 +544,8 @@ export const App: React.FC = () => {
     activeSessionSource === 'exam' && activeSession
       ? activeSession.topicId === 'exam-file2'
         ? 'Đề bổ sung — File_Cau_hoi_2 (70 câu)'
+        : activeSession.topicId === 'exam-law'
+        ? 'Chuyên đề Pháp luật ATTT (24 câu)'
         : activeSession.topicId?.startsWith('exam-slide-')
         ? (() => {
             const slide = SLIDES.find((s) => `exam-${s.id}` === activeSession.topicId);
@@ -551,7 +555,7 @@ export const App: React.FC = () => {
         ? 'Ôn câu sai — Luyện đề Thi thật'
         : activeSession.mode === 'bookmarked'
         ? 'Câu đánh dấu — Luyện đề Thi thật'
-        : 'Luyện đề Thi thật (Tổng hợp 210 câu)'
+        : `Luyện đề Thi thật (Tổng hợp ${examQuestions.length} câu)`
       : slideSessionTitle;
 
   const activeProgressStore =

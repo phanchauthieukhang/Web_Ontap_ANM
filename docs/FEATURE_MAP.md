@@ -46,10 +46,10 @@
 
 | Tính năng | Tệp chính | Ghi chú quan trọng |
 |---|---|---|
-| Trang luyện đề tổng hợp (`210` câu), khối nổi bật `File_Cau_hoi_2` (`70` câu) & lưới 7 đề mẫu Slide (`20` câu/bài) | `src/pages/ExamPracticePage.tsx` | **Chỉ luyện chấm ngay từng câu (không bấm giờ)**; hỗ trợ chế độ `sequential`, `random`, `incorrect`, `bookmarked` |
+| Trang luyện đề tổng hợp (`234` câu), khối nổi bật `File_Cau_hoi_2` (`70` câu), khối `Chuyên đề Pháp luật ATTT` (`24` câu) & lưới 7 đề mẫu Slide (`20` câu/bài) | `src/pages/ExamPracticePage.tsx` | **Chỉ luyện chấm ngay từng câu (không bấm giờ)**; hỗ trợ chế độ `sequential`, `random`, `incorrect`, `bookmarked` |
 | Thanh chọn 3 phân khu | `src/components/Header.tsx` | Nav: `Ngân hàng 70 câu` (`emerald`) \| `Ôn tập theo Slide` (`sky`) \| `Luyện đề Thi thật` (`amber`) |
 | Lưu trữ tiến độ độc lập | `src/utils/exam-storage.ts` | Key `localStorage`: `'anm_exam_style_progress_v1'` (tách tuyệt đối khỏi phân khu 1 & 2) |
-| Ngân hàng câu hỏi Luyện đề Thi thật | `src/data/exam-questions/*.json` → `src/data/exam-questions.json` | `210` câu (`exam-file2`: `70` câu `9001–9070`, `exam-slide-1..7`: `20`/bài `9101–9720`, `caution: 43`); gộp bằng `npm run merge:exam` |
+| Ngân hàng câu hỏi Luyện đề Thi thật | `src/data/exam-questions/*.json` → `src/data/exam-questions.json` | `234` câu (`exam-file2`: `70` câu `9001–9070`, `exam-slide-1..7`: `20`/bài `9101–9720`, `exam-law`: `24` câu `9801–9824`, `caution: 51`); gộp bằng `npm run merge:exam` |
 
 ---
 

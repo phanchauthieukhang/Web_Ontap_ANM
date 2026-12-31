@@ -9677,5 +9677,1093 @@
     ],
     "academicNote": "Slide giảng giải ISMS gắn chặt với chu trình PDCA của phiên bản ISO/IEC 27001:2005. Bản chất chuẩn hiện hành: từ bản ISO/IEC 27001:2013 đến bản mới nhất ISO/IEC 27001:2022, ISO không còn bắt buộc áp dụng duy nhất mô hình cấu trúc PDCA dù tinh thần cải tiến liên tục vẫn được giữ nguyên.",
     "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9801,
+    "originalQuestion": "Điểm khác biệt cốt lõi giữa Pháp luật (Law), Đạo đức (Ethics) và Chính sách (Policy) về cơ quan thực thi và lời bào chữa 'không biết' là gì?",
+    "displayQuestion": "Điểm khác biệt cốt lõi giữa Pháp luật (Law), Đạo đức (Ethics) và Chính sách (Policy) về cơ quan thực thi và lời bào chữa 'không biết' là gì?",
+    "originalAnswer": "Chính quyền thực thi Luật; nội bộ thực thi Chính sách",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-foundations",
+    "conceptName": "Luật, Chính sách, Đạo đức & 4 kiểu luật",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chính quyền thực thi Luật; nội bộ thực thi Chính sách",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Hội nghề nghiệp thực thi Luật; tòa án xử lý Đạo đức",
+        "isCorrect": false,
+        "distractorRationale": "Hội nghề nghiệp chỉ đưa ra khuyến nghị đạo đức, không có thẩm quyền thực thi pháp luật."
+      },
+      {
+        "id": "C",
+        "text": "Tổ chức cưỡng chế Đạo đức; chính quyền phạt Chính sách",
+        "isCorrect": false,
+        "distractorRationale": "Đạo đức không do chính quyền cưỡng chế và chính sách chỉ có hiệu lực trong nội bộ tổ chức."
+      },
+      {
+        "id": "D",
+        "text": "Chính sách luôn bắt buộc; Luật cho phép viện cớ chưa biết",
+        "isCorrect": false,
+        "distractorRationale": "Ngược hoàn toàn: Luật luôn bắt buộc, còn thiếu hiểu biết chính sách là một cách bào chữa chấp nhận được."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide Bài 5, Pháp luật được thực thi bởi cơ quan chính quyền và luôn bắt buộc; Chính sách là quy định nội bộ do tổ chức thực thi (nhân viên có thể bào chữa nếu chưa biết); Đạo đức dựa trên văn hóa và không do chính quyền cưỡng chế.",
+      "keyTakeaway": "Chính quyền → Luật (luôn bắt buộc); Nội bộ → Chính sách (không biết được bào chữa); Văn hóa → Đạo đức."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 15 (sl. 58, 60)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9802,
+    "originalQuestion": "Để nhân viên không thể viện lý do 'chưa biết chính sách', tổ chức khảo sát mức độ nắm bắt nội quy của nhân viên đang đáp ứng yêu cầu nào trong 5 yêu cầu của chính sách?",
+    "displayQuestion": "Để nhân viên không thể viện lý do 'chưa biết chính sách', tổ chức khảo sát mức độ nắm bắt nội quy của nhân viên đang đáp ứng yêu cầu nào trong 5 yêu cầu của chính sách?",
+    "originalAnswer": "Có thể hiểu (Comprehension)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-foundations",
+    "conceptName": "Luật, Chính sách, Đạo đức & 4 kiểu luật",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phổ biến rộng rãi (Dissemination)",
+        "isCorrect": false,
+        "distractorRationale": "Phổ biến liên quan đến việc phát hành tài liệu giấy hoặc bản điện tử rộng rãi cho nhân viên."
+      },
+      {
+        "id": "B",
+        "text": "Có thể hiểu (Comprehension)",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Cam kết tuân thủ (Obligation)",
+        "isCorrect": false,
+        "distractorRationale": "Tuân thủ là yêu cầu nhân viên ký văn bản cam kết hoặc tick xác nhận đã đồng ý thực hiện."
+      },
+      {
+        "id": "D",
+        "text": "Áp dụng đồng đều (Uniform enforcement)",
+        "isCorrect": false,
+        "distractorRationale": "Áp dụng đồng đều là xử lý nhất quán với mọi nhân viên, không ngoại lệ kể cả người quản lý."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Trong 5 yêu cầu của chính sách trên slide: Phổ biến (bản giấy/điện tử), Xem xét (đa ngôn ngữ), Có thể hiểu (rõ ràng và có điều tra/khảo sát mức độ hiểu), Tuân thủ (ký/tick xác nhận) và Áp dụng đồng đều (kể cả quản lý).",
+      "keyTakeaway": "Khảo sát mức độ hiểu = Comprehension; đa ngôn ngữ = Review; ký cam kết = Obligation."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16 (sl. 61)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9803,
+    "originalQuestion": "Trong 4 kiểu luật trình bày trên slide Bài 5, kiểu luật nào điều chỉnh các hành vi gây hại cho xã hội và được nhà nước chủ động thực thi?",
+    "displayQuestion": "Trong 4 kiểu luật trình bày trên slide Bài 5, kiểu luật nào điều chỉnh các hành vi gây hại cho xã hội và được nhà nước chủ động thực thi?",
+    "originalAnswer": "Luật hình sự (Criminal Law)",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-foundations",
+    "conceptName": "Luật, Chính sách, Đạo đức & 4 kiểu luật",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luật dân sự (Civil Law)",
+        "isCorrect": false,
+        "distractorRationale": "Luật dân sự điều chỉnh các quan hệ dân sự giữa tổ chức và cá nhân trong một quốc gia."
+      },
+      {
+        "id": "B",
+        "text": "Luật công cộng (Public Law)",
+        "isCorrect": false,
+        "distractorRationale": "Luật công cộng quy định cấu trúc các đơn vị hành chính như quốc hội, chính phủ và luật hành chính."
+      },
+      {
+        "id": "C",
+        "text": "Luật hình sự (Criminal Law)",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Luật riêng (Private Law)",
+        "isCorrect": false,
+        "distractorRationale": "Luật riêng điều chỉnh các quan hệ phạm vi hẹp như gia đình, thương mại, lao động."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Slide nêu trực tiếp: Luật hình sự (Criminal Law) điều chỉnh các hành vi gây hại cho xã hội và nhà nước chủ động thực thi.",
+      "keyTakeaway": "Gây hại xã hội + nhà nước chủ động truy cứu = Luật hình sự (Criminal Law)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16 (sl. 62)"
+    ],
+    "academicNote": "Bốn kiểu luật trên slide thực chất đến từ 2 trục có giao thoa (Dân sự vs Hình sự và Công vs Tư). Ngoài ra, slide gõ nhầm cụm 'quan hệ giữa công dân với công dân' trong định nghĩa Public Law; bản chất chuẩn của Luật công là quan hệ giữa nhà nước với công dân.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9804,
+    "originalQuestion": "Khái niệm 'Trách nhiệm của tổ chức' (Organizational Liability) được định nghĩa đầy đủ nhất như thế nào?",
+    "displayQuestion": "Khái niệm 'Trách nhiệm của tổ chức' (Organizational Liability) được định nghĩa đầy đủ nhất như thế nào?",
+    "originalAnswer": "Tổ chức vẫn chịu trách nhiệm đền bù khi nhân viên gây hại",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-foundations",
+    "conceptName": "Luật, Chính sách, Đạo đức & 4 kiểu luật",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ cá nhân nhân viên vi phạm phải tự bồi thường thiệt hại",
+        "isCorrect": false,
+        "distractorRationale": "Bỏ sót trách nhiệm pháp lý và tài chính của chính tổ chức khi nhân viên hành động sai trái."
+      },
+      {
+        "id": "B",
+        "text": "Tổ chức chỉ chịu trách nhiệm trong phạm vi luật hợp đồng",
+        "isCorrect": false,
+        "distractorRationale": "Trách nhiệm của tổ chức mở rộng ra ngoài phạm vi cả luật hình sự lẫn luật hợp đồng."
+      },
+      {
+        "id": "C",
+        "text": "Doanh nghiệp được miễn trừ nếu đã ban hành nội quy làm việc",
+        "isCorrect": false,
+        "distractorRationale": "Có nội quy không tự động xóa bỏ nghĩa vụ hoàn trả và đền bù đối với bên bị thiệt hại."
+      },
+      {
+        "id": "D",
+        "text": "Tổ chức vẫn chịu trách nhiệm đền bù khi nhân viên gây hại",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Trách nhiệm của tổ chức mở rộng ngoài luật hình sự và hợp đồng, gồm nghĩa vụ hoàn trả và đền bù: nếu nhân viên hành động phi pháp hoặc phi đạo đức gây thiệt hại (ví dụ bảo vệ siêu thị hành hung khách), công ty vẫn phải chịu trách nhiệm pháp lý và tài chính.",
+      "keyTakeaway": "Organizational Liability: cá nhân chịu điều tra, tổ chức vẫn phải hoàn trả & đền bù."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 15 (sl. 59)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9805,
+    "originalQuestion": "Trong ba đạo luật Mỹ ra đời sớm trên slide, thứ tự thời gian ban hành từ sớm nhất đến muộn nhất nào là đúng?",
+    "displayQuestion": "Trong ba đạo luật Mỹ ra đời sớm trên slide, thứ tự thời gian ban hành từ sớm nhất đến muộn nhất nào là đúng?",
+    "originalAnswer": "FOIA → Federal Privacy Act → Computer Security Act",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-us-acts",
+    "conceptName": "Hệ thống Luật Mỹ & Cụm năm",
+    "options": [
+      {
+        "id": "A",
+        "text": "FOIA → Federal Privacy Act → Computer Security Act",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Federal Privacy Act → FOIA → Computer Security Act",
+        "isCorrect": false,
+        "distractorRationale": "FOIA ra đời năm 1966, sớm hơn Federal Privacy Act năm 1974 tới 8 năm."
+      },
+      {
+        "id": "C",
+        "text": "Computer Security Act → FOIA → Federal Privacy Act",
+        "isCorrect": false,
+        "distractorRationale": "Computer Security Act ra đời muộn nhất trong ba luật này (năm 1987)."
+      },
+      {
+        "id": "D",
+        "text": "FOIA → Computer Security Act → Federal Privacy Act",
+        "isCorrect": false,
+        "distractorRationale": "Đảo ngược hai mốc 1974 (Federal Privacy Act) và 1987 (Computer Security Act)."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Thứ tự đúng theo năm ban hành trên slide: FOIA (1966) → Federal Privacy Act (1974) → Computer Security Act (1987).",
+      "keyTakeaway": "3 mốc lẻ sớm nhất của Mỹ: 1966 (FOIA) → 1974 (Privacy) → 1987 (Security)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16–17 (sl. 64–66)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9806,
+    "originalQuestion": "Cặp đạo luật nào của Hoa Kỳ cùng được ban hành vào năm 1986 trên slide Bài 5?",
+    "displayQuestion": "Cặp đạo luật nào của Hoa Kỳ cùng được ban hành vào năm 1986 trên slide Bài 5?",
+    "originalAnswer": "CFAA và ECPA",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-us-acts",
+    "conceptName": "Hệ thống Luật Mỹ & Cụm năm",
+    "options": [
+      {
+        "id": "A",
+        "text": "CFAA và HIPAA",
+        "isCorrect": false,
+        "distractorRationale": "HIPAA ban hành năm 1996, sau CFAA (1986) tròn 10 năm."
+      },
+      {
+        "id": "B",
+        "text": "CFAA và ECPA",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "ECPA và GLBA",
+        "isCorrect": false,
+        "distractorRationale": "GLBA ban hành năm 1999, cùng năm với Security and Freedom through Encryption Act."
+      },
+      {
+        "id": "D",
+        "text": "HIPAA và GLBA",
+        "isCorrect": false,
+        "distractorRationale": "HIPAA ban hành năm 1996 còn GLBA ban hành năm 1999."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Cụm năm 1986 của Mỹ trên slide gồm đúng 2 đạo luật: Computer Fraud and Abuse Act (CFAA, tội phạm máy tính) và Electronic Communications Privacy Act (ECPA, quyền riêng tư giao tiếp điện tử).",
+      "keyTakeaway": "Cặp 1986 = CFAA (lạm dụng máy tính) + ECPA (giao tiếp điện tử)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16–17 (sl. 64–65)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9807,
+    "originalQuestion": "Trong bộ ba đạo luật Mỹ cùng năm 1996, ghép nào đúng về mức hình phạt tối đa và lĩnh vực điều chỉnh?",
+    "displayQuestion": "Trong bộ ba đạo luật Mỹ cùng năm 1996, ghép nào đúng về mức hình phạt tối đa và lĩnh vực điều chỉnh?",
+    "originalAnswer": "NIIPA phạt đến 20 năm tù; HIPAA phạt 250.000 USD hoặc 10 năm",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-us-acts",
+    "conceptName": "Hệ thống Luật Mỹ & Cụm năm",
+    "options": [
+      {
+        "id": "A",
+        "text": "HIPAA phạt đến 20 năm tù; NIIPA phạt 250.000 USD hoặc 10 năm",
+        "isCorrect": false,
+        "distractorRationale": "Bị tráo ngược mức hình phạt giữa hai đạo luật cùng năm 1996."
+      },
+      {
+        "id": "B",
+        "text": "Economic Espionage bảo vệ y tế; HIPAA chống tội phạm máy tính",
+        "isCorrect": false,
+        "distractorRationale": "Economic Espionage chống gián điệp kinh tế/công nghệ; HIPAA bảo vệ dữ liệu y tế."
+      },
+      {
+        "id": "C",
+        "text": "NIIPA phạt đến 20 năm tù; HIPAA phạt 250.000 USD hoặc 10 năm",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "NIIPA sửa đổi ECPA; Economic Espionage tăng phạt lên 20 năm",
+        "isCorrect": false,
+        "distractorRationale": "NIIPA sửa đổi CFAA (không phải ECPA) và mức 20 năm tù nằm ở NIIPA."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Bộ ba năm 1996 gồm: National Information Infrastructure Protection Act (NIIPA — sửa CFAA, tội phạm máy tính đến 20 năm tù), HIPAA (dữ liệu y tế, đến 250.000 USD hoặc 10 năm tù) và Economic Espionage Act (bí mật kinh tế & công nghệ).",
+      "keyTakeaway": "Cùng năm 1996: NIIPA = 20 năm tù; HIPAA = 250k USD / 10 năm tù; Espionage = bí mật kinh tế."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16–17 (sl. 64–66)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9808,
+    "originalQuestion": "Cặp đạo luật nào của Hoa Kỳ cùng ban hành năm 1999 và lần lượt điều chỉnh lĩnh vực tài chính cùng việc sử dụng mã hóa?",
+    "displayQuestion": "Cặp đạo luật nào của Hoa Kỳ cùng ban hành năm 1999 và lần lượt điều chỉnh lĩnh vực tài chính cùng việc sử dụng mã hóa?",
+    "originalAnswer": "GLBA và Security and Freedom through Encryption Act",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-us-acts",
+    "conceptName": "Hệ thống Luật Mỹ & Cụm năm",
+    "options": [
+      {
+        "id": "A",
+        "text": "HIPAA và Security and Freedom through Encryption Act",
+        "isCorrect": false,
+        "distractorRationale": "HIPAA ban hành năm 1996 và bảo vệ dữ liệu y tế chứ không phải tài chính."
+      },
+      {
+        "id": "B",
+        "text": "GLBA và Economic Espionage Act (Chống gián điệp)",
+        "isCorrect": false,
+        "distractorRationale": "Economic Espionage Act ban hành năm 1996 về chống gián điệp kinh tế, không phải mã hóa."
+      },
+      {
+        "id": "C",
+        "text": "ECPA và USA PATRIOT Act (Phòng chống khủng bố)",
+        "isCorrect": false,
+        "distractorRationale": "ECPA ban hành năm 1986 và USA PATRIOT Act ban hành năm 2001."
+      },
+      {
+        "id": "D",
+        "text": "GLBA và Security and Freedom through Encryption Act",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Cụm năm 1999 gồm Gramm-Leach-Bliley Act (GLBA / Financial Services Modernization Act) điều chỉnh ATTT của ngân hàng, bảo hiểm, công ty chứng khoán và Security and Freedom through Encryption Act quy định việc sử dụng mã hóa.",
+      "keyTakeaway": "Cặp 1999 = Tiền (GLBA) + Mã hóa (Security and Freedom through Encryption Act)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 65–66)"
+    ],
+    "academicNote": "Slide 65 dịch cụm 'securities firms' trong GLBA (1999) thành 'các hãng an ninh'; nghĩa chuẩn là 'các công ty chứng khoán' (lĩnh vực tài chính).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9809,
+    "originalQuestion": "Đạo luật USA PATRIOT Act (2001) và bản mở rộng USA PATRIOT Improvement and Reauthorization Act của Hoa Kỳ có mục đích chính là gì?",
+    "displayQuestion": "Đạo luật USA PATRIOT Act (2001) và bản mở rộng USA PATRIOT Improvement and Reauthorization Act của Hoa Kỳ có mục đích chính là gì?",
+    "originalAnswer": "Tăng quyền cho cơ quan chính quyền phòng chống khủng bố",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-us-acts",
+    "conceptName": "Hệ thống Luật Mỹ & Cụm năm",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tăng quyền cho cơ quan chính quyền phòng chống khủng bố",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Bảo vệ quyền riêng tư của bệnh nhân trong hồ sơ y tế",
+        "isCorrect": false,
+        "distractorRationale": "Bảo vệ dữ liệu y tế là phạm vi điều chỉnh của HIPAA (1996)."
+      },
+      {
+        "id": "C",
+        "text": "Quản lý quyền tác giả đối với phần mềm và tài liệu số",
+        "isCorrect": false,
+        "distractorRationale": "Bản quyền tài liệu số thuộc U.S. Copyright Law và DMCA."
+      },
+      {
+        "id": "D",
+        "text": "Hạn chế xuất khẩu công nghệ xử lý thông tin và mật mã",
+        "isCorrect": false,
+        "distractorRationale": "Nội dung này thuộc nhóm luật xuất khẩu và chống gián điệp kinh tế."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo slide sl. 64 (tr. 16), USA PATRIOT Act (2001) và bản mở rộng cấp cho các cơ quan chính quyền thêm quyền hạn nhằm phòng chống khủng bố hiệu quả hơn.",
+      "keyTakeaway": "Cặp 2001: USA PATRIOT Act (chống khủng bố Mỹ) + CoE Cybercrime (hiệp ước châu Âu)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 16 (sl. 64)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9810,
+    "originalQuestion": "Theo Luật Tự do thông tin của Mỹ (Freedom of Information Act — FOIA, 1966), cá nhân được phép truy nhập các thông tin không gây tổn hại đến an ninh quốc gia.",
+    "displayQuestion": "Theo Luật Tự do thông tin của Mỹ (Freedom of Information Act — FOIA, 1966), cá nhân được phép truy nhập các thông tin không gây tổn hại đến an ninh quốc gia.",
+    "originalAnswer": "Đúng",
+    "answerType": "boolean",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-us-acts",
+    "conceptName": "Hệ thống Luật Mỹ & Cụm năm",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": false,
+        "distractorRationale": "Slide sl. 66 định nghĩa đúng nguyên văn FOIA (1966) cho phép cá nhân truy nhập thông tin không gây hại an ninh quốc gia."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Slide sl. 66 (tr. 17) ghi rõ: Luật tự do thông tin (FOIA, 1966) quy định các cá nhân được truy nhập các thông tin không gây tổn hại đến an ninh quốc gia.",
+      "keyTakeaway": "FOIA (1966) = quyền tiếp cận thông tin công không gây hại ANQG."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 66)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9811,
+    "originalQuestion": "Hiệp ước về chống tội phạm mạng (Council of Europe Convention on Cybercrime) được Hội đồng châu Âu phê chuẩn vào năm nào?",
+    "displayQuestion": "Hiệp ước về chống tội phạm mạng (Council of Europe Convention on Cybercrime) được Hội đồng châu Âu phê chuẩn vào năm nào?",
+    "originalAnswer": "Năm 2001",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-intl-treaties",
+    "conceptName": "Hiệp ước & Luật quốc tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Năm 1994",
+        "isCorrect": false,
+        "distractorRationale": "Năm 1994 là mốc kết thúc giai đoạn đàm phán hiệp ước TRIPS (1986–1994)."
+      },
+      {
+        "id": "B",
+        "text": "Năm 2001",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Năm 1996",
+        "isCorrect": false,
+        "distractorRationale": "Năm 1996 gắn với bộ ba đạo luật Mỹ NIIPA, HIPAA và Economic Espionage Act."
+      },
+      {
+        "id": "D",
+        "text": "Năm 1999",
+        "isCorrect": false,
+        "distractorRationale": "Năm 1999 là mốc ban hành GLBA và Security and Freedom through Encryption Act."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Slide sl. 67 nêu rõ Hiệp ước chống tội phạm mạng của Hội đồng châu Âu được phê chuẩn vào năm 2001 (cùng năm với USA PATRIOT Act của Mỹ).",
+      "keyTakeaway": "Năm 2001 = CoE Convention on Cybercrime (châu Âu) + USA PATRIOT Act (Mỹ)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 67)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9812,
+    "originalQuestion": "Hiệp ước quốc tế TRIPS (giai đoạn đàm phán 1986–1994) do tổ chức nào chủ trì và nhằm bảo vệ lĩnh vực gì?",
+    "displayQuestion": "Hiệp ước quốc tế TRIPS (giai đoạn đàm phán 1986–1994) do tổ chức nào chủ trì và nhằm bảo vệ lĩnh vực gì?",
+    "originalAnswer": "WTO chủ trì; bảo vệ quyền sở hữu trí tuệ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-intl-treaties",
+    "conceptName": "Hiệp ước & Luật quốc tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hội đồng châu Âu chủ trì; chống tội phạm mạng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là mô tả của Council of Europe Convention on Cybercrime phê chuẩn năm 2001."
+      },
+      {
+        "id": "B",
+        "text": "ISO và IEC chủ trì; quản lý an toàn thông tin",
+        "isCorrect": false,
+        "distractorRationale": "ISO và IEC là hai tổ chức soạn thảo bộ chuẩn ISO/IEC 27000 chứ không phải TRIPS."
+      },
+      {
+        "id": "C",
+        "text": "WTO chủ trì; bảo vệ quyền sở hữu trí tuệ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "ACM và ISSA chủ trì; đạo đức nghề nghiệp ATTT",
+        "isCorrect": false,
+        "distractorRationale": "ACM và ISSA chỉ hợp tác đưa ra khuyến nghị quy tắc ứng xử nghề nghiệp."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "TRIPS (Agreement on Trade-Related Aspects of Intellectual Property Rights) do Tổ chức Thương mại thế giới (WTO) chủ trì đàm phán trong giai đoạn 1986–1994 để bảo vệ quyền sở hữu trí tuệ liên quan thương mại.",
+      "keyTakeaway": "TRIPS = WTO (1986–1994) = quyền sở hữu trí tuệ thương mại."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 67)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9813,
+    "originalQuestion": "Chữ viết tắt DMCA trong nhóm văn bản bản quyền số trên slide là viết tắt của tên đầy đủ nào?",
+    "displayQuestion": "Chữ viết tắt DMCA trong nhóm văn bản bản quyền số trên slide là viết tắt của tên đầy đủ nào?",
+    "originalAnswer": "Digital Millennium Copyright Act",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-intl-treaties",
+    "conceptName": "Hiệp ước & Luật quốc tế",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital Management Control Agreement",
+        "isCorrect": false,
+        "distractorRationale": "Tên giả lập sai hoàn toàn thuật ngữ bản quyền số Thiên niên kỷ trên slide."
+      },
+      {
+        "id": "B",
+        "text": "Data Monitoring Compliance Act",
+        "isCorrect": false,
+        "distractorRationale": "Không phải tên đầy đủ của luật bản quyền số DMCA."
+      },
+      {
+        "id": "C",
+        "text": "Digital Media Cybercrime Authority",
+        "isCorrect": false,
+        "distractorRationale": "DMCA là đạo luật về bản quyền số, không phải cơ quan phòng chống tội phạm mạng."
+      },
+      {
+        "id": "D",
+        "text": "Digital Millennium Copyright Act",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Slide sl. 67 ghi rõ DMCA là viết tắt của Digital Millennium Copyright Act (luật bản quyền số Thiên niên kỷ).",
+      "keyTakeaway": "DMCA = Digital Millennium Copyright Act (bản quyền số Thiên niên kỷ)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 67)"
+    ],
+    "academicNote": "Slide 67 xếp DMCA vào mục 'Các tổ chức luật quốc tế'. Thực chất DMCA (1998) là đạo luật liên bang của Hoa Kỳ (nội luật hóa hiệp ước bản quyền WIPO), không phải tổ chức hay điều ước quốc tế.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9814,
+    "originalQuestion": "Trên slide Bài 5, ngày ban hành chính xác của Luật An toàn thông tin mạng (86/2015/QH13) và Luật An ninh mạng (24/2018/QH14) lần lượt là gì?",
+    "displayQuestion": "Trên slide Bài 5, ngày ban hành chính xác của Luật An toàn thông tin mạng (86/2015/QH13) và Luật An ninh mạng (24/2018/QH14) lần lượt là gì?",
+    "originalAnswer": "19/11/2015 và 12/06/2018",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-slide",
+    "conceptName": "Pháp luật VN trên Slide (2006–2018)",
+    "options": [
+      {
+        "id": "A",
+        "text": "19/11/2015 và 12/06/2018",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "12/07/2015 và 01/01/2019",
+        "isCorrect": false,
+        "distractorRationale": "12/07 là ngày của Luật CNTT 2006; 01/01/2019 là ngày có hiệu lực của Luật An ninh mạng 2018."
+      },
+      {
+        "id": "C",
+        "text": "13/08/2015 và 05/10/2018",
+        "isCorrect": false,
+        "distractorRationale": "13/08 và 05/10 là ngày của NĐ 90/2008 và NĐ 77/2012 về chống thư rác."
+      },
+      {
+        "id": "D",
+        "text": "31/12/2015 và 11/08/2018",
+        "isCorrect": false,
+        "distractorRationale": "31/12 và 11/08 là ngày của QĐ 59/2008 và TT 23/2011."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo sl. 68 (tr. 17): Luật An toàn thông tin mạng số 86/2015/QH13 ban hành ngày 19/11/2015; Luật An ninh mạng số 24/2018/QH14 ban hành/thông qua ngày 12/06/2018.",
+      "keyTakeaway": "86/2015/QH13 = 19/11/2015; 24/2018/QH14 = 12/06/2018 (hiệu lực 01/01/2019)."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 68)"
+    ],
+    "academicNote": "Mốc 2015 & 2018 là đáp án đúng khi thi theo giáo trình và File_Cau_hoi_2.docx. Thực tế pháp luật VN hiện hành đã hợp nhất hai luật này thành Luật An ninh mạng số 116/2025/QH15 (thông qua 10/12/2025, hiệu lực 01/07/2026).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9815,
+    "originalQuestion": "Hai văn bản Việt Nam cùng ban hành năm 2008 trên slide là NĐ 90/2008/NĐ-CP và QĐ 59/2008/QĐ-BTTTT lần lượt quy định về vấn đề gì?",
+    "displayQuestion": "Hai văn bản Việt Nam cùng ban hành năm 2008 trên slide là NĐ 90/2008/NĐ-CP và QĐ 59/2008/QĐ-BTTTT lần lượt quy định về vấn đề gì?",
+    "originalAnswer": "Chống thư rác và tiêu chuẩn bắt buộc về chữ ký số",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-slide",
+    "conceptName": "Pháp luật VN trên Slide (2006–2018)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiêu chuẩn chữ ký số và mạng truyền số liệu chuyên dùng",
+        "isCorrect": false,
+        "distractorRationale": "Mạng truyền số liệu chuyên dùng thuộc TT 23/2011/TT-BTTTT."
+      },
+      {
+        "id": "B",
+        "text": "Chống thư rác và tiêu chuẩn bắt buộc về chữ ký số",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Quản lý mạng xã hội và quy hoạch phát triển ATTT số",
+        "isCorrect": false,
+        "distractorRationale": "Mạng xã hội thuộc NĐ 72/2013 và quy hoạch ATTT số thuộc QĐ 63/QĐ-TTg (2010)."
+      },
+      {
+        "id": "D",
+        "text": "Chống thư rác và tăng cường bảo đảm an toàn thông tin",
+        "isCorrect": false,
+        "distractorRationale": "Tăng cường triển khai đảm bảo ATTT số là Chỉ thị 897/CT-TTg (2011)."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Cụm năm 2008 trên slide gồm: NĐ 90/2008/NĐ-CP (13/08/2008) về chống thư rác và QĐ 59/2008/QĐ-BTTTT (31/12/2008) về danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số.",
+      "keyTakeaway": "Cặp 2008: 90 = Rác (thư rác); 59 = Chữ ký số."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 68)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9816,
+    "originalQuestion": "Ba văn bản giai đoạn 2010–2011 gồm QĐ 63/QĐ-TTg (2010), Chỉ thị 897/CT-TTg (2011) và TT 23/2011/TT-BTTTT (2011) có nội dung cốt lõi lần lượt là gì?",
+    "displayQuestion": "Ba văn bản giai đoạn 2010–2011 gồm QĐ 63/QĐ-TTg (2010), Chỉ thị 897/CT-TTg (2011) và TT 23/2011/TT-BTTTT (2011) có nội dung cốt lõi lần lượt là gì?",
+    "originalAnswer": "Quy hoạch ATTT số; tăng cường ATTT số; mạng chuyên dùng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-slide",
+    "conceptName": "Pháp luật VN trên Slide (2006–2018)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chống thư rác; dịch vụ Internet; tiêu chuẩn chữ ký số",
+        "isCorrect": false,
+        "distractorRationale": "Ba nội dung này lần lượt của NĐ 90/2008, NĐ 72/2013 và QĐ 59/2008."
+      },
+      {
+        "id": "B",
+        "text": "Mạng chuyên dùng; quy hoạch ATTT số; chống thư rác",
+        "isCorrect": false,
+        "distractorRationale": "Đảo sai thứ tự và gắn nhầm chống thư rác vào TT 23/2011."
+      },
+      {
+        "id": "C",
+        "text": "Quy hoạch ATTT số; tăng cường ATTT số; mạng chuyên dùng",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Tăng cường ATTT số; chống thư rác; dịch vụ Internet",
+        "isCorrect": false,
+        "distractorRationale": "QĐ 63/2010 là quy hoạch phát triển ATTT số quốc gia đến năm 2020."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Theo sl. 68–69: QĐ 63/QĐ-TTg (13/01/2010) phê duyệt Quy hoạch phát triển ATTT số quốc gia đến năm 2020; Chỉ thị 897/CT-TTg (10/06/2011) tăng cường đảm bảo ATTT số; TT 23/2011/TT-BTTTT (11/08/2011) về Mạng truyền số liệu chuyên dùng của cơ quan Đảng, Nhà nước.",
+      "keyTakeaway": "63/2010 = Quy hoạch; 897/2011 = Chỉ thị tăng cường; 23/2011 = Mạng TSLCD."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17–18 (sl. 68–69)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9817,
+    "originalQuestion": "Mối quan hệ chính xác giữa Nghị định 77/2012/NĐ-CP và Nghị định 72/2013/NĐ-CP trên slide Bài 5 là gì?",
+    "displayQuestion": "Mối quan hệ chính xác giữa Nghị định 77/2012/NĐ-CP và Nghị định 72/2013/NĐ-CP trên slide Bài 5 là gì?",
+    "originalAnswer": "77/2012 sửa NĐ 90 về thư rác; 72/2013 quản lý Internet & MXH",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-slide",
+    "conceptName": "Pháp luật VN trên Slide (2006–2018)",
+    "options": [
+      {
+        "id": "A",
+        "text": "77/2012 quản lý mạng xã hội; 72/2013 quy định về chữ ký số",
+        "isCorrect": false,
+        "distractorRationale": "NĐ 72/2013 quản lý dịch vụ Internet và mạng xã hội, còn chữ ký số là QĐ 59/2008."
+      },
+      {
+        "id": "B",
+        "text": "77/2012 thay thế Luật CNTT 2006; 72/2013 chống tin nhắn rác",
+        "isCorrect": false,
+        "distractorRationale": "Nghị định không thể thay thế Luật của Quốc hội; chống thư rác thuộc 90/2008 và 77/2012."
+      },
+      {
+        "id": "C",
+        "text": "Cả hai nghị định đều chỉ quy định về mạng truyền số liệu",
+        "isCorrect": false,
+        "distractorRationale": "Mạng truyền số liệu chuyên dùng thuộc TT 23/2011/TT-BTTTT."
+      },
+      {
+        "id": "D",
+        "text": "77/2012 sửa NĐ 90 về thư rác; 72/2013 quản lý Internet & MXH",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "NĐ 77/2012/NĐ-CP (05/10/2012) sửa đổi, bổ sung NĐ 90/2008/NĐ-CP về chống thư rác; còn NĐ 72/2013/NĐ-CP quản lý dịch vụ Internet, thông tin trên mạng và chia sẻ trên mạng xã hội.",
+      "keyTakeaway": "77/2012 = sửa đổi 90/2008 (rác); 72/2013 = Internet & mạng xã hội."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 18 (sl. 69)"
+    ],
+    "academicNote": "Thực tế hiện hành, chống thư rác/cuộc gọi rác đã chuyển sang NĐ 91/2020/NĐ-CP; còn quản lý dịch vụ Internet & mạng xã hội đã được thay thế bởi NĐ 147/2024/NĐ-CP (hiệu lực 25/12/2024).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9818,
+    "originalQuestion": "Luật CNTT số 67/2006/QH11 là văn bản chuyên ban hành danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số.",
+    "displayQuestion": "Luật CNTT số 67/2006/QH11 là văn bản chuyên ban hành danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số.",
+    "originalAnswer": "Sai",
+    "answerType": "boolean",
+    "questionPolarity": "negative",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-slide",
+    "conceptName": "Pháp luật VN trên Slide (2006–2018)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đúng",
+        "isCorrect": false,
+        "distractorRationale": "Danh mục tiêu chuẩn bắt buộc về chữ ký số do Quyết định 59/2008/QĐ-BTTTT ban hành."
+      },
+      {
+        "id": "B",
+        "text": "Sai",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo sl. 68 (tr. 17), văn bản ban hành danh mục tiêu chuẩn bắt buộc về chữ ký số và dịch vụ chứng thực chữ ký số là QĐ 59/2008/QĐ-BTTTT ngày 31/12/2008, không phải Luật CNTT 67/2006/QH11.",
+      "keyTakeaway": "Chữ ký số trên slide = QĐ 59/2008/QĐ-BTTTT."
+    },
+    "sourceReferences": [
+      "bai_5_quan_ly_va_chinh_sach.pdf - tr. 17 (sl. 68)"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9819,
+    "originalQuestion": "Theo đề thi bám mốc Luật An ninh mạng 2018 (File_Cau_hoi_2), tổ hợp ngày thông qua, ngày có hiệu lực và cấu trúc chương–điều nào là đúng?",
+    "displayQuestion": "Theo đề thi bám mốc Luật An ninh mạng 2018 (File_Cau_hoi_2), tổ hợp ngày thông qua, ngày có hiệu lực và cấu trúc chương–điều nào là đúng?",
+    "originalAnswer": "Thông qua 12/06/2018; hiệu lực 01/01/2019; 07 chương, 43 điều",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-exam-2018-2023",
+    "conceptName": "Chi tiết Luật VN mốc thi 2018–2023",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thông qua 12/06/2018; hiệu lực 01/01/2019; 07 chương, 43 điều",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Thông qua 19/11/2015; hiệu lực 01/07/2016; 08 chương, 54 điều",
+        "isCorrect": false,
+        "distractorRationale": "Ngày 19/11/2015 là ngày thông qua của Luật An toàn thông tin mạng 86/2015/QH13."
+      },
+      {
+        "id": "C",
+        "text": "Thông qua 12/06/2018; hiệu lực 01/07/2018; 09 chương, 45 điều",
+        "isCorrect": false,
+        "distractorRationale": "Luật An ninh mạng 2018 có hiệu lực từ 01/01/2019 và gồm 07 chương, 43 điều."
+      },
+      {
+        "id": "D",
+        "text": "Thông qua 01/01/2019; hiệu lực 01/07/2019; 07 chương, 43 điều",
+        "isCorrect": false,
+        "distractorRationale": "Nhầm ngày có hiệu lực 01/01/2019 thành ngày Quốc hội thông qua."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Các câu 48, 49 và 54 của File_Cau_hoi_2.docx xác nhận: Luật An ninh mạng 2018 thông qua ngày 12/06/2018, có hiệu lực từ 01/01/2019 và gồm 07 chương, 43 điều.",
+      "keyTakeaway": "Luật ANM 2018: 12/06/2018 thông qua • 01/01/2019 hiệu lực • 07 chương, 43 điều."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - câu 48, 49, 54"
+    ],
+    "academicNote": "Bộ mốc này đúng cho đề thi bám Luật An ninh mạng 24/2018/QH14. Thực tế hiện hành đã hợp nhất 86/2015 & 24/2018 thành Luật An ninh mạng 116/2025/QH15 (thông qua 10/12/2025, hiệu lực 01/07/2026).",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9820,
+    "originalQuestion": "Theo Luật An ninh mạng 2018, hai cơ quan lần lượt có trách nhiệm thẩm định hệ thống thông tin quan trọng về ANQG (trừ quân sự, cơ yếu) và phổ biến kiến thức ANM ở địa phương là gì?",
+    "displayQuestion": "Theo Luật An ninh mạng 2018, hai cơ quan lần lượt có trách nhiệm thẩm định hệ thống thông tin quan trọng về ANQG (trừ quân sự, cơ yếu) và phổ biến kiến thức ANM ở địa phương là gì?",
+    "originalAnswer": "Bộ Công an và Ủy ban nhân dân cấp tỉnh",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-exam-2018-2023",
+    "conceptName": "Chi tiết Luật VN mốc thi 2018–2023",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bộ Thông tin Truyền thông và UBND cấp xã",
+        "isCorrect": false,
+        "distractorRationale": "Đề thi quy định lực lượng chuyên trách thuộc Bộ Công an thẩm định và UBND cấp tỉnh phổ biến ở địa phương."
+      },
+      {
+        "id": "B",
+        "text": "Bộ Công an và Ủy ban nhân dân cấp tỉnh",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Bộ Quốc phòng và Sở Công an các tỉnh",
+        "isCorrect": false,
+        "distractorRationale": "Bộ Quốc phòng quản lý lĩnh vực quân sự, không thẩm định hệ thống thông tin dân sự quan trọng về ANQG."
+      },
+      {
+        "id": "D",
+        "text": "Chính phủ và Ủy ban nhân dân cấp huyện",
+        "isCorrect": false,
+        "distractorRationale": "Không khớp thẩm quyền cụ thể ở câu 37 và câu 38 trong File_Cau_hoi_2.docx."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Theo File_Cau_hoi_2.docx: câu 38 nêu Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an thẩm định hệ thống thông tin quan trọng về ANQG (trừ quân sự, cơ yếu); câu 37 nêu UBND cấp tỉnh phổ biến kiến thức, nâng cao nhận thức về ANM ở địa phương.",
+      "keyTakeaway": "Thẩm định hệ thống quan trọng (trừ quân sự/cơ yếu) = Bộ Công an; Phổ biến địa phương = UBND cấp tỉnh."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - câu 37, 38"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9821,
+    "originalQuestion": "Theo Luật An ninh mạng 2018, khái niệm 'Tài khoản số' được dùng vào mục đích gì?",
+    "displayQuestion": "Theo Luật An ninh mạng 2018, khái niệm 'Tài khoản số' được dùng vào mục đích gì?",
+    "originalAnswer": "Chứng thực, xác thực, phân quyền sử dụng ứng dụng/dịch vụ",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-exam-2018-2023",
+    "conceptName": "Chi tiết Luật VN mốc thi 2018–2023",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thay thế hoàn toàn căn cước công dân trong mọi giao dịch",
+        "isCorrect": false,
+        "distractorRationale": "Tài khoản số phục vụ chứng thực, xác thực và phân quyền trên không gian mạng."
+      },
+      {
+        "id": "B",
+        "text": "Lưu trữ mọi hành vi và thông tin đã chia sẻ trên mạng",
+        "isCorrect": false,
+        "distractorRationale": "Đây là định nghĩa của 'Dấu chân số' (Digital Footprint), không phải Tài khoản số."
+      },
+      {
+        "id": "C",
+        "text": "Chứng thực, xác thực, phân quyền sử dụng ứng dụng/dịch vụ",
+        "isCorrect": true
+      },
+      {
+        "id": "D",
+        "text": "Kiểm soát toàn bộ không gian mạng quốc gia của Chính phủ",
+        "isCorrect": false,
+        "distractorRationale": "Không gian mạng quốc gia là phần không gian mạng do Chính phủ xác lập, quản lý và kiểm soát."
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correctRationale": "Câu 35 của File_Cau_hoi_2.docx nêu rõ: Theo Luật An ninh mạng 2018, Tài khoản số dùng để chứng thực, xác thực, phân quyền sử dụng các ứng dụng, dịch vụ trên không gian mạng.",
+      "keyTakeaway": "Tài khoản số = Chứng thực + Xác thực + Phân quyền."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - câu 35, 39, 42"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9822,
+    "originalQuestion": "Trong ngân hàng câu hỏi thi bám mốc xử phạt 2020 (File_Cau_hoi_2), hành vi lợi dụng mạng xã hội đưa thông tin giả mạo, sai sự thật, xuyên tạc, vu khống bị xử phạt tiền bao nhiêu?",
+    "displayQuestion": "Trong ngân hàng câu hỏi thi bám mốc xử phạt 2020 (File_Cau_hoi_2), hành vi lợi dụng mạng xã hội đưa thông tin giả mạo, sai sự thật, xuyên tạc, vu khống bị xử phạt tiền bao nhiêu?",
+    "originalAnswer": "Phạt tiền từ 10 đến 20 triệu đồng",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-exam-2018-2023",
+    "conceptName": "Chi tiết Luật VN mốc thi 2018–2023",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phạt tiền từ 2 đến 5 triệu đồng",
+        "isCorrect": false,
+        "distractorRationale": "Thấp hơn khung phạt 10–20 triệu đồng được nêu tại câu 52 của File_Cau_hoi_2.docx."
+      },
+      {
+        "id": "B",
+        "text": "Phạt cảnh cáo và không xử phạt tiền",
+        "isCorrect": false,
+        "distractorRationale": "Hành vi đưa tin giả mạo, vu khống trên MXH bị xử phạt tiền trực tiếp theo quy định."
+      },
+      {
+        "id": "C",
+        "text": "Phạt tiền trên 20 triệu đồng bắt buộc",
+        "isCorrect": false,
+        "distractorRationale": "Mức 'hơn 20 triệu đồng' trong đề gốc là đáp án của câu 51 (phát tán thư rác, tin nhắn rác, mã độc)."
+      },
+      {
+        "id": "D",
+        "text": "Phạt tiền từ 10 đến 20 triệu đồng",
+        "isCorrect": true
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correctRationale": "Theo câu 52 File_Cau_hoi_2.docx, lợi dụng MXH đưa thông tin giả mạo, sai sự thật, xuyên tạc, vu khống, xúc phạm bị phạt tiền từ 10–20 triệu đồng (còn câu 51 phát tán thư rác/mã độc phạt hơn 20 triệu đồng).",
+      "keyTakeaway": "Tin giả/vu khống MXH = 10–20 triệu; Thư rác/mã độc = hơn 20 triệu (theo đề gốc)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - câu 51, 52"
+    ],
+    "academicNote": "Theo Điều 101 NĐ 15/2020/NĐ-CP, mức 10–20 triệu đồng áp dụng đối với TỔ CHỨC (cá nhân vi phạm chịu mức phạt bằng 1/2, tức 5–10 triệu đồng). Khi thi bám câu 52 File_Cau_hoi_2.docx chọn 10–20 triệu.",
+    "reviewStatus": "academic_caution"
+  },
+  {
+    "id": 9823,
+    "originalQuestion": "Theo Nghị định 13/2023/NĐ-CP, cặp dữ liệu nào sau đây KHÔNG phải dữ liệu cá nhân cơ bản (mà thuộc nhóm dữ liệu cá nhân nhạy cảm)?",
+    "displayQuestion": "Theo Nghị định 13/2023/NĐ-CP, cặp dữ liệu nào sau đây KHÔNG phải dữ liệu cá nhân cơ bản (mà thuộc nhóm dữ liệu cá nhân nhạy cảm)?",
+    "originalAnswer": "Quan điểm tôn giáo và dữ liệu vị trí cá nhân",
+    "answerType": "single_choice",
+    "questionPolarity": "negative",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-exam-2018-2023",
+    "conceptName": "Chi tiết Luật VN mốc thi 2018–2023",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quan điểm tôn giáo và dữ liệu vị trí cá nhân",
+        "isCorrect": true
+      },
+      {
+        "id": "B",
+        "text": "Họ tên khai sinh và ngày tháng năm sinh",
+        "isCorrect": false,
+        "distractorRationale": "Họ tên và ngày tháng năm sinh thuộc nhóm dữ liệu cá nhân cơ bản."
+      },
+      {
+        "id": "C",
+        "text": "Giới tính và số điện thoại liên hệ cá nhân",
+        "isCorrect": false,
+        "distractorRationale": "Giới tính và số điện thoại là thông tin nhận diện thuộc nhóm cơ bản."
+      },
+      {
+        "id": "D",
+        "text": "Nơi thường trú và quốc tịch của cá nhân",
+        "isCorrect": false,
+        "distractorRationale": "Nơi cư trú và quốc tịch thuộc danh mục dữ liệu cá nhân cơ bản."
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correctRationale": "Theo câu 60 File_Cau_hoi_2.docx và Nghị định 13/2023/NĐ-CP, quan điểm tôn giáo và dữ liệu về vị trí của cá nhân (qua dịch vụ định vị) thuộc nhóm dữ liệu cá nhân nhạy cảm, không phải dữ liệu cá nhân cơ bản.",
+      "keyTakeaway": "Tôn giáo + Vị trí cá nhân = dữ liệu nhạy cảm (không phải cơ bản)."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - câu 60"
+    ],
+    "reviewStatus": "verified"
+  },
+  {
+    "id": 9824,
+    "originalQuestion": "Theo mốc đề thi năm 2023 (File_Cau_hoi_2), cơ sở pháp lý quy định quyền rút lại sự đồng ý xử lý dữ liệu cá nhân nằm ở điều khoản nào?",
+    "displayQuestion": "Theo mốc đề thi năm 2023 (File_Cau_hoi_2), cơ sở pháp lý quy định quyền rút lại sự đồng ý xử lý dữ liệu cá nhân nằm ở điều khoản nào?",
+    "originalAnswer": "Điều 9 Nghị định 13/2023/NĐ-CP",
+    "answerType": "single_choice",
+    "questionPolarity": "positive",
+    "topicId": "exam-law",
+    "topicName": "Chuyên đề Pháp luật ATTT",
+    "conceptId": "law-vn-exam-2018-2023",
+    "conceptName": "Chi tiết Luật VN mốc thi 2018–2023",
+    "options": [
+      {
+        "id": "A",
+        "text": "Điều 13 Nghị định 15/2020/NĐ-CP",
+        "isCorrect": false,
+        "distractorRationale": "NĐ 15/2020/NĐ-CP là nghị định xử phạt vi phạm hành chính trong lĩnh vực bưu chính, viễn thông, CNTT."
+      },
+      {
+        "id": "B",
+        "text": "Điều 9 Nghị định 13/2023/NĐ-CP",
+        "isCorrect": true
+      },
+      {
+        "id": "C",
+        "text": "Điều 9 Nghị định 53/2022/NĐ-CP",
+        "isCorrect": false,
+        "distractorRationale": "NĐ 53/2022/NĐ-CP quy định chi tiết Luật An ninh mạng, không phải điều khoản rút lại đồng ý DLCN."
+      },
+      {
+        "id": "D",
+        "text": "Điều 43 Luật An ninh mạng 2018",
+        "isCorrect": false,
+        "distractorRationale": "Điều 43 là điều khoản cuối (hiệu lực thi hành) của Luật An ninh mạng 2018."
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correctRationale": "Câu 64 của File_Cau_hoi_2.docx nêu trực tiếp cơ sở pháp lý để rút lại sự đồng ý xử lý dữ liệu cá nhân là Điều 9 Nghị định 13/2023/NĐ-CP.",
+      "keyTakeaway": "Rút lại sự đồng ý xử lý DLCN (mốc thi 2023) = Điều 9 NĐ 13/2023/NĐ-CP."
+    },
+    "sourceReferences": [
+      "File_Cau_hoi_2.docx - câu 64"
+    ],
+    "academicNote": "Khi thi theo đề File_Cau_hoi_2.docx chọn Điều 9 Nghị định 13/2023/NĐ-CP. Trong thực tế pháp luật VN hiện hành, lĩnh vực này đã được nâng tầm lên Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 01/01/2026).",
+    "reviewStatus": "academic_caution"
   }
 ]

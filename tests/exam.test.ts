@@ -37,15 +37,35 @@ describe('Isolated Exam-Style Progress Store', () => {
 });
 
 describe('Full Exam-Style Question Bank Integrity', () => {
-  it('contains exactly 210 unique questions with IDs in 9001..9799', () => {
-    expect(examQuestionsData.length).toBe(210);
+  it('contains exactly 234 unique questions with IDs in 9001..9899', () => {
+    expect(examQuestionsData.length).toBe(234);
     const seen = new Set<number>();
     examQuestionsData.forEach((q) => {
       expect(q.id).toBeGreaterThanOrEqual(9001);
-      expect(q.id).toBeLessThanOrEqual(9799);
+      expect(q.id).toBeLessThanOrEqual(9899);
       expect(seen.has(q.id)).toBe(false);
       seen.add(q.id);
     });
+  });
+
+  it('has exactly 24 questions for exam-law in range 9801..9824 covering 5 law concepts', () => {
+    const lawQs = examQuestionsData.filter((q) => q.topicId === 'exam-law');
+    expect(lawQs.length).toBe(24);
+    const concepts = new Set<string>();
+    lawQs.forEach((q) => {
+      expect(q.id).toBeGreaterThanOrEqual(9801);
+      expect(q.id).toBeLessThanOrEqual(9824);
+      concepts.add(q.conceptId);
+    });
+    expect(concepts).toEqual(
+      new Set([
+        'law-foundations',
+        'law-us-acts',
+        'law-intl-treaties',
+        'law-vn-slide',
+        'law-vn-exam-2018-2023',
+      ])
+    );
   });
 
   it('has exactly 70 questions for exam-file2 in range 9001..9070', () => {

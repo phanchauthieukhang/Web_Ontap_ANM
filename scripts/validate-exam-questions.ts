@@ -1,5 +1,5 @@
 /**
- * Validation Script for Exam-Style Practice Questions Database (9001..9720)
+ * Validation Script for Exam-Style Practice Questions Database (9001..9899)
  *
  * Usage:
  *   tsx scripts/validate-exam-questions.ts
@@ -48,10 +48,12 @@ const VALID_TOPIC_IDS = new Set([
   'exam-slide-5',
   'exam-slide-6',
   'exam-slide-7',
+  'exam-law',
 ]);
 
 function getIdRange(topicId: string): [number, number] | null {
   if (topicId === 'exam-file2') return [9001, 9070];
+  if (topicId === 'exam-law') return [9801, 9899];
   const match = /^exam-slide-(\d+)$/.exec(topicId);
   if (!match) return null;
   const n = Number(match[1]);
@@ -115,8 +117,8 @@ function runExamValidation() {
   const longestCorrectByTopic: Record<string, number> = {};
 
   questions.forEach((q) => {
-    if (typeof q.id !== 'number' || q.id < 9001 || q.id > 9799) {
-      console.error(`[FAIL] Q${q.id}: Exam question ID must be in range 9001..9799.`);
+    if (typeof q.id !== 'number' || q.id < 9001 || q.id > 9899) {
+      console.error(`[FAIL] Q${q.id}: Exam question ID must be in range 9001..9899.`);
       errors++;
     }
     if (seenIds.has(q.id)) {

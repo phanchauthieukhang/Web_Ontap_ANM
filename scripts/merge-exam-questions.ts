@@ -1,10 +1,11 @@
 /**
- * Merge Script for Exam-Style Practice Questions Database (210 questions)
+ * Merge Script for Exam-Style Practice Questions Database (234 questions)
  *
  * Source files (zero-conflict for parallel swarm workers):
  *   src/data/exam-questions/exam-file2-part1.json  (9001..9035)
  *   src/data/exam-questions/exam-file2-part2.json  (9036..9070)
  *   src/data/exam-questions/exam-slide-1.json .. exam-slide-7.json (9101..9720)
+ *   src/data/exam-questions/exam-law.json          (9801..9824)
  *
  * Generated combined file:
  *   src/data/exam-questions.json
@@ -23,6 +24,7 @@ const SOURCE_FILES = [
   'exam-slide-5.json',
   'exam-slide-6.json',
   'exam-slide-7.json',
+  'exam-law.json',
 ] as const;
 
 interface MinimalQuestion {
